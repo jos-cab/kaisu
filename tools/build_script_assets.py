@@ -1,5 +1,5 @@
 """Rebuilds the font (normal and wide), the charts, the examples and the table of codes from script-assets/spec/glyphs.json. Needs fontTools, rsvg-convert and woff2_compress."""
-import csv, os, sys
+import csv, os, shutil, sys
 RA = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); sys.path.insert(0, RA); sys.dont_write_bytecode = True
 from kaisu import text; from kaisu.script import codec, drawing as B, font, charts
 E = RA + '/script-assets/'; NOM = dict(esp='space between words', nl='new line', decimal='decimal point', e='power of ten', enf='emphasis (opens and closes)', tit='title', sub='subtitle', item='list item', nota='note mark', nom='a proper name begins')
@@ -8,6 +8,7 @@ def flatten(p):
     """white background, so that the signs are seen on a dark page too"""
     from PIL import Image; a = Image.open(p).convert('RGBA'); b = Image.new('RGBA', a.size, 'white'); b.alpha_composite(a); b.convert('RGB').save(p)
 def main():
+    if not shutil.which('woff2_compress'): raise SystemExit('woff2_compress is missing: the web fonts would be out of date')
     for d in ('font', 'charts', 'examples'): os.makedirs(E + d, exist_ok=True)
     for a in (False, True): print('font', font.build(E + 'font/Columna-%s.ttf' % ('Amplia' if a else 'Regular'), a), 'glyphs')
     charts.generate(E + 'charts')

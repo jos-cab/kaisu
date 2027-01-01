@@ -1,7 +1,7 @@
 """Builds the font (TTF + WOFF2) from script-assets/spec/glyphs.json.
 The stored text is still the transcription in ordinary letters: the font joins consonant+vowel with OpenType
 substitutions (ccmp), so copying, searching and screen readers work with the transcription."""
-import math, os, subprocess
+import math, os, subprocess, shutil
 from fontTools.fontBuilder import FontBuilder
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
@@ -83,4 +83,6 @@ def build(ruta,amplia=False):
     F+=['  sub numbersign %s by el%d;'%(' '.join(DIG[int(x)] for x in str(z)),z) for z in range(118,0,-1)]+['  sub at %s by uni%d;'%(DIG[z],z) for z in range(1,8)]
     F+=['  } TECNICA;','} ccmp;','feature calt {',"  sub @D p002E' @D by decimal;",'} calt;']
     addOpenTypeFeaturesFromString(fb.font,'\n'.join(F)); fb.font['head'].created=fb.font['head'].modified=3881692800     # fixed date: reproducible file
-    fb.font.recalcTimestamp=False; fb.save(ruta); subprocess.run(['woff2_compress',ruta],check=True,capture_output=True); return len(orden)
+    fb.font.recalcTimestamp=False; fb.save(ruta); 
+    if shutil.which('woff2_compress'): subprocess.run(['woff2_compress',ruta],check=True,capture_output=True)      # the web version of the font
+    return len(orden)
