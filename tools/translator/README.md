@@ -24,7 +24,7 @@ node tools/translator/cli.js --json "¿Dónde vive tu hermana?"
 | “Verificada”: reading it back gives the same content | 77, of which 64 right (83 %) |
 | “Sin verificar”: reading it back differs | 24, of which 19 right (79 %) |
 
-So about one in five translations has something wrong, even though its grammar is correct, and “verificada” is not a guarantee. The judged sentences are in [`unseen-sample-1.0.1.tsv`](unseen-sample-1.0.1.tsv); those of version 1.0.0, in [`unseen-sample.tsv`](unseen-sample.tsv).
+So about one in five translations has something wrong, even though its grammar is correct, and “verificada” is not a guarantee. The judged sentences are in [`unseen-sample-1.0.1.tsv`](unseen-sample-1.0.1.tsv); those of version 1.0.0, in [`unseen-sample.tsv`](unseen-sample.tsv). The figures are those of the first pass, before seeing any result: four of these sentences give something else today, because the faults that they showed were corrected afterwards.
 
 With known texts it does better. These figures are **not** a measure of quality, because those sentences were used while building it:
 
