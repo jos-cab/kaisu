@@ -41,7 +41,7 @@ It is a **constructed language**: someone designed it; no people grew up speakin
 
 ### Letters and sounds
 
-Kaisu uses 15 consonants and 5 vowels. **One letter, one sound, always.**
+Kaisu uses 14 consonants and 5 vowels. **One letter, one sound, always.**
 
 | Letter | Sound | As in | Example |
 | --- | --- | --- | --- |
@@ -406,7 +406,7 @@ Seven levels, from one word to a conversation. The pronunciation is under each p
 | **josu!**<br>/jo.su/ | goodbye! | goodbye | A word on its own: it needs nothing else. |
 | **lai**<br>/lai̯/ | good, well | good | The same word does both jobs. |
 | **man**<br>/man/ | water | water | No article: “water”, “the water”, “some water”. |
-| **hwen**<br>/hwen/ | food | food | It has an inner *s*: it is all one word. |
+| **hwen**<br>/hwen/ | food | food | Say *h* and *w* together, with no vowel between them. |
 | **jen**<br>/jen/ | house | house | One house or several: number is said only if it matters. |
 | **bjau**<br>/bjau̯/ | friend | friend | There is no gender. |
 | **mja**<br>/mja/ | here | here | *j* sounds like the y in “yes”. |

@@ -40,7 +40,7 @@ Es un **idioma construido**: alguien lo diseñó, no nació de un pueblo que lo 
 
 ### Las letras y sus sonidos
 
-Kaisu usa 15 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
+Kaisu usa 14 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
 
 | Letra | Sonido | Cómo suena | Ejemplo |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Kaisu usa 15 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
 | au | /au̯/ | como en *auto* | **caun** /t͡ʃau̯n/ dar |
 | oi | /oi̯/ | como en *hoy* | **joi** /joi̯/ no |
 
-Son 14 consonantes que pueden empezar una palabra, más la **s**.
+Trece consonantes pueden empezar una palabra. La **s** no: solo va dentro.
 
 ### La sílaba
 
@@ -471,7 +471,7 @@ Siete niveles, de una palabra a una conversación. Debajo de cada frase está su
 | **josu!**<br>/jo.su/ | ¡adiós! | adiós | Palabra suelta: no necesita nada más. |
 | **lai**<br>/lai̯/ | bueno, bien | bueno | La misma palabra sirve para las dos cosas. |
 | **man**<br>/man/ | agua | agua | Sin artículo: «agua», «el agua» o «un agua». |
-| **hwen**<br>/hwen/ | comida | comida | Lleva una *s* dentro: todo es una sola palabra. |
+| **hwen**<br>/hwen/ | comida | comida | La *h* y la *w* se dicen seguidas, sin vocal en medio. |
 | **jen**<br>/jen/ | casa | casa | Una casa o varias: el número se dice solo si importa. |
 | **bjau**<br>/bjau̯/ | amigo, amiga | amigo | No hay género. |
 | **mja**<br>/mja/ | aquí | aquí | La *j* suena como la «i» de «hielo». |

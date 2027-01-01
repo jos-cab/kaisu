@@ -40,7 +40,7 @@ Es un **idioma construido**: alguien lo diseñó, no nació de un pueblo que lo 
 
 ### Las letras y sus sonidos
 
-Kaisu usa 15 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
+Kaisu usa 14 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
 
 | Letra | Sonido | Cómo suena | Ejemplo |
 | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Kaisu usa 15 consonantes y 5 vocales. **Una letra, un sonido, siempre.**
 | au | /au̯/ | como en *auto* | {{W: give}} {{I: give}} dar |
 | oi | /oi̯/ | como en *hoy* | {{W: no}} {{I: no}} no |
 
-Son 14 consonantes que pueden empezar una palabra, más la **s**.
+Trece consonantes pueden empezar una palabra. La **s** no: solo va dentro.
 
 ### La sílaba
 

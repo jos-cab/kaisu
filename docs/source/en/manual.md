@@ -41,7 +41,7 @@ It is a **constructed language**: someone designed it; no people grew up speakin
 
 ### Letters and sounds
 
-Kaisu uses 15 consonants and 5 vowels. **One letter, one sound, always.**
+Kaisu uses 14 consonants and 5 vowels. **One letter, one sound, always.**
 
 | Letter | Sound | As in | Example |
 | --- | --- | --- | --- |
