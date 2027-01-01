@@ -11,7 +11,7 @@ class Docs(unittest.TestCase):
         for base, _, fs in os.walk(RA):
             if '/.git' in base or 'node_modules' in base: continue
             for f in fs:
-                if not f.endswith('.md') or '/docs/source' in base: continue
+                if not f.endswith('.md') or '/docs/source' in base or '/site/content' in base: continue        # those links are checked once built
                 t = open(f'{base}/{f}', encoding='utf8').read(); body = re.sub(r'```.*?```', '', t, flags=re.S)
                 for u in re.findall(r'\]\(([^)\s]+)\)', body):
                     if re.match(r'(https?|mailto):', u): continue

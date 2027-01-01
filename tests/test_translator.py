@@ -27,4 +27,18 @@ class Translator(unittest.TestCase):
         K = {'Quiero agua.': 'mi wal man.', '¿Tienes agua?': 'ti cuk man hjan?', 'El perro duerme.': 'mansai gun.', 'No sé.': 'mi joi col.'}
         for (a, b), r in zip(K.items(), node("console.log(JSON.stringify(I.map(t=>F.translate(t)[0].options[0].text)))", list(K))): s.assertEqual(r, b, a)
         s.assertIn('agua', node("console.log(JSON.stringify(B.translate(I)[0].es))", 'mi wal man.'))
+    def test_meaning_keeps_everything(s):
+        """gloss -> language-independent meaning -> gloss: nothing is lost"""
+        g = [x for _, _, x in corpus(*ALL) if x.count('"') % 2 == 0]; r = json.loads(subprocess.run([NODE, '-e', f"const T={json.dumps(T)},K=require(T+'src/grammar.js'),M=require(T+'src/semantics.js'),D=require(T+'data.json');K.load(D);const I=JSON.parse(require('fs').readFileSync(0,'utf8')),n=x=>x.replace(/\\s+/g,' ').trim();console.log(JSON.stringify(I.map(g=>{{try{{const a=M.fromGloss(g);return [!!a,a&&n(M.toGloss(JSON.parse(JSON.stringify(a))))===n(g)]}}catch(e){{return [false,String(e.message)]}}}})))"], input=json.dumps(g), capture_output=True, text=True).stdout)
+        s.assertEqual([(x, y) for x, (a, y) in zip(g, r) if a and y is not True][:5], []); 
+        def py(x):
+            try: return all(G.parse(y)[0] for y in G.sentences(x))
+            except G.GlossError: return False
+        s.assertEqual([x for x, (a, _) in zip(g, r) if not a and py(x)], [])
+    def test_no_engine_can_invent(s):
+        """an engine only proposes: the official grammar and dictionary decide, and what is not verified says so"""
+        def run(c, src='Quiero agua.'): return json.loads(subprocess.run([NODE, '-e', f"const T={json.dumps(T)},K=require(T+'src/grammar.js'),F=require(T+'src/to-kaisu.js'),B=require(T+'src/to-spanish.js'),E=require(T+'src/engine.js'),D=require(T+'data.json');K.load(D);F.init(D);B.init(D);E.register({{id:'fake',name:'Fake model',kind:'model',needs:'network',toKaisu:async t=>[{{source:t,candidates:{json.dumps(c)}}}]}});Promise.resolve(E.translate({json.dumps(src)},{{engine:'fake'}})).then(r=>console.log(JSON.stringify(r.sentences[0])))"], capture_output=True, text=True, check=True).stdout)
+        for bad in ('MI want blorg .', 'want MI water MI .', 'MI MI MI .', 'zzz'): r = run([dict(gloss=bad)]); s.assertEqual((r['status'], r['options']), ('none', []), bad); s.assertTrue(r['refused'] and r['problem'], bad)
+        r = run([dict(gloss='MI want blorg .'), dict(gloss='MI want water .')]); s.assertEqual((r['options'][0]['text'], len(r['refused'])), ('mi wal man.', 1)); s.assertEqual(r['status'], 'unchecked', 'what a model proposes is never given as verified'); s.assertIn('model', [w['code'] for w in r['options'][0]['warnings']])
+        r = run([dict(gloss='MI see house .')]); s.assertIn('differs', [w['code'] for w in r['options'][0]['warnings']], 'a correct sentence that says something else is marked')
 if __name__ == '__main__': unittest.main()

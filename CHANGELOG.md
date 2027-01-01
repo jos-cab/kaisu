@@ -2,6 +2,29 @@
 
 Versions follow `MAJOR.MINOR.PATCH`: major if a correct text stops being correct, minor for new words or rules, patch for corrections that change nothing in the language. Each linguistic change carries the number of its approved decision.
 
+## 1.0.1 — 2027-01-01
+
+The language does not change: every correct text of 1.0.0 is still correct, and no word or rule was added.
+
+### Open project
+
+- **Public repository** (CLD-40). Content under CC BY 4.0, programs under MIT: [LICENSES](LICENSES.md).
+- **Contributions** (CLD-41): [guide](docs/en/contributing.md), forms, and four states that keep a proposal apart from the official language.
+
+### Website
+
+- [jos-cab.github.io/kaisu](https://jos-cab.github.io/kaisu/): course in twelve lessons, dictionary, translator, writing, sounds, comparison and documents. [How it is made](docs/en/website.md).
+
+### Voice
+
+- Any word or phrase can be heard, following the official phonology. It is synthetic and no listener has assessed it: [what is measured and what is not](docs/en/voice.md).
+
+### Translator
+
+- Meaning is represented as data between the two languages, and every translation goes through one gate that checks dictionary, grammar and sounds: [inside the translator](docs/en/translator.md).
+- About 190 Spanish synonyms for existing words, and many more patterns. On 250 sentences never seen before it translates 40 % and 82 % of those are right, in the judgement of the AI that made it.
+- It no longer takes a common Spanish word for a name, and it declines set phrases.
+
 ## 1.0.0 — 2027-01-01
 
 First official version.

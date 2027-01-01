@@ -9,7 +9,9 @@ The project lives in two places. Each kind of content has **one official version
 | Dictionary | Notion, **Dictionary** database | GitHub, `dictionary/`, with a version |
 | Technical documents: phonology, grammar, words, writing, validation | GitHub, `docs/` | Notion, pages for reading |
 | Learner's manual | Notion, in Spanish, for learning | GitHub, [[manual]], in Spanish and in English, generated from checked sources |
-| Programs, translator, benchmarks and their data | GitHub | Notion, summary of results and a copy of the translator |
+| Programs, translator, voice, benchmarks and their data | GitHub | Notion, summary of results |
+| Public website | GitHub, `site/`, published at [jos-cab.github.io/kaisu](https://jos-cab.github.io/kaisu/) | Notion, page about the site |
+| Proposals from the public | GitHub, issues | Notion, **Decisions**, only when the author takes them |
 | History of versions | GitHub, commits and `CHANGELOG.md` | |
 | Linguistic changes | Notion, **Decisions**, and `CHANGELOG.md` | |
 
@@ -21,13 +23,13 @@ What **is** automatic: on every push, GitHub runs the tests. They fail if an exa
 
 ## How a linguistic change enters
 
-1. **Propose.** Create a record in Decisions with status *Proposed*. Nothing else changes.
+1. **Propose.** Create a record in Decisions with status *Proposed*. Nothing else changes. If the idea came through GitHub, the record links the issue: [[contributing]].
 2. **Approve.** The author approves it. Only then does it enter.
 3. **Notion.** Update the Dictionary database or the page concerned.
 4. **GitHub.** For the dictionary, export the database as CSV (••• › Export › CSV) and run:
    ```
    python3 tools/sync_dictionary.py export.csv
-   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-40
+   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-42
    ```
    The first shows the differences. The second applies them and **refuses to run without a decision number**. It never changes a form and never adds or removes a word: it lists those cases to be done by hand. For grammar, edit `kaisu/grammar.py`, `rules/rules.json` and `docs/source/`.
 5. **Rebuild and test.**
@@ -38,7 +40,7 @@ What **is** automatic: on every push, GitHub runs the tests. They fail if an exa
    python3 tests/run.py
    ```
 6. **Record.** Add a line to `CHANGELOG.md` with the decision number, raise `VERSION`, commit, and tag the version.
-7. **Close.** In Notion, write the version in the decision, and replace the copy of the translator if it changed.
+7. **Close.** In Notion, write the version in the decision. The site publishes itself when the change is pushed to `main`: [[website]].
 
 A new root also needs an example gloss and a Spanish definition, which the database does not hold.
 
@@ -52,4 +54,4 @@ Export the database and run the first command of step 4. The answer must be `0 d
 
 ## Visibility
 
-The repository is private. The author did not expressly authorize publishing the language, so making it public is a decision for the author alone. Before doing so, choose a licence and read `THIRD_PARTY.md`.
+The repository is **public** since version 1.0.1, by express authorisation of the author (CLD-40). Until 1.0.0 it was private. The Notion space is still private: only what the author publishes is here. The licences are in [LICENSES.md](https://github.com/jos-cab/kaisu/blob/main/LICENSES.md) and the data of others in [THIRD_PARTY.md](https://github.com/jos-cab/kaisu/blob/main/THIRD_PARTY.md).

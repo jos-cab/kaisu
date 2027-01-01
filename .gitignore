@@ -7,3 +7,5 @@ node_modules/
 .env
 *.log
 /export*.csv
+dist/
+node_modules/

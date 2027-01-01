@@ -28,9 +28,11 @@ El registro completo, con alternativas, pruebas y motivos, está en la base **De
 | CLD-36 | Marcos de los eventos, el evento como cosa, complementos, circunstancias y grado | [[grammar|Gramática 5, 8 y 12]] |
 | CLD-37 | Diseño concreto de la escritura 2.0 | [[writing|Escritura 1 a 5]] |
 | CLD-38 | El idioma se llama **Kaisu** | [[overview#el-nombre|El nombre]] |
-| CLD-39 | Repositorio oficial privado, una versión oficial por cada tipo de contenido, y cómo se actualizan | [[sync]] |
+| CLD-39 | Repositorio oficial, una versión oficial por cada tipo de contenido, y cómo se actualizan. Su punto «privado» lo sustituye CLD-40 | [[sync]] |
+| CLD-40 | Kaisu es abierto: repositorio público, contenido bajo CC BY 4.0 y programas bajo MIT | [Licencias](https://github.com/jos-cab/kaisu/blob/main/LICENSES.md) |
+| CLD-41 | Las contribuciones públicas pasan por cuatro estados; una propuesta nunca entra sola en la versión oficial | [[contributing]] |
 
-CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían.
+CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían. CLD-40 y CLD-41 son de la 1.0.1 y no cambian nada del idioma.
 
 ## 2. Sustituidas
 

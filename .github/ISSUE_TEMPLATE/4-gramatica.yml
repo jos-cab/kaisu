@@ -1,0 +1,26 @@
+name: Gramática, sonidos o escritura · Grammar, sounds or script
+description: Proponer un cambio en una regla del idioma. · Propose a change to a rule.
+labels: [propuesta, gramática]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema · Problem
+      description: Una situación concreta en la que la regla actual falla, con ejemplos en Kaisu.
+    validations: {required: true}
+  - type: input
+    id: rule
+    attributes:
+      label: Regla actual · Current rule
+      description: Sección de la gramática o número de decisión (CLD-…).
+    validations: {required: true}
+  - type: textarea
+    id: change
+    attributes:
+      label: Cambio y alternativas · Change and alternatives
+      description: Incluye la opción de no cambiar nada.
+    validations: {required: true}
+  - type: textarea
+    id: cost
+    attributes:
+      label: ¿Qué textos dejarían de ser correctos? · Which correct texts would stop being correct?

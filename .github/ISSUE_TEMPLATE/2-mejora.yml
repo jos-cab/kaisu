@@ -1,0 +1,14 @@
+name: Mejora · Improvement
+description: Una idea para el sitio, los programas o los documentos, que no cambia el idioma. · An idea that does not change the language.
+labels: [mejora]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué te cuesta hacer hoy? · What is hard to do today?
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué propones? · What do you propose?
+    validations: {required: true}

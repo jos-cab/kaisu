@@ -49,6 +49,10 @@ Kaisu is the root **kaisu**, “clear, obvious”: easy to see, hear or understa
 | [Validation](validation.md) | What has been checked, how, and what is missing |
 | [Human test plan](human-tests.md) | The plan for tests with people, and its materials |
 | [Notion and GitHub](sync.md) | Where the official version of each thing is, and how it is updated |
+| [Contributing](contributing.md) | How to propose, correct and test |
+| [Inside the translator](translator.md) | How it translates, how often it is right, and how it can grow |
+| [The voice](voice.md) | From letters to sounds, and how faithful it is |
+| [The website](website.md) | How the site is made and maintained |
 | [Comparison with other languages](../../benchmarks/REPORT.md) | Results, method, and limits |
 
 Everything before version 1.0 is in the project archive in Notion and is not in force.

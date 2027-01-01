@@ -1,0 +1,51 @@
+{
+ "note": "Automatic check with a phoneme recogniser (wav2vec2, espeak phonemes): position of the intended unit among all units of its kind. The best of several takes was kept, so these figures are optimistic. Nobody has listened to them as part of a study.",
+ "takes": 1429,
+ "alone": {
+  "top1": 0.628,
+  "top3": 0.922,
+  "top5": 0.957,
+  "top10": 0.988
+ },
+ "inside_a_phrase": {
+  "top1": 0.891,
+  "top3": 0.973,
+  "top5": 0.984,
+  "top10": 0.997
+ },
+ "doubtful": [
+  "boi",
+  "boin",
+  "caun",
+  "doi",
+  "doin",
+  "gel",
+  "gi",
+  "gik",
+  "gil",
+  "gjau",
+  "gjo",
+  "gjol",
+  "gju",
+  "gjuk",
+  "gjul",
+  "gjun",
+  "goi",
+  "gu",
+  "guk",
+  "gwai",
+  "gwek",
+  "gwik",
+  "gwil",
+  "haun",
+  "jaun",
+  "joi",
+  "laun",
+  "moin",
+  "naun",
+  "noin",
+  "saun",
+  "taun",
+  "waun"
+ ]
+}

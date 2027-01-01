@@ -2,8 +2,8 @@
  "dictionary": {
   "to_kaisu": {
    "sentences": 623,
-   "same": 555,
-   "different": 64,
+   "same": 557,
+   "different": 62,
    "declined": 4
   },
   "to_spanish": {
@@ -16,9 +16,9 @@
  "benchmark_simple": {
   "to_kaisu": {
    "sentences": 202,
-   "same": 67,
-   "different": 61,
-   "declined": 74
+   "same": 68,
+   "different": 62,
+   "declined": 72
   }
  },
  "benchmark": {

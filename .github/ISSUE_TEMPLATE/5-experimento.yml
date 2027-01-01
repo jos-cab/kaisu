@@ -1,0 +1,21 @@
+name: Experimento · Experiment
+description: Proponer o contar una prueba, sobre todo con personas. · Propose or report a test, above all with people.
+labels: [experimento]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Pregunta · Question
+      description: Qué se quiere saber, y qué resultado haría cambiar de idea.
+    validations: {required: true}
+  - type: textarea
+    id: method
+    attributes:
+      label: Método · Method
+      description: Participantes, material, medida. Hay doce pruebas preparadas en human-tests/.
+    validations: {required: true}
+  - type: textarea
+    id: results
+    attributes:
+      label: Resultados, si ya los hay · Results, if any
+      description: Todos, también los malos. Sin datos personales de participantes.

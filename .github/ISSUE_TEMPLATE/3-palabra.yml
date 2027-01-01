@@ -1,0 +1,32 @@
+name: Palabra · Word
+description: Proponer una palabra, un compuesto o un cambio de significado. · Propose a word, a compound or a change of meaning.
+labels: [propuesta, diccionario]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No hace falta proponer la forma (cómo suena): se elige después, entre las libres. Describe **el significado**.
+        You do not need to propose the form: describe **the meaning**.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: ¿Qué propones? · What is it?
+      options: [Un compuesto de palabras que ya existen · A compound, Una raíz nueva · A new root, Un cambio o aclaración de una entrada · A change to an entry]
+    validations: {required: true}
+  - type: textarea
+    id: meaning
+    attributes:
+      label: Significado exacto · Exact meaning
+      description: Qué incluye y qué no. Dos o tres ejemplos de uso.
+    validations: {required: true}
+  - type: textarea
+    id: today
+    attributes:
+      label: ¿Cómo se dice hoy en Kaisu? · How do you say it today?
+      description: Con raíces, compuestos o una frase. ¿Por qué no alcanza?
+    validations: {required: true}
+  - type: input
+    id: use
+    attributes:
+      label: ¿Es una palabra frecuente? · Is it frequent?
+      description: Una raíz nueva se reserva para conceptos de unos 25 usos por millón de palabras, o básicos.

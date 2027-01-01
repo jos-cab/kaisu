@@ -1,6 +1,6 @@
 {
  "language": "Kaisu",
- "version": "1.0.0",
+ "version": "1.0.1",
  "note": "Each rule cites the decision it comes from. Examples are checked by tests/test_rules.py.",
  "rules": [
   {

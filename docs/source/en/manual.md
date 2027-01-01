@@ -477,6 +477,7 @@ These others **do** exist, and so they mislead: they say something else.
 
 ### And then
 
-- To look up a word: [[full]], or the tool `tools/translator/kaisu.html` (in Spanish), which also builds and analyses sentences.
+- To look up a word: [[full]].
+- To hear the words, translate and see how a sentence is analysed: [the Kaisu website](https://jos-cab.github.io/kaisu/), in Spanish.
 - For every rule in detail: [[grammar]].
 - For what has been checked and what has not: [[validation]].

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guía para contribuir · How to contribute
+    url: https://jos-cab.github.io/kaisu/contribuir/
+    about: Qué pasa con cada propuesta y qué necesita · What happens to each proposal
+  - name: Diccionario · Dictionary
+    url: https://jos-cab.github.io/kaisu/diccionario/
+    about: Busca antes si la palabra ya existe · Check first whether the word exists

@@ -39,7 +39,7 @@ def page(d):
     """one HTML file with everything inside: program, dictionary, rules and font"""
     import base64
     src = lambda n: open(f'{H}/src/{n}', encoding='utf8').read(); safe = lambda x: x.replace('</', '<\\/')
-    js = '\n'.join(f'/* {n} */\n' + src(n) for n in ('names.js', 'spanish.js', 'grammar.js', 'to-kaisu.js', 'to-spanish.js', 'confirm.js'))
+    js = '\n'.join(f'/* {n} */\n' + src(n) for n in ('names.js', 'spanish.js', 'grammar.js', 'to-kaisu.js', 'to-spanish.js', 'confirm.js', 'semantics.js', 'engine.js'))
     rules = json.load(open(R0 + '/rules/rules.json', encoding='utf8')); dump = lambda x: safe(json.dumps(x, ensure_ascii=False, separators=(',', ':')))
     font = base64.b64encode(open(R0 + '/script-assets/font/Columna-Regular.woff2', 'rb').read()).decode(); h = src('app.html')
     for k, v in {'/*FONT*/': font, '/*SCRIPTS*/': safe(js), '/*DATA*/null': dump(d), '/*RULES*/null': dump(rules), '/*UI*/': safe(src('ui.js'))}.items(): assert h.count(k) == 1, k; h = h.replace(k, v)

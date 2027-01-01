@@ -25,8 +25,12 @@
 | `test_integration.py` | De la glosa a los signos y vuelta; coherencia entre diccionario, gramática y corpus |
 | `test_docs.py` | Cada ejemplo de esta documentación y del manual, y que esté actualizada |
 | `test_rules.py` | Las reglas en formato para programas y sus ejemplos |
-| `test_translator.py` | El traductor: su analizador coincide con el oficial, y lo que da siempre es gramatical |
+| `test_translator.py` | El traductor: su analizador coincide con el oficial, lo que da siempre es gramatical, la capa de significado no pierde nada y ningún motor puede inventar palabras |
+| `test_voice.py` | Los sonidos del sitio son los de la fonología oficial, y hay una toma grabada para cada sílaba y cada palabra |
+| `test_site.py` | El sitio: enlaces, ejemplos válidos, signos iguales a los oficiales, diccionario completo, nada privado |
 | `test_benchmarks.py` | Las entradas congeladas de la comparación no cambiaron y sus resultados se repiten |
+
+`node tests/browser.mjs` prueba el sitio en un navegador: buscar, traducir, oír, los ejercicios, el teclado, sin conexión y la accesibilidad que un programa puede comprobar. Se ejecuta antes de cada publicación.
 
 ## 3. Eficiencia
 

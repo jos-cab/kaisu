@@ -1,6 +1,6 @@
 # Translator: Spanish ↔ Kaisu
 
-A prototype that works by rules, not by a list of sentences. Open [`kaisu.html`](kaisu.html) in a browser: it needs no connection and sends nothing anywhere. It also holds the whole dictionary, with search by Kaisu, Spanish or English, a filter by category and the related words. The interface is in Spanish.
+It works by rules, not by a list of sentences. Use it on [the website](https://jos-cab.github.io/kaisu/traductor/), or open [`kaisu.html`](kaisu.html) in a browser: one file that needs no connection and sends nothing anywhere. It also holds the whole dictionary, with search by Kaisu, Spanish or English, a filter by category and the related words. The interface is in Spanish.
 
 For each sentence it shows the Kaisu text, pronunciation, signs, every word with its role, the structure, the rules used, other possible readings, and whether the result was confirmed by reading it back.
 
@@ -18,21 +18,21 @@ node tools/translator/cli.js --json "¿Dónde vive tu hermana?"
 
 | | Sentences |
 | --- | ---: |
-| It declined and said what was missing | 146 of 250 |
-| It translated | 104 of 250 |
-| of those, right | **78 of 104 (75 %)** |
-| “Comprobada”: reading it back gives the same content | 74, of which 62 right (84 %) |
-| “Sin confirmar”: reading it back differs | 30, of which 16 right (53 %) |
+| It declined and said what was missing | 149 of 250 |
+| It translated | 101 of 250 |
+| of those, right | **83 of 101 (82 %)** |
+| “Verificada”: reading it back gives the same content | 77, of which 64 right (83 %) |
+| “Sin verificar”: reading it back differs | 24, of which 19 right (79 %) |
 
-So one in four translations has something wrong, even though its grammar is correct. The judged sentences are in [`unseen-sample.tsv`](unseen-sample.tsv).
+So about one in five translations has something wrong, even though its grammar is correct, and “verificada” is not a guarantee. The judged sentences are in [`unseen-sample-1.0.1.tsv`](unseen-sample-1.0.1.tsv); those of version 1.0.0, in [`unseen-sample.tsv`](unseen-sample.tsv).
 
 With known texts it does better. These figures are **not** a measure of quality, because those sentences were used while building it:
 
 | Text | Translated | Identical to the official version | Different | Declined |
 | --- | ---: | ---: | ---: | ---: |
-| Dictionary examples | 619 of 623 | 555 | 64 | 4 |
+| Dictionary examples | 619 of 623 | 557 | 62 | 4 |
 | Phrases of the manual | 100 of 104 | 73 | 27 | 4 |
-| Short benchmark sentences | 128 of 202 | 67 | 61 | 74 |
+| Short benchmark sentences | 130 of 202 | 68 | 62 | 72 |
 
 “Different” is not always wrong: a sentence can have several good translations.
 
@@ -58,6 +58,8 @@ With known texts it does better. These figures are **not** a measure of quality,
 | `src/spanish.js`, `lexicon-es.txt` | Analysis of Spanish and links between Spanish words and roots |
 | `src/to-kaisu.js`, `src/to-spanish.js` | The two directions |
 | `src/confirm.js` | Reading back |
+| `src/semantics.js` | The meaning of a sentence, independent of any language |
+| `src/engine.js` | The single entry point, and the gate that every engine must pass. See [Inside the translator](../../docs/en/translator.md) |
 | `build.py` | Puts everything into `data.json` and `kaisu.html` |
 | `evaluate.js` | Measures it with the known texts |
 

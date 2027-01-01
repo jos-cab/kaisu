@@ -699,6 +699,7 @@ Estos otros **sí** existen, y por eso engañan: dicen otra cosa.
 
 ### Y después
 
-- Para buscar una palabra: [Diccionario completo](diccionario-completo.md) o la herramienta `tools/translator/kaisu.html`, que también arma y analiza oraciones.
+- Para buscar una palabra: [Diccionario completo](diccionario-completo.md).
+- Para oír las palabras, traducir y ver el análisis de una oración: [el sitio de Kaisu](https://jos-cab.github.io/kaisu/).
 - Para todas las reglas con detalle: [Gramática](gramatica.md).
 - Para saber qué está comprobado y qué no: [Validación](validacion.md).

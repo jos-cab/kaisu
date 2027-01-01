@@ -49,6 +49,10 @@ Kaisu es la raíz **kaisu**, «claro, obvio»: fácil de ver, oír o entender. S
 | [Validación](validacion.md) | Qué está comprobado, cómo y qué falta |
 | [Pruebas con personas](pruebas-con-personas.md) | Plan y materiales |
 | [Notion y GitHub](sincronizacion.md) | Dónde está la versión oficial de cada cosa y cómo se actualiza |
+| [Contribuir](contribuir.md) | Cómo proponer, corregir y probar |
+| [El traductor por dentro](traductor.md) | Cómo traduce, cuánto acierta y cómo puede crecer |
+| [La voz](voz.md) | De las letras al sonido, y qué tan fiel es |
+| [El sitio](sitio.md) | Cómo está hecho el sitio y cómo se mantiene |
 | [Comparación con otras lenguas](../../benchmarks/REPORT.md) | Resultados, método y límites, en inglés |
 
 Lo anterior a la versión 1.0 está en el archivo del proyecto en Notion y no está en vigor.

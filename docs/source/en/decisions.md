@@ -28,9 +28,11 @@ Each record has its reasons, alternatives, and tests. This page only shows what 
 | CLD-36 | Frames of events, the event as a thing, complements, circumstances, and degree | [[grammar]] 5, 8, 12 |
 | CLD-37 | Concrete design of script 2.0 | [[writing]] 1 to 5 |
 | CLD-38 | The language is called **Kaisu** | [[overview#the-name|The name]] |
-| CLD-39 | Private official repository, one official version for each kind of content, and how they are updated | [[sync]] |
+| CLD-39 | Official repository, one official version for each kind of content, and how they are updated. Its point “private” is replaced by CLD-40 | [[sync]] |
+| CLD-40 | Kaisu is open: public repository, content under CC BY 4.0 and programs under MIT | [Licences](https://github.com/jos-cab/kaisu/blob/main/LICENSES.md) |
+| CLD-41 | Public contributions go through four states; a proposal never enters the official version by itself | [[contributing]] |
 
-CLD-30 to CLD-37 are new. They record changes that the eleven proposals did not mention.
+CLD-30 to CLD-37 are new. They record changes that the eleven proposals did not mention. CLD-40 and CLD-41 belong to 1.0.1 and change nothing in the language.
 
 ## 2. Replaced
 

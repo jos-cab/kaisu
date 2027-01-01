@@ -25,8 +25,12 @@
 | `test_integration.py` | From the gloss to the signs and back; coherence among dictionary, grammar, and corpus |
 | `test_docs.py` | Each example of this documentation and of the manual, and that it is up to date |
 | `test_rules.py` | The rules in a format for programs, and their examples |
-| `test_translator.py` | The translator: its analyzer agrees with the official one, and what it gives is always grammatical |
+| `test_translator.py` | The translator: its analyzer agrees with the official one, what it gives is always grammatical, the meaning layer loses nothing, and no engine can invent words |
+| `test_voice.py` | The sounds of the website are those of the official phonology, and there is a recorded take for every syllable and word |
+| `test_site.py` | The website: links, valid examples, signs equal to the official ones, complete dictionary, nothing private |
 | `test_benchmarks.py` | The frozen inputs of the comparison have not changed, and its results repeat |
+
+`node tests/browser.mjs` tests the website in a browser: search, translation, sound, exercises, keyboard, no connection, and the accessibility that a program can check. It runs before every deployment.
 
 ## 3. Efficiency
 

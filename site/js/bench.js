@@ -1,0 +1,6 @@
+/* The messages of the comparison, by topic, with the syllables of each language. */
+import {$, esc, root, arm} from './app.js';
+const c = $('#bc'), l = $('#bl'), o = $('.pairs'); let D;
+const src = s => /^tatoeba:(\d+)/.test(s) ? `<a href="https://tatoeba.org/es/sentences/show/${s.match(/\d+/)[0]}" rel="external">Tatoeba</a>` : 'FLORES-200';
+function draw() { const L = D.filter(x => x.c === c.value), t = l.value; o.innerHTML = `<ul>${L.map(x => { const d = x.n.kaisu - x.n[t]; return `<li><div><button type="button" class="play s" data-say="${esc(x.t.kaisu)}" aria-label="Escuchar en Kaisu"></button><p><span class="k" lang="art-x-kaisu" data-say="${esc(x.t.kaisu)}">${esc(x.t.kaisu)}</span></p><b class="n">${x.n.kaisu}</b></div><div><p lang="${t}">${esc(x.t[t])}</p><b class="n">${x.n[t]}</b></div><p class="d ${d > 0 ? 'more' : ''}">${d === 0 ? 'Igual' : `Kaisu: ${Math.abs(d)} ${Math.abs(d) === 1 ? 'sílaba' : 'sílabas'} ${d < 0 ? 'menos' : 'más'}`} · ${src(x.s)}</p></li>`; }).join('')}</ul>`; arm(o); }
+fetch(root + 'data/messages.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => { D = d; draw(); c.onchange = l.onchange = draw; }).catch(() => { o.innerHTML = '<p class="state bad">No se pudieron cargar los mensajes. Comprueba la conexión y recarga la página.</p>'; });

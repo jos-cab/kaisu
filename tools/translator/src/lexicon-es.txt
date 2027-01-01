@@ -403,3 +403,228 @@ a lo mejor|d|maybe
 quizás|d|maybe
 en todos lados|p|at place all
 en todas partes|p|at place all
+# Added in 1.0.1: synonyms of words that the translator already had. No new root and no new fixed compound: each line points to what the dictionary has.
+elección|n|choose
+decisión|n|choose
+manera|n|way
+modo|n|way
+realidad|n|thing-true
+tarta|n|bread-sweet
+torta|n|bread-sweet
+castillo|n|house king
+palacio|n|house king
+dentista|n|person-heal tooth
+prisión|n|house-close
+prisionero|n|person at house-close
+político|n|person work-government
+presidenta|n|boss-country
+muchacho|n|boy
+muchacha|n|girl
+nene|n|child
+nieto|n|child of child
+nieta|n|child of child
+sobrino|n|child of brother
+sobrina|n|child of brother
+suegra|n|mother of spouse
+suegro|n|father of spouse
+cuñado|n|brother of spouse
+frigorífico|n|machine-cold
+nevera|n|machine-cold
+heladera|n|machine-cold
+frigo|n|machine-cold
+computador|n|machine-think
+diccionario|n|book-word
+ternera|n|meat cow
+jamón|n|meat pig
+entrada|n|paper-travel
+moneda|n|money metal
+cartera|n|bag money
+empleado|n|person-work
+obrero|n|person-work
+apellido|n|name family
+éxito|n|win
+victoria|n|win
+derrota|n|opp-win
+final|n|end
+principio|n|start
+comienzo|n|start
+inicio|n|start
+centro|n|middle
+deseo|n|want
+necesidad|n|need
+intento|n|try
+promesa|n|promise
+sugerencia|n|suggest
+consejo|n|suggest
+orden|n|order
+aviso|n|warn
+visita|n|visit
+compra|n|buy
+venta|n|sell
+cambio|n|change
+ataque|n|attack
+lucha|n|fight
+pelea|n|fight
+beso|n|kiss
+golpe|n|hit
+salto|n|jump
+vuelo|n|fly
+caída|n|fall
+llegada|n|arrive
+salida|n|leave
+regreso|n|return
+pensamiento|n|think
+recuerdo|n|remember
+memoria|n|remember
+odio|n|hate
+esperanza|n|hope
+vergüenza|n|shame
+orgullo|n|pride
+envidia|n|envy
+celos|n|envy
+sorpresa|n|surprise
+interés|n|interest
+preocupación|n|worry
+respeto|n|respect
+confianza|n|trust
+uso|n|use
+búsqueda|n|search
+oferta|n|offer
+descanso|n|rest
+baile|n|dance
+lectura|n|read
+conversación|n|discuss
+anciano|n|person old
+imbécil|n|person-stupid
+idiota|n|person-stupid
+todo el mundo|n|person all
+alemán|n|language-=Halemanja
+japonés|n|language-=Hapon
+italiano|n|language-=Hitalja
+ruso|n|language-=Lusja
+preferir|v|like_v more
+corregir|v|fix
+solucionar|v|fix
+acercarse|v|come near
+alejarse|v|go far
+comentar|v|say
+mencionar|v|say
+pronunciar|v|say
+contestar|v|answer
+avisar|v|warn
+informar|v|tell
+atravesar|v|pass
+huir|v|escape
+perseguir|v|follow
+encender|v|start
+apagar|v|stop
+arrepentirse|v|sorry
+instalar|v|put
+colocar|v|put
+guardar|v|keep
+conservar|v|keep
+meter|v|put inside
+durar|v|continue
+reventar|v|break
+obligar|v|order
+observar|v|look
+comprender|v|understand
+suponer|v|guess
+apestar|v|smell bad
+regalar|v|give
+entregar|v|give
+escoger|v|choose
+seleccionar|v|choose
+mudarse|v|change house
+mejorar|v|become good more
+empeorar|v|become bad more
+aumentar|v|grow
+demostrar|v|prove
+comprobar|v|test
+averiguar|v|find
+descubrir|v|find
+levantar|v|rise
+prohibir|v|no allow
+impedir|v|stop
+alegrarse|v|feel happy
+cansarse|v|become tired
+enfermarse|v|become sick
+enfermar|v|become sick
+enamorarse|v|start love
+darse cuenta|v|notice
+pescar|v|catch fish
+misterioso|a|strange
+independiente|a|free
+poderoso|a|strong
+grosero|a|opp-nice
+cálido|a|hot
+absurdo|a|stupid
+ridículo|a|stupid
+satisfecho|a|happy
+alegre|a|happy
+contaminado|a|opp-clean
+horrible|a|bad much
+terrible|a|bad much
+horroroso|a|bad much
+espantoso|a|bad much
+fantástico|a|good much
+maravilloso|a|good much
+excelente|a|good much
+estupendo|a|good much
+genial|a|good much
+excepcional|a|special
+económico|a|opp-expensive
+complicado|a|difficult
+sencillo|a|simple
+común|a|normal
+habitual|a|normal
+conveniente|a|good
+adecuado|a|right
+apropiado|a|right
+sabio|a|smart
+flaco|a|opp-thick
+gordo|a|thick
+cobarde|a|opp-brave
+veloz|a|fast
+herido|a|hurt
+real|a|true
+correctamente|a|right
+perfectamente|a|good-whole
+habitualmente|d|often
+usualmente|d|often
+frecuentemente|d|often
+con frecuencia|d|often
+raramente|d|no often
+rara vez|d|no often
+casi siempre|d|often
+enseguida|d|soon
+en seguida|d|soon
+finalmente|p|at end
+al final|p|at end
+por fin|p|at end
+al principio|p|at start
+inmediatamente|p|now
+de inmediato|p|now
+ahora mismo|p|now
+en este momento|p|now
+actualmente|p|now
+hoy en día|p|now
+hace poco|p|before period small
+anteayer|p|before day two
+pasado mañana|p|after day two
+esta mañana|p|morning this
+esta tarde|p|evening this
+atrás|p|behind
+adelante|p|front
+enfrente|p|front
+al lado|p|near
+en ninguna parte|p|at place no
+en ningún lugar|p|at place no
+en algún lugar|p|at place some
+en todo el mundo|p|at world whole
+traje|n|clothes
+partido|n|play
+fuera|p|outside
+en todas partes|p|at place all
+por todas partes|p|at place all
+por todos lados|p|at place all

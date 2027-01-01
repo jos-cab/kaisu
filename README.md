@@ -2,7 +2,9 @@
 
 **A compact and regular constructed language.** /kai̯.su/, “KYE-soo”.
 
-*Kaisu* is a word of the language: “clear, obvious”. Version 1.0, 1 January 2027.
+*Kaisu* is a word of the language: “clear, obvious”. Version 1.0.1, 1 January 2027.
+
+**→ [jos-cab.github.io/kaisu](https://jos-cab.github.io/kaisu/)** — course, dictionary, translator and voice. The course and the tools are in Spanish; the [documents](https://jos-cab.github.io/kaisu/en/) are also in English.
 
 ```
 mi wal man.                 I want water.
@@ -14,11 +16,12 @@ pak co ma tel, li lai.      The book that I read is good.
 
 | To… | Go to |
 | --- | --- |
-| **Learn it from zero** | [Manual in English](docs/en/manual.md) · [Manual en español](docs/es/manual.md) |
+| **Learn it from zero** | [Course in twelve lessons, with sound](https://jos-cab.github.io/kaisu/aprender/), in Spanish · [Manual in English](docs/en/manual.md) |
 | **See it in two minutes** | [The language on one page](docs/en/overview.md) · [en español](docs/es/panorama.md) |
-| **Look up a word** | [Full dictionary](docs/en/full-dictionary.md) · [en español](docs/es/diccionario-completo.md) · [JSON](dictionary/dictionary.json) |
-| **Translate from and to Spanish** | [Translator](tools/translator/): download `kaisu.html` and open it |
+| **Look up a word** | [Dictionary with sound](https://jos-cab.github.io/kaisu/diccionario/) · [Full dictionary](docs/en/full-dictionary.md) · [en español](docs/es/diccionario-completo.md) · [JSON](dictionary/dictionary.json) |
+| **Translate from and to Spanish** | [Translator](https://jos-cab.github.io/kaisu/traductor/), or download [`kaisu.html`](tools/translator/) to use it without the site |
 | **Compare it with other languages** | [Report](benchmarks/REPORT.md) |
+| **Take part** | [Contributing](docs/en/contributing.md): errors, words, grammar, experiments, code |
 
 ## Status
 
@@ -86,6 +89,7 @@ python3 -m kaisu read "mi wal man."           word by word
 python3 -m kaisu check "mi wal man."          is it correct?
 python3 -m kaisu split miwalman               divide speech without pauses
 python3 tests/run.py                          every test
+python3 site/build.py                         the website, in site/dist
 ```
 
 ## What is here
@@ -97,14 +101,19 @@ python3 tests/run.py                          every test
 | [`rules/`](rules/) | Phonology, writing and grammar as data for other programs |
 | [`kaisu/`](kaisu/) | The official implementation |
 | [`examples/`](examples/) | Graded phrases and dialogues |
-| [`tools/`](tools/) | Translator, builders and dictionary synchronization |
+| [`tools/`](tools/) | Translator, voice, builders and dictionary synchronization |
+| [`site/`](site/) | The website. [How it is made](docs/en/website.md) |
 | [`benchmarks/`](benchmarks/) | Corpus, translations, data, scripts and report |
 | [`script-assets/`](script-assets/) | Signs, font, charts |
 | [`human-tests/`](human-tests/) | Materials for tests with people |
 | [`tests/`](tests/) | Automatic tests |
 
-To change something, read [CONTRIBUTING](CONTRIBUTING.md) and [where the official version of each thing is](docs/en/sync.md). History: [CHANGELOG](CHANGELOG.md).
+To change something, read [CONTRIBUTING](CONTRIBUTING.md) and [where the official version of each thing is](docs/en/sync.md). A proposal is never part of the language until the author approves it. History: [CHANGELOG](CHANGELOG.md).
 
 ## Licence
 
-None chosen yet: all rights reserved. Some data belong to others: see [THIRD_PARTY](THIRD_PARTY.md).
+- **Language and texts** (grammar, dictionary, manual, documents, signs): [CC BY 4.0](LICENSE-CONTENT).
+- **Programs** (implementation, translator, site, tools, font): [MIT](LICENSE-CODE).
+- **What applies to each folder**, and how to give credit: [LICENSES](LICENSES.md). Some data belong to others: [THIRD_PARTY](THIRD_PARTY.md).
+
+Using Kaisu — speaking it, writing in it, teaching it — needs no licence at all.

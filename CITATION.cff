@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: Kaisu
+message: To cite the language or its materials, use this. Write the version that you used.
+type: dataset
+authors:
+  - given-names: José
+    family-names: Cabrera
+version: 1.0.1
+date-released: 2027-01-01
+license: [CC-BY-4.0, MIT]
+repository-code: https://github.com/jos-cab/kaisu
+url: https://jos-cab.github.io/kaisu/
+abstract: A compact and regular constructed language, with its grammar, dictionary, script, tools and learning materials.
+keywords: [constructed language, conlang, grammar, dictionary]
