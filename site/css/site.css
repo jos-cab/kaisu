@@ -147,7 +147,7 @@ footer{padding:calc(var(--u)*4) clamp(18px,4.5vw,64px) calc(var(--u)*5);border-t
 footer p{margin:6px 0;max-width:80ch}.links{display:flex;flex-wrap:wrap;gap:6px 22px}
 
 /* states */
-.state{border-left:4px solid var(--line);padding:2px 0 2px 16px;margin:16px 0;max-width:70ch}.state.bad{border-color:var(--bad)}.state.warn{border-color:var(--warn)}.state.ok{border-color:var(--ok)}
+.state{border-left:4px solid var(--line);padding:2px 0 2px 16px;margin:16px 0;max-width:70ch}main article .state+h2,main section .state+h2,main .state+h2:first-of-type{margin-top:calc(var(--u)*7)}.state.bad{border-color:var(--bad)}.state.warn{border-color:var(--warn)}.state.ok{border-color:var(--ok)}
 .badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.95rem}.badge::before{content:"";width:13px;height:13px;flex:none}
 .badge.ok{color:var(--ok)}.badge.ok::before{width:7px;height:13px;border:solid currentColor;border-width:0 3px 3px 0;transform:rotate(42deg) translate(-2px,-2px);margin:0 4px}
 .badge.warn{color:var(--warn)}.badge.warn::before{background:currentColor;transform:rotate(45deg) scale(.8)}

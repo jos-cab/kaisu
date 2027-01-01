@@ -72,5 +72,5 @@ def build(url, labs, link, charts):
         side = f'<nav class="toc" aria-label="En esta lección"><p>En esta lección</p><ul>{"".join(f"<li><a href=#{k}>{MD.inline(v, None, docs.kaisu)}</a></li>" for k, v in toc)}</ul></nav>' if len(toc) > 2 else ''
         yield here, page(here, f'{t}, lección {i}', f'Lección {i} del curso de Kaisu. {d}', f'{head}<div class="lesson-body{" with-toc" if side else ""}">{side}<article>{h}{x}<div class="acts end">{prev}{nxt}</div><p class="src">Texto del <a href="{REPO}/blob/main/docs/es/manual.md">manual oficial</a>. <a href="{REPO}/edit/main/docs/source/es/manual.md">Proponer un cambio</a>.</p></article></div>', scripts=('js/learn.js',), cls='p-lesson')
     intro = docs.expand(secs[0][2], 'es', f, lambda k, a: url(k, a, 'aprender/')); intro = MD.render(intro, link('aprender/', where), docs.kaisu)
-    rows = ''.join(f'<li><a href="{L[0]}/" data-lesson="{L[0]}">{signs.svg(number(q)[0])}<span><b>{L[1]}</b><span>{L[2]}</span></span></a></li>' for q, L in enumerate(LESSONS, 1))
+    rows = ''.join(f'<li><a href="{L[0]}/" data-lesson="{L[0]}">{signs.svg(number(q)[0])}<span><b>{q}. {L[1]}</b><span>{L[2]}</span></span></a></li>' for q, L in enumerate(LESSONS, 1))
     yield 'aprender/', dict(intro=intro, rows=rows)
