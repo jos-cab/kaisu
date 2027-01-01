@@ -73,6 +73,20 @@ La base **Dictionary** de Notion es la versión oficial; aquí hay una copia con
 
 Una forma asignada **no se cambia ni se reutiliza**. Una prueba automática lo vigila con la lista `tests/forms-1.0.tsv`.
 
+### Cómo se juzga un significado dudoso
+
+Tres preguntas, en este orden (CLD-43):
+
+1. **Partes.** ¿El significado se desprende razonablemente de las partes del compuesto?
+2. **Intención.** ¿Hay una decisión, una explicación o un antecedente que lo justifique?
+3. **Uso.** ¿Hay ejemplos o textos oficiales que lo respalden?
+
+La conclusión es una de tres: **conservar**, si tiene fundamento; **corregir**, si hay pruebas de que es erróneo o demasiado amplio; o **dejar pendiente**, si las pruebas no alcanzan. Que el español y el inglés digan cosas distintas es una razón para mirar, pero **no basta para cambiar nada**: dos idiomas no reparten los significados igual.
+
 ## 6. Historial
 
 `dictionary/history.csv` guarda 1.431 entradas: las 188 raíces, 47 marcas y 8 etiquetas de la versión anterior, y las 1.188 raíces del prototipo, cada una con su expresión actual.
+
+`dictionary/meaning-history.csv` guarda los significados revisados, con lo que decían antes:
+
+{{MEANINGS}}

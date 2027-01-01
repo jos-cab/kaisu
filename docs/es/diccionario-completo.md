@@ -823,7 +823,7 @@ Generado desde `dictionary/`. Cómo leerlo: [Guía del diccionario](diccionario.
 | **hwil-janso** | medio + pierna | rodilla |
 | **jain-hwi** | hacer + equivocado | equivocarse, error |
 | **jain-ju** | hacer + dios | milagro |
-| **jain-lai** | hacer + bueno | hacer bien, lograr |
+| **jain-lai** | hacer + bueno | hacer bien |
 | **jainsuk-hwen** | semilla + comida | frijol |
 | **jalsin-gun** | bolsa + dormir | almohada |
 | **jalsin-lol** | bolsa + ropa | bolsillo |
@@ -887,7 +887,7 @@ Generado desde `dictionary/`. Cómo leerlo: [Guía del diccionario](diccionario.
 | **mjak-jek** | cosa + pensar | tema, asunto |
 | **mjak-jel** | cosa + ganar | premio |
 | **mjak-lausol** | cosa + beber | bebida |
-| **mjak-mjau** | cosa + verdadero | hecho, verdad |
+| **mjak-mjau** | cosa + verdadero | hecho |
 | **mjak-pjak** | cosa + jugar | juguete |
 | **mjak-woin** | cosa + deber | deber |
 | **mjau-dek** | verdadero + corazón | honesto |
@@ -913,7 +913,7 @@ Generado desde `dictionary/`. Cómo leerlo: [Guía del diccionario](diccionario.
 | **nal-bulsin** | contrario + afilado | sin filo |
 | **nal-cukse** | contrario + grueso | delgado, fino |
 | **nal-dausun** | contrario + listo | no preparado |
-| **nal-gjal** | contrario + agradable | cruel, tacaño |
+| **nal-gjal** | contrario + agradable | cruel |
 | **nal-gul** | contrario + lleno | vacío |
 | **nal-hel** | contrario + feliz | triste |
 | **nal-hjuk** | contrario + importante | trivial |

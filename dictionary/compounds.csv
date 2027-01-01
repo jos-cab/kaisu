@@ -58,7 +58,7 @@ day-rest,coin-tok,2,T,day off,día de descanso
 day-work,coin-pjau,2,T,working day,día laboral
 disease-grow,monsin-gwan,3,T,cancer,cáncer
 do-god,jain-ju,2,E,miracle,milagro
-do-good,jain-lai,2,E,do well,"hacer bien, lograr"
+do-good,jain-lai,2,E,do well,hacer bien
 do-wrong,jain-hwi,2,E,make a mistake; mistake,"equivocarse, error"
 door-big,gjul-hwal,2,T,gate,portón
 dust-sharp,tuksok-bulsin,4,T,"pepper, hot spice","pimienta, especia picante"
@@ -178,7 +178,7 @@ opp-long,nal-lon,2,Q,short,corto
 opp-loud,nal-bilsuk,3,Q,quiet,silencioso
 opp-marry,nal-nol,2,E,divorce,"divorciarse, divorcio"
 opp-nature,nal-nonsul,3,T,artificial,artificial
-opp-nice,nal-gjal,2,Q,"cruel, mean","cruel, tacaño"
+opp-nice,nal-gjal,2,Q,"cruel, mean",cruel
 opp-normal,nal-toi,2,Q,abnormal,anormal
 opp-ready,nal-dausun,3,Q,unprepared,no preparado
 opp-respect,nal-husoi,3,E,disrespect,faltar al respeto
@@ -370,7 +370,7 @@ thing-must,mjak-woin,2,T,duty,deber
 thing-new,mjak-ja,2,T,novelty,novedad
 thing-play,mjak-pjak,2,T,toy,juguete
 thing-think,mjak-jek,2,T,"matter, subject","tema, asunto"
-thing-true,mjak-mjau,2,T,fact,"hecho, verdad"
+thing-true,mjak-mjau,2,T,fact,hecho
 thing-win,mjak-jel,2,T,prize,premio
 time-after,wa-wil,2,T,the future,futuro
 time-before,wa-hja,2,T,the past,pasado

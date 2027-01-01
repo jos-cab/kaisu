@@ -1,7 +1,7 @@
 """Compares the official dictionary in Notion with the copy in dictionary/. Nothing changes unless you ask for it with an approved decision.
   1. In Notion, open the Dictionary database, then ••• > Export > CSV.
   2. python3 tools/sync_dictionary.py export.csv                            shows the differences and ends with 1 if there are any
-  3. python3 tools/sync_dictionary.py export.csv --apply --decision CLD-43   brings them into dictionary/*.csv
+  3. python3 tools/sync_dictionary.py export.csv --apply --decision CLD-NN   brings them into dictionary/*.csv
 --apply copies meanings, definitions, class, frame, field and relations of existing entries. It never changes the form of a word, and it never adds or removes one: it lists them, because a new root also needs
 an example gloss and a Spanish definition, which Notion does not hold. After applying: python3 tools/build_dictionary.py, python3 tools/build_docs.py, python3 tests/run.py, and a line in CHANGELOG.md."""
 import argparse, csv, os, re, sys

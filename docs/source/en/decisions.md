@@ -32,8 +32,14 @@ Each record has its reasons, alternatives, and tests. This page only shows what 
 | CLD-40 | Kaisu is open: public repository, content under CC BY 4.0 and programs under MIT | [Licences](https://github.com/jos-cab/kaisu/blob/main/LICENSES.md) |
 | CLD-41 | Public contributions go through four states; a proposal never enters the official version by itself | [[contributing]] |
 | CLD-42 | {{W: food-evening}} is the evening meal: “dinner, supper”, in Spanish “cena”. It does not include lunch | [[full|Full dictionary]] |
+| CLD-43 | A doubtful meaning is judged by its parts, by the written intention, and by official uses. That Spanish and English differ is not enough to change it | [[dictionary|Dictionary 5 and 6]] |
+| CLD-44 | {{W: opp-nice}} is “cruel, mean”, in Spanish “cruel”, not “tacaño”, stingy | [[dictionary|Dictionary 6]] |
+| CLD-45 | {{W: do-good}} is “do well”, in Spanish “hacer bien”, not “lograr”, achieve | [[dictionary|Dictionary 6]] |
+| CLD-46 | {{W: thing-true}} is “fact”, in Spanish “hecho”, not “verdad”, truth | [[dictionary|Dictionary 6]] |
 
-CLD-30 to CLD-37 are new. They record changes that the eleven proposals did not mention. CLD-40 and CLD-41 belong to 1.0.1 and change nothing in the language. CLD-42 belongs to 1.0.2 and corrects a Spanish equivalent.
+CLD-30 to CLD-37 are new. They record changes that the eleven proposals did not mention. CLD-40 and CLD-41 belong to 1.0.1 and change nothing in the language. CLD-42 belongs to 1.0.2 and corrects a Spanish equivalent. CLD-43 to CLD-46 belong to 1.0.3: one criterion and three more corrections.
+
+**Pending: CLD-47.** {{W: speak-machine}} is “broadcast” in English, and “phone, transmit” in Spanish, and nothing allows a decision yet between one, the other, or both. The entry does not change, but it is marked in the dictionary and in the translator.
 
 ## 2. Replaced
 

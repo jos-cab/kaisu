@@ -1,6 +1,6 @@
 """Builds the website in site/dist.   python3 site/build.py [--out folder]
 Needs Python 3.11 and Node (the home page shows sentences translated by the real translator). Everything comes from the official sources: see docs/en/website.md"""
-import hashlib, html, json, os, re, shutil, sys, time
+import csv, hashlib, html, json, os, re, shutil, sys, time
 T0 = time.time(); HERE = os.path.dirname(os.path.abspath(__file__)); RA = os.path.dirname(HERE); sys.dont_write_bytecode = True; sys.path[:0] = [HERE, RA, RA + '/tools']
 from builder import docs, layout, pages
 from kaisu import text
@@ -30,9 +30,10 @@ os.makedirs(OUT + '/descargas'); [shutil.copy(f'{RA}/script-assets/font/Columna-
 
 # data
 R, C = roots(), compounds(); D = docs.D; full = {w['id']: w for w in json.load(open(RA + '/dictionary/dictionary.json', encoding='utf8'))['words']}; form = lambda i: R[i]['form'] if i in R else C[i]['form']
+MEANING = {h['compound']: h for h in csv.DictReader(open(RA + '/dictionary/meaning-history.csv', encoding='utf8'))}
 def entry(w):
     o = dict(w=w['word'], p=w['pronunciation'].strip('/'), c=w['class'], es=w['meanings']['es'], en=w['meanings']['en'])
-    if w['type'] == 'compound': o['k'] = 'c'; o['parts'] = [form(x) for x in w['parts']]; return o
+    if w['type'] == 'compound': o['k'] = 'c'; o['parts'] = [form(x) for x in w['parts']]; h = MEANING.get(w['id'], {}).get; o.update({'corrected': dict(was=[h('es_before'), h('version'), h('decision')]), 'pending': dict(rev=[h('reason_es'), h('decision')])}.get(h('result'), {})); return o
     o.update(k='r', f=w['field'], d=w['definition']['es'])
     if w.get('frame'): o['fr'] = w['frame']
     if w.get('example'): o['ex'] = [w['example']['kaisu'], w['example']['es']]
@@ -47,7 +48,6 @@ for l in ('es', 'en'):
         for t in 'IAUEO': m[text.write(p + t)] = (D.OBJ[l][p] if t == 'O' and p != 'C' else D.PER[l][p] + ('' if t == 'O' else ', ' + D.TEN[l][t]))
     put(f'data/words-{l}.json', js(m))
 put('data/rules.json', js({r['id']: [r['title']['es'], r['text']['es']] for r in json.load(open(RA + '/rules/rules.json', encoding='utf8'))['rules']}))
-import csv
 P = [r for r in csv.DictReader(open(RA + '/benchmarks/corpus/parallel.tsv', encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE)]; N = {r['id']: r for r in csv.DictReader(open(RA + '/benchmarks/results/per-item.csv', encoding='utf8'))}; L = ('kaisu', 'en', 'es', 'zh', 'tr', 'vi', 'eo')
 put('data/messages.json', js([dict(c=r['category'], s=r['source'], t={x: r[x] for x in L}, n={x: int(N[r['id']][x + '_syllables']) for x in L}) for r in P]))
 

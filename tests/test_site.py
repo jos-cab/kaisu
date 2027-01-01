@@ -55,6 +55,9 @@ class Site(unittest.TestCase):
         D = json.loads(read(OUT + '/data/dictionary.json'))['words']; O = json.loads(read(RA + '/dictionary/dictionary.json')); R, C = L.roots(), L.compounds()
         s.assertEqual(sorted(e['w'] for e in D if e['k'] == 'r'), sorted(r['form'] for r in R.values())); s.assertEqual(len([e for e in D if e['k'] == 'c']), len(C)); s.assertEqual(len({e['w'] for e in D}), len(D)); s.assertTrue(all(e['es'] and e['en'] and e['p'] for e in D))
         W = {e['w'] for e in D}; s.assertEqual([(e['w'], x) for e in D for x in e.get('n', []) + e.get('o', []) + e.get('parts', []) if x not in W], [])
+    def test_dictionary_shows_the_reviewed_meanings(s):
+        D = {e['w']: e for e in json.loads(read(OUT + '/data/dictionary.json'))['words']}; s.assertEqual({w: e['was'] for w, e in D.items() if 'was' in e}['nal-gjal'], ['cruel, tacaño', '1.0.3', 'CLD-44'])
+        s.assertEqual([w for w, e in D.items() if 'rev' in e], ['pjan-bjan']); s.assertEqual({w: ' '.join(D[x]['p'] for x in e['parts']) for w, e in D.items() if e.get('parts')}, {w: e['p'] for w, e in D.items() if e.get('parts')}); s.assertTrue(os.path.exists(OUT + '/referencia/decisiones/index.html'))
     def test_same_signs_as_the_official_renderer(s):
         from builder import signs; N = shutil.which('node')
         if not N: s.skipTest('Node is not installed')

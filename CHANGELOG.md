@@ -2,6 +2,17 @@
 
 Versions follow `MAJOR.MINOR.PATCH`: major if a correct text stops being correct, minor for new words or rules, patch for corrections that change nothing in the language. Each linguistic change carries the number of its approved decision.
 
+## 1.0.3 — 2027-01-01
+
+No form, no rule, and no sound changes. Six doubtful compounds were judged one by one, by their parts, their written intention, and their official uses (CLD-43). A difference between Spanish and English was not enough to change any.
+
+- **Corrected.** **nal-gjal** is *cruel*, not *tacaño*, “stingy” (CLD-44). **jain-lai** is *hacer bien*, not *lograr*, “achieve” (CLD-45). **mjak-mjau** is *hecho*, not *verdad*, “truth” (CLD-46). Their English equivalents do not change.
+- **Kept.** **poisan-nelsil**, *manta, sábana*, and **pju-nain**, *factura, recibo*.
+- **Pending.** **pjan-bjan**, *llamar por teléfono, transmitir* and “broadcast”: the evidence does not decide (CLD-47). The entry stays as it was, and the dictionary and the translator say so.
+- **New file** `dictionary/meaning-history.csv`: what each reviewed meaning said before, what it says now, and why. It includes the correction of 1.0.2.
+- **Pronunciation of compounds.** `dictionary.json` and the site joined the parts, /hwenjun.si/. They now keep them apart, /hwen jun.si/, as the manual, the translator, and the official program already did. How compounds are said does not change.
+- Translator: *lograr* is now **jel**, whose definition says it, and *lograr* or *conseguir* with a verb is declined: it used to say “do well”. *Realidad* goes with *verdad*. *Tacaño* is declined. *Llamar por teléfono* is **hjok**, whose definition says it, and not the pending compound.
+
 ## 1.0.2 — 2027-01-01
 
 No form and no rule changes.

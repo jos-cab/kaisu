@@ -73,6 +73,28 @@ La base **Dictionary** de Notion es la versión oficial; aquí hay una copia con
 
 Una forma asignada **no se cambia ni se reutiliza**. Una prueba automática lo vigila con la lista `tests/forms-1.0.tsv`.
 
+### Cómo se juzga un significado dudoso
+
+Tres preguntas, en este orden (CLD-43):
+
+1. **Partes.** ¿El significado se desprende razonablemente de las partes del compuesto?
+2. **Intención.** ¿Hay una decisión, una explicación o un antecedente que lo justifique?
+3. **Uso.** ¿Hay ejemplos o textos oficiales que lo respalden?
+
+La conclusión es una de tres: **conservar**, si tiene fundamento; **corregir**, si hay pruebas de que es erróneo o demasiado amplio; o **dejar pendiente**, si las pruebas no alcanzan. Que el español y el inglés digan cosas distintas es una razón para mirar, pero **no basta para cambiar nada**: dos idiomas no reparten los significados igual.
+
 ## 6. Historial
 
 `dictionary/history.csv` guarda 1.431 entradas: las 188 raíces, 47 marcas y 8 etiquetas de la versión anterior, y las 1.188 raíces del prototipo, cada una con su expresión actual.
+
+`dictionary/meaning-history.csv` guarda los significados revisados, con lo que decían antes:
+
+| Compuesto | Antes decía | Ahora | Conclusión | Por qué | Decisión |
+| --- | --- | --- | --- | --- | --- |
+| **hwen-junsi** | almuerzo, cena | cena | Corregido, 1.0.2 | La palabra nombra una parte del día. Ningún motivo escrito ni texto oficial incluye el almuerzo. | CLD-42 |
+| **nal-gjal** | cruel, tacaño | cruel | Corregido, 1.0.3 | «Tacaño» no es lo contrario de «agradable y bueno con los demás». La raíz anterior solo decía «cruel», y un texto oficial dice «tacaño» de otra manera: nal-caun jan, con lo contrario de «dar». | CLD-44 |
+| **jain-lai** | hacer bien, lograr | hacer bien | Corregido, 1.0.3 | «Lograr» no sale de «hacer» y «bien». No hay ningún motivo escrito, y la definición oficial de jel ya lo dice: «lograr lo que se intentaba». | CLD-45 |
+| **mjak-mjau** | hecho, verdad | hecho | Corregido, 1.0.3 | El historial separa las dos ideas: «hecho» aquí y «verdad» en waun-mjau. Los textos oficiales dicen «verdad» con la segunda. «Una verdad», como cosa cierta, es un hecho. | CLD-46 |
+| **poisan-nelsil** | manta, sábana | manta, sábana | Conservado, 1.0.3 | Las dos son telas para la cama. «Manta» viene de la raíz anterior; «sábana» se apoya solo en las partes, pero nada la contradice. | CLD-43 |
+| **pju-nain** | factura, recibo | factura, recibo | Conservado, 1.0.3 | Un papel sobre un pago. La factura está en la raíz anterior y en un texto oficial. Otro llama pju-nain-poi al sello, un papel que muestra un pago, como el recibo. | CLD-43 |
+| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | **Pendiente**, 1.0.3 | «Hablar» y «máquina» admiten los dos sentidos, y no hay motivo escrito, raíz anterior ni texto que elija uno. Para el teléfono ya está hjok, pero eso no prueba que aquí sobre. | CLD-47 |

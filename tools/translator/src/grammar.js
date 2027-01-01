@@ -29,7 +29,7 @@ const ipa = w => w.replace(/ai|au|oi|c|s/g, x => ({ai: 'ai̯', au: 'au̯', oi: '
 
 /* ---------- dictionary */
 const D = {roots: {}, compounds: {}, form: {}};
-function load(data) { for (const r of data.roots) { D.roots[r.id] = r; D.form[r.form] = r; } for (const c of data.compounds) D.compounds[c.id] = c; }
+function load(data) { for (const r of data.roots) { D.roots[r.id] = r; D.form[r.form] = r; } for (const c of data.compounds) D.compounds[c.id] = c; D.meanings = data.meanings || {}; }
 const head = u => { const p = u.split('-'); return p[0] === 'opp' && p.length > 1 ? p[1] : p[0]; };
 
 /* ---------- numbers */

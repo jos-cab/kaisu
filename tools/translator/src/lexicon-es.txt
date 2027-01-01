@@ -219,7 +219,8 @@ callarse|v|no speak
 decidir|v|choose
 conseguir|v|get
 recibir|v|get
-lograr|v|do-good
+lograr|v|win
+llamar por teléfono|v|call
 equivocarse|v|do-wrong
 aprender|v|learn
 hallar|v|find
@@ -408,7 +409,7 @@ elección|n|choose
 decisión|n|choose
 manera|n|way
 modo|n|way
-realidad|n|thing-true
+realidad|n|property-true
 tarta|n|bread-sweet
 torta|n|bread-sweet
 castillo|n|house king

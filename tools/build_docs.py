@@ -10,6 +10,7 @@
   {{N: pedɾo}}            ->  **Pedo**                             a name adapted from its pronunciation
   {{PHRASES: 2}}          ->  table of one level of examples/phrases.tsv
   {{DIALOGUES}}           ->  the dialogues of examples/dialogues.tsv
+  {{MEANINGS}}            ->  the meanings that were reviewed, from dictionary/meaning-history.csv
   {{COUNT: tests}}        ->  a number taken from the repository: tests, roots, compounds
   [[grammar]]             ->  link to a page of the same language
   --check   writes nothing: fails if what is saved differs from what would be built"""
@@ -62,6 +63,9 @@ def count(k):
     if k == 'compounds': return len(compounds())
     if k == 'tests': return sum(len(re.findall(r'^    def test', open(f'{RA}/tests/{f}', encoding='utf8').read(), re.M)) for f in os.listdir(RA + '/tests') if f.startswith('test_'))
     raise SystemExit('unknown count ' + k)
+def meanings(l):
+    T = dict(es=('| Compuesto | Antes decía | Ahora | Conclusión | Por qué | Decisión |', dict(corrected='Corregido', kept='Conservado', pending='**Pendiente**')), en=('| Compound | Spanish before | Spanish now | Conclusion | Why | Decision |', dict(corrected='Corrected', kept='Kept', pending='**Pending**')))[l]
+    return '\n'.join([T[0], '| --- | --- | --- | --- | --- | --- |'] + [f"| **{h['form']}** | {h['es_before']} | {h['es_after']} | {T[1][h['result']]}, {h['version']} | {h['reason_' + l]} | {h['decision']} |" for h in csv.DictReader(open(RA + '/dictionary/meaning-history.csv', encoding='utf8'))])
 def piece(k, x, l, f):
     if k == 'N': return '**' + names.adapt(x).capitalize() + '**'
     if k == 'PHRASES': return phrases(x, l)
@@ -84,7 +88,7 @@ def link(m, l):
     if k not in PAGES: raise SystemExit('unknown page ' + k)
     p = PAGES[k]; return f'[{label or (p[2] if l == "es" else p[0])}]({p[3] if l == "es" else p[1]}.md{a})'
 def render(s, l, f):
-    s = s.replace('{{DIALOGUES}}', dialogues(l)); s = re.sub(r'\{\{([A-Z]+):\s*(.*?)\s*\}\}', lambda m: piece(m[1], m[2], l, f), s); return re.sub(r'\[\[(.+?)\]\]', lambda m: link(m, l), s)
+    s = s.replace('{{DIALOGUES}}', dialogues(l)).replace('{{MEANINGS}}', meanings(l)); s = re.sub(r'\{\{([A-Z]+):\s*(.*?)\s*\}\}', lambda m: piece(m[1], m[2], l, f), s); return re.sub(r'\[\[(.+?)\]\]', lambda m: link(m, l), s)
 CLASS = dict(en=dict(T='thing', E='event', Q='quality', N='number', D='circumstance', A='adverb', P='link', C='conjunction', K='quantity', W='question', I='interjection', O='former', M='mark', X='negation'), es=dict(T='cosa', E='evento', Q='cualidad', N='número', D='circunstancia', A='adverbio', P='enlace', C='conjunción', K='cantidad', W='pregunta', I='interjección', O='formador', M='marca', X='negación'))
 def full(l):
     """the whole dictionary as a page, in the alphabetical order of the language"""

@@ -73,6 +73,20 @@ The **Dictionary** database in Notion is the official version; this is a version
 
 An assigned form is **never changed or reused**. An automatic test guards this with the list `tests/forms-1.0.tsv`.
 
+### How a doubtful meaning is judged
+
+Three questions, in this order (CLD-43):
+
+1. **Parts.** Does the meaning follow reasonably from the parts of the compound?
+2. **Intention.** Is there a decision, an explanation, or an earlier record that justifies it?
+3. **Use.** Do examples or official texts support it?
+
+The conclusion is one of three: **keep**, if it has a basis; **correct**, if there is evidence that it is wrong or too broad; or **leave pending**, if the evidence is not enough. That Spanish and English say different things is a reason to look, but **not enough to change anything**: two languages do not divide meanings in the same way.
+
 ## 6. History
 
 `dictionary/history.csv` keeps 1,431 entries: the 188 roots, 47 marks, and 8 labels of the previous version, and the 1,188 roots of the prototype, each with its current expression.
+
+`dictionary/meaning-history.csv` keeps the meanings that were reviewed, with what they said before:
+
+{{MEANINGS}}

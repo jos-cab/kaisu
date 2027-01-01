@@ -1,5 +1,5 @@
 """Dictionary: complete, and consistent with the phonology, the grammar and the assignment rules (CLD-21, 25, 27, 33, 34)."""
-import collections, unittest
+import collections, re, unittest
 from common import *; from kaisu import phonology as F, grammar as G, text; from kaisu.lexicon import roots, compounds, CLASSES, head
 R, C = roots(), compounds(); FRAMES = set('tidcvwbmq')
 class Dictionary(unittest.TestCase):
@@ -55,6 +55,21 @@ class Dictionary(unittest.TestCase):
         for i, c in C.items():
             p = i.split('-'); s.assertGreater(len(p), 1); s.assertTrue(all(u in R for u in p), i); s.assertTrue(c['gloss_es'] and c['gloss_en'], i)
             s.assertEqual(c['form'], '-'.join(R[u]['form'] for u in p)); s.assertEqual(c['class'], R[head(i)]['class'], i); s.assertNotIn(i, R)
+    def test_pronunciation_of_compounds(s):
+        """every source shows the parts of a compound apart, each one as the dictionary says it"""
+        import json
+        from kaisu import text
+        R, C = roots(), compounds(); W = {w['id']: w for w in json.load(open(RA + '/dictionary/dictionary.json', encoding='utf8'))['words']}
+        for i, c in C.items():
+            p = ' '.join(R[u]['pronunciation'].strip('/') for u in i.split('-')); s.assertEqual(W[i]['pronunciation'], f'/{p}/', i); s.assertEqual(text.pronounce(i), p, i)
+            s.assertEqual(len(re.split(r'[ .]', p)), int(c['syllables']), i)
+    def test_meaning_history(s):
+        """what a reviewed meaning said before is kept, and what it says now is what the dictionary says"""
+        C = compounds(); H = read_csv('dictionary/meaning-history.csv'); s.assertEqual(len({h['compound'] for h in H}), len(H)); s.assertEqual(len(H), 7)
+        for h in H:
+            c = C[h['compound']]; s.assertEqual((h['form'], h['es_after'], h['en_after']), (c['form'], c['gloss_es'], c['gloss_en'])); s.assertRegex(h['decision'], r'^CLD-\d+$'); s.assertTrue(h['reason_es'] and h['reason_en'] and h['es_before'] and h['en_before'])
+            s.assertIn(h['result'], ('corrected', 'kept', 'pending')); s.assertEqual((h['es_before'], h['en_before']) != (h['es_after'], h['en_after']), h['result'] == 'corrected', h)
+        s.assertEqual([h['compound'] for h in H if h['result'] == 'pending'], ['speak-machine'])
     def test_history(s):
         """every earlier form is in the history with its replacement, made of current roots"""
         H = read_csv('dictionary/history.csv'); n = collections.Counter(h['origin'] for h in H); s.assertEqual(sorted(n.values()), [8, 47, 188, 1188]); s.assertFalse([h for h in H if not h['gloss_1_0']])

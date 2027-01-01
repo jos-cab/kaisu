@@ -34,6 +34,7 @@ def build():
     rel = lambda r: [x for x in r['related'].split() if x]
     return dict(version=open(R0 + '/VERSION').read().strip() if os.path.exists(R0 + '/VERSION') else '1.0',
         roots=[{'id': r['id'], 'form': r['form'], 'ipa': r['pronunciation'], 'class': r['class'], 'frame': r['frame'], 'field': r['field'], 'es': r['gloss_es'], 'def': r['definition_es'], 'def_en': r['definition_en'], 'ex': text.write(r['example_gloss']), 'exg': r['example_gloss'], 'exes': r['example_es'], 'rel': rel(r)} for r in roots],
+        meanings={h['compound']: [h['result'], h['decision'], h['version'], h['es_before']] for h in rd('meaning-history.csv') if h['result'] != 'kept'},
         compounds=[{'id': c['id'], 'form': c['form'], 'class': c['class'], 'es': c['gloss_es'], 'en': c['gloss_en']} for c in comps], spanish=es)
 def page(d):
     """one HTML file with everything inside: program, dictionary, rules and font"""

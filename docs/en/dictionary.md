@@ -73,6 +73,28 @@ The **Dictionary** database in Notion is the official version; this is a version
 
 An assigned form is **never changed or reused**. An automatic test guards this with the list `tests/forms-1.0.tsv`.
 
+### How a doubtful meaning is judged
+
+Three questions, in this order (CLD-43):
+
+1. **Parts.** Does the meaning follow reasonably from the parts of the compound?
+2. **Intention.** Is there a decision, an explanation, or an earlier record that justifies it?
+3. **Use.** Do examples or official texts support it?
+
+The conclusion is one of three: **keep**, if it has a basis; **correct**, if there is evidence that it is wrong or too broad; or **leave pending**, if the evidence is not enough. That Spanish and English say different things is a reason to look, but **not enough to change anything**: two languages do not divide meanings in the same way.
+
 ## 6. History
 
 `dictionary/history.csv` keeps 1,431 entries: the 188 roots, 47 marks, and 8 labels of the previous version, and the 1,188 roots of the prototype, each with its current expression.
+
+`dictionary/meaning-history.csv` keeps the meanings that were reviewed, with what they said before:
+
+| Compound | Spanish before | Spanish now | Conclusion | Why | Decision |
+| --- | --- | --- | --- | --- | --- |
+| **hwen-junsi** | almuerzo, cena | cena | Corrected, 1.0.2 | The word names a part of the day. No written reason and no official text includes lunch. | CLD-42 |
+| **nal-gjal** | cruel, tacaño | cruel | Corrected, 1.0.3 | “Stingy” is not the opposite of “pleasant and kind to others”. The earlier root only said “cruel”, and an official text says “stingy” in another way: nal-caun jan, with the opposite of “give”. | CLD-44 |
+| **jain-lai** | hacer bien, lograr | hacer bien | Corrected, 1.0.3 | “Achieve” does not follow from “do” and “good”. There is no written reason, and the official definition of jel already says it: “to reach what was tried”. | CLD-45 |
+| **mjak-mjau** | hecho, verdad | hecho | Corrected, 1.0.3 | The history keeps the two ideas apart: “fact” here and “truth” in waun-mjau. Official texts say “truth” with the second. “A truth”, as a thing that is so, is a fact. | CLD-46 |
+| **poisan-nelsil** | manta, sábana | manta, sábana | Kept, 1.0.3 | Both are cloths for a bed. “Blanket” comes from the earlier root; “sheet”, in Spanish “sábana”, rests only on the parts, but nothing contradicts it. | CLD-43 |
+| **pju-nain** | factura, recibo | factura, recibo | Kept, 1.0.3 | A paper about a payment. The bill is in the earlier root and in an official text. Another calls a stamp pju-nain-poi, a paper that shows a payment, as a receipt does. | CLD-43 |
+| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | **Pending**, 1.0.3 | “Speak” and “machine” allow both senses, and no written reason, earlier root, or text chooses one. For the phone there is already hjok, but that does not prove that it is wrong here. | CLD-47 |

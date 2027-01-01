@@ -1,6 +1,6 @@
 {
  "language": "Kaisu",
- "version": "1.0.2",
+ "version": "1.0.3",
  "counts": {
   "roots": 623,
   "compounds": 414,
@@ -21675,7 +21675,7 @@
   {
    "id": "animal-ear",
    "word": "nolsel-wiksil",
-   "pronunciation": "/nol.selwik.sil/",
+   "pronunciation": "/nol.sel wik.sil/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -21695,7 +21695,7 @@
   {
    "id": "animal-jump",
    "word": "nolsel-pesaun",
-   "pronunciation": "/nol.selpe.sau̯n/",
+   "pronunciation": "/nol.sel pe.sau̯n/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -21715,7 +21715,7 @@
   {
    "id": "animal-nose",
    "word": "nolsel-hjosok",
-   "pronunciation": "/nol.selhjo.sok/",
+   "pronunciation": "/nol.sel hjo.sok/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -21735,7 +21735,7 @@
   {
    "id": "animal-strong",
    "word": "nolsel-kasan",
-   "pronunciation": "/nol.selka.san/",
+   "pronunciation": "/nol.sel ka.san/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -21755,7 +21755,7 @@
   {
    "id": "area-between",
    "word": "muk-hjol",
-   "pronunciation": "/mukhjol/",
+   "pronunciation": "/muk hjol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -21775,7 +21775,7 @@
   {
    "id": "arm-fly",
    "word": "paun-gju",
-   "pronunciation": "/pau̯ngju/",
+   "pronunciation": "/pau̯n gju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -21795,7 +21795,7 @@
   {
    "id": "arm-tree",
    "word": "paun-kilsau",
-   "pronunciation": "/pau̯nkil.sau̯/",
+   "pronunciation": "/pau̯n kil.sau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21815,7 +21815,7 @@
   {
    "id": "art-build",
    "word": "koin-nasoi",
-   "pronunciation": "/koi̯nna.soi̯/",
+   "pronunciation": "/koi̯n na.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21835,7 +21835,7 @@
   {
    "id": "art-word",
    "word": "koin-mju",
-   "pronunciation": "/koi̯nmju/",
+   "pronunciation": "/koi̯n mju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -21855,7 +21855,7 @@
   {
    "id": "ask-work",
    "word": "nau-pjau",
-   "pronunciation": "/nau̯pjau̯/",
+   "pronunciation": "/nau̯ pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -21876,7 +21876,7 @@
   {
    "id": "bag-clothes",
    "word": "jalsin-lol",
-   "pronunciation": "/jal.sinlol/",
+   "pronunciation": "/jal.sin lol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21896,7 +21896,7 @@
   {
    "id": "bag-sleep",
    "word": "jalsin-gun",
-   "pronunciation": "/jal.singun/",
+   "pronunciation": "/jal.sin gun/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21916,7 +21916,7 @@
   {
    "id": "ball-foot",
    "word": "kalsa-lil",
-   "pronunciation": "/kal.salil/",
+   "pronunciation": "/kal.sa lil/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21936,7 +21936,7 @@
   {
    "id": "become-liquid",
    "word": "gjol-boisul",
-   "pronunciation": "/gjolboi̯.sul/",
+   "pronunciation": "/gjol boi̯.sul/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -21957,7 +21957,7 @@
   {
    "id": "bird-water",
    "word": "miksa-man",
-   "pronunciation": "/mik.saman/",
+   "pronunciation": "/mik.sa man/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -21977,7 +21977,7 @@
   {
    "id": "black-white",
    "word": "poin-tal",
-   "pronunciation": "/poi̯ntal/",
+   "pronunciation": "/poi̯n tal/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -21997,7 +21997,7 @@
   {
    "id": "book-news",
    "word": "pak-gil",
-   "pronunciation": "/pakgil/",
+   "pronunciation": "/pak gil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22017,7 +22017,7 @@
   {
    "id": "book-tell",
    "word": "pak-mjul",
-   "pronunciation": "/pakmjul/",
+   "pronunciation": "/pak mjul/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22037,7 +22037,7 @@
   {
    "id": "boss-country",
    "word": "mjon-ho",
-   "pronunciation": "/mjonho/",
+   "pronunciation": "/mjon ho/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22057,7 +22057,7 @@
   {
    "id": "boss-government",
    "word": "mjon-nin",
-   "pronunciation": "/mjonnin/",
+   "pronunciation": "/mjon nin/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22077,7 +22077,7 @@
   {
    "id": "bread-sweet",
    "word": "daisol-coisi",
-   "pronunciation": "/dai̯.solt͡ʃoi̯.si/",
+   "pronunciation": "/dai̯.sol t͡ʃoi̯.si/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -22097,7 +22097,7 @@
   {
    "id": "brother-parent",
    "word": "nok-tek",
-   "pronunciation": "/noktek/",
+   "pronunciation": "/nok tek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22117,7 +22117,7 @@
   {
    "id": "car-carry",
    "word": "hun-lel",
-   "pronunciation": "/hunlel/",
+   "pronunciation": "/hun lel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22137,7 +22137,7 @@
   {
    "id": "car-community",
    "word": "hun-nel",
-   "pronunciation": "/hunnel/",
+   "pronunciation": "/hun nel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22157,7 +22157,7 @@
   {
    "id": "car-fly",
    "word": "hun-gju",
-   "pronunciation": "/hungju/",
+   "pronunciation": "/hun gju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22177,7 +22177,7 @@
   {
    "id": "change-language",
    "word": "gwik-lansal",
-   "pronunciation": "/gwiklan.sal/",
+   "pronunciation": "/gwik lan.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -22198,7 +22198,7 @@
   {
    "id": "child-king",
    "word": "kan-boin",
-   "pronunciation": "/kanboi̯n/",
+   "pronunciation": "/kan boi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22220,7 +22220,7 @@
   {
    "id": "choose-government",
    "word": "lin-nin",
-   "pronunciation": "/linnin/",
+   "pronunciation": "/lin nin/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22241,7 +22241,7 @@
   {
    "id": "choose-group",
    "word": "lin-cain",
-   "pronunciation": "/lint͡ʃai̯n/",
+   "pronunciation": "/lin t͡ʃai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22262,7 +22262,7 @@
   {
    "id": "city-head",
    "word": "main-dau",
-   "pronunciation": "/mai̯ndau̯/",
+   "pronunciation": "/mai̯n dau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22282,7 +22282,7 @@
   {
    "id": "city-small",
    "word": "main-tai",
-   "pronunciation": "/mai̯ntai̯/",
+   "pronunciation": "/mai̯n tai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22302,7 +22302,7 @@
   {
    "id": "close-key",
    "word": "tau-punsol",
-   "pronunciation": "/tau̯pun.sol/",
+   "pronunciation": "/tau̯ pun.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -22322,7 +22322,7 @@
   {
    "id": "cloth-bed",
    "word": "poisan-nelsil",
-   "pronunciation": "/poi̯.sannel.sil/",
+   "pronunciation": "/poi̯.san nel.sil/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -22343,7 +22343,7 @@
   {
    "id": "cloth-country",
    "word": "poisan-ho",
-   "pronunciation": "/poi̯.sanho/",
+   "pronunciation": "/poi̯.san ho/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22363,7 +22363,7 @@
   {
    "id": "clothes-chest",
    "word": "lol-minsoi",
-   "pronunciation": "/lolmin.soi̯/",
+   "pronunciation": "/lol min.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22383,7 +22383,7 @@
   {
    "id": "clothes-cold",
    "word": "lol-gau",
-   "pronunciation": "/lolgau̯/",
+   "pronunciation": "/lol gau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22403,7 +22403,7 @@
   {
    "id": "clothes-foot",
    "word": "lol-lil",
-   "pronunciation": "/lollil/",
+   "pronunciation": "/lol lil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22423,7 +22423,7 @@
   {
    "id": "clothes-hand",
    "word": "lol-gwa",
-   "pronunciation": "/lolgwa/",
+   "pronunciation": "/lol gwa/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22443,7 +22443,7 @@
   {
    "id": "clothes-head",
    "word": "lol-dau",
-   "pronunciation": "/loldau̯/",
+   "pronunciation": "/lol dau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22463,7 +22463,7 @@
   {
    "id": "clothes-leg",
    "word": "lol-janso",
-   "pronunciation": "/loljan.so/",
+   "pronunciation": "/lol jan.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22483,7 +22483,7 @@
   {
    "id": "clothes-long",
    "word": "lol-lon",
-   "pronunciation": "/lollon/",
+   "pronunciation": "/lol lon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22503,7 +22503,7 @@
   {
    "id": "clothes-rain",
    "word": "lol-holsuk",
-   "pronunciation": "/lolhol.suk/",
+   "pronunciation": "/lol hol.suk/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22523,7 +22523,7 @@
   {
    "id": "clothes-sleep",
    "word": "lol-gun",
-   "pronunciation": "/lolgun/",
+   "pronunciation": "/lol gun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22543,7 +22543,7 @@
   {
    "id": "color-skin",
    "word": "jolsoi-lilsal",
-   "pronunciation": "/jol.soi̯lil.sal/",
+   "pronunciation": "/jol.soi̯ lil.sal/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -22563,7 +22563,7 @@
   {
    "id": "connect-cord",
    "word": "kil-molsau",
-   "pronunciation": "/kilmol.sau̯/",
+   "pronunciation": "/kil mol.sau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -22583,7 +22583,7 @@
   {
    "id": "container-drink",
    "word": "duk-lausol",
-   "pronunciation": "/duklau̯.sol/",
+   "pronunciation": "/duk lau̯.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22603,7 +22603,7 @@
   {
    "id": "container-electricity",
    "word": "duk-paksoi",
-   "pronunciation": "/dukpak.soi̯/",
+   "pronunciation": "/duk pak.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22624,7 +22624,7 @@
   {
    "id": "container-food",
    "word": "duk-hwen",
-   "pronunciation": "/dukhwen/",
+   "pronunciation": "/duk hwen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22645,7 +22645,7 @@
   {
    "id": "cord-clothes",
    "word": "molsau-lol",
-   "pronunciation": "/mol.sau̯lol/",
+   "pronunciation": "/mol.sau̯ lol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22665,7 +22665,7 @@
   {
    "id": "cut-heal",
    "word": "dwil-cin",
-   "pronunciation": "/dwilt͡ʃin/",
+   "pronunciation": "/dwil t͡ʃin/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22686,7 +22686,7 @@
   {
    "id": "cut-tooth",
    "word": "dwil-wosuk",
-   "pronunciation": "/dwilwo.suk/",
+   "pronunciation": "/dwil wo.suk/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -22706,7 +22706,7 @@
   {
    "id": "day-before",
    "word": "coin-hja",
-   "pronunciation": "/t͡ʃoi̯nhja/",
+   "pronunciation": "/t͡ʃoi̯n hja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22726,7 +22726,7 @@
   {
    "id": "day-born",
    "word": "coin-pisa",
-   "pronunciation": "/t͡ʃoi̯npi.sa/",
+   "pronunciation": "/t͡ʃoi̯n pi.sa/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22746,7 +22746,7 @@
   {
    "id": "day-celebrate",
    "word": "coin-tun",
-   "pronunciation": "/t͡ʃoi̯ntun/",
+   "pronunciation": "/t͡ʃoi̯n tun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22766,7 +22766,7 @@
   {
    "id": "day-next",
    "word": "coin-mal",
-   "pronunciation": "/t͡ʃoi̯nmal/",
+   "pronunciation": "/t͡ʃoi̯n mal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22786,7 +22786,7 @@
   {
    "id": "day-rest",
    "word": "coin-tok",
-   "pronunciation": "/t͡ʃoi̯ntok/",
+   "pronunciation": "/t͡ʃoi̯n tok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22806,7 +22806,7 @@
   {
    "id": "day-work",
    "word": "coin-pjau",
-   "pronunciation": "/t͡ʃoi̯npjau̯/",
+   "pronunciation": "/t͡ʃoi̯n pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22826,7 +22826,7 @@
   {
    "id": "disease-grow",
    "word": "monsin-gwan",
-   "pronunciation": "/mon.singwan/",
+   "pronunciation": "/mon.sin gwan/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22846,7 +22846,7 @@
   {
    "id": "do-god",
    "word": "jain-ju",
-   "pronunciation": "/jai̯nju/",
+   "pronunciation": "/jai̯n ju/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22866,7 +22866,7 @@
   {
    "id": "do-good",
    "word": "jain-lai",
-   "pronunciation": "/jai̯nlai̯/",
+   "pronunciation": "/jai̯n lai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22879,15 +22879,14 @@
      "do well"
     ],
     "es": [
-     "hacer bien",
-     "lograr"
+     "hacer bien"
     ]
    }
   },
   {
    "id": "do-wrong",
    "word": "jain-hwi",
-   "pronunciation": "/jai̯nhwi/",
+   "pronunciation": "/jai̯n hwi/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -22908,7 +22907,7 @@
   {
    "id": "door-big",
    "word": "gjul-hwal",
-   "pronunciation": "/gjulhwal/",
+   "pronunciation": "/gjul hwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -22928,7 +22927,7 @@
   {
    "id": "dust-sharp",
    "word": "tuksok-bulsin",
-   "pronunciation": "/tuk.sokbul.sin/",
+   "pronunciation": "/tuk.sok bul.sin/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -22950,7 +22949,7 @@
   {
    "id": "each-other",
    "word": "hju-wol",
-   "pronunciation": "/hjuwol/",
+   "pronunciation": "/hju wol/",
    "syllables": 2,
    "type": "compound",
    "class": "K",
@@ -22970,7 +22969,7 @@
   {
    "id": "edge-country",
    "word": "tausau-ho",
-   "pronunciation": "/tau̯.sau̯ho/",
+   "pronunciation": "/tau̯.sau̯ ho/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -22990,7 +22989,7 @@
   {
    "id": "edge-mouth",
    "word": "tausau-loisai",
-   "pronunciation": "/tau̯.sau̯loi̯.sai̯/",
+   "pronunciation": "/tau̯.sau̯ loi̯.sai̯/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -23010,7 +23009,7 @@
   {
    "id": "end-week",
    "word": "cek-kin",
-   "pronunciation": "/t͡ʃekkin/",
+   "pronunciation": "/t͡ʃek kin/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23030,7 +23029,7 @@
   {
    "id": "fight-word",
    "word": "kal-mju",
-   "pronunciation": "/kalmju/",
+   "pronunciation": "/kal mju/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23051,7 +23050,7 @@
   {
    "id": "food-evening",
    "word": "hwen-junsi",
-   "pronunciation": "/hwenjun.si/",
+   "pronunciation": "/hwen jun.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23072,7 +23071,7 @@
   {
    "id": "food-morning",
    "word": "hwen-dwek",
-   "pronunciation": "/hwendwek/",
+   "pronunciation": "/hwen dwek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23092,7 +23091,7 @@
   {
    "id": "food-plant",
    "word": "hwen-joiso",
-   "pronunciation": "/hwenjoi̯.so/",
+   "pronunciation": "/hwen joi̯.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23112,7 +23111,7 @@
   {
    "id": "food-sweet",
    "word": "hwen-coisi",
-   "pronunciation": "/hwent͡ʃoi̯.si/",
+   "pronunciation": "/hwen t͡ʃoi̯.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23133,7 +23132,7 @@
   {
    "id": "food-water",
    "word": "hwen-man",
-   "pronunciation": "/hwenman/",
+   "pronunciation": "/hwen man/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23153,7 +23152,7 @@
   {
    "id": "full-alcohol",
    "word": "gul-jausi",
-   "pronunciation": "/guljau̯.si/",
+   "pronunciation": "/gul jau̯.si/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -23173,7 +23172,7 @@
   {
    "id": "full-child",
    "word": "gul-kan",
-   "pronunciation": "/gulkan/",
+   "pronunciation": "/gul kan/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -23193,7 +23192,7 @@
   {
    "id": "full-light",
    "word": "gul-basel",
-   "pronunciation": "/gulba.sel/",
+   "pronunciation": "/gul ba.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -23214,7 +23213,7 @@
   {
    "id": "full-work",
    "word": "gul-pjau",
-   "pronunciation": "/gulpjau̯/",
+   "pronunciation": "/gul pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -23234,7 +23233,7 @@
   {
    "id": "glass-see",
    "word": "cinsa-wok",
-   "pronunciation": "/t͡ʃin.sawok/",
+   "pronunciation": "/t͡ʃin.sa wok/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23256,7 +23255,7 @@
   {
    "id": "glass-self",
    "word": "cinsa-hjal",
-   "pronunciation": "/t͡ʃin.sahjal/",
+   "pronunciation": "/t͡ʃin.sa hjal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23276,7 +23275,7 @@
   {
    "id": "god-bad",
    "word": "ju-hwak",
-   "pronunciation": "/juhwak/",
+   "pronunciation": "/ju hwak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23296,7 +23295,7 @@
   {
    "id": "good-whole",
    "word": "lai-han",
-   "pronunciation": "/lai̯han/",
+   "pronunciation": "/lai̯ han/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -23316,7 +23315,7 @@
   {
    "id": "ground-flower",
    "word": "hul-twesu",
-   "pronunciation": "/hultwe.su/",
+   "pronunciation": "/hul twe.su/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23336,7 +23335,7 @@
   {
    "id": "ground-plant",
    "word": "hul-joiso",
-   "pronunciation": "/huljoi̯.so/",
+   "pronunciation": "/hul joi̯.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23356,7 +23355,7 @@
   {
    "id": "ground-play",
    "word": "hul-pjak",
-   "pronunciation": "/hulpjak/",
+   "pronunciation": "/hul pjak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23376,7 +23375,7 @@
   {
    "id": "ground-room",
    "word": "hul-twe",
-   "pronunciation": "/hultwe/",
+   "pronunciation": "/hul twe/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23396,7 +23395,7 @@
   {
    "id": "ground-sand",
    "word": "hul-mjusol",
-   "pronunciation": "/hulmju.sol/",
+   "pronunciation": "/hul mju.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23416,7 +23415,7 @@
   {
    "id": "group-animal",
    "word": "cain-nolsel",
-   "pronunciation": "/t͡ʃai̯nnol.sel/",
+   "pronunciation": "/t͡ʃai̯n nol.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23438,7 +23437,7 @@
   {
    "id": "group-crime",
    "word": "cain-pain",
-   "pronunciation": "/t͡ʃai̯npai̯n/",
+   "pronunciation": "/t͡ʃai̯n pai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23458,7 +23457,7 @@
   {
    "id": "group-house",
    "word": "cain-jen",
-   "pronunciation": "/t͡ʃai̯njen/",
+   "pronunciation": "/t͡ʃai̯n jen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23478,7 +23477,7 @@
   {
    "id": "group-island",
    "word": "cain-naksen",
-   "pronunciation": "/t͡ʃai̯nnak.sen/",
+   "pronunciation": "/t͡ʃai̯n nak.sen/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23498,7 +23497,7 @@
   {
    "id": "group-look",
    "word": "cain-jaun",
-   "pronunciation": "/t͡ʃai̯njau̯n/",
+   "pronunciation": "/t͡ʃai̯n jau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23518,7 +23517,7 @@
   {
    "id": "group-old",
    "word": "cain-hjo",
-   "pronunciation": "/t͡ʃai̯nhjo/",
+   "pronunciation": "/t͡ʃai̯n hjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23538,7 +23537,7 @@
   {
    "id": "group-rule",
    "word": "cain-wik",
-   "pronunciation": "/t͡ʃai̯nwik/",
+   "pronunciation": "/t͡ʃai̯n wik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23560,7 +23559,7 @@
   {
    "id": "group-star",
    "word": "cain-ninsel",
-   "pronunciation": "/t͡ʃai̯nnin.sel/",
+   "pronunciation": "/t͡ʃai̯n nin.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23580,7 +23579,7 @@
   {
    "id": "group-tree",
    "word": "cain-kilsau",
-   "pronunciation": "/t͡ʃai̯nkil.sau̯/",
+   "pronunciation": "/t͡ʃai̯n kil.sau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23600,7 +23599,7 @@
   {
    "id": "group-two",
    "word": "cain-loin",
-   "pronunciation": "/t͡ʃai̯nloi̯n/",
+   "pronunciation": "/t͡ʃai̯n loi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23622,7 +23621,7 @@
   {
    "id": "group-war",
    "word": "cain-jon",
-   "pronunciation": "/t͡ʃai̯njon/",
+   "pronunciation": "/t͡ʃai̯n jon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23642,7 +23641,7 @@
   {
    "id": "group-work",
    "word": "cain-pjau",
-   "pronunciation": "/t͡ʃai̯npjau̯/",
+   "pronunciation": "/t͡ʃai̯n pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23662,7 +23661,7 @@
   {
    "id": "happen-bad",
    "word": "mjuk-hwak",
-   "pronunciation": "/mjukhwak/",
+   "pronunciation": "/mjuk hwak/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23683,7 +23682,7 @@
   {
    "id": "hit-foot",
    "word": "pjul-lil",
-   "pronunciation": "/pjullil/",
+   "pronunciation": "/pjul lil/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23703,7 +23702,7 @@
   {
    "id": "hold-above",
    "word": "pjo-hwai",
-   "pronunciation": "/pjohwai̯/",
+   "pronunciation": "/pjo hwai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23723,7 +23722,7 @@
   {
    "id": "hold-arm",
    "word": "pjo-paun",
-   "pronunciation": "/pjopau̯n/",
+   "pronunciation": "/pjo pau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -23744,7 +23743,7 @@
   {
    "id": "house-animal",
    "word": "jen-nolsel",
-   "pronunciation": "/jennol.sel/",
+   "pronunciation": "/jen nol.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23765,7 +23764,7 @@
   {
    "id": "house-art",
    "word": "jen-koin",
-   "pronunciation": "/jenkoi̯n/",
+   "pronunciation": "/jen koi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23785,7 +23784,7 @@
   {
    "id": "house-book",
    "word": "jen-pak",
-   "pronunciation": "/jenpak/",
+   "pronunciation": "/jen pak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23805,7 +23804,7 @@
   {
    "id": "house-close",
    "word": "jen-tau",
-   "pronunciation": "/jentau̯/",
+   "pronunciation": "/jen tau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23825,7 +23824,7 @@
   {
    "id": "house-cloth",
    "word": "jen-poisan",
-   "pronunciation": "/jenpoi̯.san/",
+   "pronunciation": "/jen poi̯.san/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23846,7 +23845,7 @@
   {
    "id": "house-god",
    "word": "jen-ju",
-   "pronunciation": "/jenju/",
+   "pronunciation": "/jen ju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23868,7 +23867,7 @@
   {
    "id": "house-heal",
    "word": "jen-cin",
-   "pronunciation": "/jent͡ʃin/",
+   "pronunciation": "/jen t͡ʃin/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23888,7 +23887,7 @@
   {
    "id": "house-judge",
    "word": "jen-non",
-   "pronunciation": "/jennon/",
+   "pronunciation": "/jen non/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23908,7 +23907,7 @@
   {
    "id": "house-money",
    "word": "jen-twal",
-   "pronunciation": "/jentwal/",
+   "pronunciation": "/jen twal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23928,7 +23927,7 @@
   {
    "id": "house-part",
    "word": "jen-twak",
-   "pronunciation": "/jentwak/",
+   "pronunciation": "/jen twak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23948,7 +23947,7 @@
   {
    "id": "house-police",
    "word": "jen-hisi",
-   "pronunciation": "/jenhi.si/",
+   "pronunciation": "/jen hi.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -23968,7 +23967,7 @@
   {
    "id": "house-show",
    "word": "jen-dwan",
-   "pronunciation": "/jendwan/",
+   "pronunciation": "/jen dwan/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -23990,7 +23989,7 @@
   {
    "id": "house-travel",
    "word": "jen-nuk",
-   "pronunciation": "/jennuk/",
+   "pronunciation": "/jen nuk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24010,7 +24009,7 @@
   {
    "id": "idea-science",
    "word": "nul-gjo",
-   "pronunciation": "/nulgjo/",
+   "pronunciation": "/nul gjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24030,7 +24029,7 @@
   {
    "id": "information-hide",
    "word": "dwi-gjok",
-   "pronunciation": "/dwigjok/",
+   "pronunciation": "/dwi gjok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24050,7 +24049,7 @@
   {
    "id": "insect-sweet",
    "word": "bjusaun-coisi",
-   "pronunciation": "/bju.sau̯nt͡ʃoi̯.si/",
+   "pronunciation": "/bju.sau̯n t͡ʃoi̯.si/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -24070,7 +24069,7 @@
   {
    "id": "knife-war",
    "word": "juksen-jon",
-   "pronunciation": "/juk.senjon/",
+   "pronunciation": "/juk.sen jon/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24090,7 +24089,7 @@
   {
    "id": "know-live",
    "word": "col-laun",
-   "pronunciation": "/t͡ʃollau̯n/",
+   "pronunciation": "/t͡ʃol lau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24110,7 +24109,7 @@
   {
    "id": "know-see",
    "word": "col-wok",
-   "pronunciation": "/t͡ʃolwok/",
+   "pronunciation": "/t͡ʃol wok/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24130,7 +24129,7 @@
   {
    "id": "laugh-mouth",
    "word": "gwil-loisai",
-   "pronunciation": "/gwilloi̯.sai̯/",
+   "pronunciation": "/gwil loi̯.sai̯/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -24151,7 +24150,7 @@
   {
    "id": "learn-do",
    "word": "hain-jain",
-   "pronunciation": "/hai̯njai̯n/",
+   "pronunciation": "/hai̯n jai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24175,7 +24174,7 @@
   {
    "id": "leave-see",
    "word": "twil-wok",
-   "pronunciation": "/twilwok/",
+   "pronunciation": "/twil wok/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24195,7 +24194,7 @@
   {
    "id": "lie_down-water",
    "word": "huksu-man",
-   "pronunciation": "/huk.suman/",
+   "pronunciation": "/huk.su man/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -24215,7 +24214,7 @@
   {
    "id": "liquid-color",
    "word": "boisul-jolsoi",
-   "pronunciation": "/boi̯.suljol.soi̯/",
+   "pronunciation": "/boi̯.sul jol.soi̯/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -24235,7 +24234,7 @@
   {
    "id": "machine-clean",
    "word": "bjan-pol",
-   "pronunciation": "/bjanpol/",
+   "pronunciation": "/bjan pol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24255,7 +24254,7 @@
   {
    "id": "machine-cold",
    "word": "bjan-gau",
-   "pronunciation": "/bjangau̯/",
+   "pronunciation": "/bjan gau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24275,7 +24274,7 @@
   {
    "id": "machine-count",
    "word": "bjan-mukson",
-   "pronunciation": "/bjanmuk.son/",
+   "pronunciation": "/bjan muk.son/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24295,7 +24294,7 @@
   {
    "id": "machine-electricity",
    "word": "bjan-paksoi",
-   "pronunciation": "/bjanpak.soi̯/",
+   "pronunciation": "/bjan pak.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24315,7 +24314,7 @@
   {
    "id": "machine-film",
    "word": "bjan-gwai",
-   "pronunciation": "/bjangwai̯/",
+   "pronunciation": "/bjan gwai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24335,7 +24334,7 @@
   {
    "id": "machine-move",
    "word": "bjan-jul",
-   "pronunciation": "/bjanjul/",
+   "pronunciation": "/bjan jul/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24355,7 +24354,7 @@
   {
    "id": "machine-think",
    "word": "bjan-jek",
-   "pronunciation": "/bjanjek/",
+   "pronunciation": "/bjan jek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24375,7 +24374,7 @@
   {
    "id": "machine-voice",
    "word": "bjan-besen",
-   "pronunciation": "/bjanbe.sen/",
+   "pronunciation": "/bjan be.sen/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24395,7 +24394,7 @@
   {
    "id": "make-clear",
    "word": "twai-kaisu",
-   "pronunciation": "/twai̯kai̯.su/",
+   "pronunciation": "/twai̯ kai̯.su/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -24415,7 +24414,7 @@
   {
    "id": "make-same",
    "word": "twai-hek",
-   "pronunciation": "/twai̯hek/",
+   "pronunciation": "/twai̯ hek/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24436,7 +24435,7 @@
   {
    "id": "medicine-bad",
    "word": "wose-hwak",
-   "pronunciation": "/wo.sehwak/",
+   "pronunciation": "/wo.se hwak/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24456,7 +24455,7 @@
   {
    "id": "meet-die",
    "word": "hwek-mjal",
-   "pronunciation": "/hwekmjal/",
+   "pronunciation": "/hwek mjal/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24477,7 +24476,7 @@
   {
    "id": "message-internet",
    "word": "poi-hesoi",
-   "pronunciation": "/poi̯he.soi̯/",
+   "pronunciation": "/poi̯ he.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24497,7 +24496,7 @@
   {
    "id": "message-paper",
    "word": "poi-pju",
-   "pronunciation": "/poi̯pju/",
+   "pronunciation": "/poi̯ pju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24517,7 +24516,7 @@
   {
    "id": "metal-white",
    "word": "polsai-tal",
-   "pronunciation": "/pol.sai̯tal/",
+   "pronunciation": "/pol.sai̯ tal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24537,7 +24536,7 @@
   {
    "id": "middle-leg",
    "word": "hwil-janso",
-   "pronunciation": "/hwiljan.so/",
+   "pronunciation": "/hwil jan.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24557,7 +24556,7 @@
   {
    "id": "milk-hard",
    "word": "twasa-pau",
-   "pronunciation": "/twa.sapau̯/",
+   "pronunciation": "/twa.sa pau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24577,7 +24576,7 @@
   {
    "id": "money-get",
    "word": "twal-won",
-   "pronunciation": "/twalwon/",
+   "pronunciation": "/twal won/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24599,7 +24598,7 @@
   {
    "id": "money-lend",
    "word": "twal-tolsun",
-   "pronunciation": "/twaltol.sun/",
+   "pronunciation": "/twal tol.sun/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24621,7 +24620,7 @@
   {
    "id": "mountain-small",
    "word": "bisun-tai",
-   "pronunciation": "/bi.suntai̯/",
+   "pronunciation": "/bi.sun tai̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24641,7 +24640,7 @@
   {
    "id": "move-flat",
    "word": "jul-laiso",
-   "pronunciation": "/jullai̯.so/",
+   "pronunciation": "/jul lai̯.so/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -24662,7 +24661,7 @@
   {
    "id": "move-foot",
    "word": "jul-lil",
-   "pronunciation": "/jullil/",
+   "pronunciation": "/jul lil/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24684,7 +24683,7 @@
   {
    "id": "name-book",
    "word": "cil-pak",
-   "pronunciation": "/t͡ʃilpak/",
+   "pronunciation": "/t͡ʃil pak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24704,7 +24703,7 @@
   {
    "id": "need-fast",
    "word": "twin-cen",
-   "pronunciation": "/twint͡ʃen/",
+   "pronunciation": "/twin t͡ʃen/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24724,7 +24723,7 @@
   {
    "id": "need-food",
    "word": "twin-hwen",
-   "pronunciation": "/twinhwen/",
+   "pronunciation": "/twin hwen/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24744,7 +24743,7 @@
   {
    "id": "need-water",
    "word": "twin-man",
-   "pronunciation": "/twinman/",
+   "pronunciation": "/twin man/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -24764,7 +24763,7 @@
   {
    "id": "number-add",
    "word": "cik-jaisau",
-   "pronunciation": "/t͡ʃikjai̯.sau̯/",
+   "pronunciation": "/t͡ʃik jai̯.sau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -24786,7 +24785,7 @@
   {
    "id": "number-day",
    "word": "cik-coin",
-   "pronunciation": "/t͡ʃikt͡ʃoi̯n/",
+   "pronunciation": "/t͡ʃik t͡ʃoi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24806,7 +24805,7 @@
   {
    "id": "number-house",
    "word": "cik-jen",
-   "pronunciation": "/t͡ʃikjen/",
+   "pronunciation": "/t͡ʃik jen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24826,7 +24825,7 @@
   {
    "id": "number-middle",
    "word": "cik-hwil",
-   "pronunciation": "/t͡ʃikhwil/",
+   "pronunciation": "/t͡ʃik hwil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24846,7 +24845,7 @@
   {
    "id": "number-person",
    "word": "cik-cau",
-   "pronunciation": "/t͡ʃikt͡ʃau̯/",
+   "pronunciation": "/t͡ʃik t͡ʃau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24866,7 +24865,7 @@
   {
    "id": "number-win",
    "word": "cik-jel",
-   "pronunciation": "/t͡ʃikjel/",
+   "pronunciation": "/t͡ʃik jel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24886,7 +24885,7 @@
   {
    "id": "opp-beautiful",
    "word": "nal-baun",
-   "pronunciation": "/nalbau̯n/",
+   "pronunciation": "/nal bau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -24906,7 +24905,7 @@
   {
    "id": "opp-certain",
    "word": "nal-jok",
-   "pronunciation": "/naljok/",
+   "pronunciation": "/nal jok/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -24928,7 +24927,7 @@
   {
    "id": "opp-child",
    "word": "nal-kan",
-   "pronunciation": "/nalkan/",
+   "pronunciation": "/nal kan/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -24948,7 +24947,7 @@
   {
    "id": "opp-clean",
    "word": "nal-pol",
-   "pronunciation": "/nalpol/",
+   "pronunciation": "/nal pol/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -24968,7 +24967,7 @@
   {
    "id": "opp-clear",
    "word": "nal-kaisu",
-   "pronunciation": "/nalkai̯.su/",
+   "pronunciation": "/nal kai̯.su/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -24988,7 +24987,7 @@
   {
    "id": "opp-connect",
    "word": "nal-kil",
-   "pronunciation": "/nalkil/",
+   "pronunciation": "/nal kil/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -25008,7 +25007,7 @@
   {
    "id": "opp-deep",
    "word": "nal-baisak",
-   "pronunciation": "/nalbai̯.sak/",
+   "pronunciation": "/nal bai̯.sak/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25028,7 +25027,7 @@
   {
    "id": "opp-dry",
    "word": "nal-pisoin",
-   "pronunciation": "/nalpi.soi̯n/",
+   "pronunciation": "/nal pi.soi̯n/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25048,7 +25047,7 @@
   {
    "id": "opp-expensive",
    "word": "nal-noksau",
-   "pronunciation": "/nalnok.sau̯/",
+   "pronunciation": "/nal nok.sau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25068,7 +25067,7 @@
   {
    "id": "opp-fair",
    "word": "nal-pensal",
-   "pronunciation": "/nalpen.sal/",
+   "pronunciation": "/nal pen.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25088,7 +25087,7 @@
   {
    "id": "opp-friend",
    "word": "nal-bjau",
-   "pronunciation": "/nalbjau̯/",
+   "pronunciation": "/nal bjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25108,7 +25107,7 @@
   {
    "id": "opp-full",
    "word": "nal-gul",
-   "pronunciation": "/nalgul/",
+   "pronunciation": "/nal gul/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25128,7 +25127,7 @@
   {
    "id": "opp-guilty",
    "word": "nal-lenso",
-   "pronunciation": "/nallen.so/",
+   "pronunciation": "/nal len.so/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25148,7 +25147,7 @@
   {
    "id": "opp-happy",
    "word": "nal-hel",
-   "pronunciation": "/nalhel/",
+   "pronunciation": "/nal hel/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25168,7 +25167,7 @@
   {
    "id": "opp-hard",
    "word": "nal-pau",
-   "pronunciation": "/nalpau̯/",
+   "pronunciation": "/nal pau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25189,7 +25188,7 @@
   {
    "id": "opp-heavy",
    "word": "nal-ponsok",
-   "pronunciation": "/nalpon.sok/",
+   "pronunciation": "/nal pon.sok/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25209,7 +25208,7 @@
   {
    "id": "opp-important",
    "word": "nal-hjuk",
-   "pronunciation": "/nalhjuk/",
+   "pronunciation": "/nal hjuk/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25229,7 +25228,7 @@
   {
    "id": "opp-long",
    "word": "nal-lon",
-   "pronunciation": "/nallon/",
+   "pronunciation": "/nal lon/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25249,7 +25248,7 @@
   {
    "id": "opp-loud",
    "word": "nal-bilsuk",
-   "pronunciation": "/nalbil.suk/",
+   "pronunciation": "/nal bil.suk/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25269,7 +25268,7 @@
   {
    "id": "opp-marry",
    "word": "nal-nol",
-   "pronunciation": "/nalnol/",
+   "pronunciation": "/nal nol/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -25290,7 +25289,7 @@
   {
    "id": "opp-nature",
    "word": "nal-nonsul",
-   "pronunciation": "/nalnon.sul/",
+   "pronunciation": "/nal non.sul/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -25310,7 +25309,7 @@
   {
    "id": "opp-nice",
    "word": "nal-gjal",
-   "pronunciation": "/nalgjal/",
+   "pronunciation": "/nal gjal/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25324,15 +25323,14 @@
      "mean"
     ],
     "es": [
-     "cruel",
-     "tacaño"
+     "cruel"
     ]
    }
   },
   {
    "id": "opp-normal",
    "word": "nal-toi",
-   "pronunciation": "/naltoi̯/",
+   "pronunciation": "/nal toi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25352,7 +25350,7 @@
   {
    "id": "opp-ready",
    "word": "nal-dausun",
-   "pronunciation": "/naldau̯.sun/",
+   "pronunciation": "/nal dau̯.sun/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25372,7 +25370,7 @@
   {
    "id": "opp-respect",
    "word": "nal-husoi",
-   "pronunciation": "/nalhu.soi̯/",
+   "pronunciation": "/nal hu.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -25392,7 +25390,7 @@
   {
    "id": "opp-round",
    "word": "nal-kosol",
-   "pronunciation": "/nalko.sol/",
+   "pronunciation": "/nal ko.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25412,7 +25410,7 @@
   {
    "id": "opp-sharp",
    "word": "nal-bulsin",
-   "pronunciation": "/nalbul.sin/",
+   "pronunciation": "/nal bul.sin/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25432,7 +25430,7 @@
   {
    "id": "opp-strong",
    "word": "nal-kasan",
-   "pronunciation": "/nalka.san/",
+   "pronunciation": "/nal ka.san/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25452,7 +25450,7 @@
   {
    "id": "opp-thick",
    "word": "nal-cukse",
-   "pronunciation": "/nalt͡ʃuk.se/",
+   "pronunciation": "/nal t͡ʃuk.se/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25473,7 +25471,7 @@
   {
    "id": "opp-true",
    "word": "nal-mjau",
-   "pronunciation": "/nalmjau̯/",
+   "pronunciation": "/nal mjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -25493,7 +25491,7 @@
   {
    "id": "opp-trust",
    "word": "nal-nulsan",
-   "pronunciation": "/nalnul.san/",
+   "pronunciation": "/nal nul.san/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -25513,7 +25511,7 @@
   {
    "id": "opp-war",
    "word": "nal-jon",
-   "pronunciation": "/naljon/",
+   "pronunciation": "/nal jon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25533,7 +25531,7 @@
   {
    "id": "opp-wide",
    "word": "nal-bolsal",
-   "pronunciation": "/nalbol.sal/",
+   "pronunciation": "/nal bol.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -25553,7 +25551,7 @@
   {
    "id": "opp-win",
    "word": "nal-jel",
-   "pronunciation": "/naljel/",
+   "pronunciation": "/nal jel/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -25574,7 +25572,7 @@
   {
    "id": "paper-agree",
    "word": "pju-kek",
-   "pronunciation": "/pjukek/",
+   "pronunciation": "/pju kek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25594,7 +25592,7 @@
   {
    "id": "paper-hard",
    "word": "pju-pau",
-   "pronunciation": "/pjupau̯/",
+   "pronunciation": "/pju pau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25614,7 +25612,7 @@
   {
    "id": "paper-news",
    "word": "pju-gil",
-   "pronunciation": "/pjugil/",
+   "pronunciation": "/pju gil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25634,7 +25632,7 @@
   {
    "id": "paper-pay",
    "word": "pju-nain",
-   "pronunciation": "/pjunai̯n/",
+   "pronunciation": "/pju nai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25655,7 +25653,7 @@
   {
    "id": "paper-travel",
    "word": "pju-nuk",
-   "pronunciation": "/pjunuk/",
+   "pronunciation": "/pju nuk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25676,7 +25674,7 @@
   {
    "id": "part-behind",
    "word": "twak-kesi",
-   "pronunciation": "/twakke.si/",
+   "pronunciation": "/twak ke.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -25696,7 +25694,7 @@
   {
    "id": "part-body",
    "word": "twak-gok",
-   "pronunciation": "/twakgok/",
+   "pronunciation": "/twak gok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25718,7 +25716,7 @@
   {
    "id": "part-book",
    "word": "twak-pak",
-   "pronunciation": "/twakpak/",
+   "pronunciation": "/twak pak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25738,7 +25736,7 @@
   {
    "id": "part-city",
    "word": "twak-main",
-   "pronunciation": "/twakmai̯n/",
+   "pronunciation": "/twak mai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25759,7 +25757,7 @@
   {
    "id": "part-film",
    "word": "twak-gwai",
-   "pronunciation": "/twakgwai̯/",
+   "pronunciation": "/twak gwai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25779,7 +25777,7 @@
   {
    "id": "part-hundred",
    "word": "twak-kain",
-   "pronunciation": "/twakkai̯n/",
+   "pronunciation": "/twak kai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25799,7 +25797,7 @@
   {
    "id": "part-live",
    "word": "twak-laun",
-   "pronunciation": "/twaklau̯n/",
+   "pronunciation": "/twak lau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25819,7 +25817,7 @@
   {
    "id": "part-news",
    "word": "twak-gil",
-   "pronunciation": "/twakgil/",
+   "pronunciation": "/twak gil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25839,7 +25837,7 @@
   {
    "id": "part-other",
    "word": "twak-wol",
-   "pronunciation": "/twakwol/",
+   "pronunciation": "/twak wol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25860,7 +25858,7 @@
   {
    "id": "part-play",
    "word": "twak-pjak",
-   "pronunciation": "/twakpjak/",
+   "pronunciation": "/twak pjak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25881,7 +25879,7 @@
   {
    "id": "part-small",
    "word": "twak-tai",
-   "pronunciation": "/twaktai̯/",
+   "pronunciation": "/twak tai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -25901,7 +25899,7 @@
   {
    "id": "part-small-all",
    "word": "twak-tai-wai",
-   "pronunciation": "/twaktai̯wai̯/",
+   "pronunciation": "/twak tai̯ wai̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -25922,7 +25920,7 @@
   {
    "id": "pay-safe",
    "word": "nain-nen",
-   "pronunciation": "/nai̯nnen/",
+   "pronunciation": "/nai̯n nen/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -25943,7 +25941,7 @@
   {
    "id": "pay-use",
    "word": "nain-lul",
-   "pronunciation": "/nai̯nlul/",
+   "pronunciation": "/nai̯n lul/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -25964,7 +25962,7 @@
   {
    "id": "person-animal",
    "word": "cau-nolsel",
-   "pronunciation": "/t͡ʃau̯nol.sel/",
+   "pronunciation": "/t͡ʃau̯ nol.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -25985,7 +25983,7 @@
   {
    "id": "person-art",
    "word": "cau-koin",
-   "pronunciation": "/t͡ʃau̯koi̯n/",
+   "pronunciation": "/t͡ʃau̯ koi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26005,7 +26003,7 @@
   {
    "id": "person-brave",
    "word": "cau-tekso",
-   "pronunciation": "/t͡ʃau̯tek.so/",
+   "pronunciation": "/t͡ʃau̯ tek.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26025,7 +26023,7 @@
   {
    "id": "person-bread",
    "word": "cau-daisol",
-   "pronunciation": "/t͡ʃau̯dai̯.sol/",
+   "pronunciation": "/t͡ʃau̯ dai̯.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26045,7 +26043,7 @@
   {
    "id": "person-build",
    "word": "cau-nasoi",
-   "pronunciation": "/t͡ʃau̯na.soi̯/",
+   "pronunciation": "/t͡ʃau̯ na.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26066,7 +26064,7 @@
   {
    "id": "person-build-house",
    "word": "cau-nasoi-jen",
-   "pronunciation": "/t͡ʃau̯na.soi̯jen/",
+   "pronunciation": "/t͡ʃau̯ na.soi̯ jen/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -26087,7 +26085,7 @@
   {
    "id": "person-buy",
    "word": "cau-gja",
-   "pronunciation": "/t͡ʃau̯gja/",
+   "pronunciation": "/t͡ʃau̯ gja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26107,7 +26105,7 @@
   {
    "id": "person-care",
    "word": "cau-twen",
-   "pronunciation": "/t͡ʃau̯twen/",
+   "pronunciation": "/t͡ʃau̯ twen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26129,7 +26127,7 @@
   {
    "id": "person-clean",
    "word": "cau-pol",
-   "pronunciation": "/t͡ʃau̯pol/",
+   "pronunciation": "/t͡ʃau̯ pol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26149,7 +26147,7 @@
   {
    "id": "person-cook",
    "word": "cau-wolsul",
-   "pronunciation": "/t͡ʃau̯wol.sul/",
+   "pronunciation": "/t͡ʃau̯ wol.sul/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26169,7 +26167,7 @@
   {
    "id": "person-crime",
    "word": "cau-pain",
-   "pronunciation": "/t͡ʃau̯pai̯n/",
+   "pronunciation": "/t͡ʃau̯ pai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26189,7 +26187,7 @@
   {
    "id": "person-drive",
    "word": "cau-kik",
-   "pronunciation": "/t͡ʃau̯kik/",
+   "pronunciation": "/t͡ʃau̯ kik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26209,7 +26207,7 @@
   {
    "id": "person-fire",
    "word": "cau-dak",
-   "pronunciation": "/t͡ʃau̯dak/",
+   "pronunciation": "/t͡ʃau̯ dak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26229,7 +26227,7 @@
   {
    "id": "person-fish",
    "word": "cau-lulsok",
-   "pronunciation": "/t͡ʃau̯lul.sok/",
+   "pronunciation": "/t͡ʃau̯ lul.sok/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26249,7 +26247,7 @@
   {
    "id": "person-group",
    "word": "cau-cain",
-   "pronunciation": "/t͡ʃau̯t͡ʃai̯n/",
+   "pronunciation": "/t͡ʃau̯ t͡ʃai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26269,7 +26267,7 @@
   {
    "id": "person-heal",
    "word": "cau-cin",
-   "pronunciation": "/t͡ʃau̯t͡ʃin/",
+   "pronunciation": "/t͡ʃau̯ t͡ʃin/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26289,7 +26287,7 @@
   {
    "id": "person-hurt",
    "word": "cau-juk",
-   "pronunciation": "/t͡ʃau̯juk/",
+   "pronunciation": "/t͡ʃau̯ juk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26309,7 +26307,7 @@
   {
    "id": "person-know",
    "word": "cau-col",
-   "pronunciation": "/t͡ʃau̯t͡ʃol/",
+   "pronunciation": "/t͡ʃau̯ t͡ʃol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26329,7 +26327,7 @@
   {
    "id": "person-lead",
    "word": "cau-mjasi",
-   "pronunciation": "/t͡ʃau̯mja.si/",
+   "pronunciation": "/t͡ʃau̯ mja.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26351,7 +26349,7 @@
   {
    "id": "person-learn",
    "word": "cau-hain",
-   "pronunciation": "/t͡ʃau̯hai̯n/",
+   "pronunciation": "/t͡ʃau̯ hai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26371,7 +26369,7 @@
   {
    "id": "person-love",
    "word": "cau-pjal",
-   "pronunciation": "/t͡ʃau̯pjal/",
+   "pronunciation": "/t͡ʃau̯ pjal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26394,7 +26392,7 @@
   {
    "id": "person-machine",
    "word": "cau-bjan",
-   "pronunciation": "/t͡ʃau̯bjan/",
+   "pronunciation": "/t͡ʃau̯ bjan/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26416,7 +26414,7 @@
   {
    "id": "person-near",
    "word": "cau-boi",
-   "pronunciation": "/t͡ʃau̯boi̯/",
+   "pronunciation": "/t͡ʃau̯ boi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26436,7 +26434,7 @@
   {
    "id": "person-own",
    "word": "cau-nause",
-   "pronunciation": "/t͡ʃau̯nau̯.se/",
+   "pronunciation": "/t͡ʃau̯ nau̯.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26456,7 +26454,7 @@
   {
    "id": "person-play",
    "word": "cau-pjak",
-   "pronunciation": "/t͡ʃau̯pjak/",
+   "pronunciation": "/t͡ʃau̯ pjak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26476,7 +26474,7 @@
   {
    "id": "person-rule",
    "word": "cau-wik",
-   "pronunciation": "/t͡ʃau̯wik/",
+   "pronunciation": "/t͡ʃau̯ wik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26496,7 +26494,7 @@
   {
    "id": "person-run",
    "word": "cau-koi",
-   "pronunciation": "/t͡ʃau̯koi̯/",
+   "pronunciation": "/t͡ʃau̯ koi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26516,7 +26514,7 @@
   {
    "id": "person-science",
    "word": "cau-gjo",
-   "pronunciation": "/t͡ʃau̯gjo/",
+   "pronunciation": "/t͡ʃau̯ gjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26536,7 +26534,7 @@
   {
    "id": "person-search",
    "word": "cau-gwal",
-   "pronunciation": "/t͡ʃau̯gwal/",
+   "pronunciation": "/t͡ʃau̯ gwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26558,7 +26556,7 @@
   {
    "id": "person-see",
    "word": "cau-wok",
-   "pronunciation": "/t͡ʃau̯wok/",
+   "pronunciation": "/t͡ʃau̯ wok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26578,7 +26576,7 @@
   {
    "id": "person-sell",
    "word": "cau-dwik",
-   "pronunciation": "/t͡ʃau̯dwik/",
+   "pronunciation": "/t͡ʃau̯ dwik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26598,7 +26596,7 @@
   {
    "id": "person-serve",
    "word": "cau-dwak",
-   "pronunciation": "/t͡ʃau̯dwak/",
+   "pronunciation": "/t͡ʃau̯ dwak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26622,7 +26620,7 @@
   {
    "id": "person-sick",
    "word": "cau-taise",
-   "pronunciation": "/t͡ʃau̯tai̯.se/",
+   "pronunciation": "/t͡ʃau̯ tai̯.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26642,7 +26640,7 @@
   {
    "id": "person-sing",
    "word": "cau-kase",
-   "pronunciation": "/t͡ʃau̯ka.se/",
+   "pronunciation": "/t͡ʃau̯ ka.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26662,7 +26660,7 @@
   {
    "id": "person-sky",
    "word": "cau-lonsoi",
-   "pronunciation": "/t͡ʃau̯lon.soi̯/",
+   "pronunciation": "/t͡ʃau̯ lon.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26682,7 +26680,7 @@
   {
    "id": "person-steal",
    "word": "cau-nesin",
-   "pronunciation": "/t͡ʃau̯ne.sin/",
+   "pronunciation": "/t͡ʃau̯ ne.sin/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26702,7 +26700,7 @@
   {
    "id": "person-stupid",
    "word": "cau-nun",
-   "pronunciation": "/t͡ʃau̯nun/",
+   "pronunciation": "/t͡ʃau̯ nun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26722,7 +26720,7 @@
   {
    "id": "person-teach",
    "word": "cau-pjuk",
-   "pronunciation": "/t͡ʃau̯pjuk/",
+   "pronunciation": "/t͡ʃau̯ pjuk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26743,7 +26741,7 @@
   {
    "id": "person-visit",
    "word": "cau-milso",
-   "pronunciation": "/t͡ʃau̯mil.so/",
+   "pronunciation": "/t͡ʃau̯ mil.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26765,7 +26763,7 @@
   {
    "id": "person-war",
    "word": "cau-jon",
-   "pronunciation": "/t͡ʃau̯jon/",
+   "pronunciation": "/t͡ʃau̯ jon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26785,7 +26783,7 @@
   {
    "id": "person-work",
    "word": "cau-pjau",
-   "pronunciation": "/t͡ʃau̯pjau̯/",
+   "pronunciation": "/t͡ʃau̯ pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26805,7 +26803,7 @@
   {
    "id": "person-write",
    "word": "cau-gwe",
-   "pronunciation": "/t͡ʃau̯gwe/",
+   "pronunciation": "/t͡ʃau̯ gwe/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26825,7 +26823,7 @@
   {
    "id": "picture-ground",
    "word": "hwik-hul",
-   "pronunciation": "/hwikhul/",
+   "pronunciation": "/hwik hul/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26845,7 +26843,7 @@
   {
    "id": "picture-stone",
    "word": "hwik-twise",
-   "pronunciation": "/hwiktwi.se/",
+   "pronunciation": "/hwik twi.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26865,7 +26863,7 @@
   {
    "id": "place-buy",
    "word": "cal-gja",
-   "pronunciation": "/t͡ʃalgja/",
+   "pronunciation": "/t͡ʃal gja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26885,7 +26883,7 @@
   {
    "id": "place-dark",
    "word": "cal-mulse",
-   "pronunciation": "/t͡ʃalmul.se/",
+   "pronunciation": "/t͡ʃal mul.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -26905,7 +26903,7 @@
   {
    "id": "place-eat",
    "word": "cal-ton",
-   "pronunciation": "/t͡ʃalton/",
+   "pronunciation": "/t͡ʃal ton/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26925,7 +26923,7 @@
   {
    "id": "place-fly",
    "word": "cal-gju",
-   "pronunciation": "/t͡ʃalgju/",
+   "pronunciation": "/t͡ʃal gju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26945,7 +26943,7 @@
   {
    "id": "place-god",
    "word": "cal-ju",
-   "pronunciation": "/t͡ʃalju/",
+   "pronunciation": "/t͡ʃal ju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26966,7 +26964,7 @@
   {
    "id": "place-grow",
    "word": "cal-gwan",
-   "pronunciation": "/t͡ʃalgwan/",
+   "pronunciation": "/t͡ʃal gwan/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -26986,7 +26984,7 @@
   {
    "id": "place-hurt",
    "word": "cal-juk",
-   "pronunciation": "/t͡ʃaljuk/",
+   "pronunciation": "/t͡ʃal juk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27006,7 +27004,7 @@
   {
    "id": "place-internet",
    "word": "cal-hesoi",
-   "pronunciation": "/t͡ʃalhe.soi̯/",
+   "pronunciation": "/t͡ʃal he.soi̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27026,7 +27024,7 @@
   {
    "id": "place-learn",
    "word": "cal-hain",
-   "pronunciation": "/t͡ʃalhai̯n/",
+   "pronunciation": "/t͡ʃal hai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27046,7 +27044,7 @@
   {
    "id": "place-learn-high",
    "word": "cal-hain-bjak",
-   "pronunciation": "/t͡ʃalhai̯nbjak/",
+   "pronunciation": "/t͡ʃal hai̯n bjak/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27067,7 +27065,7 @@
   {
    "id": "place-live",
    "word": "cal-laun",
-   "pronunciation": "/t͡ʃallau̯n/",
+   "pronunciation": "/t͡ʃal lau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27089,7 +27087,7 @@
   {
    "id": "place-make",
    "word": "cal-twai",
-   "pronunciation": "/t͡ʃaltwai̯/",
+   "pronunciation": "/t͡ʃal twai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27109,7 +27107,7 @@
   {
    "id": "place-medicine",
    "word": "cal-wose",
-   "pronunciation": "/t͡ʃalwo.se/",
+   "pronunciation": "/t͡ʃal wo.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27129,7 +27127,7 @@
   {
    "id": "place-sell",
    "word": "cal-dwik",
-   "pronunciation": "/t͡ʃaldwik/",
+   "pronunciation": "/t͡ʃal dwik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27149,7 +27147,7 @@
   {
    "id": "place-ship",
    "word": "cal-kosu",
-   "pronunciation": "/t͡ʃalko.su/",
+   "pronunciation": "/t͡ʃal ko.su/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27170,7 +27168,7 @@
   {
    "id": "place-sit",
    "word": "cal-gjon",
-   "pronunciation": "/t͡ʃalgjon/",
+   "pronunciation": "/t͡ʃal gjon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27191,7 +27189,7 @@
   {
    "id": "place-start",
    "word": "cal-mjun",
-   "pronunciation": "/t͡ʃalmjun/",
+   "pronunciation": "/t͡ʃal mjun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27212,7 +27210,7 @@
   {
    "id": "place-stop",
    "word": "cal-wek",
-   "pronunciation": "/t͡ʃalwek/",
+   "pronunciation": "/t͡ʃal wek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27234,7 +27232,7 @@
   {
    "id": "place-train",
    "word": "cal-weksan",
-   "pronunciation": "/t͡ʃalwek.san/",
+   "pronunciation": "/t͡ʃal wek.san/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27254,7 +27252,7 @@
   {
    "id": "place-work",
    "word": "cal-pjau",
-   "pronunciation": "/t͡ʃalpjau̯/",
+   "pronunciation": "/t͡ʃal pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27274,7 +27272,7 @@
   {
    "id": "plan-work",
    "word": "nek-pjau",
-   "pronunciation": "/nekpjau̯/",
+   "pronunciation": "/nek pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -27296,7 +27294,7 @@
   {
    "id": "play-body",
    "word": "pjak-gok",
-   "pronunciation": "/pjakgok/",
+   "pronunciation": "/pjak gok/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -27317,7 +27315,7 @@
   {
    "id": "play-win",
    "word": "pjak-jel",
-   "pronunciation": "/pjakjel/",
+   "pronunciation": "/pjak jel/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -27339,7 +27337,7 @@
   {
    "id": "point-push",
    "word": "bjal-bjon",
-   "pronunciation": "/bjalbjon/",
+   "pronunciation": "/bjal bjon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27359,7 +27357,7 @@
   {
    "id": "point-time",
    "word": "bjal-wa",
-   "pronunciation": "/bjalwa/",
+   "pronunciation": "/bjal wa/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27379,7 +27377,7 @@
   {
    "id": "poison-live",
    "word": "joksai-laun",
-   "pronunciation": "/jok.sai̯lau̯n/",
+   "pronunciation": "/jok.sai̯ lau̯n/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27401,7 +27399,7 @@
   {
    "id": "property-angry",
    "word": "waun-doin",
-   "pronunciation": "/wau̯ndoi̯n/",
+   "pronunciation": "/wau̯n doi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27422,7 +27420,7 @@
   {
    "id": "property-beautiful",
    "word": "waun-baun",
-   "pronunciation": "/wau̯nbau̯n/",
+   "pronunciation": "/wau̯n bau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27442,7 +27440,7 @@
   {
    "id": "property-big",
    "word": "waun-hwal",
-   "pronunciation": "/wau̯nhwal/",
+   "pronunciation": "/wau̯n hwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27462,7 +27460,7 @@
   {
    "id": "property-can",
    "word": "waun-coi",
-   "pronunciation": "/wau̯nt͡ʃoi̯/",
+   "pronunciation": "/wau̯n t͡ʃoi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27484,7 +27482,7 @@
   {
    "id": "property-dangerous",
    "word": "waun-koiso",
-   "pronunciation": "/wau̯nkoi̯.so/",
+   "pronunciation": "/wau̯n koi̯.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27506,7 +27504,7 @@
   {
    "id": "property-deep",
    "word": "waun-baisak",
-   "pronunciation": "/wau̯nbai̯.sak/",
+   "pronunciation": "/wau̯n bai̯.sak/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27526,7 +27524,7 @@
   {
    "id": "property-different",
    "word": "waun-mul",
-   "pronunciation": "/wau̯nmul/",
+   "pronunciation": "/wau̯n mul/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27546,7 +27544,7 @@
   {
    "id": "property-equal",
    "word": "waun-honsain",
-   "pronunciation": "/wau̯nhon.sai̯n/",
+   "pronunciation": "/wau̯n hon.sai̯n/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27566,7 +27564,7 @@
   {
    "id": "property-fair",
    "word": "waun-pensal",
-   "pronunciation": "/wau̯npen.sal/",
+   "pronunciation": "/wau̯n pen.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27586,7 +27584,7 @@
   {
    "id": "property-far",
    "word": "waun-we",
-   "pronunciation": "/wau̯nwe/",
+   "pronunciation": "/wau̯n we/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27606,7 +27604,7 @@
   {
    "id": "property-fast",
    "word": "waun-cen",
-   "pronunciation": "/wau̯nt͡ʃen/",
+   "pronunciation": "/wau̯n t͡ʃen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27626,7 +27624,7 @@
   {
    "id": "property-free",
    "word": "waun-bju",
-   "pronunciation": "/wau̯nbju/",
+   "pronunciation": "/wau̯n bju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27646,7 +27644,7 @@
   {
    "id": "property-happy",
    "word": "waun-hel",
-   "pronunciation": "/wau̯nhel/",
+   "pronunciation": "/wau̯n hel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27666,7 +27664,7 @@
   {
    "id": "property-healthy",
    "word": "waun-kinse",
-   "pronunciation": "/wau̯nkin.se/",
+   "pronunciation": "/wau̯n kin.se/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27686,7 +27684,7 @@
   {
    "id": "property-heavy",
    "word": "waun-ponsok",
-   "pronunciation": "/wau̯npon.sok/",
+   "pronunciation": "/wau̯n pon.sok/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27706,7 +27704,7 @@
   {
    "id": "property-high",
    "word": "waun-bjak",
-   "pronunciation": "/wau̯nbjak/",
+   "pronunciation": "/wau̯n bjak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27726,7 +27724,7 @@
   {
    "id": "property-hot",
    "word": "waun-kun",
-   "pronunciation": "/wau̯nkun/",
+   "pronunciation": "/wau̯n kun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27746,7 +27744,7 @@
   {
    "id": "property-important",
    "word": "waun-hjuk",
-   "pronunciation": "/wau̯nhjuk/",
+   "pronunciation": "/wau̯n hjuk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27766,7 +27764,7 @@
   {
    "id": "property-long",
    "word": "waun-lon",
-   "pronunciation": "/wau̯nlon/",
+   "pronunciation": "/wau̯n lon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27786,7 +27784,7 @@
   {
    "id": "property-new",
    "word": "waun-ja",
-   "pronunciation": "/wau̯nja/",
+   "pronunciation": "/wau̯n ja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27806,7 +27804,7 @@
   {
    "id": "property-old",
    "word": "waun-hjo",
-   "pronunciation": "/wau̯nhjo/",
+   "pronunciation": "/wau̯n hjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27826,7 +27824,7 @@
   {
    "id": "property-private",
    "word": "waun-kansi",
-   "pronunciation": "/wau̯nkan.si/",
+   "pronunciation": "/wau̯n kan.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27846,7 +27844,7 @@
   {
    "id": "property-safe",
    "word": "waun-nen",
-   "pronunciation": "/wau̯nnen/",
+   "pronunciation": "/wau̯n nen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27867,7 +27865,7 @@
   {
    "id": "property-same",
    "word": "waun-hek",
-   "pronunciation": "/wau̯nhek/",
+   "pronunciation": "/wau̯n hek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27889,7 +27887,7 @@
   {
    "id": "property-smart",
    "word": "waun-jusil",
-   "pronunciation": "/wau̯nju.sil/",
+   "pronunciation": "/wau̯n ju.sil/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27909,7 +27907,7 @@
   {
    "id": "property-strong",
    "word": "waun-kasan",
-   "pronunciation": "/wau̯nka.san/",
+   "pronunciation": "/wau̯n ka.san/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27929,7 +27927,7 @@
   {
    "id": "property-true",
    "word": "waun-mjau",
-   "pronunciation": "/wau̯nmjau̯/",
+   "pronunciation": "/wau̯n mjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -27949,7 +27947,7 @@
   {
    "id": "property-wide",
    "word": "waun-bolsal",
-   "pronunciation": "/wau̯nbol.sal/",
+   "pronunciation": "/wau̯n bol.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -27970,7 +27968,7 @@
   {
    "id": "push-air",
    "word": "bjon-kuse",
-   "pronunciation": "/bjonku.se/",
+   "pronunciation": "/bjon ku.se/",
    "syllables": 3,
    "type": "compound",
    "class": "E",
@@ -27990,7 +27988,7 @@
   {
    "id": "red-black",
    "word": "moisi-poin",
-   "pronunciation": "/moi̯.sipoi̯n/",
+   "pronunciation": "/moi̯.si poi̯n/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -28010,7 +28008,7 @@
   {
    "id": "red-white",
    "word": "moisi-tal",
-   "pronunciation": "/moi̯.sital/",
+   "pronunciation": "/moi̯.si tal/",
    "syllables": 3,
    "type": "compound",
    "class": "Q",
@@ -28030,7 +28028,7 @@
   {
    "id": "request-come",
    "word": "den-twa",
-   "pronunciation": "/dentwa/",
+   "pronunciation": "/den twa/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28051,7 +28049,7 @@
   {
    "id": "room-big",
    "word": "twe-hwal",
-   "pronunciation": "/twehwal/",
+   "pronunciation": "/twe hwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28071,7 +28069,7 @@
   {
    "id": "room-clean",
    "word": "twe-pol",
-   "pronunciation": "/twepol/",
+   "pronunciation": "/twe pol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28091,7 +28089,7 @@
   {
    "id": "room-cook",
    "word": "twe-wolsul",
-   "pronunciation": "/twewol.sul/",
+   "pronunciation": "/twe wol.sul/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28111,7 +28109,7 @@
   {
    "id": "room-eat",
    "word": "twe-ton",
-   "pronunciation": "/tweton/",
+   "pronunciation": "/twe ton/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28131,7 +28129,7 @@
   {
    "id": "room-sit",
    "word": "twe-gjon",
-   "pronunciation": "/twegjon/",
+   "pronunciation": "/twe gjon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28151,7 +28149,7 @@
   {
    "id": "room-sleep",
    "word": "twe-gun",
-   "pronunciation": "/twegun/",
+   "pronunciation": "/twe gun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28171,7 +28169,7 @@
   {
    "id": "room-work",
    "word": "twe-pjau",
-   "pronunciation": "/twepjau̯/",
+   "pronunciation": "/twe pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28191,7 +28189,7 @@
   {
    "id": "root_p-food",
    "word": "bensul-hwen",
-   "pronunciation": "/ben.sulhwen/",
+   "pronunciation": "/ben.sul hwen/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28211,7 +28209,7 @@
   {
    "id": "rule-allow",
    "word": "wik-mjo",
-   "pronunciation": "/wikmjo/",
+   "pronunciation": "/wik mjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28231,7 +28229,7 @@
   {
    "id": "rule-country",
    "word": "wik-ho",
-   "pronunciation": "/wikho/",
+   "pronunciation": "/wik ho/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28251,7 +28249,7 @@
   {
    "id": "sand-sea",
    "word": "mjusol-kau",
-   "pronunciation": "/mju.solkau̯/",
+   "pronunciation": "/mju.sol kau̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28271,7 +28269,7 @@
   {
    "id": "say-bad",
    "word": "cai-hwak",
-   "pronunciation": "/t͡ʃai̯hwak/",
+   "pronunciation": "/t͡ʃai̯ hwak/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28292,7 +28290,7 @@
   {
    "id": "say-community",
    "word": "cai-nel",
-   "pronunciation": "/t͡ʃai̯nel/",
+   "pronunciation": "/t͡ʃai̯ nel/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28313,7 +28311,7 @@
   {
    "id": "say-funny",
    "word": "cai-mik",
-   "pronunciation": "/t͡ʃai̯mik/",
+   "pronunciation": "/t͡ʃai̯ mik/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28334,7 +28332,7 @@
   {
    "id": "say-good",
    "word": "cai-lai",
-   "pronunciation": "/t͡ʃai̯lai̯/",
+   "pronunciation": "/t͡ʃai̯ lai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28355,7 +28353,7 @@
   {
    "id": "say-hey",
    "word": "cai-jal",
-   "pronunciation": "/t͡ʃai̯jal/",
+   "pronunciation": "/t͡ʃai̯ jal/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28376,7 +28374,7 @@
   {
    "id": "say-no",
    "word": "cai-joi",
-   "pronunciation": "/t͡ʃai̯joi̯/",
+   "pronunciation": "/t͡ʃai̯ joi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28398,7 +28396,7 @@
   {
    "id": "say-true",
    "word": "cai-mjau",
-   "pronunciation": "/t͡ʃai̯mjau̯/",
+   "pronunciation": "/t͡ʃai̯ mjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28420,7 +28418,7 @@
   {
    "id": "science-before",
    "word": "gjo-hja",
-   "pronunciation": "/gjohja/",
+   "pronunciation": "/gjo hja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28440,7 +28438,7 @@
   {
    "id": "science-body",
    "word": "gjo-gok",
-   "pronunciation": "/gjogok/",
+   "pronunciation": "/gjo gok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28461,7 +28459,7 @@
   {
    "id": "science-god",
    "word": "gjo-ju",
-   "pronunciation": "/gjoju/",
+   "pronunciation": "/gjo ju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28481,7 +28479,7 @@
   {
    "id": "science-language",
    "word": "gjo-lansal",
-   "pronunciation": "/gjolan.sal/",
+   "pronunciation": "/gjo lan.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28501,7 +28499,7 @@
   {
    "id": "science-live",
    "word": "gjo-laun",
-   "pronunciation": "/gjolau̯n/",
+   "pronunciation": "/gjo lau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28521,7 +28519,7 @@
   {
    "id": "science-material",
    "word": "gjo-wokso",
-   "pronunciation": "/gjowok.so/",
+   "pronunciation": "/gjo wok.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28541,7 +28539,7 @@
   {
    "id": "science-mind",
    "word": "gjo-bok",
-   "pronunciation": "/gjobok/",
+   "pronunciation": "/gjo bok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28561,7 +28559,7 @@
   {
    "id": "science-number",
    "word": "gjo-cik",
-   "pronunciation": "/gjot͡ʃik/",
+   "pronunciation": "/gjo t͡ʃik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28581,7 +28579,7 @@
   {
    "id": "science-power",
    "word": "gjo-tuk",
-   "pronunciation": "/gjotuk/",
+   "pronunciation": "/gjo tuk/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28601,7 +28599,7 @@
   {
    "id": "science-soul",
    "word": "gjo-maisi",
-   "pronunciation": "/gjomai̯.si/",
+   "pronunciation": "/gjo mai̯.si/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28621,7 +28619,7 @@
   {
    "id": "science-star",
    "word": "gjo-ninsel",
-   "pronunciation": "/gjonin.sel/",
+   "pronunciation": "/gjo nin.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28641,7 +28639,7 @@
   {
    "id": "science-tool",
    "word": "gjo-gwin",
-   "pronunciation": "/gjogwin/",
+   "pronunciation": "/gjo gwin/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28661,7 +28659,7 @@
   {
    "id": "science-world",
    "word": "gjo-pjon",
-   "pronunciation": "/gjopjon/",
+   "pronunciation": "/gjo pjon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28683,7 +28681,7 @@
   {
    "id": "sea-big",
    "word": "kau-hwal",
-   "pronunciation": "/kau̯hwal/",
+   "pronunciation": "/kau̯ hwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28703,7 +28701,7 @@
   {
    "id": "search-know",
    "word": "gwal-col",
-   "pronunciation": "/gwalt͡ʃol/",
+   "pronunciation": "/gwal t͡ʃol/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28725,7 +28723,7 @@
   {
    "id": "season-cold",
    "word": "dwen-gau",
-   "pronunciation": "/dwengau̯/",
+   "pronunciation": "/dwen gau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28745,7 +28743,7 @@
   {
    "id": "season-flower",
    "word": "dwen-twesu",
-   "pronunciation": "/dwentwe.su/",
+   "pronunciation": "/dwen twe.su/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28765,7 +28763,7 @@
   {
    "id": "season-hot",
    "word": "dwen-kun",
-   "pronunciation": "/dwenkun/",
+   "pronunciation": "/dwen kun/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28785,7 +28783,7 @@
   {
    "id": "season-leaf",
    "word": "dwen-poinsik",
-   "pronunciation": "/dwenpoi̯n.sik/",
+   "pronunciation": "/dwen poi̯n.sik/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28805,7 +28803,7 @@
   {
    "id": "seed-food",
    "word": "jainsuk-hwen",
-   "pronunciation": "/jai̯n.sukhwen/",
+   "pronunciation": "/jai̯n.suk hwen/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28825,7 +28823,7 @@
   {
    "id": "ship-small",
    "word": "kosu-tai",
-   "pronunciation": "/ko.sutai̯/",
+   "pronunciation": "/ko.su tai̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28845,7 +28843,7 @@
   {
    "id": "show-community",
    "word": "dwan-nel",
-   "pronunciation": "/dwannel/",
+   "pronunciation": "/dwan nel/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28865,7 +28863,7 @@
   {
    "id": "show-music",
    "word": "dwan-goi",
-   "pronunciation": "/dwangoi̯/",
+   "pronunciation": "/dwan goi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28886,7 +28884,7 @@
   {
    "id": "show-name",
    "word": "dwan-cil",
-   "pronunciation": "/dwant͡ʃil/",
+   "pronunciation": "/dwan t͡ʃil/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -28906,7 +28904,7 @@
   {
    "id": "side-paper",
    "word": "mjol-pju",
-   "pronunciation": "/mjolpju/",
+   "pronunciation": "/mjol pju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28926,7 +28924,7 @@
   {
    "id": "sign-hide",
    "word": "ten-gjok",
-   "pronunciation": "/tengjok/",
+   "pronunciation": "/ten gjok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28947,7 +28945,7 @@
   {
    "id": "sign-word",
    "word": "ten-mju",
-   "pronunciation": "/tenmju/",
+   "pronunciation": "/ten mju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -28969,7 +28967,7 @@
   {
    "id": "soul-die",
    "word": "maisi-mjal",
-   "pronunciation": "/mai̯.simjal/",
+   "pronunciation": "/mai̯.si mjal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -28989,7 +28987,7 @@
   {
    "id": "sound-dangerous",
    "word": "dain-koiso",
-   "pronunciation": "/dai̯nkoi̯.so/",
+   "pronunciation": "/dai̯n koi̯.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29009,7 +29007,7 @@
   {
    "id": "speak-god",
    "word": "pjan-ju",
-   "pronunciation": "/pjanju/",
+   "pronunciation": "/pjan ju/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -29030,7 +29028,7 @@
   {
    "id": "speak-machine",
    "word": "pjan-bjan",
-   "pronunciation": "/pjanbjan/",
+   "pronunciation": "/pjan bjan/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -29051,7 +29049,7 @@
   {
    "id": "system-money",
    "word": "gjun-twal",
-   "pronunciation": "/gjuntwal/",
+   "pronunciation": "/gjun twal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29071,7 +29069,7 @@
   {
    "id": "thing-drink",
    "word": "mjak-lausol",
-   "pronunciation": "/mjaklau̯.sol/",
+   "pronunciation": "/mjak lau̯.sol/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29091,7 +29089,7 @@
   {
    "id": "thing-give",
    "word": "mjak-caun",
-   "pronunciation": "/mjakt͡ʃau̯n/",
+   "pronunciation": "/mjak t͡ʃau̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29111,7 +29109,7 @@
   {
    "id": "thing-inside",
    "word": "mjak-buso",
-   "pronunciation": "/mjakbu.so/",
+   "pronunciation": "/mjak bu.so/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29131,7 +29129,7 @@
   {
    "id": "thing-mind",
    "word": "mjak-bok",
-   "pronunciation": "/mjakbok/",
+   "pronunciation": "/mjak bok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29151,7 +29149,7 @@
   {
    "id": "thing-must",
    "word": "mjak-woin",
-   "pronunciation": "/mjakwoi̯n/",
+   "pronunciation": "/mjak woi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29171,7 +29169,7 @@
   {
    "id": "thing-new",
    "word": "mjak-ja",
-   "pronunciation": "/mjakja/",
+   "pronunciation": "/mjak ja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29191,7 +29189,7 @@
   {
    "id": "thing-play",
    "word": "mjak-pjak",
-   "pronunciation": "/mjakpjak/",
+   "pronunciation": "/mjak pjak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29211,7 +29209,7 @@
   {
    "id": "thing-think",
    "word": "mjak-jek",
-   "pronunciation": "/mjakjek/",
+   "pronunciation": "/mjak jek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29233,7 +29231,7 @@
   {
    "id": "thing-true",
    "word": "mjak-mjau",
-   "pronunciation": "/mjakmjau̯/",
+   "pronunciation": "/mjak mjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29246,15 +29244,14 @@
      "fact"
     ],
     "es": [
-     "hecho",
-     "verdad"
+     "hecho"
     ]
    }
   },
   {
    "id": "thing-win",
    "word": "mjak-jel",
-   "pronunciation": "/mjakjel/",
+   "pronunciation": "/mjak jel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29274,7 +29271,7 @@
   {
    "id": "time-after",
    "word": "wa-wil",
-   "pronunciation": "/wawil/",
+   "pronunciation": "/wa wil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29294,7 +29291,7 @@
   {
    "id": "time-before",
    "word": "wa-hja",
-   "pronunciation": "/wahja/",
+   "pronunciation": "/wa hja/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29314,7 +29311,7 @@
   {
    "id": "tool-clean",
    "word": "gwin-pol",
-   "pronunciation": "/gwinpol/",
+   "pronunciation": "/gwin pol/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29336,7 +29333,7 @@
   {
    "id": "tool-cut",
    "word": "gwin-dwil",
-   "pronunciation": "/gwindwil/",
+   "pronunciation": "/gwin dwil/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29358,7 +29355,7 @@
   {
    "id": "tool-eat",
    "word": "gwin-ton",
-   "pronunciation": "/gwinton/",
+   "pronunciation": "/gwin ton/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29378,7 +29375,7 @@
   {
    "id": "tool-light",
    "word": "gwin-basel",
-   "pronunciation": "/gwinba.sel/",
+   "pronunciation": "/gwin ba.sel/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29398,7 +29395,7 @@
   {
    "id": "tool-measure",
    "word": "gwin-halsek",
-   "pronunciation": "/gwinhal.sek/",
+   "pronunciation": "/gwin hal.sek/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29418,7 +29415,7 @@
   {
    "id": "tool-picture",
    "word": "gwin-hwik",
-   "pronunciation": "/gwinhwik/",
+   "pronunciation": "/gwin hwik/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29438,7 +29435,7 @@
   {
    "id": "tool-see",
    "word": "gwin-wok",
-   "pronunciation": "/gwinwok/",
+   "pronunciation": "/gwin wok/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29458,7 +29455,7 @@
   {
    "id": "tool-see-far",
    "word": "gwin-wok-we",
-   "pronunciation": "/gwinwokwe/",
+   "pronunciation": "/gwin wok we/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29479,7 +29476,7 @@
   {
    "id": "tool-see-small",
    "word": "gwin-wok-tai",
-   "pronunciation": "/gwinwoktai̯/",
+   "pronunciation": "/gwin wok tai̯/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29500,7 +29497,7 @@
   {
    "id": "tool-time",
    "word": "gwin-wa",
-   "pronunciation": "/gwinwa/",
+   "pronunciation": "/gwin wa/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29521,7 +29518,7 @@
   {
    "id": "tool-write",
    "word": "gwin-gwe",
-   "pronunciation": "/gwingwe/",
+   "pronunciation": "/gwin gwe/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29543,7 +29540,7 @@
   {
    "id": "true-heart",
    "word": "mjau-dek",
-   "pronunciation": "/mjau̯dek/",
+   "pronunciation": "/mjau̯ dek/",
    "syllables": 2,
    "type": "compound",
    "class": "Q",
@@ -29563,7 +29560,7 @@
   {
    "id": "use-bad",
    "word": "lul-hwak",
-   "pronunciation": "/lulhwak/",
+   "pronunciation": "/lul hwak/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -29583,7 +29580,7 @@
   {
    "id": "value-money",
    "word": "kol-twal",
-   "pronunciation": "/koltwal/",
+   "pronunciation": "/kol twal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29603,7 +29600,7 @@
   {
    "id": "want-see",
    "word": "wal-wok",
-   "pronunciation": "/walwok/",
+   "pronunciation": "/wal wok/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -29623,7 +29620,7 @@
   {
    "id": "war-world",
    "word": "jon-pjon",
-   "pronunciation": "/jonpjon/",
+   "pronunciation": "/jon pjon/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29643,7 +29640,7 @@
   {
    "id": "water-big",
    "word": "man-hwal",
-   "pronunciation": "/manhwal/",
+   "pronunciation": "/man hwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29663,7 +29660,7 @@
   {
    "id": "water-eye",
    "word": "man-bal",
-   "pronunciation": "/manbal/",
+   "pronunciation": "/man bal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29683,7 +29680,7 @@
   {
    "id": "water-fruit",
    "word": "man-moinson",
-   "pronunciation": "/manmoi̯n.son/",
+   "pronunciation": "/man moi̯n.son/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29703,7 +29700,7 @@
   {
    "id": "water-skin",
    "word": "man-lilsal",
-   "pronunciation": "/manlil.sal/",
+   "pronunciation": "/man lil.sal/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29723,7 +29720,7 @@
   {
    "id": "way-do",
    "word": "noi-jain",
-   "pronunciation": "/noi̯jai̯n/",
+   "pronunciation": "/noi̯ jai̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29745,7 +29742,7 @@
   {
    "id": "way-god",
    "word": "noi-ju",
-   "pronunciation": "/noi̯ju/",
+   "pronunciation": "/noi̯ ju/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29765,7 +29762,7 @@
   {
    "id": "way-old",
    "word": "noi-hjo",
-   "pronunciation": "/noi̯hjo/",
+   "pronunciation": "/noi̯ hjo/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29787,7 +29784,7 @@
   {
    "id": "way-rise",
    "word": "noi-wen",
-   "pronunciation": "/noi̯wen/",
+   "pronunciation": "/noi̯ wen/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29807,7 +29804,7 @@
   {
    "id": "way-think",
    "word": "noi-jek",
-   "pronunciation": "/noi̯jek/",
+   "pronunciation": "/noi̯ jek/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29827,7 +29824,7 @@
   {
    "id": "way-work",
    "word": "noi-pjau",
-   "pronunciation": "/noi̯pjau̯/",
+   "pronunciation": "/noi̯ pjau̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29847,7 +29844,7 @@
   {
    "id": "weapon-break",
    "word": "mau-twel",
-   "pronunciation": "/mau̯twel/",
+   "pronunciation": "/mau̯ twel/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29867,7 +29864,7 @@
   {
    "id": "weapon-shoot",
    "word": "mau-dwal",
-   "pronunciation": "/mau̯dwal/",
+   "pronunciation": "/mau̯ dwal/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29887,7 +29884,7 @@
   {
    "id": "wheel-two",
    "word": "cilsoi-loin",
-   "pronunciation": "/t͡ʃil.soi̯loi̯n/",
+   "pronunciation": "/t͡ʃil.soi̯ loi̯n/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29907,7 +29904,7 @@
   {
    "id": "wind-bad",
    "word": "wilsoi-hwak",
-   "pronunciation": "/wil.soi̯hwak/",
+   "pronunciation": "/wil.soi̯ hwak/",
    "syllables": 3,
    "type": "compound",
    "class": "T",
@@ -29927,7 +29924,7 @@
   {
    "id": "wood-flat",
    "word": "kusal-laiso",
-   "pronunciation": "/ku.sallai̯.so/",
+   "pronunciation": "/ku.sal lai̯.so/",
    "syllables": 4,
    "type": "compound",
    "class": "T",
@@ -29947,7 +29944,7 @@
   {
    "id": "word-art",
    "word": "mju-koin",
-   "pronunciation": "/mjukoi̯n/",
+   "pronunciation": "/mju koi̯n/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29969,7 +29966,7 @@
   {
    "id": "word-bad",
    "word": "mju-hwak",
-   "pronunciation": "/mjuhwak/",
+   "pronunciation": "/mju hwak/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -29989,7 +29986,7 @@
   {
    "id": "work-government",
    "word": "pjau-nin",
-   "pronunciation": "/pjau̯nin/",
+   "pronunciation": "/pjau̯ nin/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -30009,7 +30006,7 @@
   {
    "id": "work-win",
    "word": "pjau-jel",
-   "pronunciation": "/pjau̯jel/",
+   "pronunciation": "/pjau̯ jel/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -30029,7 +30026,7 @@
   {
    "id": "world-all",
    "word": "pjon-wai",
-   "pronunciation": "/pjonwai̯/",
+   "pronunciation": "/pjon wai̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -30049,7 +30046,7 @@
   {
    "id": "world-near",
    "word": "pjon-boi",
-   "pronunciation": "/pjonboi̯/",
+   "pronunciation": "/pjon boi̯/",
    "syllables": 2,
    "type": "compound",
    "class": "T",
@@ -30069,7 +30066,7 @@
   {
    "id": "write-machine",
    "word": "gwe-bjan",
-   "pronunciation": "/gwebjan/",
+   "pronunciation": "/gwe bjan/",
    "syllables": 2,
    "type": "compound",
    "class": "E",
@@ -30089,7 +30086,7 @@
   {
    "id": "write-name",
    "word": "gwe-cil",
-   "pronunciation": "/gwet͡ʃil/",
+   "pronunciation": "/gwe t͡ʃil/",
    "syllables": 2,
    "type": "compound",
    "class": "E",

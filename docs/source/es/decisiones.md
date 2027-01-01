@@ -32,8 +32,14 @@ El registro completo, con alternativas, pruebas y motivos, está en la base **De
 | CLD-40 | Kaisu es abierto: repositorio público, contenido bajo CC BY 4.0 y programas bajo MIT | [Licencias](https://github.com/jos-cab/kaisu/blob/main/LICENSES.md) |
 | CLD-41 | Las contribuciones públicas pasan por cuatro estados; una propuesta nunca entra sola en la versión oficial | [[contributing]] |
 | CLD-42 | {{W: food-evening}} es la comida de la noche: «cena». No incluye el almuerzo | [[full|Diccionario completo]] |
+| CLD-43 | Un significado dudoso se juzga por sus partes, por la intención escrita y por los usos oficiales. Que el español y el inglés difieran no basta para cambiarlo | [[dictionary|Diccionario 5 y 6]] |
+| CLD-44 | {{W: opp-nice}} es «cruel», no «tacaño» | [[dictionary|Diccionario 6]] |
+| CLD-45 | {{W: do-good}} es «hacer bien», no «lograr» | [[dictionary|Diccionario 6]] |
+| CLD-46 | {{W: thing-true}} es «hecho», no «verdad» | [[dictionary|Diccionario 6]] |
 
-CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían. CLD-40 y CLD-41 son de la 1.0.1 y no cambian nada del idioma. CLD-42 es de la 1.0.2 y corrige una traducción al español.
+CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían. CLD-40 y CLD-41 son de la 1.0.1 y no cambian nada del idioma. CLD-42 es de la 1.0.2 y corrige una traducción al español. CLD-43 a CLD-46 son de la 1.0.3: un criterio y otras tres correcciones.
+
+**Pendiente: CLD-47.** {{W: speak-machine}} dice «llamar por teléfono, transmitir», y nada permite decidir todavía si es una cosa, la otra o las dos. La entrada no cambia, pero queda señalada en el diccionario y en el traductor.
 
 ## 2. Sustituidas
 
