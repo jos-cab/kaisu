@@ -30,7 +30,7 @@
 | `test_site.py` | El sitio: enlaces, ejemplos válidos, signos iguales a los oficiales, diccionario completo, nada privado |
 | `test_benchmarks.py` | Las entradas congeladas de la comparación no cambiaron y sus resultados se repiten |
 
-`node tests/browser.mjs` prueba el sitio en un navegador: buscar, traducir, oír, los ejercicios, el teclado, sin conexión y la accesibilidad que un programa puede comprobar. Se ejecuta antes de cada publicación.
+`node tests/browser.mjs` prueba el sitio en un navegador: buscar, traducir, oír, los ejercicios, el teclado, sin conexión y la accesibilidad que un programa puede comprobar. Se ejecuta en Chromium antes de cada publicación, y aparte en los motores de Firefox y Safari.
 
 ## 3. Eficiencia
 

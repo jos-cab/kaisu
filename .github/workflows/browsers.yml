@@ -1,0 +1,38 @@
+# The website in the engines of Firefox and Safari. Apart from the publication, so that a slow download never holds it back.
+name: browsers
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: browsers
+  cancel-in-progress: true
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [firefox, webkit]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Build
+        run: python site/build.py
+      - name: Get the browser
+        run: |
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright-core@1.66.1
+          timeout 180 npx playwright-core install --with-deps ${{ matrix.browser }} || timeout 180 npx playwright-core install --with-deps ${{ matrix.browser }}
+      - name: Try it
+        timeout-minutes: 3
+        run: node tests/browser.mjs --browser=${{ matrix.browser }} --skip-axe

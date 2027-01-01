@@ -30,7 +30,7 @@
 | `test_site.py` | The website: links, valid examples, signs equal to the official ones, complete dictionary, nothing private |
 | `test_benchmarks.py` | The frozen inputs of the comparison have not changed, and its results repeat |
 
-`node tests/browser.mjs` tests the website in a browser: search, translation, sound, exercises, keyboard, no connection, and the accessibility that a program can check. It runs before every deployment.
+`node tests/browser.mjs` tests the website in a browser: search, translation, sound, exercises, keyboard, no connection, and the accessibility that a program can check. It runs in Chromium before every deployment, and separately in the engines of Firefox and Safari.
 
 ## 3. Efficiency
 
