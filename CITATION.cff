@@ -5,7 +5,7 @@ type: dataset
 authors:
   - given-names: José
     family-names: Cabrera
-version: 1.0.1
+version: 1.0.2
 date-released: 2027-01-01
 license: [CC-BY-4.0, MIT]
 repository-code: https://github.com/jos-cab/kaisu

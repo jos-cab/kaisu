@@ -29,7 +29,7 @@ Lo que **sí** es automático: con cada envío, GitHub ejecuta las pruebas. Fall
 4. **GitHub.** Para el diccionario, exporta la base en CSV (••• › Exportar › CSV) y ejecuta:
    ```
    python3 tools/sync_dictionary.py export.csv
-   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-42
+   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-43
    ```
    La primera orden muestra las diferencias. La segunda las aplica, y **se niega a funcionar sin un número de decisión**. Nunca cambia una forma ni añade o quita palabras: las enumera para hacerlo a mano. Para la gramática, edita `kaisu/grammar.py`, `rules/rules.json` y `docs/source/`.
 5. **Reconstruir y probar.**

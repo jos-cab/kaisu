@@ -33,6 +33,7 @@ El idioma tuvo varias etapas antes de llegar aquí:
 | Prototipos | Palabras más cortas, persona y tiempo en una sílaba, límites de palabra sin pausas |
 | **1.0.0**, 1 de enero de 2027 | Primera versión oficial: 623 raíces definidas, una sola lectura oficial por oración, escritura 2.0 y el nombre |
 | **1.0.1**, 1 de enero de 2027 | Proyecto abierto, este sitio y la voz. El idioma no cambia |
+| **1.0.2**, 1 de enero de 2027 | Una corrección del diccionario: {{W: food-evening}} es «cena», no «almuerzo» |
 
 Cada regla en vigor tiene un número, un motivo y las alternativas que se descartaron: [[decisions]]. Los cambios de cada versión están en el [historial](https://github.com/jos-cab/kaisu/blob/main/CHANGELOG.md).
 

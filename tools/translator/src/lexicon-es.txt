@@ -68,7 +68,7 @@ papa|n|root_p-food
 patata|n|root_p-food
 verdura|n|food-plant
 cena|n|food-evening
-almuerzo|n|food-evening
+almuerzo|n|food CI at middle day
 desayuno|n|food-morning
 naranja|n|fruit =orange
 jugo|n|water-fruit

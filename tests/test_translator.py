@@ -27,6 +27,8 @@ class Translator(unittest.TestCase):
         K = {'Quiero agua.': 'mi wal man.', '¿Tienes agua?': 'ti cuk man hjan?', 'El perro duerme.': 'mansai gun.', 'No sé.': 'mi joi col.'}
         for (a, b), r in zip(K.items(), node("console.log(JSON.stringify(I.map(t=>F.translate(t)[0].options[0].text)))", list(K))): s.assertEqual(r, b, a)
         s.assertIn('agua', node("console.log(JSON.stringify(B.translate(I)[0].es))", 'mi wal man.'))
+        m = node("console.log(JSON.stringify(I.map(t=>F.translate(t)[0].options[0].gloss)))", ['Preparé la cena.', 'Preparé el almuerzo.']); s.assertIn('food-evening', m[0]); s.assertNotIn('food-evening', m[1])                 # CLD-42
+        r = node("console.log(JSON.stringify(B.translate(I)[0].es))", 'hwen-junsi li lai.'); s.assertIn('cena', r); s.assertNotIn('almuerzo', r)
     def test_meaning_keeps_everything(s):
         """gloss -> language-independent meaning -> gloss: nothing is lost"""
         g = [x for _, _, x in corpus(*ALL) if x.count('"') % 2 == 0]; r = json.loads(subprocess.run([NODE, '-e', f"const T={json.dumps(T)},K=require(T+'src/grammar.js'),M=require(T+'src/semantics.js'),D=require(T+'data.json');K.load(D);const I=JSON.parse(require('fs').readFileSync(0,'utf8')),n=x=>x.replace(/\\s+/g,' ').trim();console.log(JSON.stringify(I.map(g=>{{try{{const a=M.fromGloss(g);return [!!a,a&&n(M.toGloss(JSON.parse(JSON.stringify(a))))===n(g)]}}catch(e){{return [false,String(e.message)]}}}})))"], input=json.dumps(g), capture_output=True, text=True).stdout)

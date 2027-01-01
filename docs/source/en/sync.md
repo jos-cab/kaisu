@@ -29,7 +29,7 @@ What **is** automatic: on every push, GitHub runs the tests. They fail if an exa
 4. **GitHub.** For the dictionary, export the database as CSV (••• › Export › CSV) and run:
    ```
    python3 tools/sync_dictionary.py export.csv
-   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-42
+   python3 tools/sync_dictionary.py export.csv --apply --decision CLD-43
    ```
    The first shows the differences. The second applies them and **refuses to run without a decision number**. It never changes a form and never adds or removes a word: it lists those cases to be done by hand. For grammar, edit `kaisu/grammar.py`, `rules/rules.json` and `docs/source/`.
 5. **Rebuild and test.**

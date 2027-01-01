@@ -2,6 +2,13 @@
 
 Versions follow `MAJOR.MINOR.PATCH`: major if a correct text stops being correct, minor for new words or rules, patch for corrections that change nothing in the language. Each linguistic change carries the number of its approved decision.
 
+## 1.0.2 — 2027-01-01
+
+No form and no rule changes.
+
+- **Dictionary** (CLD-42): **hwen-junsi** is “dinner, supper”, in Spanish *cena*. The Spanish side also said *almuerzo*, “lunch”; it was a mistake, which the English side never had and no official text used.
+- Translator: it no longer reads **hwen-junsi** back as *almuerzo*. *Almuerzo* becomes a description, **hwen ci je hwil coin**, “food that is at midday”. It is an ordinary phrase, not a new word of the dictionary.
+
 ## 1.0.1 — 2027-01-01
 
 The language does not change: every correct text of 1.0.0 is still correct, and no word or rule was added.

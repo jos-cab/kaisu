@@ -67,7 +67,7 @@ edge-country,tausau-ho,3,T,border,frontera
 edge-mouth,tausau-loisai,4,T,lip,labio
 end-week,cek-kin,2,E,weekend,fin de semana
 fight-word,kal-mju,2,E,argue; argument,"discutir, pelea verbal"
-food-evening,hwen-junsi,3,T,"dinner, supper","almuerzo, cena"
+food-evening,hwen-junsi,3,T,"dinner, supper",cena
 food-morning,hwen-dwek,2,T,breakfast,desayuno
 food-plant,hwen-joiso,3,T,vegetable,verdura
 food-sweet,hwen-coisi,3,T,candy,"dulce, caramelo"

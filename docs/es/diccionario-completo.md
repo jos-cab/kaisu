@@ -816,7 +816,7 @@ Generado desde `dictionary/`. Cómo leerlo: [Guía del diccionario](diccionario.
 | **hwen-coisi** | comida + dulce | dulce, caramelo |
 | **hwen-dwek** | comida + mañana | desayuno |
 | **hwen-joiso** | comida + planta | verdura |
-| **hwen-junsi** | comida + tarde | almuerzo, cena |
+| **hwen-junsi** | comida + tarde | cena |
 | **hwen-man** | comida + agua | sopa |
 | **hwik-hul** | imagen + suelo | mapa |
 | **hwik-twise** | imagen + piedra | estatua |
