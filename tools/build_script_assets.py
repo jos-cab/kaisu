@@ -12,7 +12,7 @@ def main():
     for d in ('font', 'charts', 'examples'): os.makedirs(E + d, exist_ok=True)
     for a in (False, True): print('font', font.build(E + 'font/Columna-%s.ttf' % ('Amplia' if a else 'Regular'), a), 'glyphs')
     charts.generate(E + 'charts')
-    EJ = [('01-sentence', text.write('MI want friend MO go city .')), ('02-question', text.write('TI want water or food q ?')), ('03-name', text.write('name MO LI name_mark =Ana .')), ('04-original-name', 'mi wok ‹Pedro›.'), ('05-numbers', '−273.15 20579 50% 6.022e23'), ('06-algebra', '$ta = \\frac{−ke ± \\sqrt{ke^2 − 4 pa go}}{2 pa}$'), ('07-chemistry', '\\ce{2H2 + O2 -> 2H2O(l)}')]
+    EJ = [('00-language-name', text.write('language clear')), ('01-sentence', text.write('MI want friend MO go city .')), ('02-question', text.write('TI want water or food q ?')), ('03-name', text.write('name MO LI name_mark =Ana .')), ('04-original-name', 'mi wok ‹Pedro›.'), ('05-numbers', '−273.15 20579 50% 6.022e23'), ('06-algebra', '$ta = \\frac{−ke ± \\sqrt{ke^2 − 4 pa go}}{2 pa}$'), ('07-chemistry', '\\ce{2H2 + O2 -> 2H2O(l)}')]
     for n, t in EJ: assert not codec.validate(t), t; r = E + 'examples/' + n; open(r + '.svg', 'w', encoding='utf8').write(B.svg(B.block(t), 10, titulo=t)); B.to_png(r + '.svg', r + '.png'); flatten(r + '.png')
     with open(E + 'spec/codes.csv', 'w', encoding='utf8', newline='') as f:
         w = csv.writer(f, lineterminator='\n'); w.writerow(['class', 'sign', 'canonical_text', 'hex_code', 'optional_private_use'])
