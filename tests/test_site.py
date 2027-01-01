@@ -71,6 +71,11 @@ class Site(unittest.TestCase):
         U = [x[0].text for x in ET.parse(OUT + '/sitemap.xml').getroot()]; s.assertEqual({u.replace(BASE, '') + 'index.html' for u in U}, set(s.P) - {'404.html'}); s.assertIn('sitemap.xml', read(OUT + '/robots.txt'))
         for f in json.loads(re.search(r'CORE = (\[.*?\])', read(OUT + '/sw.js'))[1]): s.assertTrue(os.path.isfile(f'{OUT}/{f}' + ('index.html' if f.endswith('/') or not f else '')), f)
         for i in json.loads(read(OUT + '/manifest.webmanifest'))['icons']: s.assertTrue(os.path.isfile(OUT + '/' + i['src']))
+    def test_same_sources_give_the_same_site(s):
+        """the version of the offline copy must change only when something changed"""
+        d = tempfile.mkdtemp(prefix='kaisu-site-')
+        try: subprocess.run([sys.executable, '-B', RA + '/site/build.py', '--out', d], check=True, capture_output=True, env={**os.environ, 'PYTHONHASHSEED': '7'}); s.assertEqual(read(d + '/sw.js'), read(OUT + '/sw.js'))
+        finally: shutil.rmtree(d)
     def test_light_enough(s):
         z = lambda f: os.path.getsize(f'{OUT}/{f}'); s.assertLess(sum(z(f) for f in ('index.html', 'css/site.css', 'js/app.js', 'js/home.js', 'js/signs.js', 'data/glyphs.json')) / 1024, 200); s.assertLess(max(os.path.getsize(f) for f in glob.glob(OUT + '/**/*', recursive=True) if os.path.isfile(f)) / 1024, 1100)
     def test_nothing_private_and_nobody_else(s):

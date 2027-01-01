@@ -13,7 +13,7 @@
 
 ## 2. Automatic tests
 
-`python3 tests/run.py` runs the 103 tests. GitHub repeats them with every change.
+`python3 tests/run.py` runs the 104 tests. GitHub repeats them with every change.
 
 | File | What it checks |
 | --- | --- |

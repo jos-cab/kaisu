@@ -13,7 +13,7 @@
 
 ## 2. Pruebas automáticas
 
-`python3 tests/run.py` ejecuta las 103 pruebas. GitHub las repite con cada cambio.
+`python3 tests/run.py` ejecuta las 104 pruebas. GitHub las repite con cada cambio.
 
 | Archivo | Qué comprueba |
 | --- | --- |
