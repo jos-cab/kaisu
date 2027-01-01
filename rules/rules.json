@@ -1,0 +1,1270 @@
+{
+ "language": "Kaisu",
+ "version": "1.0.0",
+ "note": "Each rule cites the decision it comes from. Examples are checked by tests/test_rules.py.",
+ "rules": [
+  {
+   "id": "letters",
+   "area": "phonology",
+   "decisions": [
+    "CLD-20",
+    "CLD-33"
+   ],
+   "title": {
+    "en": "One letter, one sound",
+    "es": "Una letra, un sonido"
+   },
+   "text": {
+    "en": "Fourteen initial consonants p t k b d g m n l j w h c (c is /t͡ʃ/) plus s, which only appears inside a word; five vowels i e a o u; three diphthongs ai au oi.",
+    "es": "Catorce consonantes: p t k b d g m n l j w h c (c suena como «ch») y s, que solo aparece dentro de la palabra; cinco vocales i e a o u; tres diptongos ai au oi."
+   },
+   "examples": [
+    {
+     "gloss": "MI want water .",
+     "en": "I want water.",
+     "es": "Quiero agua.",
+     "kaisu": "mi wal man."
+    }
+   ]
+  },
+  {
+   "id": "syllable",
+   "area": "phonology",
+   "decisions": [
+    "CLD-20"
+   ],
+   "title": {
+    "en": "The syllable",
+    "es": "La sílaba"
+   },
+   "text": {
+    "en": "Consonant + (j or w) + vowel + (n, l or k). The consonant is obligatory. After a diphthong only n may close the syllable. There are 447 syllables that can begin a word.",
+    "es": "Consonante + (j o w) + vocal + (n, l o k). La consonante es obligatoria. Tras un diptongo solo puede cerrar n. Hay 447 sílabas que pueden empezar palabra."
+   },
+   "examples": [
+    {
+     "gloss": "three",
+     "en": "three",
+     "es": "tres",
+     "kaisu": "kaun"
+    }
+   ]
+  },
+  {
+   "id": "glide",
+   "area": "phonology",
+   "decisions": [
+    "CLD-20"
+   ],
+   "title": {
+    "en": "Two consonants together",
+    "es": "Dos consonantes juntas"
+   },
+   "text": {
+    "en": "j may follow p b g m h, only before a o u au. w may follow t d g h, only before a e i ai. ji and wu do not exist.",
+    "es": "j puede seguir a p b g m h, solo ante a o u au. w puede seguir a t d g h, solo ante a e i ai. No existen ji ni wu."
+   },
+   "examples": [
+    {
+     "gloss": "girl",
+     "en": "girl",
+     "es": "niña",
+     "kaisu": "pjol"
+    },
+    {
+     "gloss": "father",
+     "en": "father",
+     "es": "padre",
+     "kaisu": "twi"
+    }
+   ]
+  },
+  {
+   "id": "boundary",
+   "area": "phonology",
+   "decisions": [
+    "CLD-19"
+   ],
+   "title": {
+    "en": "Where a word begins",
+    "es": "Dónde empieza una palabra"
+   },
+   "text": {
+    "en": "A word begins at every syllable that does not start with s. A consonant between two vowels belongs to the second. No pause is needed.",
+    "es": "Empieza una palabra en cada sílaba que no comienza por s. Una consonante entre dos vocales pertenece a la segunda. No hace falta ninguna pausa."
+   },
+   "examples": [
+    {
+     "gloss": "dog eat .",
+     "en": "The dog eats.",
+     "es": "El perro come.",
+     "kaisu": "mansai ton."
+    }
+   ]
+  },
+  {
+   "id": "stress",
+   "area": "phonology",
+   "decisions": [
+    "CLD-20",
+    "CLD-33"
+   ],
+   "title": {
+    "en": "Stress and melody",
+    "es": "Acento y melodía"
+   },
+   "text": {
+    "en": "Stressing the first syllable is advised. Stress, tone and melody never change the meaning.",
+    "es": "Se aconseja acentuar la primera sílaba. Ni el acento, ni el tono, ni la melodía cambian el significado."
+   },
+   "examples": []
+  },
+  {
+   "id": "compound",
+   "area": "words",
+   "decisions": [
+    "CLD-27"
+   ],
+   "title": {
+    "en": "Compounds",
+    "es": "Compuestos"
+   },
+   "text": {
+    "en": "First what the thing is, then what tells it apart, joined with a hyphen. A compound behaves like its first part; with nal- (the opposite of), like its second part.",
+    "es": "Primero lo que la cosa es, después lo que la distingue, con guion. Un compuesto se porta como su primera parte; con nal- (el contrario de), como la segunda."
+   },
+   "examples": [
+    {
+     "gloss": "clothes-foot",
+     "en": "shoe",
+     "es": "zapato",
+     "kaisu": "lol-lil"
+    },
+    {
+     "gloss": "opp-happy",
+     "en": "sad",
+     "es": "triste",
+     "kaisu": "nal-hel"
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "area": "words",
+   "decisions": [
+    "CLD-28",
+    "CLD-32"
+   ],
+   "title": {
+    "en": "Names",
+    "es": "Nombres propios"
+   },
+   "text": {
+    "en": "A name is adapted from its pronunciation, one syllable per vowel, and written with a capital. When speaking, the first time it is introduced between nisu and wise.",
+    "es": "Un nombre se adapta desde su pronunciación, una sílaba por vocal, y se escribe con mayúscula. Al hablar, la primera vez se presenta entre nisu y wise."
+   },
+   "examples": [
+    {
+     "gloss": "name MO LI =Ana .",
+     "en": "My name is Ana.",
+     "es": "Me llamo Ana.",
+     "kaisu": "cil mo li Hana."
+    },
+    {
+     "gloss": "name MO LI name_mark =Ana closer .",
+     "en": "My name is Ana (spoken form).",
+     "es": "Me llamo Ana (al hablar).",
+     "kaisu": "cil mo li nisu Hana wise."
+    }
+   ]
+  },
+  {
+   "id": "number",
+   "area": "words",
+   "decisions": [
+    "CLD-15",
+    "CLD-35"
+   ],
+   "title": {
+    "en": "Numbers",
+    "es": "Números"
+   },
+   "text": {
+    "en": "Digit and power, from the largest to the smallest, in base ten. «One» is not said before a power. The number follows the thing.",
+    "es": "Cifra y potencia, de mayor a menor, en base diez. «Uno» no se dice delante de una potencia. El número va detrás de la cosa."
+   },
+   "examples": [
+    {
+     "gloss": "day two ten three",
+     "en": "twenty-three days",
+     "es": "veintitrés días",
+     "kaisu": "coin loin bik kaun"
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24"
+   ],
+   "title": {
+    "en": "Fixed order",
+    "es": "Orden fijo"
+   },
+   "text": {
+    "en": "Subject, event, object. Always in that order.",
+    "es": "Sujeto, evento, objeto. Siempre en ese orden."
+   },
+   "examples": [
+    {
+     "gloss": "MI see dog .",
+     "en": "I see a dog.",
+     "es": "Veo un perro.",
+     "kaisu": "mi wok mansai."
+    },
+    {
+     "gloss": "dog see MO .",
+     "en": "The dog sees me.",
+     "es": "El perro me ve.",
+     "kaisu": "mansai wok mo."
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22"
+   ],
+   "title": {
+    "en": "Person and time in one syllable",
+    "es": "Persona y tiempo en una sílaba"
+   },
+   "text": {
+    "en": "The consonant gives the person (m I, t you, l he/she/it, d we, g they or people, c that) and the vowel gives the time (i now or in general, a past, u future, e would). These forms are always the subject. The form in -o is everything else.",
+    "es": "La consonante da la persona (m yo, t tú, l él/ella/eso, d nosotros, g ellos o la gente, c que) y la vocal da el tiempo (i ahora o en general, a pasado, u futuro, e condicional). Estas formas son siempre el sujeto. La forma en -o es todo lo demás."
+   },
+   "examples": [
+    {
+     "gloss": "MI eat .",
+     "en": "I eat.",
+     "es": "Como.",
+     "kaisu": "mi ton."
+    },
+    {
+     "gloss": "MA eat .",
+     "en": "I ate.",
+     "es": "Comí.",
+     "kaisu": "ma ton."
+    },
+    {
+     "gloss": "MU eat .",
+     "en": "I will eat.",
+     "es": "Comeré.",
+     "kaisu": "mu ton."
+    }
+   ]
+  },
+  {
+   "id": "link",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22"
+   ],
+   "title": {
+    "en": "Subject with a noun",
+    "es": "Sujeto con sustantivo"
+   },
+   "text": {
+    "en": "Noun + li, la, lu or le + what is said about it. The linking syllable carries the time.",
+    "es": "Sustantivo + li, la, lu o le + lo que se dice de él. Esa sílaba lleva el tiempo."
+   },
+   "examples": [
+    {
+     "gloss": "mother MO LA come .",
+     "en": "My mother came.",
+     "es": "Vino mi madre.",
+     "kaisu": "pjok mo la twa."
+    }
+   ]
+  },
+  {
+   "id": "short",
+   "area": "sentence",
+   "decisions": [
+    "CLD-23"
+   ],
+   "title": {
+    "en": "Leaving out li",
+    "es": "Omitir li"
+   },
+   "text": {
+    "en": "In the present, li is left out when a simple noun (not an event) is followed by an event without negation.",
+    "es": "En presente, li se omite cuando un sustantivo sencillo (que no sea un evento) va seguido de un evento sin negación."
+   },
+   "examples": [
+    {
+     "gloss": "dog eat .",
+     "en": "The dog eats.",
+     "es": "El perro come.",
+     "kaisu": "mansai ton."
+    },
+    {
+     "gloss": "dog LI no eat .",
+     "en": "The dog does not eat.",
+     "es": "El perro no come.",
+     "kaisu": "mansai li joi ton."
+    }
+   ]
+  },
+  {
+   "id": "state",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24"
+   ],
+   "title": {
+    "en": "No verb «to be»",
+    "es": "Sin verbo «ser»"
+   },
+   "text": {
+    "en": "What something is, how it is or where it is takes the place of the event.",
+    "es": "Lo que algo es, cómo es o dónde está ocupa el lugar del evento."
+   },
+   "examples": [
+    {
+     "gloss": "house LI big .",
+     "en": "The house is big.",
+     "es": "La casa es grande.",
+     "kaisu": "jen li hwal."
+    },
+    {
+     "gloss": "MI person-heal .",
+     "en": "I am a doctor.",
+     "es": "Soy médico.",
+     "kaisu": "mi cau-cin."
+    },
+    {
+     "gloss": "LA at city .",
+     "en": "She was in the city.",
+     "es": "Estaba en la ciudad.",
+     "kaisu": "la je main."
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22"
+   ],
+   "title": {
+    "en": "Negation",
+    "es": "Negación"
+   },
+   "text": {
+    "en": "joi goes before what it negates, and after a thing to say «no» or «none». One negation is enough.",
+    "es": "joi va delante de lo que niega, y detrás de una cosa para decir «ninguno». Basta una negación."
+   },
+   "examples": [
+    {
+     "gloss": "MI no know .",
+     "en": "I do not know.",
+     "es": "No sé.",
+     "kaisu": "mi joi col."
+    },
+    {
+     "gloss": "MI see person no .",
+     "en": "I see nobody.",
+     "es": "No veo a nadie.",
+     "kaisu": "mi wok cau joi."
+    }
+   ]
+  },
+  {
+   "id": "describe",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24",
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Descriptions follow",
+    "es": "Lo que describe va detrás"
+   },
+   "text": {
+    "en": "Quality, quantity, number and pointer all go after the thing. There are no articles.",
+    "es": "Cualidad, cantidad, número y puntero van detrás de la cosa. No hay artículos."
+   },
+   "examples": [
+    {
+     "gloss": "house big three",
+     "en": "three big houses",
+     "es": "tres casas grandes",
+     "kaisu": "jen hwal kaun"
+    },
+    {
+     "gloss": "book this",
+     "en": "this book",
+     "es": "este libro",
+     "kaisu": "pak loi"
+    }
+   ]
+  },
+  {
+   "id": "owner",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22"
+   ],
+   "title": {
+    "en": "The owner",
+    "es": "El dueño"
+   },
+   "text": {
+    "en": "A pronoun in -o after the thing is its owner. A simple noun can also follow directly.",
+    "es": "Un pronombre en -o detrás de la cosa es su dueño. También puede ir detrás un sustantivo simple."
+   },
+   "examples": [
+    {
+     "gloss": "house MO",
+     "en": "my house",
+     "es": "mi casa",
+     "kaisu": "jen mo"
+    }
+   ]
+  },
+  {
+   "id": "of",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26"
+   ],
+   "title": {
+    "en": "wak «of»",
+    "es": "wak «de»"
+   },
+   "text": {
+    "en": "Needed when the owner or the related thing has its own descriptions.",
+    "es": "Hace falta cuando el dueño o la cosa relacionada tiene sus propias descripciones."
+   },
+   "examples": [
+    {
+     "gloss": "house of friend good MO",
+     "en": "the house of my good friend",
+     "es": "la casa de mi buen amigo",
+     "kaisu": "jen wak bjau lai mo"
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Number is optional",
+    "es": "El número es opcional"
+   },
+   "text": {
+    "en": "posa marks the plural only when it matters.",
+    "es": "posa marca el plural solo cuando importa."
+   },
+   "examples": [
+    {
+     "gloss": "person pl",
+     "en": "people",
+     "es": "personas",
+     "kaisu": "cau posa"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "area": "sentence",
+   "decisions": [
+    "CLD-25",
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Events and their frames",
+    "es": "Los eventos y su marco"
+   },
+   "text": {
+    "en": "The dictionary says what may follow each event: nothing, an object, a receiver, a whole sentence, another event, an effect or a completion.",
+    "es": "El diccionario dice qué puede seguir a cada evento: nada, un objeto, quien recibe, una oración, otro evento, un efecto o lo que completa."
+   },
+   "examples": [
+    {
+     "gloss": "MI eat bread .",
+     "en": "I eat bread.",
+     "es": "Como pan.",
+     "kaisu": "mi ton daisol."
+    }
+   ]
+  },
+  {
+   "id": "effect-verb",
+   "area": "sentence",
+   "decisions": [
+    "CLD-25"
+   ],
+   "title": {
+    "en": "Causing without a mark",
+    "es": "Causar, sin marca"
+   },
+   "text": {
+    "en": "An event of frame i with an object means that the subject makes the object do it.",
+    "es": "Un evento de marco i con objeto dice que el sujeto hace que el objeto lo haga."
+   },
+   "examples": [
+    {
+     "gloss": "paper burn .",
+     "en": "The paper burns.",
+     "es": "El papel arde.",
+     "kaisu": "pju linsin."
+    },
+    {
+     "gloss": "MA burn paper .",
+     "en": "I burned the paper.",
+     "es": "Quemé el papel.",
+     "kaisu": "ma linsin pju."
+    }
+   ]
+  },
+  {
+   "id": "effect-quality",
+   "area": "sentence",
+   "decisions": [
+    "CLD-25"
+   ],
+   "title": {
+    "en": "A quality with an object",
+    "es": "Una cualidad con objeto"
+   },
+   "text": {
+    "en": "A quality followed by an object means: make the object so.",
+    "es": "Una cualidad seguida de objeto significa: hacer que el objeto sea así."
+   },
+   "examples": [
+    {
+     "gloss": "MI clean hand .",
+     "en": "I wash my hands.",
+     "es": "Me lavo las manos.",
+     "kaisu": "mi pol gwa."
+    }
+   ]
+  },
+  {
+   "id": "effect",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "The wanted or caused result",
+    "es": "El resultado deseado o causado"
+   },
+   "text": {
+    "en": "After want, make, allow, ask for or help comes a small sentence whose subject is in -o and has no time.",
+    "es": "Tras querer, hacer que, permitir, pedir o ayudar va una oración pequeña, con el sujeto en -o y sin tiempo."
+   },
+   "examples": [
+    {
+     "gloss": "MI want LO go .",
+     "en": "I want him to go.",
+     "es": "Quiero que se vaya.",
+     "kaisu": "mi wal lo wau."
+    }
+   ]
+  },
+  {
+   "id": "content",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26"
+   ],
+   "title": {
+    "en": "What is said or known",
+    "es": "Lo que se dice o se sabe"
+   },
+   "text": {
+    "en": "After say, think or know comes a normal sentence, with no word for «that». Its time counts from the main event.",
+    "es": "Tras decir, pensar o saber va una oración normal, sin palabra para «que». Su tiempo se cuenta desde el evento principal."
+   },
+   "examples": [
+    {
+     "gloss": "LA say LI want water .",
+     "en": "She said she wanted water.",
+     "es": "Dijo que quería agua.",
+     "kaisu": "la cai li wal man."
+    }
+   ]
+  },
+  {
+   "id": "if-clause",
+   "area": "sentence",
+   "decisions": [
+    "CLD-30"
+   ],
+   "title": {
+    "en": "jak «if, whether»",
+    "es": "jak «si»"
+   },
+   "text": {
+    "en": "It opens a condition, and also an indirect yes or no question.",
+    "es": "Abre una condición y también una pregunta indirecta de sí o no."
+   },
+   "examples": [
+    {
+     "gloss": "if LI rain , DI stay at house .",
+     "en": "If it rains, we stay at home.",
+     "es": "Si llueve, nos quedamos en casa.",
+     "kaisu": "jak li holsuk, di tan je jen."
+    },
+    {
+     "gloss": "ask LO if LU come .",
+     "en": "Ask him whether he will come.",
+     "es": "Pregúntale si vendrá.",
+     "kaisu": "nau lo jak lu twa."
+    }
+   ]
+  },
+  {
+   "id": "receiver",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Who receives",
+    "es": "Quien recibe"
+   },
+   "text": {
+    "en": "A pronoun or a name goes before the object; anything longer goes after it with woi.",
+    "es": "Un pronombre o un nombre va antes del objeto; lo que es más largo va después, con woi."
+   },
+   "examples": [
+    {
+     "gloss": "give MO book .",
+     "en": "Give me the book.",
+     "es": "Dame el libro.",
+     "kaisu": "caun mo pak."
+    },
+    {
+     "gloss": "MA give book to friend MO .",
+     "en": "I gave the book to my friend.",
+     "es": "Le di el libro a mi amigo.",
+     "kaisu": "ma caun pak woi bjau mo."
+    }
+   ]
+  },
+  {
+   "id": "event-chain",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "One event after another",
+    "es": "Un evento tras otro"
+   },
+   "text": {
+    "en": "Want, can, start, like and others take the next event directly. The subject is the same.",
+    "es": "Querer, poder, empezar, gustar y otros llevan el otro evento directamente. El sujeto es el mismo."
+   },
+   "examples": [
+    {
+     "gloss": "MI want eat .",
+     "en": "I want to eat.",
+     "es": "Quiero comer.",
+     "kaisu": "mi wal ton."
+    }
+   ]
+  },
+  {
+   "id": "manner",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "How it is done",
+    "es": "Cómo se hace"
+   },
+   "text": {
+    "en": "A quality or a degree right after the event describes the event.",
+    "es": "Una cualidad o un grado justo detrás del evento describe el evento."
+   },
+   "examples": [
+    {
+     "gloss": "LI run fast .",
+     "en": "She runs fast.",
+     "es": "Corre rápido.",
+     "kaisu": "li koi cen."
+    },
+    {
+     "gloss": "MI work much .",
+     "en": "I work a lot.",
+     "es": "Trabajo mucho.",
+     "kaisu": "mi pjau jan."
+    }
+   ]
+  },
+  {
+   "id": "adverb",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Adverbs",
+    "es": "Adverbios"
+   },
+   "text": {
+    "en": "They go after the person and before the event. only, also and even go before what they highlight.",
+    "es": "Van detrás de la persona y delante del evento. «Solo», «también» e «incluso» van delante de lo que destacan."
+   },
+   "examples": [
+    {
+     "gloss": "LI always work .",
+     "en": "He always works.",
+     "es": "Siempre trabaja.",
+     "kaisu": "li hjon pjau."
+    }
+   ]
+  },
+  {
+   "id": "now",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22",
+    "CLD-36"
+   ],
+   "title": {
+    "en": "lak: right now",
+    "es": "lak: ahora mismo"
+   },
+   "text": {
+    "en": "Before an event: it is going on, or, with the past, it has just happened.",
+    "es": "Delante de un evento: está ocurriendo o, con pasado, acaba de ocurrir."
+   },
+   "examples": [
+    {
+     "gloss": "MI now eat .",
+     "en": "I am eating.",
+     "es": "Estoy comiendo.",
+     "kaisu": "mi lak ton."
+    },
+    {
+     "gloss": "LA now leave .",
+     "en": "She has just left.",
+     "es": "Acaba de irse.",
+     "kaisu": "la lak twil."
+    }
+   ]
+  },
+  {
+   "id": "event-as-thing",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "An event used as a thing",
+    "es": "Un evento usado como cosa"
+   },
+   "text": {
+    "en": "An event can be a subject or an object without changing its form. Then li is not left out.",
+    "es": "Un evento puede ser sujeto u objeto sin cambiar de forma. Entonces no se omite li."
+   },
+   "examples": [
+    {
+     "gloss": "swim LI good .",
+     "en": "Swimming is good.",
+     "es": "Nadar es bueno.",
+     "kaisu": "cekson li lai."
+    }
+   ]
+  },
+  {
+   "id": "phrase",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26",
+    "CLD-31"
+   ],
+   "title": {
+    "en": "Link words and attachment",
+    "es": "Palabras de enlace y unión"
+   },
+   "text": {
+    "en": "Place, origin, company, means, topic or purpose take a link word. Each phrase joins the last thing left open that can take it; a comma closes it.",
+    "es": "Lugar, origen, compañía, medio, tema o finalidad llevan una palabra de enlace. Cada frase se une a lo último abierto que puede recibirla; la coma lo cierra."
+   },
+   "examples": [
+    {
+     "gloss": "MI live at city with family MO .",
+     "en": "I live in the city with my family.",
+     "es": "Vivo en la ciudad con mi familia.",
+     "kaisu": "mi laun je main wan gal mo."
+    }
+   ]
+  },
+  {
+   "id": "clause-phrase",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26"
+   ],
+   "title": {
+    "en": "Linking sentences",
+    "es": "Enlazar oraciones"
+   },
+   "text": {
+    "en": "because, so, while, before, after, until and like can take a whole sentence. The one that goes first closes with a comma.",
+    "es": "Porque, así que, mientras, antes, después, hasta y como pueden llevar una oración. La que va primero se cierra con coma."
+   },
+   "examples": [
+    {
+     "gloss": "while MA sleep , LA leave .",
+     "en": "While I slept, he left.",
+     "es": "Mientras dormía, se fue.",
+     "kaisu": "hal ma gun, la twil."
+    }
+   ]
+  },
+  {
+   "id": "closer",
+   "area": "sentence",
+   "decisions": [
+    "CLD-31"
+   ],
+   "title": {
+    "en": "The comma and wise",
+    "es": "La coma y wise"
+   },
+   "text": {
+    "en": "A comma, said as a pause or as wise, closes what is open. It is obligatory only when the phrase would otherwise join something else.",
+    "es": "La coma, dicha con una pausa o con wise, cierra lo que está abierto. Solo es obligatoria si, sin ella, la frase se uniría a otra cosa."
+   },
+   "examples": [
+    {
+     "gloss": "MI know LA come , because LA tell MO .",
+     "en": "I know he came, because he told me.",
+     "es": "Sé que vino: me lo contó.",
+     "kaisu": "mi col la twa, hik la mjul mo."
+    }
+   ]
+  },
+  {
+   "id": "front",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Time and place first",
+    "es": "Tiempo y lugar delante"
+   },
+   "text": {
+    "en": "A circumstance can open the sentence. A bare time word takes a comma unless a pronoun follows.",
+    "es": "Una circunstancia puede abrir la oración. Una cosa de tiempo sola pide coma, salvo ante pronombre."
+   },
+   "examples": [
+    {
+     "gloss": "at night dog sleep .",
+     "en": "At night the dog sleeps.",
+     "es": "De noche duerme el perro.",
+     "kaisu": "je jol mansai gun."
+    }
+   ]
+  },
+  {
+   "id": "relative",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26"
+   ],
+   "title": {
+    "en": "Describing with a sentence",
+    "es": "Describir con una oración"
+   },
+   "text": {
+    "en": "ci, ca, cu, ce when the thing is the subject; co + sentence when it is anything else. Its place is left empty.",
+    "es": "ci, ca, cu, ce cuando la cosa es el sujeto; co + oración cuando es cualquier otra parte. Su lugar queda vacío."
+   },
+   "examples": [
+    {
+     "gloss": "person CI run",
+     "en": "the person who runs",
+     "es": "la persona que corre",
+     "kaisu": "cau ci koi"
+    },
+    {
+     "gloss": "book CO MI read",
+     "en": "the book I read",
+     "es": "el libro que leo",
+     "kaisu": "pak co mi tel"
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "area": "sentence",
+   "decisions": [
+    "CLD-30"
+   ],
+   "title": {
+    "en": "Yes or no questions",
+    "es": "Preguntas de sí o no"
+   },
+   "text": {
+    "en": "hjan at the end is obligatory: melody alone does not ask. The answer is hai or joi.",
+    "es": "hjan al final es obligatoria: la melodía sola no pregunta. Se responde hai o joi."
+   },
+   "examples": [
+    {
+     "gloss": "TI have water q ?",
+     "en": "Do you have water?",
+     "es": "¿Tienes agua?",
+     "kaisu": "ti cuk man hjan?"
+    }
+   ]
+  },
+  {
+   "id": "question-word",
+   "area": "sentence",
+   "decisions": [
+    "CLD-30"
+   ],
+   "title": {
+    "en": "Questions with a question word",
+    "es": "Preguntas con palabra interrogativa"
+   },
+   "text": {
+    "en": "what and who stay where the answer would be; where, when, why and how go first or last. hjan is not used.",
+    "es": "«Qué» y «quién» van donde iría la respuesta; «dónde», «cuándo», «por qué» y «cómo», al principio o al final. No se usa hjan."
+   },
+   "examples": [
+    {
+     "gloss": "TI see who ?",
+     "en": "Whom do you see?",
+     "es": "¿A quién ves?",
+     "kaisu": "ti wok hoin?"
+    },
+    {
+     "gloss": "where TI live ?",
+     "en": "Where do you live?",
+     "es": "¿Dónde vives?",
+     "kaisu": "hjak ti laun?"
+    }
+   ]
+  },
+  {
+   "id": "command",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Commands",
+    "es": "Órdenes"
+   },
+   "text": {
+    "en": "The event without a subject.",
+    "es": "El evento sin sujeto."
+   },
+   "examples": [
+    {
+     "gloss": "wait MO !",
+     "en": "Wait for me!",
+     "es": "¡Espérame!",
+     "kaisu": "gjau mo!"
+    }
+   ]
+  },
+  {
+   "id": "wish",
+   "area": "sentence",
+   "decisions": [
+    "CLD-22"
+   ],
+   "title": {
+    "en": "Wishes and proposals",
+    "es": "Deseos y propuestas"
+   },
+   "text": {
+    "en": "The form in -o goes first.",
+    "es": "La forma en -o va delante."
+   },
+   "examples": [
+    {
+     "gloss": "DO go !",
+     "en": "Let us go!",
+     "es": "¡Vamos!",
+     "kaisu": "do wau!"
+    }
+   ]
+  },
+  {
+   "id": "and",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24"
+   ],
+   "title": {
+    "en": "Joining",
+    "es": "Unir"
+   },
+   "text": {
+    "en": "wo and, lan or, jai but. With a new subject: a pronoun, or a comma before the joining word.",
+    "es": "wo «y», lan «o», jai «pero». Con sujeto nuevo: un pronombre, o una coma antes de la conjunción."
+   },
+   "examples": [
+    {
+     "gloss": "LA sit and eat .",
+     "en": "She sat down and ate.",
+     "es": "Se sentó y comió.",
+     "kaisu": "la gjon wo ton."
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Comparing",
+    "es": "Comparar"
+   },
+   "text": {
+    "en": "more or less after the quality; what it is compared with takes cak.",
+    "es": "«Más» o «menos» tras la cualidad; lo comparado lleva cak."
+   },
+   "examples": [
+    {
+     "gloss": "dog LI big more from cat .",
+     "en": "The dog is bigger than the cat.",
+     "es": "El perro es más grande que el gato.",
+     "kaisu": "mansai li hwal hak cak neksik."
+    }
+   ]
+  },
+  {
+   "id": "degree",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Degree",
+    "es": "Grado"
+   },
+   "text": {
+    "en": "more, less, most, too, enough and much go after the quality.",
+    "es": "Más, menos, el más, demasiado, bastante y muy van detrás de la cualidad."
+   },
+   "examples": [
+    {
+     "gloss": "water LI hot too .",
+     "en": "The water is too hot.",
+     "es": "El agua está demasiado caliente.",
+     "kaisu": "man li kun mjok."
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "area": "sentence",
+   "decisions": [
+    "CLD-26"
+   ],
+   "title": {
+    "en": "Self and each other",
+    "es": "Uno mismo y el uno al otro"
+   },
+   "text": {
+    "en": "self repeats the subject; each-other is mutual.",
+    "es": "«self» repite el sujeto; «each-other» es mutuo."
+   },
+   "examples": [
+    {
+     "gloss": "LI see self .",
+     "en": "She sees herself.",
+     "es": "Se ve a sí misma.",
+     "kaisu": "li wok hjal."
+    }
+   ]
+  },
+  {
+   "id": "fragment",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24"
+   ],
+   "title": {
+    "en": "Phrases without an event",
+    "es": "Frases sin evento"
+   },
+   "text": {
+    "en": "Good for answers, titles and greetings.",
+    "es": "Sirven como respuesta, título o saludo."
+   },
+   "examples": [
+    {
+     "gloss": "with friend MO .",
+     "en": "With my friend.",
+     "es": "Con mi amigo.",
+     "kaisu": "wan bjau mo."
+    }
+   ]
+  },
+  {
+   "id": "interjection",
+   "area": "sentence",
+   "decisions": [
+    "CLD-24"
+   ],
+   "title": {
+    "en": "Interjections",
+    "es": "Interjecciones"
+   },
+   "text": {
+    "en": "yes, hey, please and goodbye can open or close a sentence, with a comma.",
+    "es": "«Sí», «oye», «por favor» y «adiós» abren o cierran la oración, con coma."
+   },
+   "examples": [
+    {
+     "gloss": "yes , MI know .",
+     "en": "Yes, I know.",
+     "es": "Sí, lo sé.",
+     "kaisu": "hai, mi col."
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "Age",
+    "es": "La edad"
+   },
+   "text": {
+    "en": "old + years.",
+    "es": "«viejo» + años."
+   },
+   "examples": [
+    {
+     "gloss": "LI old year ten .",
+     "en": "He is ten years old.",
+     "es": "Tiene diez años.",
+     "kaisu": "li hjo lun bik."
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "area": "sentence",
+   "decisions": [
+    "CLD-36"
+   ],
+   "title": {
+    "en": "The time of day",
+    "es": "La hora"
+   },
+   "text": {
+    "en": "hour + number.",
+    "es": "«hora» + número."
+   },
+   "examples": [
+    {
+     "gloss": "LI hour five .",
+     "en": "It is five o’clock.",
+     "es": "Son las cinco.",
+     "kaisu": "li bel dul."
+    }
+   ]
+  },
+  {
+   "id": "spelling",
+   "area": "notation",
+   "decisions": [
+    "CLD-29"
+   ],
+   "title": {
+    "en": "Two ways of writing, one text",
+    "es": "Dos escrituras, un texto"
+   },
+   "text": {
+    "en": "The Latin letters are the canonical form. The column script says the same, syllable by syllable, and converts back without loss.",
+    "es": "Las letras latinas son la forma canónica. La escritura en columnas dice lo mismo, sílaba por sílaba, y se convierte de vuelta sin pérdida."
+   },
+   "examples": []
+  },
+  {
+   "id": "capitals",
+   "area": "notation",
+   "decisions": [
+    "CLD-28"
+   ],
+   "title": {
+    "en": "Capitals",
+    "es": "Mayúsculas"
+   },
+   "text": {
+    "en": "Only names take a capital. A sentence begins with a small letter.",
+    "es": "Solo los nombres propios llevan mayúscula. La oración empieza con minúscula."
+   },
+   "examples": [
+    {
+     "gloss": "=Ana see MO .",
+     "en": "Ana sees me.",
+     "es": "Ana me ve.",
+     "kaisu": "Hana wok mo."
+    }
+   ]
+  },
+  {
+   "id": "punctuation",
+   "area": "notation",
+   "decisions": [
+    "CLD-30",
+    "CLD-31"
+   ],
+   "title": {
+    "en": "Punctuation",
+    "es": "Puntuación"
+   },
+   "text": {
+    "en": "Full stop, comma, question mark and the rest have their usual use. The question mark does not replace hjan.",
+    "es": "Punto, coma, interrogación y los demás signos tienen el uso normal. La interrogación no sustituye a hjan."
+   },
+   "examples": []
+  },
+  {
+   "id": "columns",
+   "area": "notation",
+   "decisions": [
+    "CLD-29",
+    "CLD-37"
+   ],
+   "title": {
+    "en": "The column script",
+    "es": "La escritura en columnas"
+   },
+   "text": {
+    "en": "Each syllable is one column: the consonant above, the vowel below, and at the right the added j or w (top) and the final consonant (bottom).",
+    "es": "Cada sílaba es una columna: la consonante arriba, la vocal abajo y, a la derecha, la j o w añadida (arriba) y la consonante final (abajo)."
+   },
+   "examples": []
+  }
+ ]
+}

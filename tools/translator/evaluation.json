@@ -1,0 +1,46 @@
+{
+ "dictionary": {
+  "to_kaisu": {
+   "sentences": 623,
+   "same": 555,
+   "different": 64,
+   "declined": 4
+  },
+  "to_spanish": {
+   "sentences": 623,
+   "same": 461,
+   "different": 162,
+   "failed": 0
+  }
+ },
+ "benchmark_simple": {
+  "to_kaisu": {
+   "sentences": 202,
+   "same": 67,
+   "different": 61,
+   "declined": 74
+  }
+ },
+ "benchmark": {
+  "to_spanish": {
+   "sentences": 218,
+   "same": 44,
+   "different": 174,
+   "failed": 0
+  }
+ },
+ "manual": {
+  "to_kaisu": {
+   "sentences": 104,
+   "same": 73,
+   "different": 27,
+   "declined": 4
+  },
+  "to_spanish": {
+   "sentences": 104,
+   "same": 74,
+   "different": 30,
+   "failed": 0
+  }
+ }
+}

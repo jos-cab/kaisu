@@ -1,0 +1,1446 @@
+item	word	syllables	phonemes
+greetings-01	欢迎	2	h u a n i ng
+greetings-01	来到	2	l a i d a o
+greetings-01	Tatoeba	4	T AA0 T OW0 EH1 B AH0
+greetings-02	你	1	n i
+greetings-02	很	1	h e n
+greetings-02	有	1	i o u
+greetings-02	幽默感	3	i o u m o g a n
+greetings-03	对不起	3	d u e i b u q i
+greetings-03	我	1	u o
+greetings-03	不能	2	b u n e ng
+greetings-03	待	1	d a i
+greetings-03	很	1	h e n
+greetings-03	久	1	j i o u
+greetings-04	明天	2	m i ng t i a n
+greetings-04	图书馆	3	t u sh u g u a n
+greetings-04	见	1	j i a n
+greetings-05	晚安	2	u a n a n
+greetings-05	祝	1	zh u
+greetings-05	你	1	n i
+greetings-05	做	1	z u o
+greetings-05	個	1	g e
+greetings-05	好	1	h a o
+greetings-05	夢	1	m e ng
+greetings-06	祝	1	zh u
+greetings-06	你好	2	n i h a o
+greetings-06	運	1	v n
+greetings-07	等會兒	3	d e ng h u e i e r
+greetings-07	見	1	j i a n
+greetings-08	我	1	u o
+greetings-08	很	1	h e n
+greetings-08	抱歉	2	b a o q i a n
+greetings-08	误会	2	u h u e i
+greetings-08	了	1	l e
+greetings-08	您	1	n i n
+greetings-09	你好	2	n i h a o
+greetings-10	昨天	2	z u o t i a n
+greetings-10	的	1	d e
+greetings-10	事	1	sh i
+greetings-10	真的	2	zh e n d e
+greetings-10	要	1	i a o
+greetings-10	谢谢您	3	x i e x i e n i n
+greetings-10	了	1	l e
+greetings-11	干杯	2	g a n b e i
+greetings-12	你好	2	n i h a o
+greetings-12	吗	1	m a
+greetings-13	喂	1	u e i
+greetings-13	你	1	n i
+greetings-13	还	1	h a i
+greetings-13	在	1	z a i
+greetings-13	吗	1	m a
+greetings-15	早上好	3	z a o sh a ng h a o
+greetings-16	新年快乐	4	x i n n i a n k u a i l e
+greetings-17	再见	2	z a i j i a n
+introductions-01	我	1	u o
+introductions-01	住	1	zh u
+introductions-01	在	1	z a i
+introductions-01	智利	2	zh i l i
+introductions-02	我	1	u o
+introductions-02	叫	1	j i a o
+introductions-02	Jack	1	JH AE1 K
+introductions-03	我	1	u o
+introductions-03	是	1	sh i
+introductions-03	医生	2	i sh e ng
+introductions-04	我	1	u o
+introductions-04	是	1	sh i
+introductions-04	人类	2	r e n l e i
+introductions-05	我	1	u o
+introductions-05	是	1	sh i
+introductions-05	无神论者	4	u sh e n l u e n zh e
+introductions-08	我	1	u o
+introductions-08	非常	2	f e i ch a ng
+introductions-08	喜欢	2	x i h u a n
+introductions-08	我	1	u o
+introductions-08	的	1	d e
+introductions-08	工作	2	g o ng z u o
+introductions-09	我	1	u o
+introductions-09	的	1	d e
+introductions-09	爱好	2	a i h a o
+introductions-09	是	1	sh i
+introductions-09	阅读	2	v e d u
+introductions-10	我	1	u o
+introductions-10	的	1	d e
+introductions-10	嗜好	2	sh i h a o
+introductions-10	是	1	sh i
+introductions-10	收集	2	sh o u j i
+introductions-10	古錢幣	3	g u q i a n b i
+introductions-15	我	1	u o
+introductions-15	一九七七年	5	i j i o u q i q i n i a n
+introductions-15	在	1	z a i
+introductions-15	大阪市	3	d a b a n sh i
+introductions-15	出生	2	ch u sh e ng
+introductions-16	我	1	u o
+introductions-16	是	1	sh i
+introductions-16	一個	2	i g e
+introductions-16	自由	2	z i i o u
+introductions-16	的	1	d e
+introductions-16	人	1	r e n
+introductions-17	我	1	u o
+introductions-17	是	1	sh i
+introductions-17	记者	2	j i zh e
+introductions-19	填上	2	t i a n sh a ng
+introductions-19	你	1	n i
+introductions-19	的	1	d e
+introductions-19	姓名	2	x i ng m i ng
+introductions-19	和	1	h e
+introductions-19	地址	2	d i zh i
+introductions-20	我	1	u o
+introductions-20	住	1	zh u
+introductions-20	在	1	z a i
+introductions-20	一間	2	i j i a n
+introductions-20	公寓	2	g o ng v
+introductions-20	裡	1	l i
+basic_needs-01	狗	1	g o u
+basic_needs-01	糧	1	l i a ng
+basic_needs-01	很	1	h e n
+basic_needs-01	貴	1	g u e i
+basic_needs-02	我	1	u o
+basic_needs-02	头痛	2	t o u t o ng
+basic_needs-03	甚麼	2	sh e n m e
+basic_needs-03	時候	2	sh i h o u
+basic_needs-03	吃	1	ch i
+basic_needs-03	飯	1	f a n
+basic_needs-03	啊	1	a
+basic_needs-03	我	1	u o
+basic_needs-03	快	1	k u a i
+basic_needs-03	餓	1	e
+basic_needs-03	死	1	s i
+basic_needs-03	了	1	l e
+basic_needs-03	啦	1	l a
+basic_needs-04	你	1	n i
+basic_needs-04	怎么	2	z e n m e
+basic_needs-04	在	1	z a i
+basic_needs-04	太空	2	t a i k o ng
+basic_needs-04	里	1	l i
+basic_needs-04	找到	2	zh a o d a o
+basic_needs-04	食物	2	sh i u
+basic_needs-05	请	1	q i ng
+basic_needs-05	你	1	n i
+basic_needs-05	给	1	g e i
+basic_needs-05	我	1	u o
+basic_needs-05	一杯	2	i b e i
+basic_needs-05	水	1	sh u e i
+basic_needs-06	我們	2	u o m e n
+basic_needs-06	在	1	z a i
+basic_needs-06	燒水	2	sh a o sh u e i
+basic_needs-07	你	1	n i
+basic_needs-07	發燒	2	f a sh a o
+basic_needs-07	了	1	l e
+basic_needs-07	嗎	1	m a
+basic_needs-08	天	1	t i a n
+basic_needs-08	很	1	h e n
+basic_needs-08	冷	1	l e ng
+basic_needs-09	我	1	u o
+basic_needs-09	需要	2	x v i a o
+basic_needs-09	有台	2	i o u t a i
+basic_needs-09	新	1	x i n
+basic_needs-09	电脑	2	d i a n n a o
+basic_needs-10	你	1	n i
+basic_needs-10	需要	2	x v i a o
+basic_needs-10	保護	2	b a o h u
+basic_needs-12	它	1	t a
+basic_needs-12	冷得	2	l e ng d e
+basic_needs-12	像	1	x i a ng
+basic_needs-12	冰一樣	3	b i ng i i a ng
+basic_needs-13	救命	2	j i o u m i ng
+basic_needs-13	呀	1	i a
+basic_needs-16	水是	2	sh u e i sh i
+basic_needs-16	液体	2	i e t i
+basic_needs-17	我累	2	u o l e i
+basic_needs-17	得	1	d e
+basic_needs-17	走	1	z o u
+basic_needs-17	不動	2	b u d o ng
+basic_needs-17	了	1	l e
+basic_needs-18	孩子	2	h a i z i
+basic_needs-18	需要	2	x v i a o
+basic_needs-18	很多	2	h e n d u o
+basic_needs-18	睡眠	2	sh u e i m i a n
+basic_needs-19	我哥	2	u o g e
+basic_needs-19	是	1	sh i
+basic_needs-19	醫生	2	i sh e ng
+everyday_actions-01	你	1	n i
+everyday_actions-01	可能	2	k e n e ng
+everyday_actions-01	已經	2	i j i ng
+everyday_actions-01	看過	2	k a n g u o
+everyday_actions-01	這本書	3	zh e b e n sh u
+everyday_actions-02	我	1	u o
+everyday_actions-02	买	1	m a i
+everyday_actions-02	了	1	l e
+everyday_actions-02	花	1	h u a
+everyday_actions-03	我	1	u o
+everyday_actions-03	通常	2	t o ng ch a ng
+everyday_actions-03	八点钟	3	b a d i a n zh o ng
+everyday_actions-03	起来	2	q i l a i
+everyday_actions-04	我	1	u o
+everyday_actions-04	想	1	x i a ng
+everyday_actions-04	去	1	q v
+everyday_actions-04	奥地利	3	a o d i l i
+everyday_actions-04	学习	2	x v e x i
+everyday_actions-04	音乐	2	i n v e
+everyday_actions-05	他	1	t a
+everyday_actions-05	吃	1	ch i
+everyday_actions-05	了	1	l e
+everyday_actions-05	一盒	2	i h e
+everyday_actions-05	巧克力	3	q i a o k e l i
+everyday_actions-06	她給	2	t a g e i
+everyday_actions-06	了	1	l e
+everyday_actions-06	我	1	u o
+everyday_actions-06	一支	2	i zh i
+everyday_actions-06	手	1	sh o u
+everyday_actions-06	錶	1	b i a o
+everyday_actions-07	我	1	u o
+everyday_actions-07	吃	1	ch i
+everyday_actions-07	了	1	l e
+everyday_actions-07	沙子	2	sh a z i
+everyday_actions-08	汤姆	2	t a ng m u
+everyday_actions-08	学习	2	x v e x i
+everyday_actions-08	了	1	l e
+everyday_actions-08	法语	2	f a v
+everyday_actions-09	我	1	u o
+everyday_actions-09	經常	2	j i ng ch a ng
+everyday_actions-09	搭公車	3	d a g o ng ch e
+everyday_actions-09	上學	2	sh a ng x v e
+everyday_actions-10	我	1	u o
+everyday_actions-10	買	1	m a i
+everyday_actions-10	了	1	l e
+everyday_actions-10	一雙	2	i sh u a ng
+everyday_actions-10	鞋子	2	x i e z i
+everyday_actions-11	我	1	u o
+everyday_actions-11	父親	2	f u q i n
+everyday_actions-11	開車	2	k a i ch e
+everyday_actions-11	去	1	q v
+everyday_actions-11	上班	2	sh a ng b a n
+everyday_actions-12	我	1	u o
+everyday_actions-12	通常	2	t o ng ch a ng
+everyday_actions-12	走	1	z o u
+everyday_actions-12	去	1	q v
+everyday_actions-12	学校	2	x v e x i a o
+everyday_actions-13	你	1	n i
+everyday_actions-13	可以	2	k e i
+everyday_actions-13	用	1	i o ng
+everyday_actions-13	任何	2	r e n h e
+everyday_actions-13	你	1	n i
+everyday_actions-13	想要	2	x i a ng i a o
+everyday_actions-13	用	1	i o ng
+everyday_actions-13	的	1	d e
+everyday_actions-13	语言	2	v i a n
+everyday_actions-13	写	1	x i e
+everyday_actions-13	在	1	z a i
+everyday_actions-13	Tatoeba	4	T AA0 T OW0 EH1 B AH0
+everyday_actions-13	所有	2	s u o i o u
+everyday_actions-13	语言	2	v i a n
+everyday_actions-13	都	1	d o u
+everyday_actions-13	是	1	sh i
+everyday_actions-13	平等	2	p i ng d e ng
+everyday_actions-13	的	1	d e
+everyday_actions-14	我	1	u o
+everyday_actions-14	走路	2	z o u l u
+everyday_actions-14	十分钟	3	sh i f e n zh o ng
+everyday_actions-14	能	1	n e ng
+everyday_actions-14	到	1	d a o
+everyday_actions-14	学校	2	x v e x i a o
+everyday_actions-15	我	1	u o
+everyday_actions-15	喜歡	2	x i h u a n
+everyday_actions-15	在	1	z a i
+everyday_actions-15	電視	2	d i a n sh i
+everyday_actions-15	上	1	sh a ng
+everyday_actions-15	看	1	k a n
+everyday_actions-15	足球	2	z u q i o u
+everyday_actions-15	比賽	2	b i s a i
+everyday_actions-17	他	1	t a
+everyday_actions-17	是	1	sh i
+everyday_actions-17	个	1	g e
+everyday_actions-17	很棒	2	h e n b a ng
+everyday_actions-17	的	1	d e
+everyday_actions-17	网球	2	u a ng q i o u
+everyday_actions-17	选手	2	x v a n sh o u
+descriptions-01	在	1	z a i
+descriptions-01	門口	2	m e n k o u
+descriptions-01	的	1	d e
+descriptions-01	自行	2	z i x i ng
+descriptions-01	車是	2	ch e sh i
+descriptions-01	我	1	u o
+descriptions-01	的	1	d e
+descriptions-02	她	1	t a
+descriptions-02	戴	1	d a i
+descriptions-02	着	1	zh e
+descriptions-02	黑	1	h e i
+descriptions-02	帽子	2	m a o z i
+descriptions-03	我	1	u o
+descriptions-03	的	1	d e
+descriptions-03	表	1	b i a o
+descriptions-03	被	1	b e i
+descriptions-03	偷	1	t o u
+descriptions-03	了	1	l e
+descriptions-04	她	1	t a
+descriptions-04	有	1	i o u
+descriptions-04	很	1	h e n
+descriptions-04	强	1	q i a ng
+descriptions-04	的	1	d e
+descriptions-04	个性	2	g e x i ng
+descriptions-05	這	1	zh e
+descriptions-05	玫瑰花	3	m e i g u e i h u a
+descriptions-05	很美麗	3	h e n m e i l i
+descriptions-06	他	1	t a
+descriptions-06	在	1	z a i
+descriptions-06	看书	2	k a n sh u
+descriptions-07	龍	1	l o ng
+descriptions-07	是	1	sh i
+descriptions-07	人	1	r e n
+descriptions-07	幻想	2	h u a n x i a ng
+descriptions-07	出來	2	ch u l a i
+descriptions-07	的	1	d e
+descriptions-07	生物	2	sh e ng u
+descriptions-08	天	1	t i a n
+descriptions-08	快要	2	k u a i i a o
+descriptions-08	下雨	2	x i a v
+descriptions-08	了	1	l e
+descriptions-10	这个	2	zh e g e
+descriptions-10	地方	2	d i f a ng
+descriptions-10	有	1	i o u
+descriptions-10	一种	2	i zh o ng
+descriptions-10	神秘	2	sh e n m i
+descriptions-10	的	1	d e
+descriptions-10	气氛	2	q i f e n
+descriptions-11	气温	2	q i u e n
+descriptions-11	突然	2	t u r a n
+descriptions-11	下降	2	x i a j i a ng
+descriptions-11	了	1	l e
+descriptions-12	Tom	1	T AA1 M
+descriptions-12	正在	2	zh e ng z a i
+descriptions-12	喝蘋	2	h e p i ng
+descriptions-12	果汁	2	g u o zh i
+descriptions-13	他	1	t a
+descriptions-13	已經	2	i j i ng
+descriptions-13	做	1	z u o
+descriptions-13	完功	2	u a n g o ng
+descriptions-13	課	1	k e
+descriptions-13	了	1	l e
+descriptions-14	瑪麗	2	m a l i
+descriptions-14	是	1	sh i
+descriptions-14	一個	2	i g e
+descriptions-14	非常	2	f e i ch a ng
+descriptions-14	漂亮	2	p i a o l i a ng
+descriptions-14	的	1	d e
+descriptions-14	姑娘	2	g u n i a ng
+descriptions-15	她	1	t a
+descriptions-15	有	1	i o u
+descriptions-15	绿色	2	l v s e
+descriptions-15	的	1	d e
+descriptions-15	眼睛	2	i a n j i ng
+descriptions-16	他	1	t a
+descriptions-16	告诉	2	g a o s u
+descriptions-16	我	1	u o
+descriptions-16	她	1	t a
+descriptions-16	生病	2	sh e ng b i ng
+descriptions-16	了	1	l e
+descriptions-17	狗	1	g o u
+descriptions-17	在	1	z a i
+descriptions-17	叫	1	j i a o
+locations-01	我	1	u o
+locations-01	住	1	zh u
+locations-01	在	1	z a i
+locations-01	這	1	zh e
+locations-02	我	1	u o
+locations-02	在	1	z a i
+locations-02	下	1	x i a
+locations-02	一站	2	i zh a n
+locations-02	下车	2	x i a ch e
+locations-03	在	1	z a i
+locations-03	公车上	3	g o ng ch e sh a ng
+locations-03	一个	2	i g e
+locations-03	陌生人	3	m o sh e ng r e n
+locations-03	和	1	h e
+locations-03	我	1	u o
+locations-03	说	1	sh u o
+locations-03	了	1	l e
+locations-03	话	1	h u a
+locations-04	为了	2	u e i l e
+locations-04	准时到达	4	zh u e n sh i d a o d a
+locations-04	那里	2	n a l i
+locations-04	我们	2	u o m e n
+locations-04	叫	1	j i a o
+locations-04	了	1	l e
+locations-04	出租车	3	ch u z u ch e
+locations-05	你	1	n i
+locations-05	住	1	zh u
+locations-05	在	1	z a i
+locations-05	哪里	2	n a l i
+locations-06	火车	2	h u o ch e
+locations-06	以	1	i
+locations-06	每	1	m e i
+locations-06	小时	2	x i a o sh i
+locations-06	五十	2	u sh i
+locations-06	英里	2	i ng l i
+locations-06	的	1	d e
+locations-06	速度	2	s u d u
+locations-06	前行	2	q i a n x i ng
+locations-07	我	1	u o
+locations-07	也	1	i e
+locations-07	在	1	z a i
+locations-07	这里	2	zh e l i
+locations-10	理论	2	l i l u e n
+locations-10	上	1	sh a ng
+locations-10	说	1	sh u o
+locations-10	理论	2	l i l u e n
+locations-10	和	1	h e
+locations-10	实践	2	sh i j i a n
+locations-10	没有	2	m e i i o u
+locations-10	区别	2	q v b i e
+locations-10	但	1	d a n
+locations-10	实践	2	sh i j i a n
+locations-10	上	1	sh a ng
+locations-10	说	1	sh u o
+locations-10	是	1	sh i
+locations-10	有	1	i o u
+locations-10	的	1	d e
+locations-11	我會	2	u o h u e i
+locations-11	在	1	z a i
+locations-11	這兒	2	zh e e r
+locations-11	等	1	d e ng
+locations-11	著	1	zh u
+locations-11	直到	2	zh i d a o
+locations-11	她	1	t a
+locations-11	來	1	l a i
+locations-12	睛天	2	j i ng t i a n
+locations-12	的	1	d e
+locations-12	時候	2	sh i h o u
+locations-12	就可以看	4	j i o u k e i k a n
+locations-12	見	1	j i a n
+locations-12	富士山	3	f u sh i sh a n
+locations-12	了	1	l e
+locations-13	你	1	n i
+locations-13	每天	2	m e i t i a n
+locations-13	来	1	l a i
+locations-13	这里	2	zh e l i
+locations-13	吗	1	m a
+locations-14	我	1	u o
+locations-14	上	1	sh a ng
+locations-14	錯	1	c u o
+locations-14	了	1	l e
+locations-14	火車	2	h u o ch e
+locations-15	我	1	u o
+locations-15	在	1	z a i
+locations-15	火车	2	h u o ch e
+locations-15	上待	2	sh a ng d a i
+locations-15	了	1	l e
+locations-15	十二	2	sh i e r
+locations-15	小时	2	x i a o sh i
+locations-16	這個	2	zh e g e
+locations-16	袋子	2	d a i z i
+locations-16	裡是	2	l i sh i
+locations-16	什麼	2	sh e n m e
+locations-17	我	1	u o
+locations-17	今天	2	j i n t i a n
+locations-17	必須	2	b i x v
+locations-17	交報告	3	j i a o b a o g a o
+locations-18	我	1	u o
+locations-18	不	1	b u
+locations-18	彎	1	u a n
+locations-18	膝	1	x i
+locations-18	也	1	i e
+locations-18	能	1	n e ng
+locations-18	把	1	b a
+locations-18	手掌	2	sh o u zh a ng
+locations-18	平	1	p i ng
+locations-18	放在	2	f a ng z a i
+locations-18	地上	2	d i sh a ng
+relationships-01	我	1	u o
+relationships-01	爸爸	2	b a b a
+relationships-01	喜歡	2	x i h u a n
+relationships-01	網球	2	u a ng q i o u
+relationships-02	他們	2	t a m e n
+relationships-02	的	1	d e
+relationships-02	父親	2	f u q i n
+relationships-02	是	1	sh i
+relationships-02	一個	2	i g e
+relationships-02	計程車	3	j i ch e ng ch e
+relationships-02	司機	2	s i j i
+relationships-04	我	1	u o
+relationships-04	结婚	2	j i e h u e n
+relationships-04	了	1	l e
+relationships-04	而且	2	e r q i e
+relationships-04	有	1	i o u
+relationships-04	两个	2	l i a ng g e
+relationships-04	孩子	2	h a i z i
+relationships-05	我	1	u o
+relationships-05	父亲	2	f u q i n
+relationships-05	变老	2	b i a n l a o
+relationships-05	了	1	l e
+relationships-06	你	1	n i
+relationships-06	是	1	sh i
+relationships-06	我	1	u o
+relationships-06	的	1	d e
+relationships-06	女儿	2	n v e r
+relationships-07	你給	2	n i g e i
+relationships-07	你	1	n i
+relationships-07	父母	2	f u m u
+relationships-07	看	1	k a n
+relationships-07	了	1	l e
+relationships-07	嗎	1	m a
+relationships-08	他	1	t a
+relationships-08	愛	1	a i
+relationships-08	她	1	t a
+relationships-09	她	1	t a
+relationships-09	失去	2	sh i q v
+relationships-09	了	1	l e
+relationships-09	她	1	t a
+relationships-09	的	1	d e
+relationships-09	金钱	2	j i n q i a n
+relationships-09	她	1	t a
+relationships-09	的	1	d e
+relationships-09	家人	2	j i a r e n
+relationships-09	她	1	t a
+relationships-09	的	1	d e
+relationships-09	朋友	2	p e ng i o u
+relationships-10	我	1	u o
+relationships-10	的	1	d e
+relationships-10	家人	2	j i a r e n
+relationships-10	每年	2	m e i n i a n
+relationships-10	冬天	2	d o ng t i a n
+relationships-10	去	1	q v
+relationships-10	滑雪	2	h u a x v e
+relationships-11	我	1	u o
+relationships-11	爱	1	a i
+relationships-11	我	1	u o
+relationships-11	的	1	d e
+relationships-11	妻子	2	q i z i
+relationships-12	瑪麗長	3	m a l i zh a ng
+relationships-12	得	1	d e
+relationships-12	像	1	x i a ng
+relationships-12	她	1	t a
+relationships-12	媽媽	2	m a m a
+relationships-13	她	1	t a
+relationships-13	嫁給	2	j i a g e i
+relationships-13	了	1	l e
+relationships-13	美國人	3	m e i g u o r e n
+relationships-14	你家	2	n i j i a
+relationships-14	有	1	i o u
+relationships-14	多少	2	d u o sh a o
+relationships-14	人	1	r e n
+relationships-15	他	1	t a
+relationships-15	是	1	sh i
+relationships-15	我	1	u o
+relationships-15	的	1	d e
+relationships-15	朋友	2	p e ng i o u
+relationships-16	我爱你	3	u o a i n i
+relationships-17	他	1	t a
+relationships-17	儿子	2	e r z i
+relationships-17	想当	2	x i a ng d a ng
+relationships-17	律师	2	l v sh i
+questions-01	她	1	t a
+questions-01	真的	2	zh e n d e
+questions-01	很	1	h e n
+questions-01	聪明	2	c o ng m i ng
+questions-01	不是	2	b u sh i
+questions-01	吗	1	m a
+questions-02	你	1	n i
+questions-02	知道	2	zh i d a o
+questions-02	誰	1	sh u e i
+questions-02	發明	2	f a m i ng
+questions-02	了	1	l e
+questions-02	電報機	3	d i a n b a o j i
+questions-02	嗎	1	m a
+questions-03	你	1	n i
+questions-03	踢足球	3	t i z u q i o u
+questions-03	嗎	1	m a
+questions-04	你	1	n i
+questions-04	叫	1	j i a o
+questions-04	什么	2	sh e n m e
+questions-04	名字	2	m i ng z i
+questions-05	你	1	n i
+questions-05	愿意	2	v a n i
+questions-05	给	1	g e i
+questions-05	我	1	u o
+questions-05	看看	2	k a n k a n
+questions-05	你	1	n i
+questions-05	买	1	m a i
+questions-05	了	1	l e
+questions-05	什么	2	sh e n m e
+questions-05	吗	1	m a
+questions-06	您	1	n i n
+questions-06	曾经	2	c e ng j i ng
+questions-06	见过	2	j i a n g u o
+questions-06	考拉	2	k a o l a
+questions-06	吗	1	m a
+questions-07	你	1	n i
+questions-07	剛才	2	g a ng c a i
+questions-07	在	1	z a i
+questions-07	說	1	sh u o
+questions-07	啥	1	sh a
+questions-08	我	1	u o
+questions-08	乘	1	ch e ng
+questions-08	几路	2	j i l u
+questions-08	车去	2	ch e q v
+questions-08	怀基基	3	h u a i j i j i
+questions-09	他们	2	t a m e n
+questions-09	是	1	sh i
+questions-09	兄弟	2	x i o ng d i
+questions-09	吗	1	m a
+questions-10	那	1	n a
+questions-10	是	1	sh i
+questions-10	血	1	x v e
+questions-10	嗎	1	m a
+questions-11	你	1	n i
+questions-11	喜欢	2	x i h u a n
+questions-11	唱歌	2	ch a ng g e
+questions-11	吗	1	m a
+questions-12	你	1	n i
+questions-12	觉得	2	j v e d e
+questions-12	我	1	u o
+questions-12	之前	2	zh i q i a n
+questions-12	在	1	z a i
+questions-12	做	1	z u o
+questions-12	什么	2	sh e n m e
+questions-13	你	1	n i
+questions-13	想要	2	x i a ng i a o
+questions-13	什么	2	sh e n m e
+questions-14	明年	2	m i ng n i a n
+questions-14	你	1	n i
+questions-14	会	1	h u e i
+questions-14	是	1	sh i
+questions-14	几岁	2	j i s u e i
+questions-15	你	1	n i
+questions-15	明白	2	m i ng b a i
+questions-15	了	1	l e
+questions-15	嗎	1	m a
+questions-17	请问	2	q i ng u e n
+questions-17	这个	2	zh e g e
+questions-17	手帕	2	sh o u p a
+questions-17	多少	2	d u o sh a o
+questions-17	钱	1	q i a n
+negations-01	不要	2	b u i a o
+negations-01	忘记	2	u a ng j i
+negations-01	您	1	n i n
+negations-01	的	1	d e
+negations-01	钱	1	q i a n
+negations-03	请	1	q i ng
+negations-03	不要	2	b u i a o
+negations-03	说	1	sh u o
+negations-03	得	1	d e
+negations-03	那么	2	n a m e
+negations-03	快	1	k u a i
+negations-04	您	1	n i n
+negations-04	不	1	b u
+negations-04	知道	2	zh i d a o
+negations-04	我	1	u o
+negations-04	是	1	sh i
+negations-04	谁	1	sh u e i
+negations-05	你	1	n i
+negations-05	不必	2	b u b i
+negations-05	吃	1	ch i
+negations-06	我	1	u o
+negations-06	不	1	b u
+negations-06	懂	1	d o ng
+negations-06	你	1	n i
+negations-06	的	1	d e
+negations-06	意思	2	i s i
+negations-07	没关系	3	m e i g u a n x i
+negations-08	我	1	u o
+negations-08	不	1	b u
+negations-08	相信	2	x i a ng x i n
+negations-08	鬼魂	2	g u e i h u e n
+negations-08	存在	2	c u e n z a i
+negations-09	不要	2	b u i a o
+negations-09	擔心	2	d a n x i n
+negations-10	這個	2	zh e g e
+negations-10	不	1	b u
+negations-10	重要	2	zh o ng i a o
+negations-11	他	1	t a
+negations-11	沒	1	m e i
+negations-11	有	1	i o u
+negations-11	能力	2	n e ng l i
+negations-11	打開	2	d a k a i
+negations-11	箱子	2	x i a ng z i
+negations-12	不要	2	b u i a o
+negations-12	担心	2	d a n x i n
+negations-12	过去	2	g u o q v
+negations-13	你	1	n i
+negations-13	在	1	z a i
+negations-13	這別	2	zh e b i e
+negations-13	相信	2	x i a ng x i n
+negations-13	任何人	3	r e n h e r e n
+negations-14	我	1	u o
+negations-14	已经	2	i j i ng
+negations-14	不爱	2	b u a i
+negations-14	他	1	t a
+negations-14	了	1	l e
+negations-15	这	1	zh e
+negations-15	什么	2	sh e n m e
+negations-15	都	1	d o u
+negations-15	说明	2	sh u o m i ng
+negations-15	不了	2	b u l i a o
+negations-16	別怕	2	b i e p a
+negations-17	槍不會	3	q i a ng b u h u e i
+negations-17	殺	1	sh a
+negations-17	人	1	r e n
+negations-17	人才	2	r e n c a i
+negations-17	會	1	h u e i
+negations-17	殺	1	sh a
+negations-17	人	1	r e n
+instructions-01	別	1	b i e
+instructions-01	做	1	z u o
+instructions-02	把	1	b a
+instructions-02	嘴	1	z u e i
+instructions-02	张开	2	zh a ng k a i
+instructions-03	你	1	n i
+instructions-03	可別	2	k e b i e
+instructions-03	再	1	z a i
+instructions-03	說	1	sh u o
+instructions-03	瞎	1	x i a
+instructions-03	話	1	h u a
+instructions-03	了	1	l e
+instructions-04	考虑一下	4	k a o l v i x i a
+instructions-04	最坏	2	z u e i h u a i
+instructions-04	的	1	d e
+instructions-04	情况	2	q i ng k u a ng
+instructions-04	下会	2	x i a h u e i
+instructions-04	发生	2	f a sh e ng
+instructions-04	什么	2	sh e n m e
+instructions-05	不要	2	b u i a o
+instructions-05	笑	1	x i a o
+instructions-05	他	1	t a
+instructions-05	犯	1	f a n
+instructions-05	了	1	l e
+instructions-05	错误	2	c u o u
+instructions-06	明天	2	m i ng t i a n
+instructions-06	早上	2	z a o sh a ng
+instructions-06	六点	2	l i o u d i a n
+instructions-06	给	1	g e i
+instructions-06	我	1	u o
+instructions-06	打电话	3	d a d i a n h u a
+instructions-07	告诉	2	g a o s u
+instructions-07	我	1	u o
+instructions-08	保持	2	b a o ch i
+instructions-08	微笑	2	u e i x i a o
+instructions-09	進食	2	j i n sh i
+instructions-09	前	1	q i a n
+instructions-09	先	1	x i a n
+instructions-09	洗手	2	x i sh o u
+instructions-10	请	1	q i ng
+instructions-10	关门	2	g u a n m e n
+instructions-11	我	1	u o
+instructions-11	跟	1	g e n
+instructions-11	你	1	n i
+instructions-11	说话	2	sh u o h u a
+instructions-11	的	1	d e
+instructions-11	时候	2	sh i h o u
+instructions-11	看着	2	k a n zh e
+instructions-11	我	1	u o
+instructions-12	讓	1	r a ng
+instructions-12	我	1	u o
+instructions-12	看看	2	k a n k a n
+instructions-14	别烦	2	b i e f a n
+instructions-14	我	1	u o
+instructions-15	回家	2	h u e i j i a
+instructions-16	別	1	b i e
+instructions-16	走	1	z o u
+instructions-17	向左转	3	x i a ng z u o zh u a n
+time-01	他	1	t a
+time-01	明天	2	m i ng t i a n
+time-01	有空	2	i o u k o ng
+time-02	我	1	u o
+time-02	明天	2	m i ng t i a n
+time-02	去	1	q v
+time-02	圖書館	3	t u sh u g u a n
+time-02	溫習	2	u e n x i
+time-03	我	1	u o
+time-03	昨晚	2	z u o u a n
+time-03	做	1	z u o
+time-03	了	1	l e
+time-03	一個	2	i g e
+time-03	有趣	2	i o u q v
+time-03	的	1	d e
+time-03	夢	1	m e ng
+time-04	离别	2	l i b i e
+time-04	总是	2	z o ng sh i
+time-04	让	1	r a ng
+time-04	人	1	r e n
+time-04	悲伤	2	b e i sh a ng
+time-05	接近	2	j i e j i n
+time-05	十二点	3	sh i e r d i a n
+time-05	了	1	l e
+time-06	冬季	2	d o ng j i
+time-06	快來	2	k u a i l a i
+time-06	了	1	l e
+time-08	你現	2	n i x i a n
+time-08	在	1	z a i
+time-08	可以	2	k e i
+time-08	回家	2	h u e i j i a
+time-08	了	1	l e
+time-10	雪	1	x v e
+time-10	从	1	c o ng
+time-10	周	1	zh o u
+time-10	一下	2	i x i a
+time-10	到	1	d a o
+time-10	周五	2	zh o u u
+time-11	你	1	n i
+time-11	今天	2	j i n t i a n
+time-11	早上	2	z a o sh a ng
+time-11	喂	1	u e i
+time-11	过	1	g u o
+time-11	狗	1	g o u
+time-11	了	1	l e
+time-11	吗	1	m a
+time-13	这	1	zh e
+time-13	几天	2	j i t i a n
+time-13	我	1	u o
+time-13	脑袋	2	n a o d a i
+time-13	里	1	l i
+time-13	的	1	d e
+time-13	事情	2	sh i q i ng
+time-13	太多	2	t a i d u o
+time-13	了	1	l e
+time-14	你	1	n i
+time-14	可以	2	k e i
+time-14	隨時	2	s u e i sh i
+time-14	用	1	i o ng
+time-14	我	1	u o
+time-14	的	1	d e
+time-14	詞典	2	c i d i a n
+time-15	國際婦	3	g u o j i f u
+time-15	女節	2	n v j i e
+time-15	快樂	2	k u a i l e
+time-16	今天	2	j i n t i a n
+time-16	的	1	d e
+time-16	报纸	2	b a o zh i
+time-16	我	1	u o
+time-16	还	1	h a i
+time-16	没有	2	m e i i o u
+time-16	看	1	k a n
+time-17	從	1	c o ng
+time-17	週日	2	zh o u r i
+time-17	開始	2	k a i sh i
+time-17	一直	2	i zh i
+time-17	在	1	z a i
+time-17	下雨	2	x i a v
+time-18	她	1	t a
+time-18	一	1	i
+time-18	整晚	2	zh e ng u a n
+time-18	都	1	d o u
+time-18	在	1	z a i
+time-18	哭	1	k u
+time-19	我	1	u o
+time-19	上周	2	sh a ng zh o u
+time-19	开始	2	k a i sh i
+time-19	学	1	x v e
+time-19	中文	2	zh o ng u e n
+time-19	了	1	l e
+cause-02	那	1	n a
+cause-02	是	1	sh i
+cause-02	因為	2	i n u e i
+cause-02	妳是	2	n i sh i
+cause-02	女生	2	n v sh e ng
+cause-03	即使	2	j i sh i
+cause-03	下雨	2	x i a v
+cause-03	我	1	u o
+cause-03	也	1	i e
+cause-03	會	1	h u e i
+cause-03	去	1	q v
+cause-03	那裡	2	n a l i
+cause-04	如果	2	r u g u o
+cause-04	两个	2	l i a ng g e
+cause-04	人	1	r e n
+cause-04	总是	2	z o ng sh i
+cause-04	意见	2	i j i a n
+cause-04	相同	2	x i a ng t o ng
+cause-04	那么	2	n a m e
+cause-04	他们	2	t a m e n
+cause-04	其中	2	q i zh o ng
+cause-04	一个	2	i g e
+cause-04	就	1	j i o u
+cause-04	没	1	m e i
+cause-04	必要	2	b i i a o
+cause-04	了	1	l e
+cause-05	如果	2	r u g u o
+cause-05	你	1	n i
+cause-05	認為	2	r e n u e i
+cause-05	教育	2	j i a o v
+cause-05	是	1	sh i
+cause-05	昂貴	2	a ng g u e i
+cause-05	的	1	d e
+cause-05	那麼	2	n a m e
+cause-05	你	1	n i
+cause-05	等	1	d e ng
+cause-05	著	1	zh u
+cause-05	看	1	k a n
+cause-05	無知	2	u zh i
+cause-05	讓	1	r a ng
+cause-05	你	1	n i
+cause-05	付出	2	f u ch u
+cause-05	的	1	d e
+cause-05	代價	2	d a i j i a
+cause-06	我	1	u o
+cause-06	不	1	b u
+cause-06	相信	2	x i a ng x i n
+cause-06	黑貓	2	h e i m a o
+cause-06	與	1	v
+cause-06	厄	1	e
+cause-06	運有關	3	v n i o u g u a n
+cause-06	係	1	x i
+cause-08	我思	2	u o s i
+cause-08	故我在	3	g u u o z a i
+cause-09	如果	2	r u g u o
+cause-09	你	1	n i
+cause-09	发现错误	4	f a x i a n c u o u
+cause-09	那	1	n a
+cause-09	就	1	j i o u
+cause-09	请	1	q i ng
+cause-09	你	1	n i
+cause-09	纠正	2	j i o u zh e ng
+cause-09	它	1	t a
+cause-10	你	1	n i
+cause-10	累	1	l e i
+cause-10	的	1	d e
+cause-10	話	1	h u a
+cause-10	怎麼	2	z e n m e
+cause-10	不	1	b u
+cause-10	去	1	q v
+cause-10	睡覺	2	sh u e i j v e
+cause-10	因為	2	i n u e i
+cause-10	我現	2	u o x i a n
+cause-10	在	1	z a i
+cause-10	去	1	q v
+cause-10	睡	1	sh u e i
+cause-10	的	1	d e
+cause-10	話	1	h u a
+cause-10	就	1	j i o u
+cause-10	會	1	h u e i
+cause-10	太	1	t a i
+cause-10	早醒	2	z a o x i ng
+cause-10	過來	2	g u o l a i
+cause-10	了	1	l e
+cause-11	我	1	u o
+cause-11	的	1	d e
+cause-11	物理	2	u l i
+cause-11	老师	2	l a o sh i
+cause-11	不在乎	3	b u z a i h u
+cause-11	我	1	u o
+cause-11	是否	2	sh i f o u
+cause-11	逃课	2	t a o k e
+cause-12	如果	2	r u g u o
+cause-12	我現	2	u o x i a n
+cause-12	在	1	z a i
+cause-12	不	1	b u
+cause-12	做	1	z u o
+cause-12	就永遠	3	j i o u i o ng v a n
+cause-12	也	1	i e
+cause-12	不會	2	b u h u e i
+cause-12	做	1	z u o
+cause-14	你	1	n i
+cause-14	说	1	sh u o
+cause-14	得	1	d e
+cause-14	你	1	n i
+cause-14	好像	2	h a o x i a ng
+cause-14	什么	2	sh e n m e
+cause-14	都	1	d o u
+cause-14	知道	2	zh i d a o
+cause-14	似的	2	sh i d e
+cause-15	我	1	u o
+cause-15	不	1	b u
+cause-15	知道	2	zh i d a o
+cause-15	我	1	u o
+cause-15	还有	2	h a i i o u
+cause-15	没有	2	m e i i o u
+cause-16	如果	2	r u g u o
+cause-16	看起来	3	k a n q i l a i
+cause-16	像	1	x i a ng
+cause-16	个	1	g e
+cause-16	苹果	2	p i ng g u o
+cause-16	而且	2	e r q i e
+cause-16	吃	1	ch i
+cause-16	起来	2	q i l a i
+cause-16	也	1	i e
+cause-16	像	1	x i a ng
+cause-16	苹果	2	p i ng g u o
+cause-16	的话	2	d e h u a
+cause-16	可能	2	k e n e ng
+cause-16	就是	2	j i o u sh i
+cause-16	苹果	2	p i ng g u o
+compound-01	你	1	n i
+compound-01	想	1	x i a ng
+compound-01	跟	1	g e n
+compound-01	誰	1	sh u e i
+compound-01	說	1	sh u o
+compound-01	話	1	h u a
+compound-02	她	1	t a
+compound-02	有	1	i o u
+compound-02	两只	2	l i a ng zh i
+compound-02	猫	1	m a o
+compound-02	一只	2	i zh i
+compound-02	是	1	sh i
+compound-02	白色	2	b a i s e
+compound-02	的	1	d e
+compound-02	另一只	3	l i ng i zh i
+compound-02	是	1	sh i
+compound-02	黑色	2	h e i s e
+compound-02	的	1	d e
+compound-03	男人	2	n a n r e n
+compound-03	一般	2	i b a n
+compound-03	都	1	d o u
+compound-03	比	1	b i
+compound-03	女人	2	n v r e n
+compound-03	強壯	2	q i a ng zh u a ng
+compound-04	今天	2	j i n t i a n
+compound-04	是	1	sh i
+compound-04	六月	2	l i o u v e
+compound-04	十八号	3	sh i b a h a o
+compound-04	也	1	i e
+compound-04	是	1	sh i
+compound-04	Muiriel	3	M Y UH1 R IY0 EH0 L
+compound-04	的	1	d e
+compound-04	生日	2	sh e ng r i
+compound-05	贫穷	2	p i n q i o ng
+compound-05	的	1	d e
+compound-05	不是	2	b u sh i
+compound-05	拥有	2	i o ng i o u
+compound-05	太少	2	t a i sh a o
+compound-05	的	1	d e
+compound-05	人	1	r e n
+compound-05	而是	2	e r sh i
+compound-05	想要	2	x i a ng i a o
+compound-05	太多	2	t a i d u o
+compound-05	的	1	d e
+compound-05	人	1	r e n
+compound-07	夜晚	2	i e u a n
+compound-07	很长	2	h e n zh a ng
+compound-07	不是	2	b u sh i
+compound-07	吗	1	m a
+compound-08	和	1	h e
+compound-08	你	1	n i
+compound-08	的	1	d e
+compound-08	车	1	ch e
+compound-08	比	1	b i
+compound-08	起来	2	q i l a i
+compound-08	我	1	u o
+compound-08	的	1	d e
+compound-08	车	1	ch e
+compound-08	很小	2	h e n x i a o
+compound-10	即使	2	j i sh i
+compound-10	他	1	t a
+compound-10	道歉	2	d a o q i a n
+compound-10	了	1	l e
+compound-10	我	1	u o
+compound-10	还是	2	h a i sh i
+compound-10	很	1	h e n
+compound-10	愤怒	2	f e n n u
+compound-11	我	1	u o
+compound-11	在	1	z a i
+compound-11	你	1	n i
+compound-11	这个	2	zh e g e
+compound-11	年纪	2	n i a n j i
+compound-11	的	1	d e
+compound-11	时候	2	sh i h o u
+compound-11	冥王星	3	m i ng u a ng x i ng
+compound-11	是	1	sh i
+compound-11	一颗	2	i k e
+compound-11	行星	2	x i ng x i ng
+compound-12	他們	2	t a m e n
+compound-12	在	1	z a i
+compound-12	還很年	3	h a i h e n n i a n
+compound-12	輕	1	q i ng
+compound-12	的	1	d e
+compound-12	時候	2	sh i h o u
+compound-12	就	1	j i o u
+compound-12	結婚	2	j i e h u e n
+compound-12	了	1	l e
+compound-14	除了	2	ch u l e
+compound-14	那些	2	n a x i e
+compound-14	我们	2	u o m e n
+compound-14	尝试	2	ch a ng sh i
+compound-14	过	1	g u o
+compound-14	的	1	d e
+compound-14	政府	2	zh e ng f u
+compound-14	形态	2	x i ng t a i
+compound-14	民主	2	m i n zh u
+compound-14	是	1	sh i
+compound-14	最差	2	z u e i ch a
+compound-14	的	1	d e
+compound-14	那种	2	n a zh o ng
+compound-14	了	1	l e
+compound-15	你屬	2	n i sh u
+compound-15	於	1	v
+compound-15	哪個	2	n a g e
+compound-15	社團	2	sh e t u a n
+compound-16	我	1	u o
+compound-16	打開	2	d a k a i
+compound-16	盒子	2	h e z i
+compound-16	看看	2	k a n k a n
+compound-16	裡面	2	l i m i a n
+compound-17	生命	2	sh e ng m i ng
+compound-17	不	1	b u
+compound-17	长	1	zh a ng
+compound-17	它	1	t a
+compound-17	是	1	sh i
+compound-17	宽	1	k u a n
+compound-17	的	1	d e
+compound-18	你	1	n i
+compound-18	不會	2	b u h u e i
+compound-18	遲到	2	ch i d a o
+compound-18	是	1	sh i
+compound-18	嗎	1	m a
+compound-19	對	1	d u e i
+compound-19	不起	2	b u q i
+compound-19	你會	2	n i h u e i
+compound-19	講英語	3	j i a ng i ng v
+compound-19	嗎	1	m a
+complex-01	布雷克	3	b u l e i k e
+complex-01	Blake	1	B L EY1 K
+complex-01	还	1	h a i
+complex-01	因	1	i n
+complex-01	企图	2	q i t u
+complex-01	妨碍	2	f a ng a i
+complex-01	司法公正	4	s i f a g o ng zh e ng
+complex-01	而	1	e r
+complex-01	被	1	b e i
+complex-01	定罪	2	d i ng z u e i
+complex-02	虚拟	2	x v n i
+complex-02	实地考察	4	sh i d i k a o ch a
+complex-02	是	1	sh i
+complex-02	高科技	3	g a o k e j i
+complex-02	的	1	d e
+complex-02	解决方案	4	j i e j v e f a ng a n
+complex-02	学生	2	x v e sh e ng
+complex-02	可以	2	k e i
+complex-02	在	1	z a i
+complex-02	课堂	2	k e t a ng
+complex-02	上	1	sh a ng
+complex-02	观看	2	g u a n k a n
+complex-02	博物馆	3	b o u g u a n
+complex-02	的	1	d e
+complex-02	人工制品	4	r e n g o ng zh i p i n
+complex-02	参观	2	c a n g u a n
+complex-02	水族馆	3	sh u e i z u g u a n
+complex-02	或者	2	h u o zh e
+complex-02	欣赏	2	x i n sh a ng
+complex-02	精美	2	j i ng m e i
+complex-02	的	1	d e
+complex-02	艺术品	3	i sh u p i n
+complex-03	人们	2	r e n m e n
+complex-03	在	1	z a i
+complex-03	四百	2	s i b a i
+complex-03	二十	2	e r sh i
+complex-03	万至	2	u a n zh i
+complex-03	三百	2	s a n b a i
+complex-03	九十	2	j i o u sh i
+complex-03	万年前	3	u a n n i a n q i a n
+complex-03	的	1	d e
+complex-03	南方	2	n a n f a ng
+complex-03	古猿	2	g u v a n
+complex-03	化石	2	h u a sh i
+complex-03	中	1	zh o ng
+complex-03	发现	2	f a x i a n
+complex-03	了	1	l e
+complex-03	双足	2	sh u a ng z u
+complex-03	特化	2	t e h u a
+complex-03	的	1	d e
+complex-03	现象	2	x i a n x i a ng
+complex-03	尽管	2	j i n g u a n
+complex-03	乍得	2	zh a d e
+complex-03	沙赫人	3	sh a h e r e n
+complex-03	Sahelanthropus	5	S AH0 HH EH0 L AE1 N TH R AH0 P AH0 S
+complex-03	可能	2	k e n e ng
+complex-03	早	1	z a o
+complex-03	在	1	z a i
+complex-03	七百	2	q i b a i
+complex-03	万年前	3	u a n n i a n q i a n
+complex-03	就	1	j i o u
+complex-03	已经	2	i j i ng
+complex-03	用	1	i o ng
+complex-03	双腿	2	sh u a ng t u e i
+complex-03	行走	2	x i ng z o u
+complex-03	了	1	l e
+complex-04	世界	2	sh i j i e
+complex-04	上	1	sh a ng
+complex-04	任何	2	r e n h e
+complex-04	地方	2	d i f a ng
+complex-04	都	1	d o u
+complex-04	可能	2	k e n e ng
+complex-04	发生	2	f a sh e ng
+complex-04	恶劣	2	e l i e
+complex-04	天气	2	t i a n q i
+complex-04	恶劣	2	e l i e
+complex-04	天气	2	t i a n q i
+complex-04	有	1	i o u
+complex-04	各种	2	g e zh o ng
+complex-04	不同	2	b u t o ng
+complex-04	类型	2	l e i x i ng
+complex-04	具体	2	j v t i
+complex-04	取决于	3	q v j v e v
+complex-04	地理位置	4	d i l i u e i zh i
+complex-04	地形	2	d i x i ng
+complex-04	和	1	h e
+complex-04	大气	2	d a q i
+complex-04	条件	2	t i a o j i a n
+complex-05	如果	2	r u g u o
+complex-05	你	1	n i
+complex-05	的	1	d e
+complex-05	旅行	2	l v x i ng
+complex-05	时间	2	sh i j i a n
+complex-05	有	1	i o u
+complex-05	富余	2	f u v
+complex-05	请	1	q i ng
+complex-05	查看	2	ch a k a n
+complex-05	前往	2	q i a n u a ng
+complex-05	非洲	2	f e i zh o u
+complex-05	的	1	d e
+complex-05	总	1	z o ng
+complex-05	票价	2	p i a o j i a
+complex-05	跟	1	g e n
+complex-05	环球旅行	4	h u a n q i o u l v x i ng
+complex-05	票价	2	p i a o j i a
+complex-05	的	1	d e
+complex-05	比较	2	b i j i a o
+complex-05	情况	2	q i ng k u a ng
+complex-06	你	1	n i
+complex-06	的	1	d e
+complex-06	护照	2	h u zh a o
+complex-06	离	1	l i
+complex-06	出发	2	ch u f a
+complex-06	日期	2	r i q i
+complex-06	应	1	i ng
+complex-06	至少	2	zh i sh a o
+complex-06	有	1	i o u
+complex-06	六	1	l i o u
+complex-06	个	1	g e
+complex-06	月	1	v e
+complex-06	而且	2	e r q i e
+complex-06	需要	2	x v i a o
+complex-06	一张	2	i zh a ng
+complex-06	往返	2	u a ng f a n
+complex-06	联程	2	l i a n ch e ng
+complex-06	机票	2	j i p i a o
+complex-06	来	1	l a i
+complex-06	证明	2	zh e ng m i ng
+complex-06	你	1	n i
+complex-06	的	1	d e
+complex-06	停留时间	4	t i ng l i o u sh i j i a n
+complex-07	造成	2	z a o ch e ng
+complex-07	这种	2	zh e zh o ng
+complex-07	现象	2	x i a n x i a ng
+complex-07	的	1	d e
+complex-07	主要	2	zh u i a o
+complex-07	原因	2	v a n i n
+complex-07	是	1	sh i
+complex-07	清晰	2	q i ng x i
+complex-07	的	1	d e
+complex-07	梦境	2	m e ng j i ng
+complex-07	延长	2	i a n ch a ng
+complex-07	了	1	l e
+complex-07	快速	2	k u a i s u
+complex-07	眼动	2	i a n d o ng
+complex-07	状态	2	zh u a ng t a i
+complex-07	之间	2	zh i j i a n
+complex-07	的	1	d e
+complex-07	时间	2	sh i j i a n
+complex-07	间隔	2	j i a n g e
+complex-08	葡萄牙人	4	p u t a o i a r e n
+complex-08	毁灭	2	h u e i m i e
+complex-08	了	1	l e
+complex-08	这座	2	zh e z u o
+complex-08	城	1	ch e ng
+complex-08	并	1	b i ng
+complex-08	进行	2	j i n x i ng
+complex-08	了	1	l e
+complex-08	重建	2	ch o ng j i a n
+complex-08	还	1	h a i
+complex-08	将	1	j i a ng
+complex-08	其	1	q i
+complex-08	命名	2	m i ng m i ng
+complex-08	为	1	u e i
+complex-08	卡萨布兰卡	5	k a s a b u l a n k a
+complex-08	Casa	2	K AA1 S AH0
+complex-08	Branca	2	B R AE1 NG K AH0
+complex-08	直到	2	zh i d a o
+complex-08	一	1	i
+complex-08	七五	2	q i u
+complex-08	五年	2	u n i a n
+complex-08	地震	2	d i zh e n
+complex-08	后	1	h o u
+complex-08	才	1	c a i
+complex-08	遗弃	2	i q i
+complex-08	了	1	l e
+complex-08	它	1	t a
+complex-09	日本	2	r i b e n
+complex-09	经济	2	j i ng j i
+complex-09	产业省	3	ch a n i e sh e ng
+complex-09	METI	2	M EH1 T IY0
+complex-09	表示	2	b i a o sh i
+complex-09	他们	2	t a m e n
+complex-09	已经	2	i j i ng
+complex-09	注意	2	zh u i
+complex-09	到	1	d a o
+complex-09	有	1	i o u
+complex-09	二十七	3	e r sh i q i
+complex-09	起	1	q i
+complex-09	事故	2	sh i g u
+complex-09	与	1	v
+complex-09	该	1	g a i
+complex-09	设备	2	sh e b e i
+complex-09	有关	2	i o u g u a n
+complex-10	在	1	z a i
+complex-10	法国	2	f a g u o
+complex-10	传统	2	ch u a n t o ng
+complex-10	上	1	sh a ng
+complex-10	投票	2	t o u p i a o
+complex-10	是	1	sh i
+complex-10	一种	2	i zh o ng
+complex-10	没什么	3	m e i sh e n m e
+complex-10	技术含量	4	j i sh u h a n l i a ng
+complex-10	的	1	d e
+complex-10	体验	2	t i i a n
+complex-10	选民	2	x v a n m i n
+complex-10	进	1	j i n
+complex-10	到	1	d a o
+complex-10	一个	2	i g e
+complex-10	小	1	x i a o
+complex-10	隔间	2	g e j i a n
+complex-10	里	1	l i
+complex-10	把	1	b a
+complex-10	一张	2	i zh a ng
+complex-10	预先	2	v x i a n
+complex-10	印好	2	i n h a o
+complex-10	的	1	d e
+complex-10	表明	2	b i a o m i ng
+complex-10	了	1	l e
+complex-10	所选	2	s u o x v a n
+complex-10	候选人	3	h o u x v a n r e n
+complex-10	的	1	d e
+complex-10	纸片	2	zh i p i a n
+complex-10	装入	2	zh u a ng r u
+complex-10	信封	2	x i n f e ng
+complex-10	中	1	zh o ng
+complex-11	狮群	2	sh i q v n
+complex-11	由	1	i o u
+complex-11	一到	2	i d a o
+complex-11	三	1	s a n
+complex-11	只有	2	zh i i o u
+complex-11	亲属关系	4	q i n sh u g u a n x i
+complex-11	的	1	d e
+complex-11	成年	2	ch e ng n i a n
+complex-11	雄性	2	x i o ng x i ng
+complex-11	以及	2	i j i
+complex-11	可	1	k e
+complex-11	多达	2	d u o d a
+complex-11	三十只	3	s a n sh i zh i
+complex-11	的	1	d e
+complex-11	雌性	2	c i x i ng
+complex-11	和	1	h e
+complex-11	幼崽	2	i o u z a i
+complex-11	组成	2	z u ch e ng
+complex-12	时至今日	4	sh i zh i j i n r i
+complex-12	仍	1	r e ng
+complex-12	有	1	i o u
+complex-12	生产	2	sh e ng ch a n
+complex-12	但	1	d a n
+complex-12	更	1	g e ng
+complex-12	重要	2	zh o ng i a o
+complex-12	的	1	d e
+complex-12	是	1	sh i
+complex-12	它	1	t a
+complex-12	的	1	d e
+complex-12	长宽	2	zh a ng k u a n
+complex-12	比	1	b i
+complex-12	应用	2	i ng i o ng
+complex-12	到	1	d a o
+complex-12	了	1	l e
+complex-12	数码相机	4	sh u m a x i a ng j i
+complex-12	图像	2	t u x i a ng
+complex-12	传感器	3	ch u a n g a n q i
+complex-12	的	1	d e
+complex-12	格式	2	g e sh i
+complex-12	上	1	sh a ng
+complex-13	我们	2	u o m e n
+complex-13	所	1	s u o
+complex-13	经历	2	j i ng l i
+complex-13	的	1	d e
+complex-13	时间	2	sh i j i a n
+complex-13	是	1	sh i
+complex-13	一系列	3	i x i l i e
+complex-13	从未	2	c o ng u e i
+complex-13	来到	2	l a i d a o
+complex-13	现在	2	x i a n z a i
+complex-13	再	1	z a i
+complex-13	到	1	d a o
+complex-13	过去	2	g u o q v
+complex-13	的	1	d e
+complex-13	事件	2	sh i j i a n
+complex-14	周一	2	zh o u i
+complex-14	晚	1	u a n
+complex-14	十点	2	sh i d i a n
+complex-14	零八	2	l i ng b a
+complex-14	蒙大拿州	4	m e ng d a n a zh o u
+complex-14	西部	2	x i b u
+complex-14	发生	2	f a sh e ng
+complex-14	中强	2	zh o ng q i a ng
+complex-14	地震	2	d i zh e n
+complex-15	向北	2	x i a ng b e i
+complex-15	可	1	k e
+complex-15	轻松	2	q i ng s o ng
+complex-15	抵达	2	d i d a
+complex-15	浪漫	2	l a ng m a n
+complex-15	迷人	2	m i r e n
+complex-15	的	1	d e
+complex-15	辛	1	x i n
+complex-15	特拉	2	t e l a
+complex-15	镇	1	zh e n
+complex-15	它	1	t a
+complex-15	是	1	sh i
+complex-15	拜伦	2	b a i l u e n
+complex-15	勋爵	2	x v n j v e
+complex-15	笔下	2	b i x i a
+complex-15	为	1	u e i
+complex-15	人	1	r e n
+complex-15	称道	2	ch e ng d a o
+complex-15	的	1	d e
+complex-15	乐土	2	l e t u
+complex-15	并	1	b i ng
+complex-15	因此	2	i n c i
+complex-15	为	1	u e i
+complex-15	外国人	3	u a i g u o r e n
+complex-15	所	1	s u o
+complex-15	熟知	2	sh u zh i
+complex-16	该	1	g a i
+complex-16	声明	2	sh e ng m i ng
+complex-16	称	1	ch e ng
+complex-16	土耳其	3	t u e r q i
+complex-16	还	1	h a i
+complex-16	将	1	j i a ng
+complex-16	接管	2	j i e g u a n
+complex-16	对	1	d u e i
+complex-16	被捕	2	b e i b u
+complex-16	的	1	d e
+complex-16	伊斯兰	3	i s i l a n
+complex-16	国	1	g u o
+complex-16	武装	2	u zh u a ng
+complex-16	分子	2	f e n z i
+complex-16	的	1	d e
+complex-16	看守	2	k a n sh o u
+complex-16	任务	2	r e n u
+complex-16	欧洲	2	o u zh o u
+complex-16	国家	2	g u o j i a
+complex-16	拒绝	2	j v j v e
+complex-16	将	1	j i a ng
+complex-16	他们	2	t a m e n
+complex-16	遣送回国	4	q i a n s o ng h u e i g u o

@@ -1,0 +1,361 @@
+# id	gloss	source: a number is a Tatoeba sentence, dev or devtest a FLORES-200 one	en	es
+con01	thing this all LI about what ?	1324497	What is this all about?	¿De qué se trata todo esto?
+con02	MU show TO way place-stop .	26079	I'll show you the way to the station.	Te enseñaré el camino a la estación.
+con03	but ME like_v learn more .	869397	But I'd like to learn more.	Pero me gustaría aprender más.
+con04	MI hate LO .	260337	I am disgusted with him.	Estoy disgustada con él.
+con05	while put clothes , person-love =Michael LA find ring between GO .	12097654	Putting her clothes away, Michael's girlfriend found a ring among them.	Al guardar la ropa, la novia de Miguel encontró un anillo entre ella.
+psn01	MI no worry about lose work MO .	1140111	I'm not worried about losing my job.	No me preocupa perder el trabajo.
+psn02	father MO LA buy MO book .	3430738	My father bought me the book.	Mi padre me compró este libro.
+psn03	brother-marry MO LI police .	1333029	My brother-in-law is a cop.	Mi cuñado es un madero.
+psn04	father MO LA continue sing .	319088	My father carried on singing.	Mi padre siguió cantando.
+psn05	MA born love TO .	68812	I was born to love you.	Nací para quererte.
+prg01	TI think =Tom LA speak =Mary q ?	3620488	Do you think Tom talked to Mary?	¿Crees que Tom habló con Mary?
+prg02	TI no have thing good more for do , yes q ?	23956	Don't you have anything better to do?	¿No tienes nada mejor que hacer?
+prg03	=Bible LI say what about this ?	2949978	What does the Bible say about this?	¿Qué dice la Biblia al respecto?
+prg04	TI have sound at ear TO q ?	9850992	Do you have ringing in your ears?	¿Tienes zumbidos en los oídos?
+prg05	TI at level what ?	16248	What grade are you in?	¿En qué grado estás?
+ins01	look how car-fly LI move-flat to ground-plant !	2254607	Look how the plane is gliding toward the field!	¡Mira como planea el avión hacia el aeródromo!
+ins02	no shout child cry . LI only add thing-fire fire .	19575	Don't shout at the crying child. It only adds fuel to the fire.	No le grites al niño que está llorando. Solo le echas combustible al fuego.
+ins03	look ! insect-house fly !	5172740	Look! A flying cockroach!	¡Miren! ¡Una cucaracha voladora!
+ins04	MA never know GA make time-all for what . LI for give chance to some of DO for learn language-=German .	552737	Never knew before what eternity was made for. It is to give some of us a chance to learn German.	Hasta ahora no sabía para qué se había creado la eternidad. Es para darnos a algunos de nosotros una oportunidad para aprender alemán.
+ins05	please answer ask .	1898275	Please answer the question.	Responde a la pregunta, por favor.
+nar01	day-before GA opp-cover picture-stone person-start and open building place-learn .	2270599	Yesterday the unveiling of the founder's statue and the opening of the school building took place.	Ayer fue la inauguración de la estatua del fundador y del edificio de la escuela.
+nar02	LA seem person no LI at city-small .	45570	It seemed that there was no one in the village.	Parecía que no hubiera nadie en la villa.
+nar03	parent MO pl LA say walk by middle-leg LI luck bad .	4313931	My parents said it's bad luck to walk on your knees.	Mis padres dijeron que es mala suerte ir de rodillas.
+nar04	LA lead fix at place-make chocolate .	1135448	He was in charge of maintenance at the chocolate factory.	Él estuvo a cargo de la manutención en la fábrica de chocolate.
+nar05	LA stand corner road .	301685	He was standing at the street corner.	Él estaba parado en la esquina.
+des01	put year more inside live of DO LI no enough . DI must put live more inside year DO .	9803215	It's not enough to put more years in our life. We have to put more life in our years.	No basta con darle a la vida más años, tenemos que darle a nuestros años más vida.
+des02	girl pl LI play =volley sand-sea .	1737245	The girls are playing beach volleyball.	Las chicas están jugando al voley playa.
+des03	tool-write LI tongue soul .	893832	The pen is the tongue of the soul.	La pluma es la lengua del alma.
+des04	only thing CI always same at world this LI change .	1016268	The only thing constant in this world is change.	Lo único constante en este mundo es el cambio.
+des05	morning this LA cold much .	809817	This morning it was very cold.	Esta mañana hacía mucho frío.
+tec01	for show good more flow car , GA find connect between property important three : ( one ) flow , ( two ) property-thick , and ( three ) property-fast .	devtest616	To better represent traffic flow, relationships have been established between the three main characteristics: (1) flow, (2) density, and (3) velocity.	Con el fin de graficar más claramente el flujo de circulación, se establecieron relaciones entre los tres elementos más importantes: (1) flujo, (2) densidad y (3) velocidad.
+tec02	thing bad of glass-see =zoom LI this : part-glass-see and way-see CO GI need for arrive area-between long LI difficult much more from glass-see normal .	dev454	The disadvantage of zoom lenses is that the focal complexity and number of lens elements required to achieve a range of focal lengths is much greater than for prime lenses.	El aspecto negativo de los objetivos con zum es que la complejidad focal y la cantidad de elementos de objetivo que se requieren para alcanzar un rango de longitudes focales es mucho mayor que los necesarios para los objetivos fijos.
+tec03	most of travel-ship special at =Baltic LI stay long at =Petersburg , =Russia .	devtest922	Most of the distinct Baltic Cruises feature an extended stay in St. Petersburg, Russia.	La mayoría de los cruceros exclusivos que se realizan a través del mar Báltico incluyen una estadía de larga duración en San Petersburgo, Rusia.
+tec04	=Viking LA use way-water =Russia for arrive sea black and sea =Caspian . GI can still use part way this . test if TI need paper-allow special , LI maybe difficult get .	dev945	Vikings used the Russian waterways to get to the Black Sea and Caspian Sea. Parts of these routes can still be used. Check possible need for special permits, which may be difficult to get.	Las rutas navegables rusas fueron usadas por los vikingos para dirigirse al Mar Negro y al Mar Caspio. Aún es posible utilizar partes de estas vías. Consulte si es preciso contar con autorizaciones especiales, lo que es una posibilidad, y podría ser difícil obtener.
+tec05	but test science LI no alone . test LI tool CO GI use for take one or more of idea-science CI maybe true . ask and look LI also lead search-know science .	devtest592	It isn’t alone though, experimentation, and an experiment is a test that is used to eliminate one or more of the possible hypotheses, asking questions, and making observations also guide scientific research.	No se trata, sin embargo, de una experimentación, es una prueba que se usa para descartar una o más de las posibles hipótesis, haciendo preguntas y observaciones que guían la investigación científica.
+cie01	=Tony =Moll CI person-heal closer LA find =tuberculosis CI stand against medicine much at =KwaZulu-Natal at =Africa south . name LO LI =XDR-TB .	devtest97	Dr. Tony Moll discovered the Extremely Drug Resistant Tuberculosis (XDR-TB) in the South African region KwaZulu-Natal.	La tuberculosis extremadamente resistente (XDR-TB) fue detectada por primera vez por el Dr. Tony Moll en área sudafricana de Zululandia.
+cie02	boss-government property-healthy LA say fear about property-good of person CI use time by rule of medicine this . LA also say fear about judge of medicine CA happen after start of change CI now break rule-country .	dev183	The Health Minister expressed concern both for the welfare of individuals taking advantage of the temporary legality of the substances involved, and for drug-related convictions handed down since the now-unconstitutional changes came into effect.	El Ministro de Salud manifestó su preocupación por el bienestar de quienes sacan partido de la legalidad temporal de las sustancias implicada y por las condenas por drogas que se han dictado desde la entrada en vigencia de los ahora inconstitucionales cambios.
+cie03	=Chiao and =Sharipov LA tell GI at place safe from machine-push CI arrange way-look .	dev265	Chiao and Sharipov reported being a safe distance from the attitude adjustment thrusters.	Chiao y Sharipov indicaron que estaban a una distancia prudencial de los propulsores de control de actitud.
+cie04	=Pittman LA suggest situation LU no become good more before week next .	dev85	Pittman suggested that conditions wouldn't improve until sometime next week.	Pitman insinuó que las condiciones no mejorarían hasta la semana siguiente.
+cie05	idea-science this LI against idea CO moon LI no have change at ground .	dev229	This theory contradicts the claim that the moon is completely devoid of geologic activity.	Esta premisa se enfrenta con la que sostiene que la luna no presenta ningún tipo de actividad geológica.
+soc01	hey , MI =Bashir .	1415617	Hello, I am Bashir.	Hola, soy Bashir.
+soc02	please again do this .	394545	Please do that again.	Hazlo de nuevo, por favor.
+soc03	thank TO for flower beautiful .	63082	Thank you for the beautiful flowers.	Gracias por las hermosas flores.
+soc04	thank thing all .	2107842	Thank you for everything.	Gracias por todo.
+soc05	please allow MO alone . MI full-work .	262400	Please leave me alone. I am busy.	Por favor, dejame en paz. Estoy ocupada.
+neg01	ask LI this : where buy book .	323875	The question is where to buy the book.	La cuestión es dónde comprar ese libro.
+neg02	=Tom LA put money LO all inside business CO =Mary and father LO LA lead .	1028615	Tom invested all his money in the company that Mary and her father managed.	Tom invirtió todo su dinero en la compañía que Mary y su padre manejaban.
+neg03	lend MO glass-see-far so ME can see good more .	2267515	Lend me the binoculars so I can see it better.	Prestame los binoculares para verlo mejor.
+neg04	MI only do thing CO GI pay MO for .	1956032	I only do what I'm paid to do.	Solo hago lo que me pagan por hacer.
+neg05	picture this LI value money much .	59979	This painting is worth a great deal of money.	Este cuadro vale mucho dinero.
+emo01	man all LI hate each-other by nature .	415634	All men naturally hate each other.	Todos los hombres se odian por naturaleza.
+emo02	child pl LU happy .	4410147	The children will be happy.	Los niños serán felices.
+emo03	cat LI seem happy much much .	1789169	The cat seems extremely happy.	El gato parece muy feliz.
+emo04	MI shame TO .	851091	I'm ashamed of you.	Me das vergüenza.
+emo05	=Oleg LI happy because person some LI love LO .	690212	Oleg is happy that someone loves him.	Oleg está feliz de que alguien lo ame.
+com01	time LI no much until meet start . DO go inside and see who LI there .	2410211	There's not a lot of time left until the meeting starts. Let's go inside and have a look at who's there.	No falta mucho tiempo para que empiece la reunión, entremos a ver quién ha venido.
+com02	if TE start play by put stone at middle table , then LE have free four .	10450826	If you were to start a game by placing a stone in the center of the board, at that moment it would have four liberties.	Si comenzaras un juego colocando una piedra en el centro del tablero, en ese momento la piedra tendría cuatro libertades.
+com03	GE call power this CA make live , time , and star so much by name what ?	11639724	What can be called this Power that created life, time and so many trillions of stars?	¿Cómo puede llamarse este Poder que creó la vida, el tiempo y tantos billones de estrellas?
+com04	person-write LI show DO goal CO person-play two each LA have at move each .	10104008	The author reveals to us the purpose that each of the two players had when making each move.	El autor nos desvela el propósito que tenía cada uno de los dos jugadores a la hora de realizar cada movimiento.
+com05	MA must change clothes because clothes CO MA wear LA no right for situation .	2331766	I had to change clothes because what I was wearing wasn't appropriate for the situation.	Tuve que cambiarme la ropa porque lo que estaba usando no era apropiado para la ocasión.
+con06	MI person =Poland and MI come from =Warsaw .	3527092	I am Polish and I come from Warsaw.	Soy polaco y vengo de Varsovia.
+con07	world LI often no know thing this .	56370	These things are often unknown to the world.	Estas cosas suelen ser desconocidas para el mundo.
+con08	please stop cry .	1476749	Please stop crying.	Por favor, dejá de llorar.
+con09	if fire , call one one nine .	23851	In case of fire, call 119.	En caso de fuego llamen al 119.
+con10	tree much LI side river .	13320686	There are many trees along the river.	Hay muchos árboles a lo largo del río.
+con11	hey , TI fast .	1671771	Oh wow, you are fast.	Oh vaya, eres veloz.
+con12	no continue ask .	9564902	Don't insist.	No insistas.
+con13	DI no see each-other for time long what ?	10019643	How long has it been since we've seen each other?	¿Cuánto hace que no nos veíamos?
+con14	=Tom LA no carry LO .	2272379	Tom didn't bring it.	Tom no lo ha traído.
+con15	LA always at side community .	299725	He was always on the people's side.	Él siempre estaba del lado del pueblo.
+con16	no show thing CO TI no feel .	2265867	Don't pretend what you don't feel.	¡No finja usted lo que no siente!
+con17	=Tom LA no can believe GI must already go house .	1095160	Tom couldn't believe it was already time to go home.	Tom no podía creer que ya era hora de irse a casa.
+con18	MA forget all about that .	2326550	I forgot all about that.	Me olvidé todo sobre eso.
+con19	MI mean thing CO MI say .	321966	I mean what I'm saying.	Es en serio lo que estoy diciendo.
+con20	GA take MO from work .	1887919	I was dismissed.	Fui despedido.
+psn06	" MA think TI person =Japan . " " no , MI person =Mexico . "	9453612	\\\"I thought you were Japanese.\\\" \\\"No, I'm a Mexican.\\\"	\\\"Pensé que eras japonés.\\\" \\\"No, soy mexicano.\\\"
+psn07	boy CI swim LI brother MO .	26418	The swimming boy is my brother.	El niño que nada es mi hermano.
+psn08	do-like_v MO LI this : gather insect-sweet-flower beautiful .	251128	My hobby is to collect beautiful butterflies.	Mi pasatiempo es coleccionar mariposas bonitas.
+psn09	father MO LA never hit MO .	9154001	My father never hit me.	Mi padre nunca me levantó la mano.
+psn10	MI hate mother spouse MO .	1060547	I hate my mother-in-law.	Odio a mi suegra.
+psn11	person-love brother MO LI have hair black and eye green .	9177353	My brother's girlfriend has black hair and green eyes.	La novia de mi hermano tiene cabello negro y ojos verdes.
+psn12	boy sister MO LI boy-sister DO .	1744385	My sister's son is our nephew.	El hijo de mi hermana es nuestro sobrino.
+psn13	house that LI old year five hundred .	67013	Those houses are 500 years old.	Esas casas tienen quinientos años.
+psn14	MI have clothes-long more from sister MO .	257954	I have more dresses than my sister.	Tengo más vestidos que mi hermana.
+psn15	MI live at house-part .	436773	I live in a flat.	Vivo en un piso.
+psn16	LI seem old more from brother MO .	250732	He looks older than my brother.	Él parece mayor que mi hermano.
+psn17	MI person-bread .	255449	I'm a baker.	Soy panadero.
+psn18	father MO LI still full-work .	318956	My father is as busy as ever.	Mi padre está tan ocupado como siempre.
+psn19	brother MO LI swim good .	237863	My brother swims well.	Mi hermano nada bien.
+psn20	MI person-learn poor and MI no can pay TO .	795237	I'm a poor student and I can't pay you.	Soy un pobre estudiante y no puedo pagarte.
+prg06	GI know q ?	2245276	Do they know?	¿Lo saben?
+prg07	LA go see =Mary q ?	293013	Did he go to see Mary?	¿Fue a ver a Mary?
+prg08	why LA no work ?	1549697	Why didn't it work?	¿Por qué no funcionó?
+prg09	TI go place-learn-high q ?	69120	Do you go to college?	¿Vas a la universidad?
+prg10	=Tom LI rise at hour what ?	6110276	What time does Tom get up?	¿A qué horas se levanta Tom?
+prg11	when TA teach drive time last ?	1747705	When was the last time you taught driving?	¿Cuándo fue la última vez que enseñaste a conducir?
+prg12	TI think who LU win ?	3165794	Who do you think will win?	¿Quién crees que ganará?
+prg13	LI TO by property-true q ?	1886922	Is it really you?	¿De verdad eres tú?
+prg14	ME must do what with book CI at table ?	954572	What should I do with the books on the table?	¿Qué debería hacer con los libros que hay encima de la mesa?
+prg15	MI must open window q ?	817981	Do I have to open the window?	¿Tengo que abrir la ventana?
+prg16	TU go place-learn at day-next q ?	68900	Are you going to school tomorrow?	¿Irás a la escuela mañana?
+prg17	TE do what if TE have money million ?	30630	What would you do if you had a million dollars?	¿Qué harías si tuvieses un millón de dólares?
+prg18	all of TO LI full-work q ?	2046678	Are you guys busy?	¿Están ocupados?
+prg19	TI do what ?	16492	What are you doing?	¿Qué estás haciendo?
+prg20	why TI still here ?	1453755	Why are you still here?	¿Por qué estás todavía aquí?
+ins06	stop machine-film !	9827232	Turn off the TV!	¡Apaga la televisión!
+ins07	no come inside here , please !	561177	Don't come in here, please!	¡No entres aquí, por favor!
+ins08	no drink water this .	3818677	Don't drink this water.	No bebas esta agua.
+ins09	please test answer TO .	2427639	Please check your answers.	Por favor, revise sus respuestas.
+ins10	no try do thing two at time one .	27470	Don't try to do two things at a time.	No intentes hacer dos cosas a la vez.
+ins11	DO see if DI can help TO .	3096050	Let's see if we can help you.	Veamos si podemos ayudarte.
+ins12	no make MO hurt .	3735507	Don't make me suffer.	No me hagas sufrir.
+ins13	no put nose TO at place wrong .	454439	Don't stick your nose where it doesn't belong.	No te metas en lo que no te llamen.
+ins14	no open mouth TO !	3216911	Don't open your mouth!	¡No abras la boca!
+ins15	please wait hour half .	851099	Please wait half an hour.	Por favor, espera media hora.
+ins16	DO again try .	2007772	Let's try it again.	Intentémoslo otra vez.
+ins17	say MO TI want do what .	2014735	Let me know what you want to do.	Dime lo que quieres hacer.
+ins18	say MO TI want what .	25020	Tell me what you want.	Dime lo que quieres.
+ins19	no open door this , please .	60814	Don't open this door, please.	No abras esta puerta, por favor.
+ins20	open heart TO and say MO all .	322134	Open your heart and tell me everything.	Abra su corazón y cuénteme todo.
+nar06	LA break hand LO and GA must put thing-hold at LO .	2266093	He broke his arm and they had to put splints on it.	Se rompió un brazo y tuvieron que entablillárselo.
+nar07	at =Britain GI drive at left_side .	6096002	In Britain you drive on the left.	En Inglaterra conducen por la izquierda.
+nar08	LA give LO money all CO LA have then .	311272	She gave him all the money that she had then.	Ella le dio todo el dinero que tenía entonces.
+nar09	brother MO LA die by happen-bad road .	250711	My brother was killed in a traffic accident.	Mi hermano murió en un accidente de tránsito.
+nar10	LA happy because GA heal LO like person-visit .	19910	She was pleased to be treated as a guest.	Ella estaba encantada de ser tratada como una invitada.
+nar11	GA take food enough for year three at sea .	934469	They took enough provisions for three years at sea.	Se hicieron de suficientes provisiones para tres años en la mar.
+nar12	LA cry and cry , but person no LA come make LO happy .	313389	She cried and cried, but no one came to comfort her.	Ella lloraba y lloraba, pero nadie venía a consolarla.
+nar13	cat LA animal god at =Egypt old .	1106904	Cats were sacred animals in ancient Egypt.	Los gatos eran animales sagrados en el antiguo Egipto.
+nar14	while person-fire LA learn place girl , GA run save LO .	1323191	When the firemen found out the girl's location, they ran to rescue her.	Cuando los bomberos descubrieron donde estaba la niña, corrieron para salvarla.
+nar15	LA true-heart and strong and ready choose .	803344	He was honest, strong, and willing to make decisions.	Él fue honesto, fuerte y decidido para tomar decisiones.
+nar16	GA no can see person at road .	10496003	There was no one to be seen in the street.	No se veía a nadie en la calle.
+nar17	=Tom LA say LI never want marry .	2418226	Tom said he never wanted to get married.	Tom dijo que no quería casarse jamás.
+nar18	thing CO TA do LI against rule .	17346	What you did is against the rules.	Lo que hiciste va contra las reglas.
+nar19	from think fair , cause LO LA far from mind-good .	19900	From an objective viewpoint, his argument was far from rational.	Desde un punto de vista objetivo, su argumentación se alejaba de lo racional.
+nar20	LA continue speak like if thing no LA happen .	292952	He went on talking as though nothing had happened.	Siguió hablando como si nada hubiera pasado.
+des06	food LI good , and serve LI good here .	61632	The food is good, and service is good here.	La comida es buena, y el servicio aquí es bueno.
+des07	property-big normal table-play =Go LI ten nine by ten nine . person-start or person-play CI want play opp-long LI often use property-big other like ten three by ten three or nine by nine .	10358653	The standard size of the Go board is 19x19. Other board sizes such as 13x13 or 9x9 are also used, usually by beginners or players who desire shorter games.	El tamaño estándar del tablero de Go es 19x19. También se utilizan otros tamaños de tablero como 13x13 o 9x9, generalmente por principiantes o jugadores que desean juegos más cortos.
+des08	container-drink-tea LI at table .	2634276	The teapot is on the table.	La tetera está en la mesa.
+des09	because that , MA no at place-learn at day-before .	41425	That's why I was absent from school yesterday.	Por eso falté a la escuela ayer.
+des10	machine-think-flat this LI expensive much .	6330590	This tablet is very expensive.	Esta tablet es muy cara.
+des11	girl at picture LI wear clothes-head-king of flower , no gold .	22076	The girl in the picture is wearing a crown not of gold but of flowers.	La chica de esta imagen lleva una corona, no de oro, sino de flores.
+des12	soul-magic LI outside container-drink .	7323725	The genie is out of the bottle.	El genio está fuera de la botella.
+des13	GA build road .	4664798	The road was under construction.	La carretera estaba en construcción.
+des14	clothes-leg this LI big too .	60958	These trousers are too large.	Estos pantalones son demasiado grandes.
+des15	this LI place CO GA born =Tom at .	1027265	This is the place where Tom was born.	Este es el lugar donde nació Tom.
+des16	room LI full with flower .	319568	The room is full of flowers.	La habitación está llena de flores.
+des17	two this LI no two-love .	11136021	These two are not a couple.	Estos dos no son una pareja.
+des18	problem LI this : boy MO LI no want go place-learn .	243449	The trouble is that my son does not want to go to school.	El problema es que mi hijo no quiere ir a la escuela.
+des19	GA write fast thing-write , so LI likely full with do-wrong .	1730930	The composition has been written hurriedly, so it's probably full of errors.	La redacción ha sido escrita con prisas, así que probablemente esté llena de errores.
+des20	car-community LI can carry person three ten .	60682	The bus is capable of carrying thirty people.	En este autobús caben treinta personas.
+soc06	please , TE show MO clothes-long that q ?	52318	Would you please show me that skirt?	¿Podría mostrarme esa falda, por favor?
+soc07	please no cry .	1521	Please don't cry.	Por favor, no llores.
+soc08	please explain MO rule .	250096	Please explain the rule to me.	Acláreme la regla, por favor.
+soc09	DA request-come two-love ten to celebrate .	248856	We invited ten couples to the party.	Invitamos a diez matrimonios a la fiesta.
+soc10	go say goodbye to GO before GI leave .	694090	Go say goodbye to them before they leave.	Ve a decirles adiós antes de que se vayan.
+soc11	please no leave bag-travel TO alone .	917569	Please do not leave your luggage unattended.	Por favor, no deje su equipaje desatendido.
+soc12	MI want hear tell TO . continue , please .	2498788	I want to hear your story. Go on, please.	Quiero oír tu historia. Vamos, por favor.
+soc13	please go place-learn .	1222637	Please go to school.	Vete a la escuela, por favor.
+soc14	no , thank TO .	31390	No, thank you.	No, gracias.
+soc15	GA write above table-music : please no shoot person-table-music . LI do all CO LI can .	411120	Over the piano was printed a notice: Please do not shoot the pianist. He is doing his best.	Sobre el piano había una nota impresa: Por favor, no disparen al pianista. Lo está haciendo lo mejor que puede.
+soc16	slow , please .	532687	Slowly, please.	Despacio, por favor.
+soc17	celebrate LI after work .	680102	There's a party after work.	Hay una fiesta después del trabajo.
+soc18	sorry , but MI must go house-play-body .	703149	I'm sorry, but I have to go to the gym.	Lo siento pero tengo que ir al gimnasio.
+soc19	person CA say word last that , please leave now .	47816	Whoever made that last comment, please leave now.	Quien sea que haya hecho el último comentario, por favor váyase ahora.
+soc20	please come house fast like GI can .	39526	Please come home as quickly as possible.	Por favor vuelve a casa tan rápido como puedas.
+neg06	DA no can buy paper-travel , so DA no go show-music .	464446	We weren't able to buy tickets, so we didn't go to the concert.	No pudimos comprar entradas, así que no fuimos al concierto.
+neg07	LA give money to boy LO each .	300944	He gave money to each of his sons.	Él le dio dinero a cada uno de sus hijos.
+neg08	MI have money time three more from TO .	430206	I've got three times more money than you.	Tengo tres veces más dinero que vosotros.
+neg09	father MO LA often say time LI money .	318931	My father used to say that time is money.	Mi padre solía decir que el tiempo es oro.
+neg10	TI want get money much what ?	680767	How much money do you want to earn?	¿Cuánto dinero quieres ganar?
+neg11	why TA buy car this ?	4269259	Why did you buy this car?	¿Por qué compraste este coche?
+neg12	LI rich . LI no need money !	2088	He's rich. He doesn't need money!	Es rico, ¡no necesita dinero!
+neg13	place-buy-big CO all know most LI also expensive most .	1284216	The most famous supermarket is also the most expensive.	El supermercado más famoso es también el más caro.
+neg14	only thing CO GI ask now LI this : how DU get money enough for pay paper-pay .	1898208	The only question now is how we're going to get enough money to pay our bills.	La única pregunta ahora es ¿cómo vamos a conseguir suficiente dinero para pagar nuestras deudas?
+neg15	" TU do what with money ? " police LA ask .	238393	\\\"What are you going to do with the money?\\\", asked the policeman.	\\\"¿Qué vas a hacer con el dinero?\\\" preguntó el policía.
+neg16	TA no need buy book .	606324	You didn't need to buy the book.	No necesitabas comprar el libro.
+neg17	money LI god of person all .	4089808	Money is the god of the human race.	El dinero es el dios de la raza humana.
+neg18	MI can buy two .	2300636	I can buy two.	Yo puedo comprar dos.
+neg19	MA no buy book that .	929068	I didn't buy that book.	No compré ese libro.
+neg20	love LI strong , but money LI strong more .	1941015	Love is strong, but money is stronger.	El amor es poderoso, pero más poderoso es el dinero.
+emo06	message-paper TO LA happy MO .	17074	Your letter made me happy.	Tu carta me hizo feliz.
+emo07	MI no worry even few about lose work MO .	3795203	I'm not the least bit worried about losing my job.	Yo no estoy en absoluto preocupado de perder mi trabajo.
+emo08	thing some LI make hurt TO LI bad more q ?	9849651	Is there anything that makes your pain feel worse?	¿Hay alguna cosa que te empeore el dolor?
+emo09	child-king LA ask to girl small why LI cry .	1387883	The prince asked the little girl why she was crying.	El príncipe le preguntó a la chica por qué lloraba.
+emo10	MI can feel LO at heart MO .	2300698	I can feel it in my heart.	Puedo sentirlo en mi corazón.
+emo11	LI pride much self .	7382371	She's very proud of herself.	Está muy orgullosa de sí misma.
+emo12	=Tom LI hate name LO .	2647951	Tom hates his name.	Tom odia su nombre.
+emo13	no fear say what TI think .	10267815	Don't be afraid to say what you think.	No tenga miedo de decir lo que piensa.
+emo14	MI love speak LO .	3098716	I love talking to her.	Amo hablar con ella.
+emo15	MI love walk side river .	1083979	I love walking along the river.	Me encanta caminar por el río.
+emo16	LI pride LI person-art .	295763	He is proud that he is an artist.	Está orgulloso de ser un artista.
+emo17	TI must know how forgive for become happy .	8878457	You must know how to forgive to be happy.	Debes saber perdonar para ser feliz.
+emo18	MI think LI envy TO .	2335167	I think she's jealous of you.	Creo que ella tiene celos de ti.
+emo19	woman young this LI love MO !	12066235	This young lady loves me!	¡Esta joven me ama!
+emo20	TI no feel guilty by way some , yes q ?	631006	Don't you feel in some way responsible?	¿No te sientes de alguna manera responsable?
+tec06	thing like this LA become science other CI give answer for problem of live true .	devtest681	Such things have become separate disciplines, which focus on providing solutions to real life problems.	Estas cuestiones se han vuelto disciplinas separadas, enfocadas en ofrecer soluciones a problemas de la vida real.
+tec07	road-pull LA only wood flat line-same . but GA allow horse CI pull GO closer LI go fast more and pull thing heavy more from road opp-flat few of time that .	devtest558	Although wagonways merely consisted of parallel planks of wood, they allowed horses pulling them to achieve greater speeds and pull larger loads than on the slightly more rough roads of the day.	Aun cuando los rieles de los carros estaban hechos de simples tablas paralelas de madera, permitían que los caballos que jalaban de ellos lograran una mayor velocidad y arrastraran cargas más pesadas que en los caminos un poco más escabrosos del día.
+tec08	system cord-feel LI make body LI always same by send energy through body all , so blood LI continue flow without problem .	dev579	The Nervous System maintains homeostasis by sending nerve impulses through out the body to keep the flow of blood going as well as undisturbed.	El sistema nervioso mantiene la homeostasis a través de impulsos nerviosos que envía a todo el cuerpo para que el flujo sanguíneo corra sin interrupciones.
+tec09	space under bridge LI high =meter ten five . GA end build at month eight year two thousand ten one , but LA no open to car until month three year two thousand ten seven .	devtest743	The vertical clearance under the bridge is 15 meters. Construction was completed in August 2011, it didn't open to traffic until March 2017.	Debajo del puente hay un espacio libre de 15 metros y, si bien su construcción fue terminada en agosto de 2011, no se habilitó para el tránsito sino hasta marzo de 2017.
+tec10	animal LI at world all . GI dig ground , swim at sea , and fly at sky .	dev594	Animals are found all over the earth. They dig in the ground, swim in the oceans, and fly in the sky.	Los animales pueden ser hallados en cualquier rincón del planeta: cavan en el suelo, nadan en los océanos y vuelan los cielos.
+tec11	change of plan-live LI can have effect different some . effect LI depend kind of change , and property-important of part CI change , and if part-live CI change LI part-live of seed .	devtest602	Mutations can have a variety of different effects depending on the type of mutation, the significance of the piece of genetic material affected and whether the cells affected are germ-line cells.	En función del tipo de mutación, de la significancia del trozo de material genético afectado y de si involucra células germinales, la mutación puede tener diversos efectos.
+tec12	idea-science-must of science-tool LI word CI include idea wide at use , from push of science-tool to mean exact : cause under CI connect rule science and show GO at science-tool LI drive time-after person all .	devtest481	Technological determinism is a term that encompasses a wide range of ideas in practice, from technology-push or the technological imperative to a strict sense that human destiny is driven by an underlying logic associated with scientific laws and their manifestation in technology.	El determinismo tecnológico es un concepto que comprende, pragmáticamente, un gran abanico de ideas, desde el impulso o imperativo tecnológico hasta un sentido estricto de que existe una lógica subyacente que impulsa el destino de la humanidad y que se relaciona con las leyes de la ciencia y cómo se ven plasmadas en la tecnología.
+tec13	phone moon-machine LI often no can take place of phone-carry , because TI must stay outside with line see clear to moon-machine for call .	devtest910	A satellite phone is not generally a replacement for a mobile phone, as you have to be outdoors with clear line of sight to the satellite to make a phone call.	Un teléfono satelital no puede equipararse a un teléfono móvil, porque, para realizar una llamada, se debe estar al aire libre y con línea de visión despejada hacia el satélite.
+tec14	plant LI make gas-live CO person LI breathe , and GI take gas-fire CO person LI breathe outside ( mean push air outside ) .	devtest378	Plants make oxygen which humans breathe, and they take in carbon-dioxide which humans exhale (that is, breathe out).	Las plantas generan el oxígeno que las personas respiran y absorben el dióxido de carbono que ellas exhalan (que despiden).
+tec15	GI can change LO for make LO simple read and also with color much or few like GI want .	dev507	It can be customized to make it easy to read and also with as much or little color as desired.	Es posible personalizarlo para que sea de fácil lectura y, también, regular la presencia de color, según se prefiera.
+tec16	=Norway , =Sweden and =New_Zealand LI same like this , but from other LI special enough ( at =Netherlands , number LI one to four ten ) .	devtest921	This is matched by Norway, Sweden and New Zealand, but otherwise quite unique (e.g. in the Netherlands the figure is one to forty).	Lo mismo ocurre en Noruega, Suecia y Nueva Zelanda, pero, sacando ello, es bastante único (p. ej., en los Países Bajos la relación es de uno cada cuarenta).
+tec17	morning each , person LI leave city-small by car for go place-work , and other CI go work at place CO GA now leave LI pass GO .	devtest607	Every morning, people leave small country towns in cars to go their workplace and are passed by others whose work destination is the place they have just left.	Cada mañana, las personas abandonan pequeños pueblos en sus automóviles para ir hacia sus trabajos y suelen cruzarse con otras cuyos empleos se encuentran en el lugar del que acaban de salir.
+tec18	person LI animal property-can most far at read mind other .	dev629	Humans are by far the most talented species in reading the minds of others.	Los seres humanos son, por mucho, la especie con más talento para leer la mente de otros.
+tec19	place-buy corner each LI full with group opp-clear of paper-hard phone CO GI pay before . GI can use LO from phone-pay or phone normal .	dev921	Every corner store is filled with a confusing array of pre-paid phone cards that can be used from pay phones or ordinary telephones.	En las tiendas de cada esquina hay una enorme y confusa variedad de tarjetas de telefonía prepagas que pueden utilizarse en teléfonos públicos o comunes.
+tec20	water-big =Onega LI also connect =Volga , so GI still can come from sea =Caspian through =Russia .	dev947	Lake Onega is also connected to Volga, so coming from the Caspian Sea through Russia is still possible.	Gracias a que el lago Onega también se une con el Volga, se puede acceder a él desde el mar Caspio, pasando por Rusia.
+cie06	" LU move above sand-sea west =California north and LU light sky from =California through =Oregon middle , through =Nevada and =Idaho , to =Utah , " =Tom =Duxbury CI boss of plan-work =Stardust closer LA say .	dev111	“It will move over the west coast of northern California and will light the sky from California through central Oregon and on through Nevada and Idaho and into Utah,” Tom Duxbury, Stardust's project manager said.	«Se desplazará por la costa oeste del norte de California y llenará el cielo de luz desde California pasando por el centro de Ohio y luego a través de Nevada e Idaho, hasta Utah», afirmó Tom Duxbury, gerente del proyecto de Stardust.
+cie07	=Wayne =Hale =Jr CI boss of plan-work ship-space =NASA closer LA say material-air LA fall " after time CO DI fear " .	devtest246	NASA's shuttle program chief N. Wayne Hale Jr. said the foam had fallen \\\"after the time we are concerned about.\\\"	N. Wayne Hale Jr., al mando del programa de transbordadores de la NASA, declaró que la espuma se había caído «en forma posterior al momento sobre el cual se centra nuestra preocupación». 
+cie08	place-stop LA keep place LO , but LA lose wheel-property-equal early more at work place-stop space , until end walk-space .	dev264	The station maintained its attitude, despite the loss of a gyroscope earlier in the space station mission, until the end of the spacewalk.	A pesar de haber perdido un giroscopio previamente en la misión de la estación espacial, la misma mantuvo su altitud hasta que se completó la caminata espacial.
+cie09	" LU do like water . LI clear like water . "	dev236	\\\"It's going to behave like water. It's transparent just the way water is.	Se comportará igual que el agua. Es transparente, tal como lo es el agua.
+cie10	with ice CI push , situation weather strong most LI also make save LI difficult .	dev84	In addition to the crushing ice, extreme weather conditions have been hampering rescue efforts.	Los esfuerzos de rescate no solo se han frustrado a causa del devastador hielo, sino también debido a las condiciones climáticas extremas.
+cie11	LA choose this because woman and man much LA send LO word good , and GA request LO think : property-healthy LI need medicine CI stop born .	devtest131	She came to this conclusion due to the multitude of positive comments and encouragement sent to her by both female and male individuals urging that contraception medication be considered a medical necessity.	Concluyó esto en base al gran número de comentarios positivos y alentadores de parte de mujeres y hombres instando a que los medicamentos anticonceptivos fueran considerados como una necesidad sanitaria.
+cie12	=Liggins LA follow way-foot father LO and come inside way-work medicine .	devtest314	Liggins followed in his father’s footsteps and entered a career in medicine.	Liggins siguió el mismo camino que su padre y comenzó a estudiar medicina.
+cie13	knife-foot nth two LO LA big more , so GA give LO name =Hesperonychus , LI mean " knife-foot west " .	dev83	Its second claw was larger, giving rise to the name Hesperonychus which means \\\"western claw.\\\"	Su segunda garra era más grande y de allí surgió el nombre Hesperonychus, cuyo significado es «garra occidental».
+cie14	=Leonov CO GI also know like " person-space number ten one " closer LA part group first person-space of =Soviet =Union .	dev252	Leonov, also known as \\\"cosmonaut No. 11\\\", was part of the Soviet Union's original team of cosmonauts.	Leonov, también llamado el «cosmonauta n.º 11», integró la tripulación original de cosmonautas de la Unión Soviética.
+cie15	group-help property-healthy =Mangola , =Medecines =Sans =Frontieres and group property-healthy world LI say disease this LI bad most from disease all CO GA record at country .	devtest150	The medical charity Mangola, Medecines Sans Frontieres and the World Health Organisation say it is the worst outbreak recorded in the country.	La asociación benéfica de medicina Mangola, Médicos Sin Fronteras y la Organización Mundial de la Salud lo califican como el peor brote registrado en el país.
+cie16	part-city nth nine CA have water until high foot two ten at wind-bad =Katrina closer LI now at water high middle-body because water LA pass above wall-water near .	devtest83	The Ninth Ward, which saw flooding as high as 20 feet during Hurricane Katrina, is currently in waist-high water as the nearby levee was overtopped.	Debido al desborde del dique que está cerca del Noveno Distrito, el agua llega hasta la cintura actualmente en ese lugar, que ya había sufrido inundaciones de hasta 20 pies a causa del huracán Katrina.
+cie17	start-disease LA make government =India do work like send person-catch pig to place sick much , give net insect thousand some , and throw poison insect .	devtest114	The outbreak has prompted the Indian government to undertake such measures as deployment of pig catchers in seriously affected areas, distributing thousands of mosquito curtains and spraying pesticides.	El brote ha conducido a las autoridades de la India a adoptar medidas como el despliegue de cazadores de cerdos, la entrega entre la población de miles de cortinas antimosquitos y la utilización de pesticidas en las zonas más afectadas.
+cie18	while GA ask LO father LA say what , LA answer " LA no can say thing , LA only stand there and opp-open eye " .	dev235	When asked what the father said, she answered \\\"He couldn't say a thing - he just stood there blinking.\\\"	Cuando le preguntaron qué había dicho el padre, ella contestó «No pudo decir ni una palabra, se quedó allí parado y parpadeando».
+cie19	=Luno LA have inside thing-fire container-=meter hundred two ten to hundred six ten while LA break , and wind and wave big LA push LO to wall-wave .	dev294	The Luno had 120–160 cubic metres of fuel aboard when it broke down and high winds and waves pushed it into the breakwater.	Cuando se produjo la avería, el Luno llevaba 120-160 metros cúbicos de combustible a bordo y los vientos fuertes y las olas lo arrastraron contra el espigón.
+cie20	house-heal LA follow rule for control poison-live , include separate person-sick from other for no give poison-live to other .	devtest211	The hospital has followed protocol for infection control, including separating the patient from others to prevent possible infection of others.	El hospital ha respetado el protocolo de control de infecciones, incluido el distanciamiento del paciente de los demás para prevenir posibles infecciones.
+com06	property-different of =Facebook and =Twitter LI this : =Twitter LI serve write opp-long .	515406	The difference between Facebook and Twitter is that Twitter is a microblogging service.	La diferencia entre Facebook y Twitter es que Twitter es un servicio de microbitácoras.
+com07	=Tom LA no guess =Mary LE can play good much cord-music .	1029330	Tom didn't expect that Mary would be able to play the harp so well.	Tom no esperaba que Mary pudiera tocar tan bien el harpa.
+com08	information-hide of discuss =Hegel LI at end only this : LI say against science-god by science-soul for say against science-soul by science-god .	410817	The secret of Hegel's dialectic lies ultimately in this alone, that it negates theology through philosophy in order then to negate philosophy through theology.	El secreto de la dialéctica de Hegel reside a fin de cuentas sólo en esto, que niega la teología por medio de la filosofía para luego negar la filosofía por medio de la teología.
+com09	LA say LI need-food and LI want go house for eat-evening .	64955	He said that he was hungry, and that he wanted to go home to dinner.	Él dijo que tenía hambre, y que quería ir a casa a cenar.
+com10	if TI no want go celebrate that , TI no must go .	941254	If you don't want to go to that party, you don't have to.	No tienes que ir a esa fiesta si no quieres.
+com11	time last CO MA meet =Steve and =Glen , friend place-learn-high MO from =Canton , LA at place-eat bread-sweet-flat before year some .	10647516	The last time that I met my university buddies Steve and Glen, both Cantonese, was in a pancake house, some years ago.	La última vez que quedé con mis amigos de universidad Steve y Glen, ambos cantoneses, fue en una panquequería, hace unos años.
+com12	MA learn woman CO MA think LI person-care LI true person-heal .	388585	I found out that the woman I thought was a nurse was actually a doctor.	Me di cuenta que la mujer que pensaba era enfermera en realidad era médico.
+com13	person some LI hope become person-protect only for can carry weapon by rule .	12243967	There are people who dream of being bodyguards just to be able to carry a weapon legally.	Hay gente que sueña con ser escolta solamente para poder cargar un arma legalmente.
+com14	time MO at =Mexico LA difficult because MA no can understand language =Spain all .	31835	I had a difficult time in Mexico because I couldn't understand all of the Spanish.	Pasé muchas dificultades en México debido a que no podía entender del todo el español.
+com15	DI often no understand DI need other much what .	23229	We often fail to realize the extent to which we depend on others.	A menudo no nos damos cuenta del grado en que dependemos de los otros.
+com16	=Socrates LA often say , " MI know MI no know thing , but person much LI no know GI no know thing . "	1513339	Socrates used to say, \\\"I know that I know nothing, but many people don't know that they know nothing.\\\"	Socrates decía, \\\"Sé que no sé nada, pero mucha gente no sabe que no saben nada.\\\"
+com17	LI important : exchange LI good for TO after time long , so GI must plan .	10282904	It is important to make sure that any exchanges are to your advantage in the long term, so planning is vital.	Es importante asegurarse de que cualquier intercambio le resulte ventajoso a largo plazo, por lo que la planificación es vital.
+com18	MI alone , property-far from body to body LI big like property-far from soul to soul .	2474438	I'm alone, the distance that stretches from body to body, is as great as that from soul to soul.	Estoy solo, la distancia que va de cuerpo a cuerpo, es tan grande como la que hay de alma a alma.
+com19	child-king LI say beautiful LU save world ! and MI say LI have idea like play because LI love .	918769	The prince says that the world will be saved by beauty! And I maintain that the reason he has such playful ideas is that he is in love.	¡El príncipe dice que el mundo será rescatado de la belleza! Y yo les aseguro que porque él se enamoro ahora tiene esas ideas juguetonas.
+com20	if TI no do thing CO MI order TO do , MI no can answer for effect .	2287007	If you don't do what I tell you to do, I can't be responsible for the consequences.	Si no haces lo que te digo, no me puedo hacer responsable de las consecuencias.
+con31	person-own house LA order LO leave because LA no pay pay-use .	24095	The landlord told him to leave because he hadn't paid his rent.	El casero le dijo que se fuera porque no había pagado el alquiler.
+con32	=calorie LI number exact of energy CI at food .	63466	The calorie is an exact measure of the energy in food.	La caloría es una medida exacta de la energía en los alimentos.
+con33	because LA feel sick .	20296	Because she felt sick.	Porque se sentía enferma.
+con34	man CI hurt LA heal at day three .	2268670	The wounded man recovered in three days.	El herido se curó en tres días.
+con35	LA make spouse LO remember wake LO at hour seven morning .	296785	He reminded his wife to wake him up at 7:00 a.m.	Él recordó a su mujer que le tenía que despertar a las siete de la mañana.
+con36	LA go low and rise money .	315225	She bent down and picked up the coin.	Ella se agachó y recogió la moneda.
+con37	do-like_v MO LI this : cook .	251152	My hobby is to cook.	Mi pasatiempo es cocinar.
+con38	when =Tom LA leave =Boston ?	1023765	When did Tom leave Boston?	¿Cuándo dejó Boston Tom?
+con39	container-clean LA full with hair !	10074179	The washbasin was full of hair!	¡El lavabo estaba lleno de pelos!
+con40	person-care LA give TO medicine-sleep .	3151292	The nurse gave you a sedative.	La enfermera te dio un sedante.
+psn31	mother MO LA start sing without warn .	63977	All of a sudden, my mother began to sing.	De repente, mi madre comenzó a cantar.
+psn32	mother MO LA grow poor much .	12421889	My mother grew up very poor.	Mi madre creció en extrema pobreza.
+psn33	MI live at =Milan .	500293	I live in Milan.	Vivo en Milán.
+psn34	do-like_v MO LI this : gather paper-pay-message .	251146	My hobby is stamp collecting.	Mi afición es coleccionar sellos.
+psn35	name MO LI =Hase .	638756	My name is Hase.	Me llamo Liebre.
+psn36	mother MO LA buy MO wheel-two new .	779527	My mother bought me a new bicycle.	Mi madre me compró una bicicleta nueva.
+psn37	spouse MO pay money like ME man rich most at city .	244131	My wife spends money as if I were the richest man in town.	Mi esposa gasta dinero como si yo fuera el hombre más rico en la ciudad.
+psn38	spouse MO think MI crazy .	2736557	My wife thinks I'm crazy.	Mi mujer piensa que estoy loco.
+psn39	mother MO never rise early .	320650	My mother never gets up early.	Mi madre nunca se levanta temprano.
+psn40	place-learn DO LI old year eight ten .	247485	Our school is 80 years old.	Nuestra escuela tiene 80 años.
+prg31	=Tom LI good q ?	1841483	Is Tom all right?	¿Tom está bien?
+prg32	TA understand MO q ?	1003492	Did you understand me?	¿Me entendiste?
+prg33	who LU take place mother LO ?	276379	Who will take the place of his mother?	¿Quién reemplazará a su madre?
+prg34	TE want hear more q ?	2013096	Would you like to hear more?	¿Te gustaría oír más?
+prg35	=Tom LI from where ?	5576968	Where is Tom from?	¿De dónde es Tom?
+prg36	place-buy-medicine LI near q ?	1078081	Is there a pharmacy nearby?	¿Hay una farmacia cerca?
+prg37	=MILF mean what ?	2496876	What's the meaning of MILF?	¿Cuál es el significado de MILF?
+prg38	what LA do ?	5228982	What did he do?	¿Qué hizo él?
+prg39	TI can count value-money whole of travel q ?	325557	Can you work out the total cost of the trip?	¿Puedes calcular el costo total del viaje?
+prg40	grass LI green only at season-hot q ?	12055673	Is the grass green only in the summer?	¿La hierba es verde sólo en verano?
+ins31	carry MO glass alcohol-grain .	3634777	Bring me a glass of beer.	Tráeme un vaso de cerveza.
+ins32	no opp-win LO .	284416	Don't disappoint him.	No le decepciones.
+ins33	hold cord .	29440	Hold the rope.	Sujeta la cuerda.
+ins34	no forget stop machine-film before TI go sleep .	7775621	Don't forget to turn off the TV before you go to sleep.	No te olvides de apagar la tele antes de irte a dormir.
+ins35	no go near too to water-big-small for TO no fall inside .	325183	Don't go too close to the pond so that you won't fall in.	No te acerques demasiado al estanque para que no te vayas a caer en él.
+ins36	stop dig nose TO .	7967802	Stop picking your nose.	Deja de hurgarte en la nariz.
+ins37	stop lie TI no know answer .	1860595	Stop pretending you don't know the answer.	Deja de fingir que no conoces la respuesta.
+ins38	please tell MO if TI find do-wrong-write or word CI no have .	2810741	Please let me know if you find any typos or missing words.	Por favor dime si encuentras algún error mecanográfico o palabras que se hayan saltado.
+ins39	take car-pay to house-travel .	33354	Take a taxi to the hotel.	Toma un taxi al hotel.
+ins40	DO become full-alcohol .	1891276	Let's get drunk.	Emborrachémonos.
+nar31	LI happy about thing good new CO LA do .	448690	He is happy about the progress he has recently made.	Él está contento por el avance que ha hecho en el último tiempo.
+nar32	=Tom LA hear =Mary LA get poison-live-cold .	1177591	Tom heard that Mary had caught a cold.	Tom escuchó que Mary se había resfriado.
+nar33	LA clear GA lie .	425586	It was obvious that they had lied.	Fue obvio que habían mentido.
+nar34	night last , fire LA at city this .	30163	There was a fire in this city last night.	Hubo un fuego en esta ciudad anoche.
+nar35	=Tom LA tell MO LI no have money much .	5777170	Tom told me he didn't have much money.	Tom me dijo que no tenía mucho dinero.
+nar36	LA choose at point-time same .	962514	He made up his mind right away.	Él se decidió de inmediato.
+nar37	LA come to =Tokyo while LA old year ten eight .	464656	She came to Tokyo when she was eighteen years old.	Ella vino a Tokio cuando tenía dieciocho años.
+nar38	man CO TA meet at day-before LA sir =Brown .	473954	The man you met yesterday was Mr Brown.	El hombre con el que te encontraste ayer era el señor Brown.
+nar39	car-fly LA rise before minute ten .	44359	The airplane took off ten minutes ago.	El avión despegó hace diez minutos.
+nar40	group big person-learn LA wait at front house-book .	270693	There was a crowd of students waiting in front of the library.	Había una multitud de estudiantes esperando en frente de la biblioteca.
+des31	lose big most for person-without-god end at place-god .	753321	The biggest defeat for an atheist is ending up in paradise.	La mayor derrota para un ateo es terminar en el paraíso.
+des32	number-=atom of metal LI two ten six .	1544466	The atomic number for iron is 26.	El número atómico del hierro es 26.
+des33	message-paper LA for MO .	2268371	The letter was addressed to me.	La carta venía destinada a mí.
+des34	container-drink alcohol-fruit opp-full three LA at table .	3454099	There were three empty wine bottles on the table.	Había tres botellas de vino vacías sobre la mesa.
+des35	break world-near LI big .	11426731	The destruction of the environment is big.	La destrucción del medio ambiente es grande.
+des36	LI certain GA die LO .	1266905	There is no doubt that he was murdered.	No hay lugar a dudas de que él fue asesinado.
+des37	way good most for guess time-after LI this : self make LO .	966228	The best way to predict the future is to create it yourself.	La mejor manera de predecir el futuro es crearlo por ti mismo.
+des38	tell-hear LI only true too .	49587	The rumor is only too true.	El rumor es muy cierto.
+des39	LI old year hundred .	2706948	It is 100 years old.	Tiene cien años.
+des40	that LI no only thing CO MI must do .	10193649	That's not the only thing I have to do.	Eso no es lo único que tengo que hacer.
+tec31	search-know of mind-machine LI include make machine for do work by self CI need property-smart .	devtest679	Research in AI involves making machines to automate tasks that require intelligent behavior.	La investigación en el campo de la IA supone el desarrollo de máquinas a fin de automatizar tareas que requieren un comportamiento inteligente.
+tec32	travel nature LI pull person CI want visit area nature for like_v nature , with plant and animal .	devtest604	Nature-based tourism attracts people interested in visiting natural areas for the purpose of enjoying the scenery, including plant and animal wildlife.	El turismo basado en la naturaleza suele atraer a gente interesada en visitar áreas naturales para disfrutar del paisaje, lo que incluye la vida silvestre animal y vegetal.
+tec33	business news normal lie about goal of this , LI say LI for " avoid steal-make-same " .	dev908	The media companies routinely lie about the purpose of this, claiming that it is to \\\"prevent piracy\\\".	Las empresas de comunicación mienten repetidamente sobre su finalidad, asegurando que sirve para «prevenir la piratería».
+tec34	after year four , GA give paper-own of idea . LA paper-own first at world CO GA give for =MRI .	dev637	Four years later a patent was granted, which was the world's first patent issued in the field of MRI.	Después de cuatro años se le otorgó una patente, la primera que se emitía a nivel mundial relacionada con la resonancia magnética.
+tec35	=Robert =Hooke , person-science live from =England , LA see shape-four small at wood-opp-hard with tool-see-small .	dev598	Robert Hooke, a biologist from England, saw small squares in cork with a microscope.	Analizando un corcho con un microscopio, Robert Hooke, un biólogo inglés, observó pequeños cuadrados en su estructura.
+tec36	wind-bad big much this have wind until =kilometer four hundred eight ten per hour ( =meter hundred three ten three per =second , =mile three hundred per hour ) .	dev583	These monster storms have winds up to 480 km/h (133 m/s; 300 mph).	Estas colosales tormentas traen ráfagas de hasta 480 km/h (133m/s; 300 mph).
+tec37	machine-think all nearly CO GI use today LI depend change information CO GI write at shape number-two .	devtest577	Virtually all computers in use today are based on the manipulation of information which is coded in the form of binary numbers.	Actualmente, casi todas las computadoras funcionan en base a la manipulación de datos codificados bajo el sistema binario.
+tec38	part-body important most of system blood LI heart CI push blood .	dev366	The major organ of the circulatory system is the heart, which pumps the blood.	El corazón, que bombea la sangre, es el órgano más importante del sistema circulatorio.
+tec39	at take-child , parent born end rule-allow parent of self for group-two other can become parent of child .	devtest590	In an adoption, the birth parents terminate their parental rights so that another couple may parent the child.	En una adopción, los padres biológicos renuncian a sus derechos parentales para que una pareja distinta pueda hacerse cargo del niño.
+tec40	but net road of country all LI no good by money only for car few , so GI grow way new for small value-money of car .	devtest484	However, a nationwide road network is not economically viable for just a handful of cars, so new methods of production are developed to reduce the cost of car ownership.	Sin embargo, una red nacional de carreteras no es viable económicamente para un volumen reducido de automóviles, con lo cual se están diseñando nuevas técnicas de fabricación para reducir los costes de ser propietario de un vehículo. 
+cie31	after minute five , wind LI start come . after minute one nearly , wind arrive =kilometer seven ten per hour . then rain come , but LI strong much and big much so LI hit skin TO like needle . then rain-ice LA fall from sky , and person LA fear and shout and run above each-other .	devtest247	Five minutes into the display a wind starts rolling in, about a minute later, the wind is reaching 70km/h... then the rain comes, but so hard and so large that it slaps your skin like a needle, then hail fell from the sky, people panicking and screaming and running over each other.	Pasados cinco minutos del inicio del espectáculo, se desató un viento que, aproximadamente un minuto después, había alcanzado los 70 kilómetros por hora (...) luego llegó la lluvia, pero tan fuerte y tan densa que perforaba tu piel como una aguja. A continuación, cayó granizo del cielo; la gente, aterrorizada, gritaba y corría por encima de otros.
+cie32	=Stardust LU put record new of time all like ship-space fast most CI return to world , LU break record old CO GA put at month five year thousand nine hundred six ten nine while part-lead =Apollo ten LA return .	dev110	Stardust will set a new all-time record for being the fastest spacecraft to return to Earth, breaking the previous record set in May of 1969 during the return of the Apollo X command module.	Stardust impondrá un nuevo récord histórico por ser la nave espacial más rápida en retornar a la tierra, batiendo el anterior de mayo de 1969, que había sido alcanzado durante el regreso del módulo de comando Apolo X. 
+cie33	" from thing CO DI know , only world one show move more from =Titan , and name LO LI world , " =Stofan LA add .	dev238	As far as we know, there is only one planetary body that displays more dynamism than Titan, and its name is Earth,\\\" added Stofan.	«Por lo que sabemos hasta ahora, solo hay un planeta que presenta más dinamismo que Titán; se le llama Tierra», agregó Stofan. 
+cie34	at test =PALM , =ZMapp LA serve for control , LI mean person-science LA use LO for level-start and compare heal other three with LO .	devtest12	In the PALM trial, ZMapp served as a control, meaning scientists used it as a baseline and compared the three other treatments to it.	En el ensayo PALM, la función de Zmapp fue de control, es decir, que los científicos lo utilizaron como base y compararon con él los otros tres tratamientos.
+cie35	medicine =ZMapp LA give hope at start . but learn exact LA show LA help few more from thing CO GA want for avoid die .	devtest11	One antibody cocktail, ZMapp, initially showed promise in the field, but formal studies indicated it had less benefit than sought in preventing death.	Zmapp, un combinado de anticuerpos, tuvo un prometedor resultado de campo al principio, pero estudios los formales demostraron que era menos beneficioso de lo que se esperaba para prevenir la muerte.
+cie36	pig LI carry disease , then LI move to person through insect-blood .	devtest113	The disease is carried by pigs, which then migrates to humans through mosquitos.	Los cerdos son los portadores de la enfermedad, que luego migra a los humanos mediante los mosquitos.
+cie37	but part-hundred =XDR-TB at group whole person with =tuberculosis LI still seem low : person six thousand from person whole three hundred three ten thousand CI sick at point-time each at =Africa south .	devtest101	However, the percentage of XDR-TB in the entire group of people with tuberculosis still seems to be low; 6,000 of the total 330,000 people infected at any particular moment in South Africa.	De todas formas, el porcentaje de XDR-TB en el grupo total de enfermos de tuberculosis aún parece ser reducido: 6000 de un total de 333 000 individuos infectados en un momento particular en Sudáfrica.
+cie38	room-work weather =Iceland LA also tell shake-ground no at area =Hekla at hour four ten eight last .	dev290	The Icelandic Meteorological Office also reported no earthquake activity in the Hekla area in the past 48 hours.	Tampoco la Oficina Meteorológica de Islandia reportó actividad sísmica en Hekla durante las pasadas 48 horas.
+cie39	but GI no think GA cause hurt any to ship-space .	devtest245	However, they are not thought to have caused any damage to the shuttle.	De todas formas, se cree que no han causado ningún daño al trasbordador.
+cie40	government LA also promise container-drink-small million some of medicine CI avoid disease-brain , LU help prepare group-rule property-healthy for year next .	devtest115	Several million vials of encephalitis vaccine have also been promised by the government, which will help prepare health agencies for next year.	Las autoridades también han garantizado varios millones de viales de la vacuna para luchar contra la encefalitis, lo que permitirá a las empresas sanitarias prepararse para el próximo año.
+soc31	if TI change place-live TO , please tell MO .	54526	If you change your address, please let me know.	Si cambia su dirección por favor hágamelo saber.
+soc32	please tell MO property-true .	38455	Please tell me the truth.	Por favor dime la verdad.
+soc33	please continue .	870628	Please continue.	Por favor continúe.
+soc34	person name =Henry LA want see TO .	885816	Someone named Henry wanted to see you.	Un tal Henry quería verte.
+soc35	sorry , but MI can open window q ?	264990	Excuse me, but may I open the window?	Disculpe, ¿le importaría si abro la ventana?
+soc36	when celebrate LU happen ?	50044	When will the party take place?	¿Cuándo se celebrará la fiesta?
+soc37	girl name =Kate LA come see TO .	62739	A girl named Kate came to see you.	Una muchacha llamada Kate vino a verte.
+soc38	please take clothes TO all CI above middle-body .	9851495	Please take off all of your clothes from the waist up.	Por favor, quítate toda la ropa de cintura para arriba.
+soc39	please wait MO .	4090002	Please wait for me.	Por favor, esperarme.
+soc40	person-serve , please carry MO water some .	19541	Waiter, please bring me some water.	Camarero, traígame un poco de agua por favor.
+neg31	MI must pay much what ?	436231	How much must I pay?	¿Cuánto tengo que pagar?
+neg32	LI opp-give much with money LO .	292056	He is very stingy with his money.	Él es muy tacaño.
+neg33	=guitar that LI expensive so MI no can buy LO .	68708	That guitar is so expensive that I can't buy it.	Esa guitarra es tan cara que no puedo comprarla.
+neg34	GA steal money some of =Tom from house-cloth LO .	1025545	Tom had some money stolen from his tent.	A Tom le robaron algo de dinero de su tienda.
+neg35	=Tom LI man difficult for control .	1025171	Tom is a hard man to deal with.	Tom es un hombre difícil de tratar.
+neg36	=Tom have money more from =Mary .	2713154	Tom has more money than Mary.	Tom tiene más dinero que Mary.
+neg37	GA pay paper-pay-edge-country .	2259597	They paid customs duties.	Pagaron derechos de aduana.
+neg38	MA no need money .	2859997	I didn't need money.	No necesité dinero.
+neg39	GI no sell LO .	1303026	They don't sell it.	Ellos no lo venden.
+neg40	please , TU lend MO tool-connect-paper q ?	33416	Will you please lend me a stapler?	¿Me pasas una engrapadora, por favor?
+emo31	person all love music q ?	32116	Does everybody love music?	¿A todo el mundo le gusta la música?
+emo32	MI no can feel leg MO .	1887127	I can't feel my legs.	No puedo sentir mis piernas.
+emo33	fruit =orange mean love happy while fruit-=orange-sharp mean love without answer .	499761	Oranges signify a happy love while lemons symbolize an unrequited one.	Las naranjas significan amor feliz, mientras que los limones son para el no correspondido.
+emo34	love LI thing-feel strong much .	11587932	Love is a very strong feeling.	El amor es un sentimiento muy fuerte.
+emo35	this LI time first CO MA lie to father MO , and MI shame self .	1685908	This is the first time I've ever lied to my father and I am ashamed of myself.	Es la primera vez que miento a mi padre y estoy avergonzado de mí mismo.
+emo36	person any LI can angry without feel much q ?	11046110	Can anybody be angry without excitement?	¿Alguien puede estar enojado sin excitación?
+emo37	MI hate GI take picture MO .	3331628	I hate being photographed.	Odio que me saquen fotos.
+emo38	GA worry about GI catch GO .	1687582	They were worried about getting caught.	Estaban preocupados por ser pillados.
+emo39	LI hate food-plant-red .	642662	He hates carrots.	Él odia las zanahorias.
+emo40	news opp-happy LA surprise much MO .	254620	I was shocked at the sad news.	Me quedé impactado por la triste noticia.
+com31	=Tom LI no know if =Mary LU go mountain or sand-sea .	1029145	Tom doesn't know if Mary will go to the mountains or to the beach.	Tom no sabe si Mary irá a la montaña o a la playa.
+com32	if TE know way all different for say " =hamburger " at =Belgium , LE make TO laugh much .	12808291	If you knew all the different ways to pronounce \\\"hamburger\\\" in Belgium, it would amuse you greatly.	Si usted conociera todas las formas diferentes de pronunciar \\\"hamburger\\\" en Bélgica, eso le haría mucha gracia.
+com33	MI hate part brain TO CI hurt TO , but MI love part-other LO .	9781339	I hate the parts of your brain that hurt you, but I love the rest of it.	Odio las partes de tu cerebro que te lastiman, pero amo lo demás.
+com34	DA no certain =Tom LE person kind what and if LE like_v live at house same with DO .	1092133	We were unsure what kind of person Tom would be and whether he would like living in the same house as us.	No estábamos seguros de qué clase de persona sería Tom ni si le gustaría vivir en la misma casa que nosotros.
+com35	insect-net LI property-can much so LI seem already end teach at science-build , science-material , art-build , and science information .	10677194	The spider is so proficient that it seems to have completed courses in structural engineering, chemistry, architecture, and information science.	La araña es tan competente que parece haber completado cursos de ingeniería estructural, química, arquitectura y ciencias de la información.
+com36	true , material medicine LI only part-material CI allow change CI heal at work body person .	10589224	In essence, a medicinal chemical is nothing more than a molecule that enables a therapeutic change in human physiology.	En esencia, una sustancia química medicinal no es más que una molécula que permite un cambio terapéutico en la fisiología humana.
+com37	before , person smart LA say , " if =Esperanto LI language opp-nature , then car MO LI horse opp-nature . "	586987	A wise man once said, \\\"If Esperanto is an artificial language, then my car is an artificial horse.\\\"	Un sabio dijo una vez: \\\"si el esperanto es una lengua artificial, mi coche es un caballo artificial.\\\"
+com38	GA move speak special to day next because weather bad .	280553	The special lecture was put off until the next day due to the bad weather.	La lectura especial fue pospuesta hasta el siguiente día debido al mal tiempo.
+com39	by information-hide , =Tom want country LO LI clean from thing country other all and return to time CO LI see like " time gold " LO .	5047221	Tom secretly wants his country to be purged of all foreign elements and return to a time that he views as its \\\"golden age.\\\"	Tom secretamente desea que su país sea purgado de todo elemento foráneo y regrese al tiempo, que él considera su \\\"época dorada\\\".
+com40	if TI want learn at =United =States , TI need get =visa person-learn .	31066	If you want to study in the United States, you need to get a student visa.	Si quieres estudiar en Estados Unidos, necesitas conseguir una visa de estudiante.

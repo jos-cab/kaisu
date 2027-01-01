@@ -1,0 +1,33 @@
+# Equivalence review of the queue, done on the seven-language table BEFORE any Kaisu translation was written.
+# D = same meaning as an earlier item (only a name, a synonym or an adverb changes); I = at least one language uses a different idiom;
+# M = at least one translation says something different. Differences of tense, politeness or person marking that add no content are tolerated.
+category	order	code	reason
+greetings	14	M	eo: "sorry that I love you"
+introductions	6	D	only the name changes (item 2)
+introductions	7	D	only the name changes (item 2)
+introductions	11	D	only the name changes (item 2)
+introductions	12	D	same meaning as item 4
+introductions	13	D	only the name changes (item 2)
+introductions	14	M	es: "man" instead of "boy"
+introductions	18	D	only the name changes (item 2)
+introductions	21	D	only the name changes (item 2)
+basic_needs	11	D	same meaning as item 5
+basic_needs	14	I	vi: a different proverb
+basic_needs	15	I	eo: a different proverb
+everyday_actions	16	D	item 12 without the adverb
+descriptions	9	M	vi: "more or less done"
+locations	8	I	tr, vi, zh: different proverbs
+locations	9	I	tr, vi: different proverbs
+relationships	3	M	vi: "never" instead of "not always"
+questions	16	M	tr: "siblings" instead of "sisters"
+negations	2	M	zh: adds "without permission"
+instructions	13	I	tr, vi: different idioms
+time	7	M	vi: "I" instead of "we"
+time	9	M	vi: omits "morning"
+time	12	I	vi: a different proverb
+cause	1	M	es: different letters
+cause	7	M	tr, vi: nine die instead of nine surviving
+cause	13	M	vi: "there is no problem without a solution"
+compound	6	M	zh: "often" instead of "always"
+compound	9	M	es: "must be able to lose"
+compound	13	M	zh: "look back" and "foresee"

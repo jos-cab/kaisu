@@ -1,0 +1,624 @@
+id,form,pronunciation,syllables,class,frame,field,definition_en,definition_es,gloss_es,example_gloss,example_en,example_es,related,per_million
+at,je,/je/,1,P,,relation,"In, on or at: where or when something is.",En: dónde o cuándo está algo.,en,cat LI at table .,The cat is on the table.,El gato está sobre la mesa.,~inside,24501.1
+to,woi,/woi̯/,1,P,,relation,"Toward an end point: a place, a receiver or a result.","Hacia un punto final: un lugar, quien recibe o un resultado.","a, hacia",MI go to house .,I go to the house.,Voy a la casa.,!from,8811.4
+from,cak,/t͡ʃak/,1,P,,relation,"Away from a starting point in place, time or order; also what something is compared with.","Desde un punto de partida en el lugar, el tiempo o el orden; también aquello con lo que se compara.","de, desde; que (al comparar)",LI come from house .,He comes from the house.,Viene de la casa.,!to,4012.7
+with,wan,/wan/,1,P,,relation,"In company with, or having with it.","En compañía de algo o de alguien, o teniéndolo consigo.",con,MI live with mother MO .,I live with my mother.,Vivo con mi madre.,!without,4847.1
+without,taun,/tau̯n/,1,P,,relation,"Not having, or not in company with.","Sin tener algo, o sin su compañía.",sin,LI drink coffee without sugar .,She drinks coffee without sugar.,Ella toma café sin azúcar.,!with,464.8
+for,lau,/lau̯/,1,P,w,relation,With someone or something as the goal or the one who benefits.,Con alguien o algo como meta o como quien se beneficia.,"para, por",this LI for TO .,This is for you.,Esto es para ti.,~goal !against,8327.5
+about,lain,/lai̯n/,1,P,,relation,With something as the subject of talk or thought.,Con algo como tema de lo que se dice o se piensa.,"sobre, acerca de",book CI about war LI long .,The book about war is long.,El libro sobre la guerra es largo.,~of,2199.7
+like,lal,/lal/,1,P,c,relation,"In the same way as, or similar to.","De la misma manera que algo, o parecido a ello.","como, parecido a",LI run like horse .,He runs like a horse.,Corre como un caballo.,~same,2789.9
+by,twan,/twan/,1,P,,relation,"Using something as the means, or done by someone.","Usando algo como medio, o hecho por alguien.","por, por medio de",MI go by car .,I go by car.,Voy en coche.,~with,1966.7
+through,twek,/twek/,1,P,,relation,From one end or side to the other.,De un extremo o lado al otro.,"a través de, por",LA walk through city .,She walked through the city.,Caminó por la ciudad.,~pass,971.3
+between,hjol,/hjol/,1,P,,relation,"In the space, time or relation that separates two or more things.","En el espacio, el tiempo o la relación que separa dos o más cosas.",entre,house LI between road two .,The house is between two roads.,La casa está entre dos caminos.,~middle,665.6
+against,bjok,/bjok/,1,P,,relation,"Opposed to, or pressing on.","En oposición a algo, o apretado contra ello.",contra,this LI against rule .,This is against the rules.,Esto va contra las reglas.,!for,389.3
+behind,kesi,/ke.si/,2,P,,relation,At the side opposite the front.,En el lado opuesto al frente.,detrás de,dog LI behind door .,The dog is behind the door.,El perro está detrás de la puerta.,!front,321.3
+front,don,/don/,1,P,,relation,At the side that something faces.,En el lado hacia el que algo mira.,delante de,car LI front house .,The car is in front of the house.,El coche está delante de la casa.,!behind,440.5
+above,hwai,/hwai̯/,1,P,,relation,Higher than something; on top of it.,Más alto que algo; encima.,"sobre, encima de",bird fly above sea .,The bird flies above the sea.,El pájaro vuela sobre el mar.,!under,2517.1
+under,hjun,/hjun/,1,P,,relation,Lower than something; below it.,Más bajo que algo; debajo.,debajo de,cat LI under bed .,The cat is under the bed.,El gato está debajo de la cama.,!above,933.6
+inside,buso,/bu.so/,2,P,,relation,Within the limits of something.,Dentro de los límites de algo.,dentro de,money LI inside bag .,The money is inside the bag.,El dinero está dentro de la bolsa.,!outside,263.1
+outside,tansa,/tan.sa/,2,P,,relation,Beyond the limits of something.,Más allá de los límites de algo.,fuera de,child play outside house .,The child plays outside the house.,El niño juega fuera de la casa.,!inside,176.4
+except,kisel,/ki.sel/,2,P,,relation,Leaving out.,Dejando fuera a alguien o algo.,"excepto, menos",all come except =Ana .,Everyone comes except Ana.,Vienen todos menos Ana.,~without !include,147.3
+per,jason,/ja.son/,2,P,,relation,For each unit of.,Por cada unidad de algo.,por (cada),car go =kilometer hundred per hour .,The car goes a hundred kilometers per hour.,El coche va a cien kilómetros por hora.,~each,119.1
+of,wak,/wak/,1,O,,relation,"Joins a noun to a longer description of it, or an event to its doer or owner.","Une un sustantivo con una descripción más larga, o un suceso con quien lo hace o con su dueño.",de,house of friend good LI big .,The good friend's house is big.,La casa del buen amigo es grande.,~about,4321.6
+and,wo,/wo/,1,C,,link,Joins things of the same kind; all of them count.,Une cosas de la misma clase; todas cuentan.,y,MI have dog and cat .,I have a dog and a cat.,Tengo un perro y un gato.,!or,18472.6
+or,lan,/lan/,1,C,,link,Joins choices; at least one counts.,Une opciones; al menos una cuenta.,o,TI want tea or coffee q ?,Do you want tea or coffee?,¿Quieres té o café?,!and,2626.3
+but,jai,/jai̯/,1,C,,link,Joins something that goes against what was just said.,Une algo que va en contra de lo que se acaba de decir.,"pero, sino",LI small but strong .,She is small but strong.,Ella es pequeña pero fuerte.,~and,5474.9
+if,jak,/jak/,1,P,c,link,In the case that; also whether.,En el caso de que; también «si» en las preguntas indirectas.,si,"if TI go , MI go .","If you go, I go.","Si tú vas, yo voy.",~while,3517.7
+while,hal,/hal/,1,P,c,link,"At the time of, or during.","En el momento de algo, o durante ello.","cuando, mientras, durante","while LA come , MA sleep .","When he came, I was sleeping.","Cuando él vino, yo dormía.",~time,1829.3
+because,hik,/hik/,1,P,c,link,With something as the cause.,Con algo como causa.,"porque, a causa de",MI stay because rain .,I stay because of the rain.,Me quedo por la lluvia.,~cause,1290.9
+so,join,/joi̯n/,1,P,c,link,With something as the result.,Con algo como resultado.,"así que, por eso","LI rain , so MI stay .","It is raining, so I stay.","Llueve, así que me quedo.",~because,2200.1
+before,hja,/hja/,1,P,c,link,"Earlier than, or earlier in an order.","Más temprano que algo, o antes en un orden.","antes de, hace",clean hand before eat .,Wash your hands before eating.,Lávate las manos antes de comer.,!after,1545.9
+after,wil,/wil/,1,P,c,link,"Later than, or later in an order.","Más tarde que algo, o después en un orden.","después de, tras",after work MI rest .,After work I rest.,Después del trabajo descanso.,!before,1416.9
+until,tain,/tai̯n/,1,P,c,link,"Up to a time or a limit, and no further.","Hasta un momento o un límite, y no más.",hasta,wait until MI come .,Wait until I come.,Espera hasta que yo venga.,~to,453.1
+no,joi,/joi̯/,1,X,,quantity,"Says that what follows it in the predicate is not so; after a noun, none at all.","Dice que lo que sigue en el predicado no es así; detrás de un sustantivo, «ninguno».","no, ningún",MA no eat .,I did not eat.,No comí.,!yes,12000
+all,wai,/wai̯/,1,K,,quantity,"The full number or amount, with nothing left out.","El número o la cantidad completa, sin dejar nada fuera.","todo, todos",all know this .,Everyone knows this.,Todos saben esto.,~whole,7245.8
+some,hau,/hau̯/,1,K,,quantity,"One or more, or an amount, not said exactly which.","Uno o más, o una cantidad, sin decir exactamente cuál.","algún, algunos, algo de",person some LI here .,Some people are here.,Hay algunas personas aquí.,~any,5749.6
+any,hwan,/hwan/,1,K,,quantity,No matter which one.,Sin importar cuál.,cualquiera,take book any .,Take any book.,Toma cualquier libro.,~some,1648.1
+much,jan,/jan/,1,K,,quantity,"In a large number, amount or degree.","En gran número, cantidad o grado.","mucho, muchos, muy",LI have money much .,He has a lot of money.,Tiene mucho dinero.,!few,5776.6
+few,luk,/luk/,1,K,,quantity,"In a small number, amount or degree.","En pequeño número, cantidad o grado.","poco, pocos",person few know .,Few people know.,Pocas personas lo saben.,!much,902.7
+more,hak,/hak/,1,K,,quantity,"In a greater number, amount or degree.","En mayor número, cantidad o grado.",más,MI want water more .,I want more water.,Quiero más agua.,!less,1959.7
+less,mun,/mun/,1,K,,quantity,"In a smaller number, amount or degree.","En menor número, cantidad o grado.",menos,this LI good less .,This is less good.,Esto es menos bueno.,!more,431.5
+most,hon,/hon/,1,K,,quantity,"In the greatest number, amount or degree.","En el mayor número, cantidad o grado.","el más, la mayoría",LI old most .,He is the oldest.,Él es el mayor de todos.,~more,846.0
+too,mjok,/mjok/,1,K,,quantity,More than is good or possible.,Más de lo que es bueno o posible.,demasiado,clothes LI big too .,The clothes are too big.,La ropa es demasiado grande.,~much,660.6
+enough,hen,/hen/,1,K,,quantity,As much as is needed.,Tanto como hace falta.,"bastante, suficiente",DI have food enough .,We have enough food.,Tenemos suficiente comida.,~too,835.6
+only,cun,/t͡ʃun/,1,A,,quantity,That and nothing else.,Eso y nada más.,"solo, solamente",MI have only one .,I have only one.,Tengo solo uno.,~also,4562.3
+also,lek,/lek/,1,A,,quantity,In addition; the same is so here.,Además; lo mismo vale aquí.,también,MI also want go .,I also want to go.,Yo también quiero ir.,~only,1389.6
+even,moin,/moi̯n/,1,A,,quantity,Against what one would expect.,Contra lo que se esperaría.,"incluso, hasta",even child know this .,Even a child knows this.,Hasta un niño sabe esto.,~also,807.5
+nearly,hwe,/hwe/,1,K,,quantity,"Close to an amount or a limit, not exactly.","Cerca de una cantidad o un límite, sin ser exacto.","casi, más o menos",minute ten nearly .,About ten minutes.,Unos diez minutos.,!exact,858.6
+pl,posa,/po.sa/,2,K,,quantity,More than one; used only when the number matters and is not clear.,Más de uno; se usa solo cuando el número importa y no está claro.,(plural) varios,friend pl MO LI here .,My friends are here.,Mis amigos están aquí.,~some,300
+nth,bol,/bol/,1,N,,quantity,"Before a number, makes it a place in an order.","Delante de un número, lo convierte en un lugar dentro de un orden.",(ordinal) -ésimo,this LI day nth three .,This is the third day.,Este es el tercer día.,~first,400
+opp,nal,/nal/,1,O,,quantity,"Before a word, turns it into its opposite.","Delante de una palabra, la convierte en su opuesto.",lo contrario de,road LI opp-long .,The road is short.,El camino es corto.,~no,1500
+each,hju,/hju/,1,K,,quantity,"Every one, taken separately.","Todos, tomados uno por uno.",cada,person each have name .,Each person has a name.,Cada persona tiene un nombre.,~all,643.6
+this,loi,/loi̯/,1,K,,pointer,"The one near the speaker, or the one just mentioned or about to be.","El que está cerca de quien habla, o lo que se acaba de decir o se va a decir.","este, esto",this LI good .,This is good.,Esto es bueno.,!that,8715.2
+that,can,/t͡ʃan/,1,K,,pointer,"The one away from the speaker, or mentioned before.","El que está lejos de quien habla, o lo que se dijo antes.","ese, aquel, eso",MI want that .,I want that one.,Quiero ese.,!this,4804.7
+other,wol,/wol/,1,K,,pointer,Not the one already meant.,No el que ya se dijo.,otro,give MO book other .,Give me another book.,Dame otro libro.,~different,2561.1
+self,hjal,/hjal/,1,K,,pointer,The same one as the subject.,El mismo que el sujeto.,"uno mismo, propio",LI see self .,She sees herself.,Ella se ve a sí misma.,~private,1658.1
+here,mja,/mja/,1,D,c,pointer,At the place of the speaker.,En el lugar de quien habla.,aquí,come here .,Come here.,Ven aquí.,!there,3275.3
+there,hil,/hil/,1,D,c,pointer,At a place away from the speaker.,En un lugar lejos de quien habla.,"allí, ahí",LI live there .,She lives there.,Ella vive allí.,!here,1414.5
+now,lak,/lak/,1,D,b,pointer,"At this time; before a predicate, in progress.","En este momento; delante del predicado, en curso.",ahora,MI now eat .,I am eating now.,Estoy comiendo ahora.,!then,2813.0
+then,hwa,/hwa/,1,D,c,pointer,"At that time, or next after that.","En ese momento, o a continuación.","entonces, luego",then LA leave .,Then she left.,Entonces ella se fue.,!now,1808.7
+what,jau,/jau̯/,1,W,,pointer,"Asks which thing, or which one of a kind.","Pregunta qué cosa, o cuál de una clase.","qué, cuál",TI want what ?,What do you want?,¿Qué quieres?,~who,8194.5
+who,hoin,/hoi̯n/,1,W,,pointer,Asks which person.,Pregunta qué persona.,quién,who come ?,Who is coming?,¿Quién viene?,~what,2380.6
+where,hjak,/hjak/,1,D,q,pointer,Asks at what place.,Pregunta en qué lugar.,dónde,TI live where ?,Where do you live?,¿Dónde vives?,~place,1535.6
+when,huk,/huk/,1,D,q,pointer,Asks at what time.,Pregunta en qué momento.,cuándo,when TU come ?,When will you come?,¿Cuándo vendrás?,~time,1096.0
+why,hjau,/hjau̯/,1,D,q,pointer,Asks for the cause.,Pregunta la causa.,por qué,why TI cry ?,Why are you crying?,¿Por qué lloras?,~because,1842.4
+how,wain,/wai̯n/,1,D,q,pointer,"Asks in what way, or in what state.","Pregunta de qué manera, o en qué estado.",cómo,how TI do this ?,How do you do this?,¿Cómo haces esto?,~way,2528.2
+q,hjan,/hjan/,1,M,,pointer,"At the end of a sentence, asks whether it is so.","Al final de la oración, pregunta si es así.",¿…? (pregunta de sí o no),TI hear MO q ?,Do you hear me?,¿Me oyes?,~yes,1500
+yes,hai,/hai̯/,1,I,,pointer,"Says that it is so, or agrees.","Dice que es así, o acepta.",sí,"yes , MI know .","Yes, I know.","Sí, lo sé.",!no,5168.8
+hey,jal,/jal/,1,I,,pointer,Greets or calls for attention.,Saluda o llama la atención.,"hola, eh, oye","hey , friend !","Hello, friend!","¡Hola, amigo!",!goodbye,4639.0
+please,maun,/mau̯n/,1,I,,pointer,Makes a request polite.,Vuelve amable un pedido.,por favor,please wait .,Please wait.,"Por favor, espera.",~request,951.3
+again,hwin,/hwin/,1,A,,pointer,One more time.,Una vez más.,"otra vez, de nuevo",MI again try .,I try again.,Lo intento otra vez.,~return,753.5
+still,jun,/jun/,1,A,,pointer,Now as before; it has not changed.,Ahora igual que antes; no ha cambiado.,"todavía, aún",LI still sleep .,She is still asleep.,Ella todavía duerme.,~continue,1287.6
+already,nan,/nan/,1,A,,pointer,"Before now or sooner than expected; before an event, its result holds.","Antes de ahora o antes de lo esperado; delante de un suceso, su resultado sigue en pie.",ya,MI already eat .,I have already eaten.,Ya he comido.,~before,1456.2
+name_mark,nisu,/ni.su/,2,M,,pointer,"Says that what follows is a name, or a word meant as a word.","Dice que lo que sigue es un nombre, o una palabra tomada como palabra.",(marca de nombre),name MO LI name_mark =Ana .,My name is Ana.,Me llamo Ana.,~name,300
+closer,wise,/wi.se/,2,M,,pointer,Closes the last phrase or clause left open; the spoken form of the comma.,Cierra la última frase u oración que quedó abierta; es la forma hablada de la coma.,(cierre),book CO MA read closer LI good .,The book that I read is good.,El libro que leí es bueno.,~end,300
+zero,bak,/bak/,1,N,,number,The number 0.,El número 0.,cero,LI have child zero .,She has no children.,Ella no tiene hijos.,~no,400
+one,pja,/pja/,1,N,,number,The number 1.,El número 1.,uno,MI see bird one .,I see one bird.,Veo un pájaro.,~only,1997.6
+two,loin,/loi̯n/,1,N,,number,The number 2.,El número 2.,dos,MI have hand two .,I have two hands.,Tengo dos manos.,~each,2032.3
+three,kaun,/kau̯n/,1,N,,number,The number 3.,El número 3.,tres,day three LA pass .,Three days passed.,Pasaron tres días.,~number,540.7
+four,pal,/pal/,1,N,,number,The number 4.,El número 4.,cuatro,table have leg four .,The table has four legs.,La mesa tiene cuatro patas.,~number,400
+five,dul,/dul/,1,N,,number,The number 5.,El número 5.,cinco,hand have finger five .,The hand has five fingers.,La mano tiene cinco dedos.,~number,400
+six,bin,/bin/,1,N,,number,The number 6.,El número 6.,seis,wake MO at hour six .,Wake me at six.,Despiértame a las seis.,~number,400
+seven,bai,/bai̯/,1,N,,number,The number 7.,El número 7.,siete,week have day seven .,A week has seven days.,La semana tiene siete días.,~number,400
+eight,bau,/bau̯/,1,N,,number,The number 8.,El número 8.,ocho,MI work hour eight .,I work eight hours.,Trabajo ocho horas.,~number,400
+nine,ban,/ban/,1,N,,number,The number 9.,El número 9.,nueve,MI see bird nine .,I see nine birds.,Veo nueve pájaros.,~number,400
+ten,bik,/bik/,1,N,,number,"The number 10; after another digit, tens.","El número 10; detrás de otra cifra, decenas.",diez,LI old year two ten .,He is twenty years old.,Tiene veinte años.,~hundred,400
+hundred,kain,/kai̯n/,1,N,,number,"The number 100; after another digit, hundreds.","El número 100; detrás de otra cifra, centenas.","cien, ciento",tree hundred LI there .,There are a hundred trees there.,Allí hay cien árboles.,~thousand,400
+thousand,mel,/mel/,1,N,,number,"The number 1,000.",El número 1000.,mil,star thousand LI at sky .,A thousand stars are in the sky.,Hay mil estrellas en el cielo.,~million,400
+million,wausoi,/wau̯.soi̯/,2,N,,number,"The number 1,000,000.",El número 1 000 000.,millón,city have person million .,The city has a million people.,La ciudad tiene un millón de personas.,~thousand,235.5
+half,kensu,/ken.su/,2,N,,number,One of two equal parts.,Una de dos partes iguales.,"medio, mitad",wait hour half .,Wait half an hour.,Espera media hora.,~part,214.1
+person,cau,/t͡ʃau̯/,1,T,,person,A human being.,Un ser humano.,"persona, alguien, gente",person some LA call TO .,Someone called you.,Te llamó alguien.,~body,7297.9
+man,win,/win/,1,T,,person,An adult male person.,Una persona adulta de sexo masculino.,hombre,man LI at door .,The man is at the door.,El hombre está en la puerta.,!woman,1178.2
+woman,dwa,/dwa/,1,T,,person,An adult female person.,Una persona adulta de sexo femenino.,mujer,woman read book .,The woman reads a book.,La mujer lee un libro.,!man,964.3
+child,kan,/kan/,1,T,,person,"A person who is not yet grown; with an owner, a son or daughter.","Una persona que aún no ha crecido; con dueño, un hijo o una hija.","niño, hijo",child play .,The child plays.,El niño juega.,!parent,1578.4
+boy,naun,/nau̯n/,1,T,,person,"A young male person; with an owner, a son.","Una persona joven de sexo masculino; con dueño, un hijo.","niño, chico, hijo varón",boy MO swim .,My son swims.,Mi hijo nada.,!girl,864.5
+girl,pjol,/pjol/,1,T,,person,"A young female person; with an owner, a daughter.","Una persona joven de sexo femenino; con dueño, una hija.","niña, chica, hija",girl sing .,The girl sings.,La niña canta.,!boy,842.3
+parent,tek,/tek/,1,T,,person,"A person from whom a child comes, or who raises it.","La persona de quien nace un niño, o quien lo cría.",padre o madre,parent TO live here q ?,Do your parents live here?,¿Tus padres viven aquí?,!child,386.9
+mother,pjok,/pjok/,1,T,,person,A female parent.,"La mujer de quien nace un niño, o quien lo cría.",madre,mother MO work .,My mother works.,Mi madre trabaja.,!father,854.4
+father,twi,/twi/,1,T,,person,A male parent.,"El hombre de quien nace un niño, o quien lo cría.",padre,father LO LI tired .,His father is tired.,Su padre está cansado.,!mother,940.7
+brother,nok,/nok/,1,T,,person,A male person with the same parents.,Un hombre que tiene los mismos padres.,hermano,brother MO swim good .,My brother swims well.,Mi hermano nada bien.,!sister,545.7
+sister,kolsil,/kol.sil/,2,T,,person,A female person with the same parents.,Una mujer que tiene los mismos padres.,hermana,sister TO LI where ?,Where is your sister?,¿Dónde está tu hermana?,!brother,205.3
+spouse,gik,/gik/,1,T,,person,The person someone is married to.,La persona con la que alguien está casado.,"cónyuge, esposo, esposa",spouse LO cook .,His wife cooks.,Su esposa cocina.,~marry,472.1
+friend,bjau,/bjau̯/,1,T,,person,A person someone likes and trusts.,Una persona a la que alguien quiere y en la que confía.,amigo,TI friend MO .,You are my friend.,Eres mi amigo.,~trust,742.1
+family,gal,/gal/,1,T,,person,"People joined by birth, marriage or care.","Personas unidas por nacimiento, matrimonio o cuidado.",familia,family DO LI big .,Our family is big.,Nuestra familia es grande.,~parent,474.5
+god,ju,/ju/,1,T,,person,"A being held to have power over the world, and worshipped.",Un ser al que se atribuye poder sobre el mundo y al que se adora.,dios,LI believe god .,She believes in God.,Ella cree en Dios.,~soul,1397.9
+king,boin,/boi̯n/,1,T,,person,A person who rules a country by birth.,Una persona que gobierna un país por nacimiento.,"rey, reina",king LA die .,The king died.,El rey murió.,~government,361.3
+boss,mjon,/mjon/,1,T,,person,The person who directs others at work or in a group.,La persona que dirige a otros en el trabajo o en un grupo.,jefe,boss want see TO .,The boss wants to see you.,El jefe quiere verte.,~lead,907.9
+police,hisi,/hi.si/,2,T,,person,The people whose job is to make others follow the law.,Las personas cuyo trabajo es hacer que se cumpla la ley.,policía,call police !,Call the police!,¡Llama a la policía!,~rule,275.7
+sir,kai,/kai̯/,1,T,,person,"A polite word for an adult, alone or before a name.","Palabra amable para un adulto, sola o delante de un nombre.","señor, señora","sir , this LI for TO .","Sir, this is for you.","Señor, esto es para usted.",~respect,1205.7
+name,cil,/t͡ʃil/,1,T,,person,The word or words by which someone or something is called.,La palabra o palabras con que se llama a alguien o algo.,nombre,name TO LI what ?,What is your name?,¿Cómo te llamas?,~word,882.8
+group,cain,/t͡ʃai̯n/,1,T,,person,Several things or people taken together as one.,Varias cosas o personas tomadas juntas como una sola.,grupo,group person LA arrive .,A group of people arrived.,Llegó un grupo de personas.,~part,2283.0
+community,nel,/nel/,1,T,,person,A group whose members live or act together under shared rules.,Un grupo cuyos miembros viven o actúan juntos con reglas comunes.,"comunidad, sociedad, público",community choose this .,The community chooses this.,La comunidad elige esto.,~family !private,577.8
+body,gok,/gok/,1,T,,body,The whole physical form of a living being.,La forma física completa de un ser vivo.,cuerpo,body MO hurt .,My body hurts.,Me duele el cuerpo.,!soul,408.6
+head,dau,/dau̯/,1,T,,body,"The top or front part of a body, with the brain and the face.","La parte de arriba o de delante de un cuerpo, con el cerebro y la cara.",cabeza,head MO hurt .,My head hurts.,Me duele la cabeza.,~brain,413.3
+face,gjuk,/gjuk/,1,T,,body,The front of the head.,La parte de delante de la cabeza.,cara,clean face TO .,Wash your face.,Lávate la cara.,~head,371.9
+hair,pelsuk,/pel.suk/,2,T,,body,The thin threads that grow from skin.,Los hilos finos que crecen de la piel.,"pelo, cabello",hair LO LI black .,Her hair is black.,Su pelo es negro.,~skin,140.8
+eye,bal,/bal/,1,T,,body,The part of the body that sees.,La parte del cuerpo que ve.,ojo,open eye TO .,Open your eyes.,Abre los ojos.,~see,331.5
+ear,wiksil,/wik.sil/,2,T,,body,The part of the body that hears.,La parte del cuerpo que oye.,"oreja, oído",dog have ear long .,The dog has long ears.,El perro tiene orejas largas.,~hear,78.9
+nose,hjosok,/hjo.sok/,2,T,,body,The part of the face that smells and breathes.,La parte de la cara que huele y respira.,nariz,nose MO LI cold .,My nose is cold.,Tengo la nariz fría.,~smell,70.4
+mouth,loisai,/loi̯.sai̯/,2,T,,body,The opening of the face that eats and speaks.,La abertura de la cara que come y habla.,boca,open mouth .,Open your mouth.,Abre la boca.,~eat,219.9
+tooth,wosuk,/wo.suk/,2,T,,body,One of the hard white parts in the mouth that bite.,Una de las partes duras y blancas de la boca que muerden.,diente,tooth MO hurt .,My tooth hurts.,Me duele un diente.,~bone,102.6
+tongue,belsoin,/bel.soi̯n/,2,T,,body,The soft moving part inside the mouth.,La parte blanda y móvil de dentro de la boca.,lengua (parte de la boca),tongue LI red .,The tongue is red.,La lengua es roja.,~language,33.0
+voice,besen,/be.sen/,2,T,,body,The sound a living being makes with its throat.,El sonido que un ser vivo hace con la garganta.,voz,voice LO LI beautiful .,Her voice is beautiful.,Su voz es hermosa.,~sound,243.4
+neck,nuksul,/nuk.sul/,2,T,,body,The part that joins the head to the body.,La parte que une la cabeza con el cuerpo.,"cuello, garganta",neck MO hurt .,My neck hurts.,Me duele el cuello.,~head,99.6
+arm,paun,/pau̯n/,1,T,,body,The limb from the shoulder to the hand.,El miembro que va del hombro a la mano.,brazo,LA break arm LO .,He broke his arm.,Se rompió el brazo.,!leg ~hand,327.5
+hand,gwa,/gwa/,1,T,,body,"The end of the arm, used to hold.","El final del brazo, que sirve para sujetar.",mano,give MO hand TO .,Give me your hand.,Dame la mano.,~arm,728.6
+finger,hwasin,/hwa.sin/,2,T,,body,One of the thin parts at the end of a hand or foot.,Una de las partes finas al final de la mano o del pie.,dedo,ring LI at finger LO .,The ring is on her finger.,El anillo está en su dedo.,~hand,71.9
+leg,janso,/jan.so/,2,T,,body,A limb used to stand and walk.,Un miembro que sirve para estar de pie y caminar.,"pierna, pata",dog have leg four .,A dog has four legs.,El perro tiene cuatro patas.,!arm,205.6
+foot,lil,/lil/,1,T,,body,"The end of the leg, on which one stands.","El final de la pierna, sobre el que uno se apoya.",pie,foot MO LI cold .,My feet are cold.,Tengo los pies fríos.,~leg,627.9
+chest,minsoi,/min.soi̯/,2,T,,body,The front of the body between neck and stomach.,"La parte de delante del cuerpo, entre el cuello y el estómago.",pecho,chest LO hurt .,His chest hurts.,Le duele el pecho.,~heart !back,212.8
+back,munsa,/mun.sa/,2,T,,body,The side of the body opposite the chest.,El lado del cuerpo opuesto al pecho.,espalda,back MO hurt .,My back hurts.,Me duele la espalda.,!chest,246.7
+stomach,nainsol,/nai̯n.sol/,2,T,,body,The part of the body where food goes.,La parte del cuerpo a la que va la comida.,"estómago, vientre",stomach MO LI full .,My stomach is full.,Tengo el estómago lleno.,~eat,33.4
+heart,dek,/dek/,1,T,,body,The organ that moves the blood; also the place of feeling.,El órgano que mueve la sangre; también el lugar de los sentimientos.,corazón,heart LO LI strong .,His heart is strong.,Su corazón es fuerte.,~blood,362.8
+blood,haison,/hai̯.son/,2,T,,body,The red liquid that moves through a body.,El líquido rojo que se mueve por el cuerpo.,sangre,blood LI at ground .,There is blood on the ground.,Hay sangre en el suelo.,~heart,178.9
+bone,leksol,/lek.sol/,2,T,,body,One of the hard parts inside a body.,Una de las partes duras de dentro del cuerpo.,hueso,dog eat bone .,The dog eats a bone.,El perro come un hueso.,~tooth,57.6
+skin,lilsal,/lil.sal/,2,T,,body,The outer layer of a body.,La capa exterior de un cuerpo.,piel,skin MO LI dry .,My skin is dry.,Mi piel está seca.,~surface,123.5
+muscle,bjosel,/bjo.sel/,2,T,,body,Flesh that tightens to move a body.,La carne que se tensa para mover un cuerpo.,músculo,muscle move bone .,Muscles move the bones.,Los músculos mueven los huesos.,~meat,29.1
+brain,keksun,/kek.sun/,2,T,,body,The organ that thinks and controls a body.,El órgano que piensa y controla el cuerpo.,cerebro,brain need blood .,The brain needs blood.,El cerebro necesita sangre.,~mind,104.5
+tail,mausal,/mau̯.sal/,2,T,,body,The long part at the back end of an animal.,La parte larga del extremo de atrás de un animal.,cola,cat have tail long .,The cat has a long tail.,El gato tiene la cola larga.,~back,30.9
+sex,tensau,/ten.sau̯/,2,T,,body,Physical union for pleasure or to have children.,Unión física por placer o para tener hijos.,sexo (acto),film have sex .,The film has sex in it.,En la película hay sexo.,~love,188.7
+milk,twasa,/twa.sa/,2,T,,body,The white liquid with which female animals feed their young.,El líquido blanco con que las hembras alimentan a sus crías.,leche,child drink milk .,The child drinks milk.,El niño bebe leche.,~drink,151.6
+egg,laksak,/lak.sak/,2,T,,body,"The round object in which a young bird, fish or insect grows.","El objeto redondo en el que crece la cría de un ave, un pez o un insecto.",huevo,bird have egg three .,The bird has three eggs.,El pájaro tiene tres huevos.,~born,61.0
+animal,nolsel,/nol.sel/,2,T,,animal,A living being that can move about and is not a person.,Un ser vivo que puede moverse y no es una persona.,animal,animal need food .,Animals need food.,Los animales necesitan comida.,!plant,180.9
+dog,mansai,/man.sai̯/,2,T,,animal,The animal kept by people that barks.,El animal que vive con las personas y ladra.,perro,dog follow MO .,The dog follows me.,El perro me sigue.,~wolf,212.7
+cat,neksik,/nek.sik/,2,T,,animal,The small hunting animal kept in houses.,El animal cazador pequeño que vive en las casas.,gato,cat sleep .,The cat sleeps.,El gato duerme.,~lion,88.8
+bird,miksa,/mik.sa/,2,T,,animal,An animal with feathers and wings.,Un animal con plumas y alas.,"pájaro, ave",bird sing .,The bird sings.,El pájaro canta.,~fly,126.6
+chicken,loksun,/lok.sun/,2,T,,animal,The bird kept for its eggs and meat.,El ave que se cría por sus huevos y su carne.,"gallina, pollo",chicken give egg .,Chickens give eggs.,Las gallinas dan huevos.,~egg,61.7
+fish,lulsok,/lul.sok/,2,T,,animal,An animal that lives and breathes in water.,Un animal que vive y respira en el agua.,"pez, pescado",fish swim .,Fish swim.,Los peces nadan.,~swim,112.6
+horse,celse,/t͡ʃel.se/,2,T,,animal,The large animal that people ride.,El animal grande que las personas montan.,caballo,horse run fast .,The horse runs fast.,El caballo corre rápido.,~drive,111.4
+cow,dwiso,/dwi.so/,2,T,,animal,The large animal kept for milk and meat.,El animal grande que se cría por su leche y su carne.,"vaca, toro",cow eat grass .,The cow eats grass.,La vaca come hierba.,~milk,31.1
+pig,kausil,/kau̯.sil/,2,T,,animal,The fat animal kept for its meat.,El animal gordo que se cría por su carne.,cerdo,pig eat all .,The pig eats everything.,El cerdo come de todo.,~meat,42.0
+sheep,pjausa,/pjau̯.sa/,2,T,,animal,The animal kept for its thick hair and meat.,El animal que se cría por su lana y su carne.,oveja,sheep LI white .,The sheep is white.,La oveja es blanca.,~hair,17.2
+mouse,dwesi,/dwe.si/,2,T,,animal,A very small animal with a long tail that gnaws.,Un animal muy pequeño de cola larga que roe.,ratón,cat catch mouse .,The cat catches a mouse.,El gato atrapa un ratón.,~small,17.6
+wolf,luksel,/luk.sel/,2,T,,animal,The wild animal like a dog that hunts.,El animal salvaje parecido al perro que caza.,"lobo, zorro",wolf eat sheep .,The wolf eats the sheep.,El lobo come la oveja.,~dog,54.5
+lion,dilson,/dil.son/,2,T,,animal,The large wild hunting animal of the cat family.,El gran animal cazador salvaje de la familia del gato.,león,lion sleep at day .,Lions sleep by day.,Los leones duermen de día.,~cat,29.5
+monkey,jaisan,/jai̯.san/,2,T,,animal,The animal with hands that is most like people.,El animal con manos más parecido a las personas.,mono,monkey eat fruit .,The monkey eats fruit.,El mono come fruta.,~person,30.2
+snake,painse,/pai̯n.se/,2,T,,animal,The long animal without legs.,El animal largo sin patas.,serpiente,snake LI dangerous .,The snake is dangerous.,La serpiente es peligrosa.,~poison,30.0
+insect,bjusaun,/bju.sau̯n/,2,T,,animal,A small animal with six legs.,Un animal pequeño con seis patas.,insecto,insect fly .,The insect flies.,El insecto vuela.,~small,34.3
+plant,joiso,/joi̯.so/,2,T,,plant,A living being that grows rooted in one place.,Un ser vivo que crece arraigado en un lugar.,planta,plant need light .,Plants need light.,Las plantas necesitan luz.,!animal,269.5
+tree,kilsau,/kil.sau̯/,2,T,,plant,A plant that grows tall on one hard stem.,Una planta que crece alta sobre un tallo duro.,árbol,tree LI high .,The tree is tall.,El árbol es alto.,~wood,209.9
+flower,twesu,/twe.su/,2,T,,plant,The colored part of a plant that gives seed.,La parte de color de una planta que da la semilla.,flor,flower LI red .,The flower is red.,La flor es roja.,~plant,161.7
+grass,dalsul,/dal.sul/,2,T,,plant,The low green plant that covers the ground.,La planta baja y verde que cubre el suelo.,"hierba, pasto",grass LI green .,The grass is green.,La hierba es verde.,~ground,21.6
+leaf,poinsik,/poi̯n.sik/,2,T,,plant,One of the flat green parts of a plant.,Una de las partes planas y verdes de una planta.,hoja (de planta),leaf fall .,The leaves fall.,Las hojas caen.,~tree,35.6
+root_p,bensul,/ben.sul/,2,T,,plant,The part of a plant that grows into the ground.,La parte de una planta que crece dentro del suelo.,raíz (de planta),root_p drink water .,The roots drink water.,Las raíces beben agua.,~plant,47.6
+seed,jainsuk,/jai̯n.suk/,2,T,,plant,The small part from which a new plant grows.,La parte pequeña de la que crece una planta nueva.,semilla,seed grow .,The seed grows.,La semilla crece.,~fruit,49.7
+fruit,moinson,/moi̯n.son/,2,T,,plant,"The part of a plant that holds the seed, often sweet.","La parte de la planta que contiene la semilla, a menudo dulce.","fruta, fruto",eat fruit .,Eat fruit.,Come fruta.,~seed,64.7
+apple,husain,/hu.sai̯n/,2,T,,plant,"The round fruit, red or green, with white flesh.","La fruta redonda, roja o verde, de carne blanca.",manzana,apple LI sweet .,The apple is sweet.,La manzana es dulce.,~fruit,43.2
+grain,mainsa,/mai̯n.sa/,2,T,,plant,The hard small seeds of food grasses.,Las semillas pequeñas y duras de las hierbas que se comen.,"grano, cereal, maíz, trigo",bread LI from grain .,Bread is made from grain.,El pan se hace con grano.,~bread,72.3
+rice,bjasun,/bja.sun/,2,T,,plant,The white grain grown in water.,El grano blanco que crece en el agua.,arroz,MI eat rice .,I eat rice.,Como arroz.,~grain,29.1
+bread,daisol,/dai̯.sol/,2,T,,plant,"Food made of ground grain and water, baked.","Comida de grano molido y agua, horneada.",pan,MI want bread .,I want bread.,Quiero pan.,~grain,83.6
+food,hwen,/hwen/,1,T,,plant,What a living being eats.,Lo que come un ser vivo.,"comida, alimento",food LI good .,The food is good.,La comida es buena.,~eat,851.4
+meat,hensain,/hen.sai̯n/,2,T,,plant,The flesh of an animal as food.,La carne de un animal como comida.,carne,dog like_v meat .,The dog likes meat.,Al perro le gusta la carne.,~muscle,65.2
+oil,hulsaun,/hul.sau̯n/,2,T,,plant,A thick liquid that burns and does not mix with water.,Un líquido espeso que arde y no se mezcla con el agua.,"aceite, petróleo",cook with oil .,Cook with oil.,Cocina con aceite.,~liquid,76.3
+sugar,bunsek,/bun.sek/,2,T,,plant,The sweet white matter put in food.,La materia blanca y dulce que se pone en la comida.,azúcar,put sugar at tea .,Put sugar in the tea.,Pon azúcar en el té.,~sweet,41.9
+salt,balsok,/bal.sok/,2,T,,plant,The white matter from the sea put in food.,La materia blanca del mar que se pone en la comida.,sal,sea have salt .,The sea has salt.,El mar tiene sal.,~sugar,31.7
+coffee,taksi,/tak.si/,2,T,,plant,The hot dark drink made from roasted seeds.,La bebida oscura y caliente hecha de semillas tostadas.,café,MI want coffee .,I want coffee.,Quiero café.,~tea,107.4
+tea,hunsil,/hun.sil/,2,T,,plant,The hot drink made from leaves.,La bebida caliente hecha de hojas.,té,tea LI hot .,The tea is hot.,El té está caliente.,~coffee,73.1
+chocolate,kaisin,/kai̯.sin/,2,T,,plant,The brown sweet food made from cacao.,La comida dulce y marrón hecha de cacao.,chocolate,child like_v chocolate .,Children like chocolate.,A los niños les gusta el chocolate.,~sweet,33.3
+alcohol,jausi,/jau̯.si/,2,T,,plant,A drink that makes people drunk.,Una bebida que emborracha.,"alcohol, vino, cerveza",no drink alcohol .,Do not drink alcohol.,No bebas alcohol.,~drink,266.6
+wood,kusal,/ku.sal/,2,T,,plant,The hard matter of trees.,La materia dura de los árboles.,madera,table LI of wood .,The table is made of wood.,La mesa es de madera.,~tree,198.4
+world,pjon,/pjon/,1,T,,nature,A body or a space large enough to hold places and what lives in them.,Un cuerpo o un espacio tan grande que contiene lugares y lo que vive en ellos.,"mundo, planeta",world LI big .,The world is big.,El mundo es grande.,~ground,905.8
+nature,nonsul,/non.sul/,2,T,,nature,Everything that was not made by people.,Todo lo que no hicieron las personas.,naturaleza,MI love nature .,I love nature.,Amo la naturaleza.,~make,201.3
+sun,wesek,/we.sek/,2,T,,nature,The star that gives the world light and heat.,La estrella que da al mundo luz y calor.,sol,sun rise .,The sun rises.,El sol sale.,~star,93.6
+moon,joinse,/joi̯n.se/,2,T,,nature,The body that goes around the world and lights the night.,El cuerpo que gira alrededor del mundo y alumbra la noche.,luna,moon LI round .,The moon is round.,La luna es redonda.,~night,61.3
+star,ninsel,/nin.sel/,2,T,,nature,A body in space that gives off its own light.,Un cuerpo del espacio que da luz propia.,estrella,MI see star much .,I see many stars.,Veo muchas estrellas.,~sun,199.6
+sky,lonsoi,/lon.soi̯/,2,T,,nature,"The space above the ground, as seen from it.",El espacio que se ve sobre el suelo.,cielo,sky LI blue .,The sky is blue.,El cielo es azul.,~cloud !ground,119.2
+space,wansik,/wan.sik/,2,T,,nature,The room that things take up or move in; also what lies beyond the sky.,El lugar que las cosas ocupan o en el que se mueven; también lo que hay más allá del cielo.,espacio,container need space .,The box needs space.,La caja necesita espacio.,~place,129.5
+air,kuse,/ku.se/,2,T,,nature,The gas that living beings breathe.,El gas que respiran los seres vivos.,aire,open window for air .,Open the window for air.,Abre la ventana para que entre aire.,~wind,304.3
+wind,wilsoi,/wil.soi̯/,2,T,,nature,Air that moves.,Aire que se mueve.,viento,wind LI strong .,The wind is strong.,El viento es fuerte.,~air,140.5
+cloud,kaunso,/kau̯n.so/,2,T,,nature,A mass of fine drops floating in the air.,Un conjunto de gotas finas que flota en el aire.,"nube, niebla",cloud LI white .,The cloud is white.,La nube es blanca.,~rain,57.4
+rain,holsuk,/hol.suk/,2,E,i,nature,Water falls in drops from the clouds.,Cae agua en gotas desde las nubes.,"llover, lluvia",LI rain .,It is raining.,Está lloviendo.,~cloud,69.7
+snow,naunsi,/nau̯n.si/,2,T,,nature,Ice that falls from the clouds in soft white pieces.,Hielo que cae de las nubes en trozos blancos y blandos.,nieve,snow LI cold .,Snow is cold.,La nieve es fría.,~ice,43.7
+ice,jaksu,/jak.su/,2,T,,nature,Water made solid by cold.,Agua que el frío volvió sólida.,hielo,ice LI hard .,Ice is hard.,El hielo es duro.,~water,92.2
+weather,mjausen,/mjau̯.sen/,2,T,,nature,"The state of the air at a place: rain, wind, heat.","El estado del aire en un lugar: lluvia, viento, calor.","tiempo (del cielo), clima",weather LI bad .,The weather is bad.,Hace mal tiempo.,~sky,51.7
+water,man,/man/,1,T,,nature,"The clear liquid of rain, rivers and seas.","El líquido claro de la lluvia, los ríos y los mares.",agua,MI want water .,I want water.,Quiero agua.,~liquid,586.3
+sea,kau,/kau̯/,1,T,,nature,The great body of salt water.,La gran extensión de agua salada.,"mar, océano",ship LI at sea .,The ship is at sea.,El barco está en el mar.,~river,375.9
+wave,kainsil,/kai̯n.sil/,2,T,,nature,"A raised line that moves over water, or a movement like it.","Una línea elevada que avanza sobre el agua, o un movimiento parecido.","ola, onda",wave LI high .,The waves are high.,Las olas son altas.,~sea,57.1
+river,doisin,/doi̯.sin/,2,T,,nature,A stream of water that runs in a natural channel.,Una corriente de agua que va por un cauce natural.,río,river LI long .,The river is long.,El río es largo.,~flow,90.9
+island,naksen,/nak.sen/,2,T,,nature,Land with water on all sides.,Tierra con agua por todos los lados.,isla,MI live at island .,I live on an island.,Vivo en una isla.,~sea,98.5
+mountain,bisun,/bi.sun/,2,T,,nature,A stretch of ground that rises well above the ground around it.,Una parte del suelo que se eleva muy por encima de lo que la rodea.,montaña,MI see mountain .,I see the mountain.,Veo la montaña.,~high,242.8
+ground,hul,/hul/,1,T,,nature,"The solid surface of a world, and the matter that forms it.","La superficie sólida de un mundo, y la materia que la forma.","suelo, tierra, terreno",seed LI at ground .,The seed is in the ground.,La semilla está en la tierra.,!sky,978.4
+stone,twise,/twi.se/,2,T,,nature,The hard solid matter of the ground.,La materia dura y sólida del suelo.,"piedra, roca",throw stone .,Throw the stone.,Tira la piedra.,~hard,143.1
+sand,mjusol,/mju.sol/,2,T,,nature,Very small loose grains of stone.,Granos de piedra sueltos y muy pequeños.,arena,sand LI hot .,The sand is hot.,La arena está caliente.,~stone,196.1
+dust,tuksok,/tuk.sok/,2,T,,nature,Fine dry or dirty matter that settles on things.,"Materia fina, seca o sucia, que se posa sobre las cosas.","polvo, suciedad, barro",table have dust .,The table has dust on it.,La mesa tiene polvo.,!clean,87.4
+metal,polsai,/pol.sai̯/,2,T,,nature,"The hard shining matter used for tools, which bends when hot.","La materia dura y brillante de las herramientas, que se dobla con el calor.","metal, hierro",knife LI of metal .,The knife is made of metal.,El cuchillo es de metal.,~hard,173.9
+gold,posoin,/po.soi̯n/,2,T,,nature,The yellow metal of great value.,El metal amarillo de gran valor.,oro,ring LI of gold .,The ring is made of gold.,El anillo es de oro.,~metal,108.1
+glass,cinsa,/t͡ʃin.sa/,2,T,,nature,The hard clear matter of windows.,La materia dura y transparente de las ventanas.,"vidrio, cristal",glass break .,The glass breaks.,El vidrio se rompe.,~window,110.3
+plastic,dinsau,/din.sau̯/,2,T,,nature,Light matter made from oil that can take any shape.,Materia liviana hecha de petróleo que puede tomar cualquier forma.,plástico,bag LI of plastic .,The bag is made of plastic.,La bolsa es de plástico.,~material,25.7
+material,wokso,/wok.so/,2,T,,nature,What something is made of.,Aquello de lo que algo está hecho.,"material, materia",material this LI strong .,This material is strong.,Este material es fuerte.,~thing,74.1
+solid,taunsen,/tau̯n.sen/,2,T,,nature,Matter that keeps its own shape.,Materia que mantiene su propia forma.,sólido,ice LI solid .,Ice is a solid.,El hielo es un sólido.,!liquid !gas,33.8
+liquid,boisul,/boi̯.sul/,2,T,,nature,Matter that flows and takes the shape of what holds it.,Materia que fluye y toma la forma de lo que la contiene.,líquido,water LI liquid .,Water is a liquid.,El agua es un líquido.,!solid,120.7
+gas,hilsek,/hil.sek/,2,T,,nature,Matter that spreads to fill any space.,Materia que se extiende hasta llenar cualquier espacio.,gas,air LI gas .,Air is a gas.,El aire es un gas.,!solid,76.4
+fire,dak,/dak/,1,T,,nature,Burning with heat and light.,Algo que arde con calor y luz.,fuego,fire LI hot .,The fire is hot.,El fuego está caliente.,~burn,418.6
+smoke,nosan,/no.san/,2,T,,nature,The dark gas that fire gives off.,El gas oscuro que da el fuego.,humo,MI see smoke .,I see smoke.,Veo humo.,~fire,130.1
+light,basel,/ba.sel/,2,T,,nature,What makes things visible.,Lo que hace visibles las cosas.,luz,light come from sun .,Light comes from the sun.,La luz viene del sol.,!dark,239.4
+sound,dain,/dai̯n/,1,T,,nature,What can be heard.,Lo que se puede oír.,"sonido, ruido",MI hear sound .,I hear a sound.,Oigo un sonido.,~hear,381.3
+energy,walson,/wal.son/,2,T,,nature,"What lets something act, move or heat.","Lo que permite que algo actúe, se mueva o caliente.",energía,machine need energy .,The machine needs energy.,La máquina necesita energía.,~power,149.3
+electricity,paksoi,/pak.soi̯/,2,T,,nature,The form of energy that runs through wires.,La forma de energía que va por los cables.,electricidad,house LI no have electricity .,The house has no electricity.,La casa no tiene electricidad.,~energy,78.6
+hole,helsol,/hel.sol/,2,T,,nature,"An opening in something, or an empty place in it.","Una abertura en algo, o un lugar vacío dentro.","agujero, hueco",hole LI at wall .,There is a hole in the wall.,Hay un agujero en la pared.,~open,72.3
+poison,joksai,/jok.sai̯/,2,T,,nature,Matter that harms or kills when taken in.,Materia que daña o mata cuando entra en el cuerpo.,veneno,no drink poison .,Do not drink poison.,No bebas veneno.,!medicine,82.6
+time,wa,/wa/,1,T,,time,What passes and is measured by clocks; also one occasion.,Lo que pasa y miden los relojes; también una ocasión.,"tiempo, vez",MI no have time .,I have no time.,No tengo tiempo.,~period,2768.2
+day,coin,/t͡ʃoi̯n/,1,T,,time,One turn of light and dark; also its light part.,Un ciclo de luz y oscuridad; también su parte con luz.,día,day LI long .,The day is long.,El día es largo.,!night,1952.5
+night,jol,/jol/,1,T,,time,The dark part of a day.,La parte oscura del día.,noche,night LI dark .,The night is dark.,La noche es oscura.,!day,987.1
+morning,dwek,/dwek/,1,T,,time,The early part of the day.,La primera parte del día.,mañana (parte del día),morning good !,Good morning!,¡Buenos días!,!evening,350.8
+evening,junsi,/jun.si/,2,T,,time,"The later part of the day, from noon to dark.","La segunda parte del día, desde el mediodía hasta que oscurece.",tarde,MI come at evening .,I come in the evening.,Vengo por la tarde.,!morning,187.8
+second_t,jesil,/je.sil/,2,T,,time,The unit of time of which a minute has sixty.,La unidad de tiempo de la que un minuto tiene sesenta.,segundo (unidad),wait second_t ten .,Wait ten seconds.,Espera diez segundos.,~minute,132.9
+minute,gjan,/gjan/,1,T,,time,Sixty seconds.,Sesenta segundos.,minuto,wait minute five .,Wait five minutes.,Espera cinco minutos.,~hour,665.8
+hour,bel,/bel/,1,T,,time,"Sixty minutes; with a number after it, the time of day.","Sesenta minutos; con un número detrás, la hora del día.",hora,LI hour three .,It is three o'clock.,Son las tres.,~minute,413.2
+week,kin,/kin/,1,T,,time,Seven days.,Siete días.,semana,MI stay week two .,I stay for two weeks.,Me quedo dos semanas.,~day,552.0
+month,nesa,/ne.sa/,2,T,,time,One of the twelve parts of a year.,Una de las doce partes del año.,mes,month have week four .,A month has four weeks.,Un mes tiene cuatro semanas.,~year,320.8
+year,lun,/lun/,1,T,,time,The time a world takes to go around its star.,El tiempo que tarda un mundo en dar la vuelta a su estrella.,año,year new good !,Happy new year!,¡Feliz año nuevo!,~month,1331.7
+season,dwen,/dwen/,1,T,,time,One of the parts of the year set by the weather.,Una de las partes del año que marca el clima.,"estación, temporada",season this LI dry .,This season is dry.,Esta estación es seca.,~weather,350.8
+period,boson,/bo.son/,2,T,,time,A stretch of time.,Un tramo de tiempo.,"período, época",period this LI difficult .,This period is difficult.,Este período es difícil.,~time,240.8
+place,cal,/t͡ʃal/,1,T,,place,Somewhere that something can be.,Un punto en el que algo puede estar.,"lugar, sitio",place this LI good .,This place is good.,Este lugar es bueno.,~area,4188.8
+area,muk,/muk/,1,T,,place,"A part of a surface or of a country, with limits.","Una parte de una superficie o de un país, con límites.","zona, región",area this LI dangerous .,This area is dangerous.,Esta zona es peligrosa.,~place,448.7
+house,jen,/jen/,1,T,,place,A building or part of one kept for living in.,"Un edificio, o parte de él, que sirve para vivir.","casa, hogar",house MO LI small .,My house is small.,Mi casa es pequeña.,~building,2777.7
+building,wonso,/won.so/,2,T,,place,A construction with walls that stays in place.,Una construcción con paredes que no se mueve de lugar.,edificio,building LI high .,The building is tall.,El edificio es alto.,~house,160.7
+room,twe,/twe/,1,T,,place,One of the closed spaces inside a building.,Uno de los espacios cerrados de dentro de un edificio.,"habitación, cuarto",room have window two .,The room has two windows.,La habitación tiene dos ventanas.,~house,1059.2
+door,gjul,/gjul/,1,T,,place,The part of a wall that opens to let people through.,La parte de la pared que se abre para dejar pasar.,puerta,close door .,Close the door.,Cierra la puerta.,~window,362.1
+window,wasain,/wa.sai̯n/,2,T,,place,"The part of a wall, often of glass, that lets in light and air.","La parte de la pared, a menudo de vidrio, que deja entrar luz y aire.",ventana,open window .,Open the window.,Abre la ventana.,~glass,103.8
+wall,lolsi,/lol.si/,2,T,,place,A raised side that closes or divides a space.,Un lado levantado que cierra o divide un espacio.,"pared, muro",picture LI at wall .,The picture is on the wall.,La imagen está en la pared.,~building,124.0
+roof,koisak,/koi̯.sak/,2,T,,place,The part that covers a building from above.,La parte que cubre un edificio por arriba.,"techo, tejado",cat LI above roof .,The cat is on the roof.,El gato está en el techo.,~cover,39.2
+bridge,maunsaun,/mau̯n.sau̯n/,2,T,,place,A structure for crossing over what lies below it.,Una construcción para cruzar por encima de algo.,puente,bridge LI old .,The bridge is old.,El puente es viejo.,~pass,58.5
+road,mek,/mek/,1,T,,place,A strip of ground made for traveling.,Una franja de suelo hecha para viajar.,"carretera, calle",road LI long .,The road is long.,El camino es largo.,~way,540.7
+way,noi,/noi̯/,1,T,,place,"The line one follows to get somewhere, or how something is done.","La línea que se sigue para llegar a un lugar, o la manera de hacer algo.","camino, modo, manera",MI know way .,I know the way.,Conozco el camino.,~road,1601.1
+city,main,/mai̯n/,1,T,,place,A place with many buildings where a community lives.,Un lugar con muchos edificios donde vive una comunidad.,"ciudad, pueblo",city LI big .,The city is big.,La ciudad es grande.,~country,709.5
+country,ho,/ho/,1,T,,place,A land with its own people and government.,Una tierra con su propia gente y su gobierno.,"país, nación",country this LI beautiful .,This country is beautiful.,Este país es hermoso.,~government,1217.4
+side,mjol,/mjol/,1,T,,place,"One of the faces or edges of something, or the space next to it.","Una de las caras o bordes de algo, o el espacio de al lado.",lado,sit side MO .,Sit beside me.,Siéntate a mi lado.,~edge,602.9
+middle,hwil,/hwil/,1,T,,place,The part farthest from the edges.,La parte más alejada de los bordes.,"medio, centro",table LI at middle .,The table is in the middle.,La mesa está en el medio.,!edge,973.0
+edge,tausau,/tau̯.sau̯/,2,T,,place,The line where something ends.,La línea donde algo termina.,"borde, límite",cup LI at edge table .,The cup is at the edge of the table.,La taza está en el borde de la mesa.,!middle,249.1
+corner,ciksu,/t͡ʃik.su/,2,T,,place,The place where two edges meet.,El lugar donde se encuentran dos bordes.,"esquina, rincón",wait at corner .,Wait at the corner.,Espera en la esquina.,~edge,62.5
+surface,moisoi,/moi̯.soi̯/,2,T,,place,The outer face of something.,La cara exterior de algo.,superficie,surface LI flat .,The surface is flat.,La superficie es plana.,~outside,47.4
+north,maksau,/mak.sau̯/,2,T,,place,The direction to the left of someone who faces the rising sun.,La dirección que queda a la izquierda de quien mira hacia la salida del sol.,norte,wind come from north .,The wind comes from the north.,El viento viene del norte.,!south,120.7
+south,pjasau,/pja.sau̯/,2,T,,place,The direction opposite to north.,La dirección opuesta al norte.,sur,bird go to south .,The birds go south.,Los pájaros van al sur.,!north,133.1
+east,toksel,/tok.sel/,2,T,,place,The direction of the rising sun.,La dirección por la que sale el sol.,este (punto cardinal),sun rise at east .,The sun rises in the east.,El sol sale por el este.,!west,82.3
+west,colso,/t͡ʃol.so/,2,T,,place,The direction of the setting sun.,La dirección por la que se pone el sol.,oeste,sun fall at west .,The sun sets in the west.,El sol se pone por el oeste.,!east,106.3
+left_side,pesai,/pe.sai̯/,2,T,,place,The side toward the north when one faces the rising sun.,El lado del norte cuando uno mira hacia la salida del sol.,izquierda,turn to left_side .,Turn left.,Gira a la izquierda.,!right_side,291.2
+right_side,wel,/wel/,1,T,,place,The side toward the south when one faces the rising sun.,El lado del sur cuando uno mira hacia la salida del sol.,derecha,turn to right_side .,Turn right.,Gira a la derecha.,!left_side,788.7
+thing,mjak,/mjak/,1,T,,object,"Something, of whatever kind.","Algo, de la clase que sea.",cosa,thing this LI what ?,What is this thing?,¿Qué es esta cosa?,~material,1684.5
+table,bausek,/bau̯.sek/,2,T,,object,A piece of furniture with a raised flat top.,Un mueble con una superficie plana y elevada.,mesa,table LI big .,The table is big.,La mesa es grande.,~seat,113.5
+seat,pansun,/pan.sun/,2,T,,object,An object made for sitting on.,Un objeto hecho para sentarse.,"silla, asiento",take seat .,Take a seat.,Toma asiento.,~sit,160.8
+bed,nelsil,/nel.sil/,2,T,,object,An object made for sleeping on.,Un objeto hecho para dormir.,cama,bed LI big .,The bed is big.,La cama es grande.,~sleep,187.8
+book,pak,/pak/,1,T,,object,"Many sheets with writing, joined on one side.","Muchas hojas con escritura, unidas por un lado.",libro,MI read book .,I read a book.,Leo un libro.,~read,616.0
+paper,pju,/pju/,1,T,,object,The thin sheets used to write on.,Las hojas finas sobre las que se escribe.,papel,give MO paper .,Give me paper.,Dame papel.,~write,1077.6
+message,poi,/poi̯/,1,T,,object,Words sent from one person to another.,Palabras enviadas de una persona a otra.,"mensaje, carta",message LA come .,A message came.,Llegó un mensaje.,~send,471.8
+picture,hwik,/hwik/,1,T,,object,A flat image of something.,Una imagen plana de algo.,"imagen, foto, cuadro",picture this LI beautiful .,This picture is beautiful.,Esta imagen es hermosa.,~draw,660.9
+film,gwai,/gwai̯/,1,T,,object,Moving pictures that tell or show something.,Imágenes en movimiento que cuentan o muestran algo.,"película, vídeo",DI look film .,We watch a film.,Miramos una película.,~picture,837.0
+sign,ten,/ten/,1,T,,object,Something that stands for something else or points to it.,Algo que representa otra cosa o la señala.,"señal, signo, marca",sign LI at door .,The sign is on the door.,El cartel está en la puerta.,~represent,435.3
+tool,gwin,/gwin/,1,T,,object,An object made for working on something else.,Un objeto hecho para trabajar sobre otra cosa.,"herramienta, aparato",MI need tool .,I need a tool.,Necesito una herramienta.,~machine,453.2
+machine,bjan,/bjan/,1,T,,object,A thing with parts that move or act to do work.,Una cosa con partes que se mueven o actúan para hacer un trabajo.,"máquina, motor",machine work .,The machine works.,La máquina funciona.,~tool,684.9
+container,duk,/duk/,1,T,,object,An object made to hold things inside it.,Un objeto hecho para guardar cosas dentro.,"recipiente, caja",container LI full .,The container is full.,El recipiente está lleno.,~bag,483.9
+bag,jalsin,/jal.sin/,2,T,,object,A soft container that is carried.,Un recipiente blando que se lleva encima.,"bolsa, bolso",MI lose bag MO .,I lose my bag.,Pierdo mi bolsa.,~container,187.4
+cup,wensel,/wen.sel/,2,T,,object,A small open container to drink from.,Un recipiente pequeño y abierto para beber.,"vaso, taza",cup LI full with tea .,The cup is full of tea.,La taza está llena de té.,~drink,127.3
+knife,juksen,/juk.sen/,2,T,,object,A tool with a sharp edge for cutting.,Una herramienta con filo para cortar.,cuchillo,knife LI sharp .,The knife is sharp.,El cuchillo está afilado.,~cut,81.9
+needle,tainsan,/tai̯n.san/,2,T,,object,A very thin pointed piece of metal.,Un trozo de metal muy fino y con punta.,"aguja, alfiler",needle LI small .,The needle is small.,La aguja es pequeña.,~sharp,42.8
+key,punsol,/pun.sol/,2,T,,object,The object that opens or closes a lock.,El objeto que abre o cierra una cerradura.,"llave, clave",MI lose key .,I lose the key.,Pierdo la llave.,~close,157.7
+cord,molsau,/mol.sau̯/,2,T,,object,"A long flexible strand, made to fasten or to carry something.",Un hilo largo y flexible para atar o para llevar algo.,"cuerda, hilo, cable, cadena",hold cord .,Hold the rope.,Sujeta la cuerda.,~connect,218.4
+net,cunsin,/t͡ʃun.sin/,2,T,,object,"Cords joined with open spaces between them, or things joined like that.","Cuerdas unidas con espacios abiertos entre ellas, o cosas unidas de esa forma.",red,net catch fish .,The net catches fish.,La red atrapa peces.,~cord,98.7
+pipe,maisoin,/mai̯.soi̯n/,2,T,,object,A long hollow piece through which something flows.,Una pieza larga y hueca por la que pasa algo.,tubo,water go through pipe .,The water goes through the pipe.,El agua va por el tubo.,~flow,49.6
+wheel,cilsoi,/t͡ʃil.soi̯/,2,T,,object,A round object that turns on its middle.,Un objeto redondo que gira sobre su centro.,rueda,car have wheel four .,The car has four wheels.,El coche tiene cuatro ruedas.,~turn,96.0
+ball,kalsa,/kal.sa/,2,T,,object,A round object used in games.,Un objeto redondo que se usa para jugar.,pelota,throw ball .,Throw the ball.,Tira la pelota.,~round,219.9
+ring,kesak,/ke.sak/,2,T,,object,"A round band, such as the one worn on a finger.","Una banda redonda, como la que se lleva en un dedo.","anillo, aro",ring LI of gold .,The ring is made of gold.,El anillo es de oro.,~round,167.5
+cloth,poisan,/poi̯.san/,2,T,,object,Thin flexible matter made of threads.,Materia fina y flexible hecha de hilos.,tela,cloth LI red .,The cloth is red.,La tela es roja.,~clothes,236.1
+clothes,lol,/lol/,1,T,,object,What is worn on the body.,Lo que se lleva puesto sobre el cuerpo.,ropa,clothes TO LI dry .,Your clothes are dry.,Tu ropa está seca.,~wear,939.2
+car,hun,/hun/,1,T,,object,A vehicle with wheels and a motor that goes on roads.,Un vehículo con ruedas y motor que va por los caminos.,"coche, auto",car LI fast .,The car is fast.,El coche es rápido.,~drive,990.2
+train,weksan,/wek.san/,2,T,,object,A line of joined vehicles that runs on rails.,Una fila de vehículos unidos que va sobre rieles.,tren,train come at hour five .,The train comes at five.,El tren llega a las cinco.,~car,66.9
+ship,kosu,/ko.su/,2,T,,object,A large vehicle that goes on water.,Un vehículo grande que va por el agua.,barco,ship leave .,The ship leaves.,El barco se va.,~sea,322.3
+phone,gaun,/gau̯n/,1,T,,object,The machine for talking with someone far away.,La máquina para hablar con alguien que está lejos.,teléfono,phone MO break .,My phone breaks.,Mi teléfono se rompe.,~call,341.9
+internet,hesoi,/he.soi̯/,2,T,,object,The net that joins the computers of the world.,La red que une las computadoras del mundo.,internet,MI read this at internet .,I read this on the internet.,Leo esto en internet.,~net,276.0
+screen,noinsok,/noi̯n.sok/,2,T,,object,The flat face on which a machine shows pictures.,La cara plana en la que una máquina muestra imágenes.,pantalla,screen LI dark .,The screen is dark.,La pantalla está oscura.,~film,54.4
+medicine,wose,/wo.se/,2,T,,object,Matter taken to heal or to change how the body works.,Materia que se toma para curarse o para cambiar cómo funciona el cuerpo.,"medicina, medicamento, droga",take medicine .,Take the medicine.,Toma el medicamento.,!poison,293.4
+weapon,mau,/mau̯/,1,T,,object,An object made to hurt or kill.,Un objeto hecho para herir o matar.,arma,LI have weapon .,He has a weapon.,Tiene un arma.,~war,656.8
+money,twal,/twal/,1,T,,object,What is accepted in exchange for things.,Lo que se acepta a cambio de las cosas.,dinero,MI need money .,I need money.,Necesito dinero.,~pay,1667.6
+work,pjau,/pjau̯/,1,E,t,abstract,"To use effort to do or make something; of a machine, to run as it should.","Usar esfuerzo para hacer algo; de una máquina, funcionar como debe.","trabajar, trabajo, funcionar",MI work here .,I work here.,Trabajo aquí.,!rest !play,3576.1
+part,twak,/twak/,1,T,,abstract,One of the things that make up a whole.,Una de las cosas que forman un todo.,"parte, trozo",part book LI good .,Part of the book is good.,Parte del libro es buena.,!whole,1787.9
+business,len,/len/,1,T,,abstract,"Making or selling things for money, or a group that does it.","Hacer o vender cosas por dinero, o un grupo que lo hace.","negocio, empresa",business LO LI big .,His business is big.,Su negocio es grande.,~sell,1218.8
+problem,gjak,/gjak/,1,T,,abstract,Something difficult that needs an answer.,Algo difícil que necesita una respuesta.,problema,MI have problem .,I have a problem.,Tengo un problema.,~answer,701.7
+kind,nai,/nai̯/,1,T,,abstract,A set of things that share what they are like.,Un conjunto de cosas que se parecen en cómo son.,"tipo, clase",kind this LI new .,This kind is new.,Esta clase es nueva.,~example,1247.2
+power,tuk,/tuk/,1,T,,abstract,"What makes it possible to move, change or rule things.","Lo que permite mover, cambiar o gobernar las cosas.","poder, fuerza",power LO LI big .,Her power is great.,Su poder es grande.,~energy,514.5
+rule,wik,/wik/,1,T,,abstract,What settles what is to be done or what holds.,Lo que fija qué hay que hacer o qué se cumple.,"regla, ley",rule LI clear .,The rule is clear.,La regla es clara.,~government,1177.1
+situation,kel,/kel/,1,T,,abstract,How things are at a time and place.,Cómo están las cosas en un lugar y un momento.,"situación, condición",situation LI bad .,The situation is bad.,La situación es mala.,~happen,557.2
+idea,nul,/nul/,1,T,,abstract,Something formed in the mind.,Algo que se forma en la mente.,"idea, concepto",MI have idea .,I have an idea.,Tengo una idea.,~think,464.9
+mind,bok,/bok/,1,T,,abstract,"What thinks, feels and remembers.","Lo que piensa, siente y recuerda.",mente,mind LO LI clear .,His mind is clear.,Su mente está clara.,~brain,402.5
+soul,maisi,/mai̯.si/,2,T,,abstract,The part of a person held to be more than the body.,La parte de una persona que se considera más que el cuerpo.,"alma, espíritu",soul LI no die .,The soul does not die.,El alma no muere.,!body,277.0
+point,bjal,/bjal/,1,T,,abstract,"A place without size, or one single matter in a talk.","Un lugar sin tamaño, o un asunto concreto de una conversación.",punto,point this LI important .,This point is important.,Este punto es importante.,~line,658.8
+line,weso,/we.so/,2,T,,abstract,What extends in one direction only.,Lo que se extiende en una sola dirección.,"línea, fila",draw line .,Draw a line.,Dibuja una línea.,~point,296.6
+word,mju,/mju/,1,T,,abstract,A sign of a language that can be used alone.,Un signo de un idioma que se puede usar solo.,palabra,word this LI new .,This word is new.,Esta palabra es nueva.,~language,664.5
+language,lansal,/lan.sal/,2,T,,abstract,A system of signs that combine to express meanings.,Un sistema de signos que se combinan para expresar significados.,"idioma, lengua",MI learn language .,I learn a language.,Aprendo un idioma.,~word,107.4
+news,gil,/gil/,1,T,,abstract,Information about something that has just happened.,Información sobre algo que acaba de pasar.,"noticia, noticias",news LI good .,The news is good.,La noticia es buena.,~information,409.8
+information,dwi,/dwi/,1,T,,abstract,What can be known about something.,Lo que se puede saber sobre algo.,"información, datos",DI need information .,We need information.,Necesitamos información.,~know,489.9
+war,jon,/jon/,1,T,,abstract,Fighting between countries or large groups.,Lucha entre países o grupos grandes.,guerra,war LA end .,The war ended.,La guerra terminó.,~fight,995.4
+government,nin,/nin/,1,T,,abstract,The group that rules a country.,El grupo que gobierna un país.,gobierno,government change rule .,The government changes the rule.,El gobierno cambia la regla.,~rule,564.4
+music,goi,/goi̯/,1,T,,abstract,Sounds ordered to be pleasant or to move.,Sonidos ordenados para agradar o emocionar.,música,MI love music .,I love music.,Amo la música.,~sing,332.0
+art,koin,/koi̯n/,1,T,,abstract,Making things for their beauty or their meaning.,Hacer cosas por su belleza o su significado.,arte,MI like_v art .,I like art.,Me gusta el arte.,~beautiful,435.6
+science,gjo,/gjo/,1,T,,abstract,"Knowledge gained by testing, or one branch of it.","Conocimiento que se obtiene haciendo pruebas, o una de sus ramas.",ciencia,science need time .,Science needs time.,La ciencia necesita tiempo.,~know,388.5
+culture,caksa,/t͡ʃak.sa/,2,T,,abstract,The ways and works that a community shares.,Las costumbres y obras que comparte una comunidad.,cultura,culture DO LI old .,Our culture is old.,Nuestra cultura es antigua.,~community,61.2
+celebrate,tun,/tun/,1,E,t,abstract,To do something pleasant together because of an event.,Hacer juntos algo agradable por un suceso.,"celebrar, fiesta",DI celebrate today .,We celebrate today.,Hoy celebramos.,~happy,376.0
+chance,kiso,/ki.so/,2,T,,abstract,A situation in which something may happen.,Una situación en la que algo puede pasar.,"oportunidad, posibilidad",give MO chance .,Give me a chance.,Dame una oportunidad.,~luck,324.3
+luck,melse,/mel.se/,2,T,,abstract,What happens to someone without being planned.,Lo que le pasa a alguien sin que nadie lo planee.,suerte,luck good !,Good luck!,¡Buena suerte!,~chance,223.2
+plan,nek,/nek/,1,E,tv,abstract,To decide what one is going to do and how.,Decidir qué se va a hacer y cómo.,"planear, tener la intención, plan",MI plan travel .,I plan to travel.,Planeo viajar.,~choose,599.1
+goal,tulsu,/tul.su/,2,T,,abstract,What someone is trying to reach.,Lo que alguien intenta alcanzar.,"meta, propósito",goal DO LI clear .,Our goal is clear.,Nuestra meta es clara.,~for,201.3
+effect,toise,/toi̯.se/,2,T,,abstract,What something causes.,Lo que algo causa.,"efecto, resultado",effect LI small .,The effect is small.,El efecto es pequeño.,!cause,266.7
+level,dwel,/dwel/,1,T,,abstract,A step in a scale.,Un escalón de una escala.,"nivel, grado",level water LI high .,The water level is high.,El nivel del agua es alto.,~amount,354.1
+number,cik,/t͡ʃik/,1,T,,abstract,What is used to count and measure.,Lo que se usa para contar y medir.,número,number this LI big .,This number is big.,Este número es grande.,~amount,875.6
+amount,lelsan,/lel.san/,2,T,,abstract,How much of something there is.,Cuánto hay de algo.,cantidad,amount LI small .,The amount is small.,La cantidad es pequeña.,~number,104.7
+value,kol,/kol/,1,T,,abstract,How much something is worth.,Cuánto vale algo.,valor,ring this have value much .,This ring has great value.,Este anillo tiene gran valor.,~expensive,503.4
+shape,cansu,/t͡ʃan.su/,2,T,,abstract,The outer form of something.,La forma exterior de algo.,forma,shape LO LI round .,Its shape is round.,Su forma es redonda.,~surface,102.9
+color,jolsoi,/jol.soi̯/,2,T,,abstract,"What is seen of light: red, blue and so on.","Lo que se ve de la luz: rojo, azul y demás.",color,TI like_v color what ?,Which color do you like?,¿Qué color te gusta?,~light,190.9
+property,waun,/wau̯n/,1,T,,abstract,"A way that something is; before a quality, names it: how much, or the fact of being so.","Una manera de ser de algo; delante de una cualidad, la nombra: cuánto, o el hecho de serlo.","propiedad, cualidad",property-true LI important .,Truth is important.,La verdad es importante.,~kind,2023.7
+structure,toinsu,/toi̯n.su/,2,T,,abstract,How the parts of something are put together.,Cómo están unidas las partes de algo.,estructura,structure LI simple .,The structure is simple.,La estructura es simple.,~system,48.4
+system,gjun,/gjun/,1,T,,abstract,A whole whose parts act on one another.,Un todo cuyas partes actúan unas sobre otras.,sistema,system LI strong .,The system is strong.,El sistema es fuerte.,~structure,361.0
+example,mausu,/mau̯.su/,2,T,,abstract,One thing that shows what the others are like.,Una cosa que muestra cómo son las demás.,"ejemplo, modelo",give MO example .,Give me an example.,Dame un ejemplo.,~kind,280.5
+crime,pain,/pai̯n/,1,T,,abstract,An act that breaks the law.,Un acto que va contra la ley.,"crimen, delito",LI pay for crime LO .,He pays for his crime.,Paga por su delito.,~rule,340.5
+disease,monsin,/mon.sin/,2,T,,abstract,What makes a body sick.,Lo que enferma a un cuerpo.,enfermedad,disease this LI dangerous .,This disease is dangerous.,Esta enfermedad es peligrosa.,~sick,208.5
+magic,pasik,/pa.sik/,2,T,,abstract,The power to do what nature does not allow.,El poder de hacer lo que la naturaleza no permite.,magia,child like_v magic .,Children like magic.,A los niños les gusta la magia.,~strange,63.6
+list,jusa,/ju.sa/,2,T,,abstract,Names or things set one after another.,Nombres o cosas puestos uno tras otro.,lista,write list .,Write a list.,Escribe una lista.,~line,314.3
+go,wau,/wau̯/,1,E,m,motion,To move toward a place.,Moverse hacia un lugar.,ir,MI go to city .,I go to the city.,Voy a la ciudad.,!come,5247.6
+come,twa,/twa/,1,E,m,motion,To move toward the speaker or the one spoken to.,Moverse hacia quien habla o hacia quien escucha.,venir,come with MO .,Come with me.,Ven conmigo.,!go,3629.7
+arrive,dai,/dai̯/,1,E,i,motion,To get to a place at the end of a way.,Alcanzar un lugar al final de un camino.,llegar,LA arrive at night .,She arrived at night.,Ella llegó de noche.,!leave,425.1
+leave,twil,/twil/,1,E,t,motion,"To go away from a place, a person or a thing.","Alejarse de un lugar, una persona o una cosa.","irse, salir, dejar",LA leave house .,He left the house.,Salió de la casa.,!arrive !stay,1002.9
+return,noin,/noi̯n/,1,E,m,motion,"To go or come back; with an object, to give or put back.","Volver; con objeto, devolver algo o ponerlo donde estaba.","volver, devolver",MU return .,I will return.,Volveré.,~again,1046.0
+stay,tan,/tan/,1,E,i,motion,To go on being in the same place or state.,Seguir en el mismo lugar o estado.,quedarse,stay here .,Stay here.,Quédate aquí.,!leave !move,659.1
+move,jul,/jul/,1,E,i,motion,"To change place; with an object, to make it change place.","Cambiar de lugar; con objeto, hacer que algo cambie de lugar.","moverse, mover",no move .,Do not move.,No te muevas.,!stay,969.8
+walk,noso,/no.so/,2,E,i,motion,To go on foot.,Ir a pie.,caminar,MI walk to house .,I walk home.,Camino a casa.,~run,311.1
+run,koi,/koi̯/,1,E,i,motion,To go fast on foot.,Ir rápido a pie.,correr,dog run .,The dog runs.,El perro corre.,~walk,537.4
+fly,gju,/gju/,1,E,i,motion,To move through the air.,Moverse por el aire.,volar,bird fly .,Birds fly.,Los pájaros vuelan.,~swim,364.8
+swim,cekson,/t͡ʃek.son/,2,E,i,motion,To move through water by moving the body.,Moverse por el agua moviendo el cuerpo.,nadar,MI can swim .,I can swim.,Sé nadar.,~fly,47.4
+fall,hok,/hok/,1,E,i,motion,"To go down without control; with an object, to let it go down.","Ir hacia abajo sin control; con objeto, dejar caer algo.","caer, dejar caer",cup LA fall .,The cup fell.,La taza se cayó.,!rise,665.6
+rise,wen,/wen/,1,E,i,motion,"To go up; with an object, to make it go up.","Ir hacia arriba; con objeto, hacer subir algo.","subir, levantar",sun rise .,The sun rises.,El sol sale.,!fall,1049.2
+jump,pesaun,/pe.sau̯n/,2,E,i,motion,To push oneself off the ground.,Empujarse para separarse del suelo.,saltar,child jump .,The child jumps.,El niño salta.,~rise,112.2
+turn,wasa,/wa.sa/,2,E,i,motion,"To move around a middle, or to change direction.","Moverse alrededor de un centro, o cambiar de dirección.","girar, dar vuelta",wheel turn .,The wheel turns.,La rueda gira.,~move,289.7
+follow,gin,/gin/,1,E,t,motion,To go or come after someone or something.,Ir detrás de alguien o de algo.,seguir,follow MO .,Follow me.,Sígueme.,!lead,482.4
+lead,mjasi,/mja.si/,2,E,t,motion,"To show the way, or to decide what others do.","Mostrar el camino, o decidir lo que hacen otros.","guiar, dirigir",LI lead group .,She leads the group.,Ella dirige el grupo.,!follow,204.4
+carry,lel,/lel/,1,E,d,motion,To hold something and move with it.,Sujetar algo y moverse con ello.,"llevar, traer",carry bag to MO .,Bring the bag to me.,Tráeme la bolsa.,~hold,1328.0
+send,caiso,/t͡ʃai̯.so/,2,E,d,motion,To make something go to someone.,Hacer que algo vaya a alguien.,enviar,send MO message .,Send me a message.,Mándame un mensaje.,~give,214.5
+pass,paso,/pa.so/,2,E,t,motion,"To go by something, or from one side of it to the other.","Ir más allá de algo, o de un lado al otro.","pasar, cruzar",pass bridge .,Cross the bridge.,Cruza el puente.,~through,303.6
+travel,nuk,/nuk/,1,E,i,motion,To go to a place that is far.,Ir a un lugar lejano.,"viajar, viaje",MI like_v travel .,I like to travel.,Me gusta viajar.,~go,487.8
+drive,kik,/kik/,1,E,t,motion,To make a vehicle or an animal go where one wants.,Hacer que un vehículo o un animal vaya adonde uno quiere.,"conducir, montar",TI can drive q ?,Can you drive?,¿Sabes conducir?,~car,508.8
+push,bjon,/bjon/,1,E,t,motion,To use force on something to move it away.,Usar fuerza para alejar algo.,"empujar, presionar",push door .,Push the door.,Empuja la puerta.,!pull,453.0
+pull,julsol,/jul.sol/,2,E,t,motion,To use force on something to bring it nearer.,Usar fuerza para acercar algo.,"tirar, jalar",pull cord .,Pull the rope.,Tira de la cuerda.,!push,185.0
+throw,pjusai,/pju.sai̯/,2,E,t,motion,To send something through the air with the hand.,Mandar algo por el aire con la mano.,"lanzar, tirar",throw ball to MO .,Throw the ball to me.,Tírame la pelota.,!catch !keep,133.9
+escape,jeksal,/jek.sal/,2,E,i,motion,To get away from danger or from being held.,Alejarse de un peligro o de quien lo sujeta.,escapar,dog LA escape .,The dog escaped.,El perro se escapó.,~free,87.0
+flow,goisel,/goi̯.sel/,2,E,i,motion,"To move like a liquid; with an object, to pour it.","Moverse como un líquido; con objeto, verter algo.","fluir, verter",river flow to sea .,The river flows to the sea.,El río va hacia el mar.,~liquid,74.1
+spread,koinsai,/koi̯n.sai̯/,2,E,i,motion,To cover more and more space.,Cubrir cada vez más espacio.,"extenderse, difundir",fire spread fast .,The fire spreads fast.,El fuego se extiende rápido.,~grow !gather,59.9
+have,cuk,/t͡ʃuk/,1,E,t,possession,"To keep something with one, or to be joined to it as one's own.","Tener algo consigo, o estar unido a ello como propio.",tener,MI have house .,I have a house.,Tengo una casa.,~own,4793.3
+give,caun,/t͡ʃau̯n/,1,E,d,possession,"To pass something to someone, who then has it.","Pasar algo a alguien, que entonces lo tiene.",dar,give MO water .,Give me water.,Dame agua.,!take,2189.1
+take,mjan,/mjan/,1,E,t,possession,"To get hold of something, or to remove it from where it was.","Agarrar algo, o quitarlo de donde estaba.","tomar, coger",take this .,Take this.,Toma esto.,!give !put,2521.2
+get,won,/won/,1,E,t,possession,To come to have something.,Llegar a tener algo.,"obtener, conseguir, recibir",MA get money .,I got money.,Conseguí dinero.,!lose,3730.5
+find,he,/he/,1,E,t,possession,To come to see or know where something is.,Llegar a ver o saber dónde está algo.,encontrar,MA find key .,I found the key.,Encontré la llave.,!lose,1407.1
+lose,mak,/mak/,1,E,t,possession,"To stop having something, without wanting to.",Dejar de tener algo sin quererlo.,perder,MA lose money .,I lost money.,Perdí dinero.,!find !get !win,673.2
+use,lul,/lul/,1,E,t,possession,To do something by means of a thing.,Hacer algo por medio de una cosa.,usar,use tool this .,Use this tool.,Usa esta herramienta.,~tool,1291.0
+put,jo,/jo/,1,E,t,possession,To make something be in a place.,Hacer que algo esté en un lugar.,poner,put book at table .,Put the book on the table.,Pon el libro en la mesa.,!take,945.7
+need,twin,/twin/,1,E,t,possession,To lack something that one cannot do without.,Carecer de algo sin lo que no se puede estar.,necesitar,MI need help .,I need help.,Necesito ayuda.,~must,1030.3
+hold,pjo,/pjo/,1,E,t,possession,To keep something in place with the hand or by contact.,Mantener algo en su lugar con la mano o por contacto.,"sostener, agarrar",hold hand MO .,Hold my hand.,Agárrame la mano.,~carry,796.6
+keep,toin,/toi̯n/,1,E,t,possession,"To go on having something, or to have it stay as it is.","Seguir teniendo algo, o mantenerlo como está.","guardar, conservar",keep this .,Keep this.,Guarda esto.,!throw,495.0
+pay,nain,/nai̯n/,1,E,d,possession,To give money for something.,Dar dinero por algo.,"pagar, gastar",MU pay .,I will pay.,Yo pagaré.,~buy,1078.9
+buy,gja,/gja/,1,E,d,possession,To get something for money.,Conseguir algo por dinero.,comprar,MI want buy car .,I want to buy a car.,Quiero comprar un coche.,!sell,841.4
+sell,dwik,/dwik/,1,E,d,possession,To give something for money.,Dar algo por dinero.,vender,LI sell fruit .,She sells fruit.,Ella vende fruta.,!buy,428.8
+exchange,lunsel,/lun.sel/,2,E,t,possession,To give one thing and get another for it.,Dar una cosa y recibir otra por ella.,"intercambiar, comerciar",DI exchange name .,We exchange names.,Intercambiamos nombres.,~give,101.5
+search,gwal,/gwal/,1,E,t,possession,To try to find something.,Intentar encontrar algo.,"buscar, investigar",MI search key .,I look for the key.,Busco la llave.,~find,769.9
+own,nause,/nau̯.se/,2,E,t,possession,To have the right to decide about something.,Tener el derecho de decidir sobre algo.,"poseer, ser dueño",LI own ground .,He owns land.,Es dueño de tierras.,~have,270.5
+offer,jelsa,/jel.sa/,2,E,dv,possession,To say or show that one will give or do something.,Decir o mostrar que uno dará o hará algo.,ofrecer,LA offer MO work .,He offered me a job.,Me ofreció un trabajo.,~give,192.8
+share,tinsul,/tin.sul/,2,E,t,possession,"To have or use something together, or to give a part of it.","Tener o usar algo juntos, o dar una parte.","compartir, repartir",share food .,Share the food.,Comparte la comida.,~together,176.9
+steal,nesin,/ne.sin/,2,E,t,possession,To take what belongs to another without leave.,Tomar sin permiso lo que es de otro.,robar,LA steal car .,He stole a car.,Robó un coche.,~crime,160.0
+lend,tolsun,/tol.sun/,2,E,d,possession,To give something for a time.,Dar algo por un tiempo.,prestar,lend MO book .,Lend me a book.,Préstame un libro.,~give,174.1
+owe,hansoin,/han.soi̯n/,2,E,d,possession,To have to give back or pay something to someone.,Tener que devolver o pagar algo a alguien.,deber (dinero),MI owe TO money .,I owe you money.,Te debo dinero.,~pay,63.6
+gather,hosi,/ho.si/,2,E,t,possession,To bring things or people together in one place.,Juntar cosas o personas en un lugar.,"reunir, recoger",gather fruit .,Gather the fruit.,Junta la fruta.,!spread,290.0
+save,gan,/gan/,1,E,t,possession,"To take out of danger, or to keep for later.","Sacar de un peligro, o guardar para después.","salvar, ahorrar",LA save MO .,She saved me.,Ella me salvó.,~protect,327.0
+know,col,/t͡ʃol/,1,E,tcv,perception,"To have something in the mind as true, or to have met it before.","Tener algo en la mente como verdadero, o haberlo conocido antes.","saber, conocer",MI know this .,I know this.,Sé esto.,~learn,5424.1
+think,jek,/jek/,1,E,cv,perception,"To use the mind, or to have an opinion.","Usar la mente, o tener una opinión.","pensar, creer",MI think LI good .,I think it is good.,Pienso que es bueno.,~idea,3484.5
+see,wok,/wok/,1,E,tc,perception,To perceive with the eyes.,Percibir con los ojos.,ver,MI see TO .,I see you.,Te veo.,~look,3630.5
+look,jaun,/jau̯n/,1,E,tc,perception,To turn the eyes to something and keep them there.,Dirigir los ojos a algo y mantenerlos allí.,"mirar, observar",look this !,Look at this!,¡Mira esto!,~see,1841.9
+hear,tak,/tak/,1,E,tc,perception,To perceive with the ears.,Percibir con los oídos.,oír,MI hear music .,I hear music.,Oigo música.,~listen,1196.9
+listen,bil,/bil/,1,E,t,perception,To turn the ears to something and keep them there.,Dirigir los oídos a algo y mantenerlos allí.,escuchar,listen MO .,Listen to me.,Escúchame.,~hear,445.3
+feel,dwai,/dwai̯/,1,E,tc,perception,"To perceive with the body, or to have an emotion.","Percibir con el cuerpo, o tener una emoción.",sentir,MI feel cold .,I feel cold.,Siento frío.,~touch,985.6
+smell,calsau,/t͡ʃal.sau̯/,2,E,t,perception,To perceive with the nose; also to give off a smell.,"Percibir con la nariz; también, dar olor.",oler,MI smell smoke .,I smell smoke.,Huelo humo.,~nose,92.5
+taste,hinson,/hin.son/,2,E,t,perception,To perceive with the tongue.,Percibir con la lengua.,"probar, saborear",taste food this .,Taste this food.,Prueba esta comida.,~tongue,78.6
+touch,winsu,/win.su/,2,E,t,perception,"To meet something with nothing between, as with the hand.","Estar en contacto con algo, sin nada en medio, como con la mano.",tocar,no touch this .,Do not touch this.,No toques esto.,~feel,174.0
+believe,moi,/moi̯/,1,E,tc,perception,To take something to be true without proof.,Tomar algo como verdadero sin prueba.,creer,MI believe TO .,I believe you.,Te creo.,~trust,818.6
+seem,twik,/twik/,1,E,cvb,perception,"To give a certain idea of oneself, true or not.","Dar cierta idea de uno mismo, sea verdadera o no.",parecer,LI seem know this .,He seems to know this.,Parece que sabe esto.,~show,716.0
+mean,gwak,/gwak/,1,E,tc,perception,To have as its sense.,Tener como sentido.,"significar, querer decir",word this mean what ?,What does this word mean?,¿Qué significa esta palabra?,~represent,694.2
+represent,hjasak,/hja.sak/,2,E,t,perception,To stand for something else.,Estar en lugar de otra cosa.,representar,sign this represent water .,This sign stands for water.,Este signo representa el agua.,~sign,65.2
+understand,hwel,/hwel/,1,E,tc,perception,To know what something means or how it works.,Saber qué significa algo o cómo funciona.,entender,TI understand MO q ?,Do you understand me?,¿Me entiendes?,~know,625.1
+guess,pjun,/pjun/,1,E,tc,perception,To form an idea without enough to be sure.,Formarse una idea sin tener lo suficiente para estar seguro.,"adivinar, suponer, prever",guess name MO .,Guess my name.,Adivina mi nombre.,~know,736.8
+imagine,palsen,/pal.sen/,2,E,tc,perception,To have in the mind something that one does not perceive.,Tener en la mente algo que no se percibe.,imaginar,imagine house DO .,Imagine our house.,Imagina nuestra casa.,~dream,131.6
+dream,nansen,/nan.sen/,2,E,ic,perception,To see and feel things in sleep.,Ver y sentir cosas al dormir.,"soñar, sueño",MA dream about TO .,I dreamed about you.,Soñé contigo.,~sleep,195.6
+remember,bja,/bja/,1,E,tcv,perception,"To have in the mind again or still, from before.","Tener en la mente otra vez, o todavía, algo de antes.",recordar,MI remember LO .,I remember her.,La recuerdo.,!forget,623.5
+forget,men,/men/,1,E,tcv,perception,To stop having something in the mind.,Dejar de tener algo en la mente.,olvidar,MA forget name LO .,I forgot his name.,Olvidé su nombre.,!remember,332.0
+learn,hain,/hai̯n/,1,E,tcv,perception,To come to know something or how to do it.,Llegar a saber algo o cómo se hace.,"aprender, estudiar",MI learn language this .,I am learning this language.,Estoy aprendiendo este idioma.,!teach,1656.1
+teach,pjuk,/pjuk/,1,E,dv,perception,To make someone know something or how to do it.,Hacer que alguien sepa algo o cómo se hace.,enseñar,LI teach MO music .,She teaches me music.,Ella me enseña música.,!learn,728.0
+show,dwan,/dwan/,1,E,dc,perception,To make someone see or know something.,Hacer que alguien vea o sepa algo.,mostrar,show MO hand TO .,Show me your hands.,Muéstrame las manos.,!hide,687.3
+notice,bjol,/bjol/,1,E,tc,perception,"To turn one's mind to something, or to become aware of it.","Poner la mente en algo, o darse cuenta de ello.","notar, prestar atención",LA notice MO .,She noticed me.,Ella se fijó en mí.,~see,442.6
+prove,dal,/dal/,1,E,tc,perception,To give good reason to hold that something is so.,Dar buenas razones de que algo es así.,"probar, demostrar",TI can prove this q ?,Can you prove this?,¿Puedes demostrar esto?,~true,342.3
+judge,non,/non/,1,E,t,perception,To decide by rules what is right or who is guilty.,Decidir con reglas qué es correcto o quién es culpable.,"juzgar, juicio",no judge MO .,Do not judge me.,No me juzgues.,~guilty,539.5
+say,cai,/t͡ʃai̯/,1,E,dc,speech,To put something into words.,Poner algo en palabras.,decir,LA say yes .,He said yes.,Él dijo que sí.,~speak,5677.1
+tell,mjul,/mjul/,1,E,dc,speech,To give someone an account of something.,Hacerle a alguien un relato de algo.,"contar, relatar, historia",tell MO all .,Tell me everything.,Cuéntame todo.,~say,1205.2
+speak,pjan,/pjan/,1,E,t,speech,To use the voice to express something; also to use a language.,"Usar la voz para expresar algo; también, usar un idioma.",hablar,MI speak with LO .,I speak with her.,Hablo con ella.,~say,1708.6
+ask,nau,/nau̯/,1,E,dc,speech,To call on someone for information.,Dirigirse a alguien para obtener información.,preguntar,ask LO .,Ask him.,Pregúntale.,!answer,1505.9
+request,den,/den/,1,E,tw,speech,To call on someone to give or do something.,Dirigirse a alguien para que dé o haga algo.,pedir,MI request help .,I ask for help.,Pido ayuda.,~order,419.8
+answer,dun,/dun/,1,E,dc,speech,To say or write something back; also to solve a problem.,"Decir o escribir algo a quien habló; también, resolver un problema.","responder, solución",answer MO .,Answer me.,Respóndeme.,!ask,467.6
+call,hjok,/hjok/,1,E,t,speech,To speak to someone from far or by phone; also to give a name.,"Hablar a alguien desde lejos o por teléfono; también, dar un nombre.",llamar,call MO .,Call me.,Llámame.,~name,761.0
+write,gwe,/gwe/,1,E,dc,speech,To put words on a surface.,Poner palabras sobre una superficie.,escribir,write name TO .,Write your name.,Escribe tu nombre.,!read,526.8
+read,tel,/tel/,1,E,t,speech,To get the meaning of written signs.,Obtener el sentido de signos escritos.,leer,MI read .,I am reading.,Estoy leyendo.,!write,355.5
+record,goin,/goi̯n/,1,E,t,speech,"To put something in a form that lasts, so that it can be known later.","Poner algo en una forma que dura, para que se pueda conocer después.","registrar, grabar, documento",record this .,Record this.,Graba esto.,~write,364.4
+thank,wi,/wi/,1,E,t,speech,To say that one is glad for what someone did.,Decir que uno está contento por lo que alguien hizo.,"agradecer, gracias",MI thank TO .,Thank you.,Gracias.,~good,1254.9
+sorry,hol,/hol/,1,E,tc,speech,To feel or say that one is sad about something one did or that happened.,Sentir o decir que a uno le apena algo que hizo o que pasó.,"disculparse, lamentar, perdón","sorry , MI late .","Sorry, I am late.","Perdón, llego tarde.",~forgive,871.8
+forgive,tilsen,/til.sen/,2,E,t,speech,To stop being angry with someone for something.,Dejar de estar enojado con alguien por algo.,perdonar,forgive MO .,Forgive me.,Perdóname.,~sorry,186.6
+goodbye,josu,/jo.su/,2,I,,speech,Said when leaving.,Se dice al irse.,adiós,"goodbye , friend !","Goodbye, friend!","¡Adiós, amigo!",!hey,293.3
+promise,nenson,/nen.son/,2,E,dcv,speech,To say that one will surely do something.,Decir que uno hará algo con seguridad.,prometer,MI promise come .,I promise to come.,Prometo venir.,~certain,199.0
+agree,kek,/kek/,1,E,cv,speech,"To think the same as another, or to say yes to something.","Pensar lo mismo que otro, o decir que sí a algo.","estar de acuerdo, aceptar",MI agree .,I agree.,Estoy de acuerdo.,!fight,500.9
+discuss,pilsil,/pil.sil/,2,E,t,speech,To talk about something from several sides.,Hablar de algo desde varios lados.,"discutir, conversar",DI discuss plan .,We discuss the plan.,Discutimos el plan.,~speak,161.4
+explain,causa,/t͡ʃau̯.sa/,2,E,dc,speech,To make something clear by words.,Aclarar algo con palabras.,explicar,explain MO rule .,Explain the rule to me.,Explícame la regla.,~understand,236.0
+suggest,hasul,/ha.sul/,2,E,dcv,speech,To put forward an idea for someone to consider.,Presentar una idea para que alguien la considere.,"sugerir, aconsejar",LI suggest wait .,She suggests waiting.,Ella sugiere esperar.,~offer,257.8
+order,nusi,/nu.si/,2,E,tw,speech,To say that someone must do something.,Decir que alguien debe hacer algo.,"ordenar, mandar",boss order this .,The boss orders this.,El jefe ordena esto.,~request,314.8
+warn,poksan,/pok.san/,2,E,dc,speech,To tell someone of a danger.,Avisar a alguien de un peligro.,advertir,LA warn MO .,He warned me.,Me advirtió.,~dangerous,79.1
+lie,jesu,/je.su/,2,E,ic,speech,To make others believe what one knows is not true.,Hacer creer a otros lo que uno sabe que no es verdad.,"mentir, engañar",no lie .,Do not lie.,No mientas.,!true,308.3
+laugh,gwil,/gwil/,1,E,i,speech,To show joy with the face and voice.,Mostrar alegría con la cara y la voz.,"reír, sonreír",child laugh .,The child laughs.,El niño ríe.,!cry,447.2
+cry,nalsik,/nal.sik/,2,E,i,speech,To let tears fall.,Dejar caer lágrimas.,llorar,child cry .,The child cries.,El niño llora.,!laugh,164.9
+shout,mensi,/men.si/,2,E,ic,speech,To use a very loud voice.,Usar una voz muy fuerte.,gritar,no shout .,Do not shout.,No grites.,~loud,236.7
+sing,kase,/ka.se/,2,E,t,speech,To make music with the voice.,Hacer música con la voz.,"cantar, canción",LI sing good .,She sings well.,Ella canta bien.,~music,326.0
+count,mukson,/muk.son/,2,E,t,speech,To find a number or an amount.,Hallar un número o una cantidad.,"contar (números), calcular",count money .,Count the money.,Cuenta el dinero.,~number,123.4
+want,wal,/wal/,1,E,tvw,will,"To feel that one would like to have, do or see happen.","Sentir que a uno le gustaría tener, hacer o ver pasar algo.","querer, desear",MI want go .,I want to go.,Quiero ir.,~need,4024.2
+like_v,haun,/hau̯n/,1,E,tvc,will,To find something pleasant.,Encontrar agradable algo.,gustar,MI like_v this .,I like this.,Me gusta esto.,~love,1742.7
+love,pjal,/pjal/,1,E,tv,will,To care for someone or something with great warmth.,Sentir un gran cariño por alguien o algo.,"amar, amor",MI love TO .,I love you.,Te amo.,!hate,1505.3
+hate,woisu,/woi̯.su/,2,E,tvc,will,To dislike with great force.,Sentir un rechazo muy fuerte.,odiar,MI hate war .,I hate war.,Odio la guerra.,!love,238.6
+hope,gai,/gai̯/,1,E,cv,will,To want something and think that it can happen.,Querer algo y pensar que puede pasar.,esperar (con ilusión),MI hope TU come .,I hope you will come.,Espero que vengas.,!fear,385.8
+fear,hu,/hu/,1,E,tcv,will,To feel that something bad may happen.,Sentir que puede pasar algo malo.,"temer, tener miedo",MI fear dog .,I am afraid of dogs.,Tengo miedo de los perros.,!hope,909.7
+worry,nil,/nil/,1,E,ic,will,To keep thinking about something bad that may happen.,Seguir pensando en algo malo que puede pasar.,preocuparse,no worry .,Do not worry.,No te preocupes.,~fear,492.1
+care,twen,/twen/,1,E,tc,will,"To look after someone or something, or to hold it important.","Atender a alguien o algo, o considerarlo importante.","cuidar, importar a uno",LI care child .,He takes care of the child.,Él cuida al niño.,~protect,759.1
+interest,paisal,/pai̯.sal/,2,E,t,will,To make someone want to know more.,Hacer que alguien quiera saber más.,interesar,book this interest MO .,This book interests me.,Este libro me interesa.,~like_v,231.4
+surprise,welsi,/wel.si/,2,E,t,will,To happen to someone without being expected.,Pasarle a alguien sin que lo espere.,sorprender,this surprise MO .,This surprises me.,Esto me sorprende.,~happen,153.1
+bother,mokse,/mok.se/,2,E,t,will,To make someone a little angry or not at rest.,"Enojar un poco a alguien, o no dejarlo tranquilo.",molestar,sound bother MO .,The noise bothers me.,El ruido me molesta.,~angry,126.6
+trust,nulsan,/nul.san/,2,E,t,will,To hold that someone is honest or something is sure.,Considerar que alguien es honesto o que algo es seguro.,confiar,MI trust TO .,I trust you.,Confío en ti.,~believe,203.7
+choose,lin,/lin/,1,E,tvc,will,To settle on one among several.,Quedarse con uno entre varios.,"elegir, decidir",choose one .,Choose one.,Elige uno.,~want,866.8
+try,cel,/t͡ʃel/,1,E,tvb,will,To do something to see whether it works or can be done.,Hacer algo para ver si funciona o si se puede.,intentar,MI try learn .,I try to learn.,Intento aprender.,~test,1122.4
+dare,hjusen,/hju.sen/,2,E,vb,will,To do something although it is dangerous.,Hacer algo aunque sea peligroso.,atreverse,LA dare speak .,She dared to speak.,Ella se atrevió a hablar.,~brave,69.3
+pride,jonsal,/jon.sal/,2,E,tc,will,"To feel glad of what one is, has or did.","Estar contento de lo que uno es, tiene o hizo.","estar orgulloso, orgullo",MI pride TO .,I am proud of you.,Estoy orgulloso de ti.,!shame,178.1
+shame,censi,/t͡ʃen.si/,2,E,tcv,will,To feel bad about what one is or did.,Sentirse mal por lo que uno es o hizo.,"avergonzarse, vergüenza",MI shame this .,I am ashamed of this.,Me avergüenzo de esto.,!pride,91.7
+envy,gaisik,/gai̯.sik/,2,E,t,will,To feel bad because another has what one wants.,Sentirse mal porque otro tiene lo que uno quiere.,"envidiar, tener celos",LI envy TO .,He envies you.,Él te envidia.,~want,76.4
+deserve,pekse,/pek.se/,2,E,tv,will,To be such that something is due to one.,Ser de tal manera que algo le corresponde a uno.,merecer,TI deserve this .,You deserve this.,Te mereces esto.,~right,81.2
+avoid,wisol,/wi.sol/,2,E,tv,will,"To keep away from something, or to keep it from happening.","Mantenerse lejos de algo, o hacer que no pase.",evitar,avoid problem .,Avoid problems.,Evita los problemas.,!meet,112.7
+respect,husoi,/hu.soi̯/,2,E,t,will,To treat someone or something as important.,Tratar a alguien o algo como importante.,"respetar, honrar, respeto",MI respect mother MO .,I respect my mother.,Respeto a mi madre.,~important,267.8
+kiss,nusak,/nu.sak/,2,E,t,will,To touch with the lips.,Tocar con los labios.,besar,LA kiss MO .,She kissed me.,Ella me besó.,~love,121.7
+do,jain,/jai̯n/,1,E,t,action,To carry out an act.,Realizar un acto.,"hacer, actuar",TI do what ?,What are you doing?,¿Qué estás haciendo?,~make,3118.0
+make,twai,/twai̯/,1,E,tw,action,"To bring something into being, or to cause someone to do something.","Hacer que algo exista, o que alguien haga algo.","hacer, fabricar, causar que",MI make bread .,I make bread.,Hago pan.,~do,3316.5
+can,coi,/t͡ʃoi̯/,1,E,vb,action,To be able or allowed to.,Ser capaz de algo o tener permiso.,"poder, ser capaz",MI can see .,I can see.,Puedo ver.,~must,5956.0
+must,woin,/woi̯n/,1,E,vb,action,"To have no other choice, or to be bound to.","No tener otra opción, o estar obligado.","deber, tener que",MI must go .,I must go.,Debo irme.,~need,2169.9
+allow,mjo,/mjo/,1,E,tw,action,To let something happen or someone do it.,Dejar que algo pase o que alguien lo haga.,"permitir, dejar",allow MO go .,Let me go.,Déjame ir.,~can,1294.9
+help,mai,/mai̯/,1,E,tw,action,To do part of what someone is trying to do.,Hacer parte de lo que otro intenta hacer.,"ayudar, ayuda",help MO .,Help me.,Ayúdame.,~serve,1252.4
+cause,ken,/ken/,1,E,tc,action,To be what makes something happen.,Ser lo que hace que algo pase.,"causar, causa",rain LI cause problem .,Rain causes problems.,La lluvia causa problemas.,!effect,539.6
+happen,mjuk,/mjuk/,1,E,i,action,To take place.,Suceder.,"suceder, suceso",what happen ?,What is happening?,¿Qué está pasando?,~situation,1099.0
+exist,lok,/lok/,1,E,i,action,To be real; to be found somewhere.,Ser real; encontrarse en algún lugar.,"existir, haber",god exist q ?,Does God exist?,¿Existe Dios?,~live,1160.4
+become,gjol,/gjol/,1,E,b,action,To come to be something.,Llegar a ser algo.,"convertirse en, hacerse",LA become boss .,She became the boss.,Ella llegó a ser la jefa.,~change,384.1
+change,gwik,/gwik/,1,E,t,action,"To become different; with an object, to make it different.","Volverse distinto; con objeto, volver distinto algo.",cambiar,all change .,Everything changes.,Todo cambia.,~become,429.8
+start,mjun,/mjun/,1,E,tvb,action,"To come to happen; with an act, to do its first part.","Llegar a pasar; con un acto, hacer su primera parte.",empezar,film start .,The film starts.,La película empieza.,!end,1072.0
+end,cek,/t͡ʃek/,1,E,i,action,"To stop happening; with an object, to bring it to its end.","Dejar de pasar; con objeto, llevar algo a su fin.","terminar, fin",day end .,The day ends.,El día termina.,!start,1249.8
+stop,wek,/wek/,1,E,tvb,action,"To move or act no more; with an object, to make it do so.","No moverse ni actuar más; con objeto, hacer que algo pare.","parar, dejar de",car stop .,The car stops.,El coche se detiene.,!continue,903.6
+continue,kelsun,/kel.sun/,2,E,tvb,action,To go on without stopping.,Seguir sin parar.,"continuar, seguir",continue read .,Keep reading.,Sigue leyendo.,!stop,207.7
+wait,gjau,/gjau̯/,1,E,t,action,To stay until something happens.,Quedarse hasta que pase algo.,esperar,wait MO .,Wait for me.,Espérame.,~stay,835.9
+prepare,doi,/doi̯/,1,E,tv,action,To make ready.,Dejar listo.,preparar,MI prepare food .,I prepare food.,Preparo comida.,~ready,411.6
+live,laun,/lau̯n/,1,E,i,action,To be alive; also to have one's home somewhere.,"Estar vivo; también, tener la casa en un lugar.","vivir, vida",MI live here .,I live here.,Vivo aquí.,!die,2134.0
+die,mjal,/mjal/,1,E,i,action,"To stop being alive; with an object, to make it die.","Dejar de estar vivo; con objeto, matar.","morir, matar",plant LA die .,The plant died.,La planta murió.,!live !born,2018.1
+born,pisa,/pi.sa/,2,E,i,action,"To come out into life; with an object, to give birth to it.","Salir a la vida; con objeto, dar a luz.","nacer, dar a luz",child LA born .,The child was born.,El niño nació.,!die,295.6
+grow,gwan,/gwan/,1,E,i,action,"To become bigger or more complete; with an object, to make it so.","Volverse más grande o completo; con objeto, hacer crecer algo.","crecer, cultivar, desarrollar",tree grow .,The tree grows.,El árbol crece.,~big,699.5
+heal,cin,/t͡ʃin/,1,E,i,action,"To become well again; with an object, to make it well.","Volver a estar sano; con objeto, curar.","sanar, curar",hand MO LA heal .,My hand healed.,Mi mano se curó.,!hurt,1215.0
+hurt,juk,/juk/,1,E,i,action,"To be in pain or harmed; with an object, to cause it.","Tener dolor o daño; con objeto, causarlo.","doler, dañar, dolor",this hurt .,This hurts.,Esto duele.,!heal,1266.7
+marry,nol,/nol/,1,E,t,action,To become husband or wife.,Volverse esposo o esposa.,"casarse, matrimonio",DU marry .,We will marry.,Nos casaremos.,~spouse,596.8
+meet,hwek,/hwek/,1,E,t,action,To come together with someone.,Encontrarse con alguien.,"encontrarse, reunirse, reunión",MA meet LO here .,I met him here.,Lo conocí aquí.,!avoid,839.3
+visit,milso,/mil.so/,2,E,t,action,To go to see someone or some place for a time.,Ir a ver a alguien o un lugar por un tiempo.,visitar,MU visit TO .,I will visit you.,Te visitaré.,~go,225.1
+fight,kal,/kal/,1,E,t,action,"To use force against someone, each trying to win.","Usar fuerza contra otro, cada uno intentando ganar.","luchar, pelear",dog fight .,The dogs fight.,Los perros pelean.,~war !agree,567.0
+attack,kunsu,/kun.su/,2,E,t,action,To start to use force against someone.,Empezar a usar fuerza contra alguien.,atacar,wolf attack sheep .,The wolf attacks the sheep.,El lobo ataca a la oveja.,!protect,220.7
+protect,dwe,/dwe/,1,E,t,action,To keep from harm.,Mantener lejos del daño.,"proteger, defender",house protect DO .,The house protects us.,La casa nos protege.,!attack,353.1
+win,jel,/jel/,1,E,t,action,"To be first in a fight or a game, or to reach what was tried.","Ser el primero en una lucha o un juego, o lograr lo que se intentaba.","ganar, tener éxito",MA win .,I won.,Gané.,!lose,1610.6
+catch,gak,/gak/,1,E,t,action,To take hold of something or someone that moves or flees.,Agarrar algo o a alguien que se mueve o huye.,"atrapar, arrestar",catch ball .,Catch the ball.,Atrapa la pelota.,!throw,336.1
+hit,pjul,/pjul/,1,E,t,action,To touch with force.,Tocar con fuerza.,golpear,ball LA hit MO .,The ball hit me.,La pelota me golpeó.,~push,647.6
+shoot,dwal,/dwal/,1,E,t,action,To send out something fast from a weapon.,Lanzar algo rápido con un arma.,disparar,no shoot !,Do not shoot!,¡No dispares!,~weapon,630.1
+break,twel,/twel/,1,E,i,action,"To come apart under force; with an object, to make it do so.","Partirse por una fuerza; con objeto, partir algo.","romperse, romper, destruir",cup LA break .,The cup broke.,La taza se rompió.,!fix,643.9
+cut,dwil,/dwil/,1,E,t,action,To divide with a sharp edge.,Dividir con un filo.,cortar,cut bread .,Cut the bread.,Corta el pan.,~knife,363.4
+fix,josen,/jo.sen/,2,E,t,action,To make something work again.,Hacer que algo vuelva a funcionar.,"arreglar, reparar",MI fix car .,I fix the car.,Arreglo el coche.,!break,153.8
+build,nasoi,/na.soi̯/,2,E,t,action,To make something by putting parts together.,Hacer algo uniendo partes.,construir,DI build house .,We build a house.,Construimos una casa.,~make,291.2
+burn,linsin,/lin.sin/,2,E,i,action,"To be used up by fire; with an object, to make it burn.","Consumirse por el fuego; con objeto, quemar algo.","arder, quemar",wood burn .,The wood burns.,La madera arde.,~fire,122.8
+cook,wolsul,/wol.sul/,2,E,t,action,To prepare food with heat.,Preparar comida con calor.,cocinar,LI cook fish .,He cooks fish.,Cocina pescado.,~food,153.0
+eat,ton,/ton/,1,E,t,action,To take food into the body.,Llevar comida al cuerpo.,comer,MI eat bread .,I eat bread.,Como pan.,~drink,518.8
+drink,lausol,/lau̯.sol/,2,E,t,action,To take liquid into the body.,Llevar líquido al cuerpo.,beber,drink water .,Drink water.,Bebe agua.,~eat,218.6
+breathe,tunsan,/tun.san/,2,E,t,action,To take air in and let it out.,Tomar aire y soltarlo.,respirar,breathe !,Breathe!,¡Respira!,~air,161.8
+sleep,gun,/gun/,1,E,i,action,To rest with the mind not awake.,Descansar con la mente dormida.,dormir,child sleep .,The child sleeps.,El niño duerme.,!wake,368.2
+wake,meksu,/mek.su/,2,E,i,action,"To stop sleeping; with an object, to make it stop sleeping.","Dejar de dormir; con objeto, despertar a alguien.",despertar,MI wake early .,I wake up early.,Me despierto temprano.,!sleep,126.8
+rest,tok,/tok/,1,E,i,action,To stop working or moving so as to get strength back.,Dejar de trabajar o moverse para recuperar fuerza.,"descansar, calmarse",MI want rest .,I want to rest.,Quiero descansar.,!work,459.7
+sit,gjon,/gjon/,1,E,i,action,To be or go down on one's seat.,Estar sentado o sentarse.,sentarse,sit here .,Sit here.,Siéntate aquí.,!stand,336.3
+stand,pausin,/pau̯.sin/,2,E,i,action,To be or get up on one's feet.,Estar de pie o ponerse de pie.,estar de pie,stand there .,Stand there.,Quédate de pie allí.,!sit !lie_down,225.6
+lie_down,huksu,/huk.su/,2,E,i,action,To be or go flat on a surface.,Estar tendido o tenderse sobre una superficie.,"acostarse, yacer",dog lie_down .,The dog lies down.,El perro se acuesta.,!stand,24.6
+wear,jaunsun,/jau̯n.sun/,2,E,t,action,To have clothes or the like on the body.,Llevar puesta ropa o algo parecido.,llevar puesto,LI wear clothes new .,She wears new clothes.,Lleva ropa nueva.,~clothes,46.4
+open,dwin,/dwin/,1,E,i,action,"To let things pass through; with an object, to make it do so.","Dejar pasar cosas; con objeto, abrir algo.","abrirse, abrir, abierto",door open .,The door opens.,La puerta se abre.,!close,453.2
+close,tau,/tau̯/,1,E,i,action,"To let nothing pass through; with an object, to make it do so.","No dejar pasar nada; con objeto, cerrar algo.","cerrarse, cerrar, cerrado",close door .,Close the door.,Cierra la puerta.,!open,561.5
+cover,tonse,/ton.se/,2,E,t,action,To be or put something over a thing.,Estar o poner algo encima de una cosa.,cubrir,snow cover ground .,Snow covers the ground.,La nieve cubre el suelo.,~above,179.2
+hide,gjok,/gjok/,1,E,t,action,To keep out of sight or knowledge.,Mantener fuera de la vista o sin que se sepa.,"esconder, esconderse",cat hide under bed .,The cat hides under the bed.,El gato se esconde debajo de la cama.,!show,375.1
+connect,kil,/kil/,1,E,t,action,To join things so that one reaches the other.,Unir cosas de modo que una llegue a la otra.,"unir, conectar, relación",bridge connect city two .,The bridge connects two cities.,El puente une dos ciudades.,!separate,506.4
+separate,pjosun,/pjo.sun/,2,E,t,action,To make or come apart.,Apartar o apartarse.,"separar, dividir",separate egg .,Separate the eggs.,Separa los huevos.,!connect !mix,126.7
+mix,waksi,/wak.si/,2,E,t,action,To put together so that the parts cannot be told apart.,Juntar de modo que las partes no se distingan.,mezclar,mix color .,Mix the colors.,Mezcla los colores.,!separate,67.7
+add,jaisau,/jai̯.sau̯/,2,E,t,action,To put one more thing or amount with others.,Poner una cosa o cantidad más con otras.,"añadir, sumar",add salt .,Add salt.,Agrega sal.,~more,263.9
+include,dan,/dan/,1,E,t,action,To have as a part or inside.,Tener como parte o dentro.,"incluir, contener",value-money include food .,The price includes food.,El precio incluye la comida.,!except,406.3
+test,lik,/lik/,1,E,tc,action,To do something in order to find out whether a thing works or is so.,Hacer algo para saber si una cosa funciona o es así.,"probar, examinar, examen",test machine .,Test the machine.,Prueba la máquina.,~try,685.2
+measure,halsek,/hal.sek/,2,E,t,action,To find the size or amount of something.,Hallar el tamaño o la cantidad de algo.,medir,measure table .,Measure the table.,Mide la mesa.,~number,59.5
+compare,hwisul,/hwi.sul/,2,E,t,action,To look at things to see how they are alike or different.,Mirar cosas para ver en qué se parecen o se diferencian.,comparar,compare color two .,Compare the two colors.,Compara los dos colores.,~same,63.6
+control,tul,/tul/,1,E,t,action,To decide how something works or moves.,Decidir cómo funciona o se mueve algo.,"controlar, manejar",MI no can control this .,I cannot control this.,No puedo controlar esto.,~lead,508.7
+depend,liksoi,/lik.soi̯/,2,E,t,action,To need something else in order to be or to be so.,"Necesitar otra cosa para ser, o para ser así.",depender,this depend weather .,This depends on the weather.,Esto depende del tiempo.,~need,62.9
+serve,dwak,/dwak/,1,E,t,action,"To do work for someone, or to be of use.","Trabajar para alguien, o ser útil.","servir, servicio",LI serve community .,He serves the community.,Él sirve a la comunidad.,~help,651.3
+arrange,jensek,/jen.sek/,2,E,t,action,To put things in the right places or order.,Poner cosas en su lugar o en su orden.,"ordenar, organizar",arrange book .,Arrange the books.,Ordena los libros.,~list,164.0
+play,pjak,/pjak/,1,E,t,action,"To do something for pleasure, by rules or not.","Hacer algo por placer, con reglas o sin ellas.","jugar, tocar (música), juego",child play .,The child plays.,El niño juega.,!work,1682.9
+dance,hausuk,/hau̯.suk/,2,E,i,action,To move to music.,Moverse con la música.,bailar,DI dance .,We dance.,Bailamos.,~music,170.6
+draw,naisai,/nai̯.sai̯/,2,E,t,action,To make a picture with lines or color.,Hacer una imagen con líneas o color.,"dibujar, pintar",child draw house .,The child draws a house.,El niño dibuja una casa.,~picture,246.3
+dig,bonsau,/bon.sau̯/,2,E,t,action,To make a hole in the ground.,Hacer un agujero en el suelo.,cavar,dog dig hole .,The dog digs a hole.,El perro cava un agujero.,~hole,45.9
+shake,binsai,/bin.sai̯/,2,E,i,action,"To move fast from side to side; with an object, to make it do so.","Moverse rápido de un lado a otro; con objeto, sacudir algo.","temblar, sacudir",ground LA shake .,The ground shook.,El suelo tembló.,~move,47.9
+big,hwal,/hwal/,1,Q,,measure,Greater in size than usual.,De más tamaño que lo habitual.,grande,dog LI big .,The dog is big.,El perro es grande.,!small,1574.6
+small,tai,/tai̯/,1,Q,,measure,Less in size than usual.,De menos tamaño que lo habitual.,pequeño,house LI small .,The house is small.,La casa es pequeña.,!big,1215.3
+long,lon,/lon/,1,Q,,measure,"Greater than usual from end to end, in space or time.","Mayor que lo habitual de punta a punta, en espacio o tiempo.",largo,river LI long .,The river is long.,El río es largo.,~wide,777.2
+wide,bolsal,/bol.sal/,2,Q,,measure,Greater than usual from side to side.,Mayor que lo habitual de lado a lado.,ancho,road LI wide .,The road is wide.,El camino es ancho.,~long,48.0
+high,bjak,/bjak/,1,Q,,measure,"Far up, or great from bottom to top; of a sound, sharp.","Muy arriba, o grande de abajo arriba; de un sonido, agudo.",alto,tree LI high .,The tree is tall.,El árbol es alto.,!low,623.7
+low,nilsai,/nil.sai̯/,2,Q,,measure,"Near the ground, or little from bottom to top; of a sound, deep.","Cerca del suelo, o pequeño de abajo arriba; de un sonido, grave.",bajo,table LI low .,The table is low.,La mesa es baja.,!high,189.5
+deep,baisak,/bai̯.sak/,2,Q,,measure,Going far down or far in.,Que llega muy abajo o muy adentro.,profundo,river LI deep .,The river is deep.,El río es profundo.,~low,93.9
+thick,cukse,/t͡ʃuk.se/,2,Q,,measure,"Great from one face to the other, or with little space between its parts.","Grande de una cara a la otra, o con poco espacio entre sus partes.","grueso, denso",book LI thick .,The book is thick.,El libro es grueso.,~wide,52.0
+heavy,ponsok,/pon.sok/,2,Q,,measure,Hard to lift because of its weight.,Difícil de levantar por su peso.,pesado,stone LI heavy .,The stone is heavy.,La piedra es pesada.,~big,162.7
+full,gul,/gul/,1,Q,,measure,"Holding as much as it can; with an object, to fill it.","Con todo lo que cabe; con objeto, llenar algo.",lleno,cup LI full .,The cup is full.,La taza está llena.,~whole,548.1
+whole,han,/han/,1,Q,,measure,With no part missing.,Sin que falte ninguna parte.,"entero, completo",MA read book whole .,I read the whole book.,Leí el libro entero.,!part,1606.2
+far,we,/we/,1,Q,,measure,At a great distance.,A gran distancia.,"lejos, lejano",city LI far .,The city is far.,La ciudad está lejos.,!near,902.4
+near,boi,/boi̯/,1,Q,,measure,At a small distance.,A poca distancia.,"cerca, cercano",house MO LI near .,My house is near.,Mi casa está cerca.,!far,476.6
+fast,cen,/t͡ʃen/,1,Q,,measure,Taking little time.,Que tarda poco tiempo.,rápido,car LI fast .,The car is fast.,El coche es rápido.,!slow,1012.1
+slow,pusik,/pu.sik/,2,Q,,measure,Taking much time.,Que tarda mucho tiempo.,lento,walk slow .,Walk slowly.,Camina despacio.,!fast,118.5
+strong,kasan,/ka.san/,2,Q,,measure,"With much force, or able to resist it.","Con mucha fuerza, o capaz de resistirla.",fuerte,wind LI strong .,The wind is strong.,El viento es fuerte.,~power,183.6
+hard,pau,/pau̯/,1,Q,,measure,Not easily cut or pressed out of shape.,Que no se corta ni se deforma con facilidad.,duro,stone LI hard .,Stone is hard.,La piedra es dura.,~solid,414.9
+sharp,bulsin,/bul.sin/,2,Q,,measure,With an edge or point that cuts.,Con un borde o una punta que corta.,"afilado, agudo",knife LI sharp .,The knife is sharp.,El cuchillo está afilado.,~cut,50.9
+round,kosol,/ko.sol/,2,Q,,measure,Like a circle or a ball.,Como un círculo o una pelota.,redondo,ball LI round .,The ball is round.,La pelota es redonda.,~ring,132.2
+straight,kiksai,/kik.sai̯/,2,Q,,measure,Going one way without a bend.,Que va en una dirección sin curvas.,recto,road LI straight .,The road is straight.,El camino es recto.,~line,117.2
+flat,laiso,/lai̯.so/,2,Q,,measure,With a level surface.,Con una superficie sin subidas ni bajadas.,plano,ground LI flat .,The ground is flat.,El suelo es plano.,~surface,240.2
+loud,bilsuk,/bil.suk/,2,Q,,measure,Making much sound.,Que hace mucho ruido.,"ruidoso, fuerte (sonido)",music LI loud .,The music is loud.,La música está fuerte.,~sound,41.2
+new,ja,/ja/,1,Q,,measure,"Made, got or known only a short time ago.","Hecho, obtenido o conocido hace poco.",nuevo,car MO LI new .,My car is new.,Mi coche es nuevo.,!old,1582.6
+old,hjo,/hjo/,1,Q,,measure,"Having lived or lasted long; with a number, having that age.","Que ha vivido o durado mucho; con un número, de esa edad.","viejo, antiguo, de edad",building LI old .,The building is old.,El edificio es viejo.,!new !young,891.4
+young,noisa,/noi̯.sa/,2,Q,,measure,Having lived only a short time.,Que ha vivido poco tiempo.,joven,mother LO LI young .,Her mother is young.,Su madre es joven.,!old,268.9
+early,nunsau,/nun.sau̯/,2,Q,,measure,Before the usual or agreed time.,Antes de la hora habitual o acordada.,temprano,MI rise early .,I get up early.,Me levanto temprano.,!late,170.2
+late,malsu,/mal.su/,2,Q,,measure,After the usual or agreed time.,Después de la hora habitual o acordada.,"tarde, tardío",TI late .,You are late.,Llegas tarde.,!early,248.8
+first,hin,/hin/,1,Q,,measure,Before all others in an order.,Antes que todos los demás en un orden.,primero,day first LI good .,The first day is good.,El primer día es bueno.,!last,1040.4
+last,hjul,/hjul/,1,Q,,measure,After all others in an order.,Después de todos los demás en un orden.,"último, final",day last LI today .,The last day is today.,Hoy es el último día.,!first,770.8
+next,mal,/mal/,1,Q,,measure,Coming right after in an order.,El que viene justo después en un orden.,"siguiente, próximo",see TO at week next .,See you next week.,Nos vemos la semana que viene.,~after,545.8
+equal,honsain,/hon.sai̯n/,2,Q,,measure,With no difference in amount or value.,Sin diferencia en cantidad o valor.,igual (en cantidad),amount two this LI equal .,These two amounts are equal.,Estas dos cantidades son iguales.,~same,77.4
+exact,pok,/pok/,1,Q,,measure,Neither more nor less.,Ni más ni menos.,exacto,number this LI exact .,This number is exact.,Este número es exacto.,!nearly,466.8
+good,lai,/lai̯/,1,Q,cv,value,Meeting what is asked or wanted of it.,Que cumple lo que se pide o se quiere de él.,"bueno, bien",food LI good .,The food is good.,La comida es buena.,!bad,6620.9
+bad,hwak,/hwak/,1,Q,cv,value,Not meeting what is asked or wanted of it.,Que no cumple lo que se pide o se quiere de él.,"malo, mal",weather LI bad .,The weather is bad.,Hace mal tiempo.,!good,1591.5
+true,mjau,/mjau̯/,1,Q,c,value,As things are.,Tal como son las cosas.,"verdadero, real, de verdad",this LI true .,This is true.,Esto es verdad.,~right !lie,3465.8
+right,nak,/nak/,1,Q,cv,value,As a rule or the facts require.,Como piden la regla o los hechos.,correcto,answer TO LI right .,Your answer is right.,Tu respuesta es correcta.,!wrong,1405.8
+wrong,hwi,/hwi/,1,Q,cv,value,Not as a rule or the facts require.,No como piden la regla o los hechos.,"equivocado, incorrecto",MI wrong .,I am wrong.,Me equivoco.,!right,657.1
+certain,jok,/jok/,1,Q,c,value,Leaving no doubt.,Que no deja dudas.,"seguro, cierto",MI certain .,I am sure.,Estoy seguro.,~true,914.9
+clear,kaisu,/kai̯.su/,2,Q,c,value,"Easy to see, hear or understand.","Fácil de ver, oír o entender.","claro, obvio",water LI clear .,The water is clear.,El agua está clara.,~light,273.0
+same,hek,/hek/,1,Q,,value,"Not different, or not another.","No distinto, o no otro.","mismo, igual",DI live at house same .,We live in the same house.,Vivimos en la misma casa.,!different,627.4
+different,mul,/mul/,1,Q,,value,Not the same.,No el mismo.,diferente,color LI different .,The colors are different.,Los colores son distintos.,!same,389.4
+important,hjuk,/hjuk/,1,Q,cv,value,Making much difference.,Que cambia mucho las cosas.,"importante, principal",this LI important .,This is important.,Esto es importante.,~special,608.3
+special,pusau,/pu.sau̯/,2,Q,,value,Not like the usual ones.,No como los habituales.,especial,day this LI special .,This day is special.,Este día es especial.,!normal,283.4
+normal,toi,/toi̯/,1,Q,,value,As things usually are.,Como suelen ser las cosas.,"normal, usual",this LI normal .,This is normal.,Esto es normal.,!strange !special,434.1
+strange,waisil,/wai̯.sil/,2,Q,c,value,Not as one is used to.,Distinto de aquello a lo que uno está acostumbrado.,"extraño, raro",sound LI strange .,The sound is strange.,El sonido es extraño.,!normal,222.8
+simple,talsoi,/tal.soi̯/,2,Q,cv,value,"With few parts, or needing little effort.","Con pocas partes, o que pide poco esfuerzo.","simple, fácil",rule LI simple .,The rule is simple.,La regla es simple.,!difficult,168.6
+difficult,kausai,/kau̯.sai̯/,2,Q,cv,value,Needing much effort.,Que pide mucho esfuerzo.,"difícil, complejo",work LI difficult .,The work is difficult.,El trabajo es difícil.,!simple,267.3
+safe,nen,/nen/,1,Q,,value,Free from danger.,Libre de peligro.,"seguro, a salvo",TI safe here .,You are safe here.,Aquí estás a salvo.,!dangerous,558.2
+dangerous,koiso,/koi̯.so/,2,Q,cv,value,Able to cause harm.,Capaz de causar daño.,peligroso,road LI dangerous .,The road is dangerous.,El camino es peligroso.,!safe,276.3
+free,bju,/bju/,1,Q,,value,"Not held, not under another's control, or without pay.","No sujeto, no controlado por otro, o sin pago.","libre, gratis",bird LI free .,The bird is free.,El pájaro es libre.,~open,513.9
+private,kansi,/kan.si/,2,Q,,value,"For one person or a few, not for all.","Para una persona o unas pocas, no para todas.","privado, personal",this LI private .,This is private.,Esto es privado.,!community,214.1
+ready,dausun,/dau̯.sun/,2,Q,v,value,Able to start at once.,Que puede empezar enseguida.,"listo, preparado",MI ready .,I am ready.,Estoy listo.,~prepare,85.1
+beautiful,baun,/bau̯n/,1,Q,,value,Pleasant to see or hear.,Agradable de ver o de oír.,"bello, hermoso",flower LI beautiful .,The flower is beautiful.,La flor es hermosa.,~good,368.2
+nice,gjal,/gjal/,1,Q,,value,Pleasant and kind to others.,Agradable y bueno con los demás.,"agradable, amable",TI nice .,You are kind.,Eres amable.,~good,644.0
+happy,hel,/hel/,1,Q,,value,Feeling that things are good.,Que siente que las cosas están bien.,"feliz, contento",MI happy .,I am happy.,Estoy feliz.,~laugh,597.4
+angry,doin,/doi̯n/,1,Q,,value,Feeling against someone who did wrong.,Que siente rechazo por alguien que obró mal.,enfadado,LI angry with MO .,He is angry with me.,Está enojado conmigo.,~hate,425.4
+tired,nisek,/ni.sek/,2,Q,,value,Without strength or wish to go on.,Sin fuerza o sin ganas de seguir.,"cansado, aburrido",MI tired .,I am tired.,Estoy cansado.,~rest,138.1
+sick,taise,/tai̯.se/,2,Q,,value,Not well in body or mind.,Que no está bien del cuerpo o de la mente.,enfermo,child LI sick .,The child is sick.,El niño está enfermo.,!healthy,250.0
+healthy,kinse,/kin.se/,2,Q,,value,Well in body or mind.,"Bueno para el cuerpo o la mente, o que está bien de ellos.",sano,food this LI healthy .,This food is healthy.,Esta comida es sana.,!sick,209.0
+brave,tekso,/tek.so/,2,Q,,value,Ready to face danger or pain.,Dispuesto a enfrentar el peligro o el dolor.,valiente,girl LI brave .,The girl is brave.,La niña es valiente.,~dare,88.6
+smart,jusil,/ju.sil/,2,Q,,value,Quick to learn and understand.,Rápido para aprender y entender.,"inteligente, listo",dog LI smart .,The dog is smart.,El perro es listo.,!stupid,120.6
+stupid,nun,/nun/,1,Q,,value,Slow to learn or understand; without good sense.,Lento para aprender o entender; sin buen juicio.,"estúpido, tonto",idea this LI stupid .,This idea is stupid.,Esta idea es tonta.,!smart,551.4
+crazy,mjosa,/mjo.sa/,2,Q,,value,With a mind that does not work as it should.,Con una mente que no funciona como debería.,loco,TI crazy q ?,Are you crazy?,¿Estás loco?,~strange,211.0
+funny,mik,/mik/,1,Q,,value,Making one laugh or have a good time.,Que hace reír o pasar un buen rato.,"gracioso, divertido",film LI funny .,The film is funny.,La película es divertida.,~laugh,363.3
+fair,pensal,/pen.sal/,2,Q,cv,value,Giving each one what is due.,Que da a cada uno lo que le corresponde.,justo,rule this LI fair .,This rule is fair.,Esta regla es justa.,~right,161.7
+guilty,lenso,/len.so/,2,Q,,value,Having done a wrong or a crime.,Que cometió una falta o un delito.,culpable,LI guilty .,He is guilty.,Él es culpable.,~crime,122.6
+rich,tiksul,/tik.sul/,2,Q,,value,Having much money or much of something.,Con mucho dinero o mucho de algo.,rico,LI rich .,She is rich.,Ella es rica.,!poor,84.6
+poor,pinsok,/pin.sok/,2,Q,,value,Having little money or little of something.,Con poco dinero o poco de algo.,pobre,family LI poor .,The family is poor.,La familia es pobre.,!rich,139.4
+expensive,noksau,/nok.sau̯/,2,Q,,value,Costing much money.,Que cuesta mucho dinero.,caro,car LI expensive .,The car is expensive.,El coche es caro.,~value,78.5
+alone,jase,/ja.se/,2,Q,,value,With no one else.,Sin nadie más.,"solo, sin compañía",MI live alone .,I live alone.,Vivo solo.,!together,297.5
+together,gain,/gai̯n/,1,Q,,value,In the same place or act.,En el mismo lugar o acto.,juntos,DI work together .,We work together.,Trabajamos juntos.,!alone,372.0
+clean,pol,/pol/,1,Q,,value,"Without dirt; with an object, to clean it.","Sin suciedad; con objeto, limpiar algo.",limpio,hand MO LI clean .,My hands are clean.,Tengo las manos limpias.,!dust,438.3
+hot,kun,/kun/,1,Q,,value,With much heat.,Con mucho calor.,caliente,water LI hot .,The water is hot.,El agua está caliente.,!cold,517.5
+cold,gau,/gau̯/,1,Q,,value,With little heat.,Con poco calor.,frío,night LI cold .,The night is cold.,La noche es fría.,!hot,361.7
+dry,pisoin,/pi.soi̯n/,2,Q,,value,Without water on or in it.,Sin agua encima ni dentro.,seco,ground LI dry .,The ground is dry.,El suelo está seco.,~water,96.0
+sweet,coisi,/t͡ʃoi̯.si/,2,Q,,value,Tasting like sugar.,Con sabor a azúcar.,dulce,fruit LI sweet .,The fruit is sweet.,La fruta es dulce.,~sugar,222.8
+male,hwesau,/hwe.sau̯/,2,Q,,value,Of the sex that does not bear young.,Del sexo que no lleva crías.,"macho, masculino",dog LI male .,The dog is male.,El perro es macho.,!female,62.8
+female,gausal,/gau̯.sal/,2,Q,,value,Of the sex that bears young.,Del sexo que lleva crías.,"hembra, femenino",cat LI female .,The cat is female.,El gato es hembra.,!male,73.8
+white,tal,/tal/,1,Q,,value,The color of snow.,Del color de la nieve.,blanco,snow LI white .,Snow is white.,La nieve es blanca.,!black,348.2
+black,poin,/poi̯n/,1,Q,,value,The color of the night.,Del color de la noche.,negro,cat LI black .,The cat is black.,El gato es negro.,!white,331.3
+dark,mulse,/mul.se/,2,Q,,value,With little light.,Con poca luz.,oscuro,room LI dark .,The room is dark.,La habitación está oscura.,!light,217.6
+red,moisi,/moi̯.si/,2,Q,,value,The color of blood.,Del color de la sangre.,rojo,apple LI red .,The apple is red.,La manzana es roja.,~color,282.8
+blue,nasuk,/na.suk/,2,Q,,value,The color of a clear sky.,Del color del cielo despejado.,azul,sky LI blue .,The sky is blue.,El cielo es azul.,~color,122.4
+green,lalsai,/lal.sai̯/,2,Q,,value,The color of grass.,Del color de la hierba.,verde,leaf LI green .,The leaf is green.,La hoja es verde.,~color,98.6
+yellow,woinsa,/woi̯n.sa/,2,Q,,value,The color of gold.,Del color del oro.,amarillo,flower LI yellow .,The flower is yellow.,La flor es amarilla.,~color,36.9
+always,hjon,/hjon/,1,A,,circumstance,At every time.,En todo momento.,siempre,LI always work .,She always works.,Ella siempre trabaja.,!never,673.0
+never,hi,/hi/,1,A,,circumstance,At no time.,En ningún momento.,"nunca, jamás",MI never drink coffee .,I never drink coffee.,Nunca tomo café.,!always,559.5
+often,pulsak,/pul.sak/,2,A,,circumstance,Many times.,Muchas veces.,a menudo,DI often speak .,We often talk.,Hablamos a menudo.,~always,140.1
+soon,telso,/tel.so/,2,A,,circumstance,After a short time.,Dentro de poco.,pronto,MU soon return .,I will return soon.,Volveré pronto.,~fast,185.0
+maybe,ha,/ha/,1,A,,circumstance,It can be so and it can be not so.,Puede ser así y puede no ser así.,"quizás, puede que",LU maybe come .,Maybe she will come.,Tal vez ella venga.,~likely,4010.0
+likely,bain,/bai̯n/,1,A,,circumstance,More to be expected than not.,Más de esperar que no.,probablemente,LU likely rain .,It will probably rain.,Probablemente llueva.,~maybe,340.9
+today,daun,/dau̯n/,1,D,c,circumstance,On this day.,En este día.,hoy,MI work today .,I work today.,Hoy trabajo.,~day,453.1

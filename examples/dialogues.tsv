@@ -1,0 +1,28 @@
+dialogue	title_es	title_en	speaker	gloss	es	en
+1	Conocerse	Meeting someone	A	hey ! name MO LI name_mark =Ana .	¡Hola! Me llamo Ana.	Hello! My name is Ana.
+1	Conocerse	Meeting someone	A	name TO LI what ?	¿Cómo te llamas?	What is your name?
+1	Conocerse	Meeting someone	B	name MO LI name_mark =Teo .	Me llamo Teo.	My name is Teo.
+1	Conocerse	Meeting someone	B	TI live at here q ?	¿Vives aquí?	Do you live here?
+1	Conocerse	Meeting someone	A	yes , MI live near to house-book .	Sí, vivo cerca de la biblioteca.	Yes, I live near the library.
+1	Conocerse	Meeting someone	A	where TI live ?	¿Dónde vives tú?	Where do you live?
+1	Conocerse	Meeting someone	B	MI live at city other . MI visit sister MO .	Vivo en otra ciudad. Estoy visitando a mi hermana.	I live in another city. I'm visiting my sister.
+1	Conocerse	Meeting someone	A	MI happy because MI meet TO .	Me alegra conocerte.	I'm happy to meet you.
+2	En el café	At the café	A	day good ! TI want what ?	¡Buen día! ¿Qué quieres?	Good morning! What would you like?
+2	En el café	At the café	B	coffee and bread , please .	Café y pan, por favor.	Coffee and bread, please.
+2	En el café	At the café	A	TI want sugar q ?	¿Quieres azúcar?	Do you want sugar?
+2	En el café	At the café	B	no , thank . value-money LI what ?	No, gracias. ¿Cuánto cuesta?	No, thanks. How much is it?
+2	En el café	At the café	A	LI five .	Son cinco.	It's five.
+2	En el café	At the café	B	take LO . thank much !	Toma. ¡Muchas gracias!	Here you are. Thank you very much!
+2	En el café	At the café	A	goodbye !	¡Adiós!	Goodbye!
+3	Una dirección	Asking the way	A	MI sorry , place-train LI where ?	Perdón, ¿dónde está la estación de tren?	Excuse me, where is the train station?
+3	Una dirección	Asking the way	B	LI near . walk to bridge , and turn to right_side .	Está cerca. Camina hasta el puente y gira a la derecha.	It's near. Walk to the bridge and turn right.
+3	Una dirección	Asking the way	A	MI can walk q ?	¿Puedo ir caminando?	Can I walk?
+3	Una dirección	Asking the way	B	yes , LI minute ten .	Sí, son diez minutos.	Yes, it's ten minutes.
+3	Una dirección	Asking the way	A	MI understand . thank because TA help MO !	Entiendo. ¡Gracias por ayudarme!	I understand. Thank you for helping me!
+4	Planes para mañana	Plans for tomorrow	A	day-next MU go sea with friend MO .	Mañana iré al mar con mis amigos.	Tomorrow I'm going to the sea with my friends.
+4	Planes para mañana	Plans for tomorrow	A	TI want come with DO q ?	¿Quieres venir con nosotros?	Do you want to come with us?
+4	Planes para mañana	Plans for tomorrow	B	yes ! when TU leave ?	¡Sí! ¿Cuándo salen?	Yes! When are you leaving?
+4	Planes para mañana	Plans for tomorrow	A	at hour nine of morning .	A las nueve de la mañana.	At nine in the morning.
+4	Planes para mañana	Plans for tomorrow	B	if LU rain , DU do what ?	Si llueve, ¿qué haremos?	If it rains, what will we do?
+4	Planes para mañana	Plans for tomorrow	A	then DU cook at house MO .	Entonces cocinaremos en mi casa.	Then we will cook at my house.
+4	Planes para mañana	Plans for tomorrow	B	idea good ! see TO at day-next .	¡Buena idea! Nos vemos mañana.	Good idea! See you tomorrow.

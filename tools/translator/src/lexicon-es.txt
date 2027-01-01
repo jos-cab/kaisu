@@ -1,0 +1,405 @@
+# Extra Spanish words for the translator: word | kind | gloss of Kaisu words. Kinds: n thing, v event, a quality, d adverb before the event, p adverb after it or in front.
+# Everything else comes from the official Spanish equivalents in dictionary/ (roots, compounds, and the record of retired roots).
+gente|n|person
+ser humano|n|person
+señorita|n|sir
+chica|n|girl
+chico|n|boy
+bebé|n|child small
+papá|n|father
+mamá|n|mother
+marido|n|spouse
+mujer|n|woman
+abuelo|n|father of parent
+abuela|n|mother of parent
+hijo|n|child
+hija|n|child female
+esposo|n|spouse
+esposa|n|spouse
+novia|n|person-love
+compañero|n|friend
+doctor|n|person-heal
+médico|n|person-heal
+alumno|n|person-learn
+taxista|n|person-drive =Taksi
+periodista|n|person-news
+autor|n|person-write
+lluvia|n|rain
+frío|n|property-hot low
+calor|n|property-hot
+ruido|n|sound
+computadora|n|machine-think
+ordenador|n|machine-think
+celular|n|phone
+móvil|n|phone
+televisor|n|machine-film
+tele|n|machine-film
+auto|n|car
+carro|n|car
+taxi|n|=Taksi
+metro|n|train under ground
+bici|n|wheel-two
+colegio|n|place-learn
+supermercado|n|place-sell
+bar|n|place-eat
+cafetería|n|place-eat
+pueblo|n|city-small
+calle|n|road
+avenida|n|road
+barrio|n|part-city
+campo|n|ground-plant
+costa|n|sand-sea
+oficina|n|room-work
+cuarto|n|room
+dormitorio|n|room-sleep
+pasaporte|n|paper-travel
+pasaje|n|paper-travel
+boleto|n|paper-travel
+cuenta|n|paper-pay
+sombrilla|n|tool for rain
+paraguas|n|tool for rain
+gafas|n|glass-see
+anteojos|n|glass-see
+lentes|n|glass-see
+camisa|n|clothes-chest
+abrigo|n|clothes-cold
+pantalón|n|clothes-leg
+papa|n|root_p-food
+patata|n|root_p-food
+verdura|n|food-plant
+cena|n|food-evening
+almuerzo|n|food-evening
+desayuno|n|food-morning
+naranja|n|fruit =orange
+jugo|n|water-fruit
+zumo|n|water-fruit
+botella|n|container-drink
+foto|n|picture
+dibujo|n|draw
+canción|n|sing
+historia|n|tell
+cuento|n|tell
+pregunta|n|ask
+respuesta|n|answer
+trabajo|n|work
+ayuda|n|help
+vida|n|live
+muerte|n|die
+amor|n|love
+sueño|n|dream
+dolor|n|hurt
+viaje|n|travel
+reunión|n|meet
+fiesta|n|celebrate
+examen|n|test
+prueba|n|test
+permiso|n|allow
+miedo|n|fear
+razón|n|cause
+error|n|do-wrong
+deberes|n|work place-learn
+tarea|n|work
+número|n|number
+vez|n|time
+rato|n|period small
+momento|n|point-time
+mediodía|n|middle day
+medianoche|n|middle night
+lunes|n|day-week one
+martes|n|day-week two
+miércoles|n|day-week three
+jueves|n|day-week four
+viernes|n|day-week five
+sábado|n|day-week six
+domingo|n|day-week seven
+enero|n|month one
+febrero|n|month two
+marzo|n|month three
+abril|n|month four
+mayo|n|month five
+junio|n|month six
+julio|n|month seven
+agosto|n|month eight
+septiembre|n|month nine
+octubre|n|month ten
+noviembre|n|month ten one
+diciembre|n|month ten two
+inglés|n|language-=Hingan
+español|n|language-=Hespana
+chino|n|language-=Caina
+francés|n|language-=Palansa
+tía|n|sister-parent
+reina|n|king female
+señora|n|sir
+maestra|n|person-teach
+profesora|n|person-teach
+enfermera|n|person-care
+vecina|n|person-near
+fútbol|n|ball-foot
+silla|n|seat
+caja|n|container
+vaso|n|cup
+plato|n|container-food
+ruta|n|way
+dirección|n|way
+mar|n|sea
+bosque|n|group-tree
+lago|n|water-big
+mañana|n|morning
+sol|n|sun
+verdad|n|property-true
+culpa|n|guilty
+entrar|v|go inside
+bajar|v|go under
+subir|v|rise
+levantarse|v|rise
+andar|v|walk
+salir|v|leave
+irse|v|leave
+partir|v|leave
+marcharse|v|leave
+regresar|v|return
+devolver|v|return
+mandar|v|send
+coger|v|take
+agarrar|v|hold
+charlar|v|speak
+conversar|v|discuss
+platicar|v|speak
+comenzar|v|start
+acabar|v|end
+terminar|v|end
+terminar de|v|end
+seguir|v|follow
+encantar|v|like_v much
+enojarse|v|angry
+enfadarse|v|angry
+caminar|v|walk
+mostrar|v|show
+enseñar|v|teach
+olvidarse|v|forget
+acordarse|v|remember
+sentirse|v|feel
+llamarse|v|call
+ponerse|v|wear
+vestirse|v|wear clothes
+quitarse|v|take
+ducharse|v|clean body
+bañarse|v|clean body
+lavar|v|clean
+lavarse|v|clean
+limpiar|v|clean
+fumar|v|drink smoke
+funcionar|v|work
+estudiar|v|learn
+cenar|v|eat at evening
+almorzar|v|eat at middle day
+desayunar|v|eat at morning
+nevar|v|snow
+invitar|v|request-come
+importar|v|care
+odiar|v|hate
+extrañar|v|want-see
+echar de menos|v|want-see
+llenar|v|full
+calentar|v|hot
+enfriar|v|cold
+secar|v|dry
+matar|v|die
+quemar|v|burn
+criar|v|grow
+parar|v|stop
+detenerse|v|stop
+pararse|v|stand
+casarse|v|marry
+reír|v|laugh
+reírse|v|laugh
+sonreír|v|laugh-mouth
+callarse|v|no speak
+decidir|v|choose
+conseguir|v|get
+recibir|v|get
+lograr|v|do-good
+equivocarse|v|do-wrong
+aprender|v|learn
+hallar|v|find
+beber|v|drink
+tomar|v|take
+girar|v|turn
+doblar|v|turn
+cruzar|v|pass
+conducir|v|drive
+manejar|v|drive
+llegar|v|arrive
+ocurrir|v|happen
+suceder|v|happen
+coleccionar|v|gather
+inventar|v|make first
+significar|v|mean
+dormirse|v|sleep
+despertarse|v|wake
+sentarse|v|sit
+acostarse|v|lie_down
+quedarse|v|stay
+gastar|v|pay
+merecerse|v|deserve
+caerse|v|fall
+romperse|v|break
+darse cuenta de|v|notice
+tirar|v|throw
+quedar|v|stay
+doler|v|hurt
+fijarse|v|notice
+bello|a|beautiful
+bonito|a|beautiful
+lindo|a|beautiful
+guapo|a|beautiful
+hermoso|a|beautiful
+gran|a|big
+enorme|a|big much
+chico|a|small
+corto|a|opp-long
+breve|a|opp-long
+malo|a|bad
+mal|a|bad
+bueno|a|good
+buen|a|good
+bien|a|good
+peor|a|bad more
+mejor|a|good more
+primer|a|first
+enojado|a|angry
+dormido|a|sleep
+muerto|a|die
+abierto|a|open
+cerrado|a|close
+roto|a|break
+casado|a|marry
+orgulloso|a|pride
+despacio|a|slow
+rápidamente|a|fast
+lentamente|a|slow
+claramente|a|clear
+fácil|a|simple
+fácilmente|a|simple
+juntos|a|together
+preparado|a|ready
+libre|a|free
+solo|a|alone
+triste|a|opp-happy
+favorito|a|like_v most
+feliz|a|happy
+imposible|a|opp-can
+posible|a|can
+necesario|a|must
+igual|a|same
+parecido|a|like
+correcto|a|right
+seguro|a|certain
+cierto|a|true
+listo|a|ready
+claro|a|clear
+agudo|a|high
+mojado|a|opp-dry
+tranquilo|a|opp-loud
+estricto|a|hard
+próximo|a|next
+pasado|a|last
+entero|a|whole
+hoy|p|today
+ahora|p|now
+mañana|p|day-next
+ayer|p|day-before
+anoche|p|night last
+esta noche|p|night this
+entonces|p|then
+luego|p|then
+después|p|then
+aquí|p|here
+acá|p|here
+allí|p|there
+ahí|p|there
+allá|p|there
+lejos|a|far
+cerca|a|near
+temprano|a|early
+tarde|a|late
+fuerte|a|strong
+a tiempo|p|at time right
+afuera|p|outside
+adentro|p|inside
+arriba|p|above
+abajo|p|under
+en casa|p|at house
+a casa|p|to house
+a la izquierda|p|to left_side
+a la derecha|p|to right_side
+de noche|p|at night
+de día|p|at day
+a veces|p|at time some
+todo el tiempo|d|always
+todos los días|p|at day each
+cada día|p|at day each
+siempre|d|always
+nunca|d|never
+jamás|d|never
+también|d|also
+ya|d|already
+todavía|d|still
+aún|d|still
+otra vez|d|again
+de nuevo|d|again
+pronto|d|soon
+quizás|d|maybe
+quizá|d|maybe
+tal vez|d|maybe
+probablemente|d|likely
+a menudo|d|often
+muchas veces|d|often
+normalmente|d|often
+generalmente|d|often
+tiempo|n|time
+camino|n|road
+cartel|n|sign
+jefa|n|boss
+noticia|n|news
+esperar|v|wait
+esperar|v|hope
+tirar de|v|pull
+sujetar|v|hold
+juntar|v|gather
+agregar|v|add
+probar|v|taste
+probar|v|test
+causar|v|cause
+verdad|a|true
+mentira|n|lie
+distinto|a|different
+seguro|a|safe
+a salvo|a|safe
+ponerse de pie|v|stand
+quedarse de pie|v|stand
+avergonzarse|v|shame
+llegar a ser|v|become
+hacerse|v|become
+sacar|v|take
+por la mañana|p|at morning
+por la tarde|p|at evening
+por la noche|p|at night
+en coche|p|by car
+a pie|p|by foot
+en punto|p|exact
+padres|n|parent
+mayor|a|old more
+menor|a|young more
+igual|a|equal
+dentro de poco|d|soon
+lengua|n|language
+dejar en paz|v|allow alone
+en voz alta|p|loud
+salir de viaje|v|travel
+irse de viaje|v|travel
+a lo mejor|d|maybe
+quizás|d|maybe
+en todos lados|p|at place all
+en todas partes|p|at place all

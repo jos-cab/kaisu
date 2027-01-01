@@ -1,0 +1,33 @@
+# tipo | glosa | pregunta | respuesta correcta
+sin causa|paper burn .|¿Alguien quemó el papel?|No se dice
+sin causa|child sleep .|¿Quién duerme?|El niño
+sin causa|door LI open .|¿Quién abrió la puerta?|No se dice
+sin causa|water LA fall .|¿Qué cayó?|El agua
+sin causa|glass LA break .|¿Alguien rompió el vaso?|No se dice
+sin causa|friend MO LA wake .|¿Quién se despertó?|Mi amigo
+causa|MA burn paper .|¿Quién quemó el papel?|Yo
+causa|woman sleep child .|¿Quién duerme?|El niño
+causa|man open door .|¿Quién abre la puerta?|El hombre
+causa|child LA fall water .|¿Qué cayó?|El agua
+causa|cat LA break glass .|¿Quién rompió el vaso?|El gato
+causa|dog LA wake friend MO .|¿Quién se despertó?|Mi amigo
+causa|news happy LO .|¿Quién está feliz?|Él o ella
+causa|MI clean hand .|¿Qué queda limpio?|Las manos
+causa con verbo|MA make LO wait .|¿Quién esperó?|Él o ella
+causa con verbo|mother allow child go .|¿Quién se va?|El niño
+causa con verbo|LA order MO come .|¿Quién debía venir?|Yo
+causa con verbo|TA help MO carry container .|¿Quién ayudó?|Tú
+relativa de sujeto|MA see dog CI follow cat .|¿Quién sigue a quién?|El perro al gato
+relativa de sujeto|woman CA help man , LI old .|¿Quién es vieja?|La mujer
+relativa de sujeto|child CA push friend MO , LA cry .|¿Quién lloró?|El niño
+relativa de sujeto|MI know person CI have dog three .|¿Quién tiene tres perros?|La persona que conozco
+relativa de objeto|MA see dog CO cat follow .|¿Quién sigue a quién?|El gato al perro
+relativa de objeto|woman CO man LA help , LI old .|¿Quién ayudó?|El hombre
+relativa de objeto|child CO friend MO LA push , LA cry .|¿Quién lloró?|El niño
+relativa de objeto|book CO MA give TO , LI new .|¿Qué es nuevo?|El libro
+relativa con enlace|house CO DI live at , LI small .|¿Qué es pequeño?|La casa
+relativa con enlace|man CO MA go with , LI friend TO .|¿Quién es tu amigo?|El hombre
+contenido|news CO LA die LI bad .|¿Qué dice la noticia?|Que murió
+contenido|MI know TI read book .|¿Quién lee?|Tú
+causa y relativa|man CA burn paper , LI sick .|¿Quién está enfermo?|El hombre
+causa y relativa|MA see child CO woman LA wake .|¿Quién se despertó?|El niño

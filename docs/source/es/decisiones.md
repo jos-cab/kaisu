@@ -1,0 +1,71 @@
+# Decisiones
+
+El registro completo, con alternativas, pruebas y motivos, está en la base **Decisions** de Notion. Aquí está el resumen vigente.
+
+## 1. En vigor
+
+| ID | Decisión | Dónde está la regla |
+| --- | --- | --- |
+| CLD-7 | */s/* nunca es la única diferencia entre dos formas del mismo largo. Se mantiene y se amplía a cualquier largo | [[phonology|Fonología 5]] |
+| CLD-15 | Base diez, decidida por el autor | [[words|Palabras 3]] |
+| CLD-19 | Sin *n* final obligatoria; empieza palabra toda sílaba que no comienza por *s* | [[phonology|Fonología 4]] |
+| CLD-20 | 14 consonantes; finales *n, l, k*; grupos con *j* y *w*; una raíz puede empezar por *m* o *n* | [[phonology|Fonología 1 y 2]] |
+| CLD-21 | Largo según la frecuencia: una sílaba o dos | [[phonology|Fonología 6]] |
+| CLD-22 | Persona y tiempo en una sílaba; negación aparte | [[grammar|Gramática 2 y 3]] |
+| CLD-23 | Omitir *li* en presente, con tres condiciones | [[grammar|Gramática 2]] |
+| CLD-24 | Orden fijo: sujeto, predicado, objeto | [[grammar|Gramática 1]] |
+| CLD-25 | Cada raíz, una clase; causar se entiende del objeto añadido, sin marca | [[grammar|Gramática 5]] |
+| CLD-26 | Palabras de enlace, relativo y pronombres en vez de llaves y etiquetas habladas | [[grammar|Gramática 6 y 7]] |
+| CLD-27 | Composición con el núcleo primero; raíz propia desde 25 usos por millón | [[words|Palabras 1]] |
+| CLD-28 | Nombres: una sílaba por vocal, sin vocales añadidas | [[words|Palabras 2]] |
+| CLD-29 | La escritura cubre la fonología nueva | [[writing|Escritura]] |
+| CLD-30 | La palabra de pregunta es **obligatoria**: la melodía sola no pregunta | [[grammar|Gramática 9]] |
+| CLD-31 | Cada frase se une a lo último abierto; la coma o {{W: closer}} lo cierra | [[grammar|Gramática 6]] |
+| CLD-32 | {{W: name_mark}} presenta un nombre nuevo y {{W: closer}} lo cierra | [[words|Palabras 2]] |
+| CLD-33 | Pronunciación tolerada, dos consonantes iguales se dicen las dos, y distancia mínima entre formas | [[phonology|Fonología 1, 4 y 5]] |
+| CLD-34 | Vocabulario oficial de 623 raíces y asignación única de todas las formas | [[dictionary|Diccionario]] |
+| CLD-35 | Números: cifra y potencia, de mayor a menor | [[words|Palabras 3]] |
+| CLD-36 | Marcos de los eventos, el evento como cosa, complementos, circunstancias y grado | [[grammar|Gramática 5, 8 y 12]] |
+| CLD-37 | Diseño concreto de la escritura 2.0 | [[writing|Escritura 1 a 5]] |
+| CLD-38 | El idioma se llama **Kaisu** | [[overview#el-nombre|El nombre]] |
+| CLD-39 | Repositorio oficial privado, una versión oficial por cada tipo de contenido, y cómo se actualizan | [[sync]] |
+
+CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían.
+
+## 2. Sustituidas
+
+| ID | Decisión anterior | La sustituyen |
+| --- | --- | --- |
+| CLD-1 | Arquitectura «Corrected H» | 22, 23, 24, 25, 26, 31 |
+| CLD-2 | Estructura argumental y causa con marca | 25, 26, 36 |
+| CLD-3 | Once relaciones generales | 26 |
+| CLD-4 | Raíces sin categoría | 25 |
+| CLD-5 | Interpretación de cláusulas, nombres y contexto | 26, 28, 32 |
+| CLD-6 | Etiquetas de referencia | 22, 26 |
+| CLD-8 | Revisión léxica | 27, 34 |
+| CLD-9 | Fonología de 13 sonidos y *n* final | 19, 20, 21, 28, 33 |
+| CLD-10 | Negación, casos y unión | 22, 31 |
+| CLD-11 | Frases nominales, cantidad y grupos | 26, 31 |
+| CLD-12 | RESPECT, OPP, posibilidad y la marca de los números | 26, 27, 35 |
+| CLD-13 | Preguntas, peticiones, señalar, tiempo y cita | 22, 30, 36 |
+| CLD-14 | Las 185 raíces | 27, 34 |
+| CLD-16 | Formas de marcas y etiquetas | 21, 22, 34 |
+| CLD-17 | Escritura en columnas 1.0 | 29, 37 |
+| CLD-18 | Formas de las 185 raíces | 21, 34 |
+
+De CLD-9 sigue viva una idea, ahora en CLD-30: una pregunta nunca se marca solo con la melodía. De CLD-8 y CLD-14 se conservan los criterios de definición.
+
+Las decisiones anteriores a CLD-19 citan archivos locales que no están en este repositorio. Se conservan en el archivo del proyecto.
+
+## 3. Conflictos y cómo se resolvieron
+
+| Conflicto | Solución |
+| --- | --- |
+| CLD-19 contra reglas definitivas de CLD-9 | Sustituidas. El límite lo da ahora la primera consonante de cada sílaba |
+| CLD-28 contra las reglas de nombres N-01, N-02, N-04, N-05 y N-06 y contra CLD-5 | Sustituidas. Un nombre puede confundirse con palabras normales, así que se añadió la presentación con {{W: name_mark}} (CLD-32) |
+| CLD-24 contra el objetivo 3.8 de los objetivos, orden libre | El objetivo se cambió. Lo urgente se pone primero con una circunstancia, una coma o {{W: only}} |
+| CLD-23 subía la ambigüedad de 1,81 a 1,86 lecturas por palabra | Con las tres condiciones, no aumenta en ninguna de las 25 unidades medidas |
+| CLD-25 citaba «de 100 a 600» lecturas | Cifra retirada. La gramática nueva tiene mediana 1 y máximo 50 |
+| La melodía bastaba para preguntar en el prototipo | Rechazado: CLD-30 |
+| CLD-29 no decía cómo extender los signos | Rediseño completo: CLD-37 |
+| El prototipo tenía 1.188 raíces sin definición | No se importaron. Se revisó cada una: CLD-34 |

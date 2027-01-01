@@ -1,0 +1,155 @@
+class,sign,canonical_text,hex_code,optional_private_use
+consonant + vowel,pi,pi,00,U+10D000
+consonant + vowel,pe,pe,01,U+10D001
+consonant + vowel,pa,pa,02,U+10D002
+consonant + vowel,po,po,03,U+10D003
+consonant + vowel,pu,pu,04,U+10D004
+consonant + vowel,pai,pai,05,U+10D005
+consonant + vowel,pau,pau,06,U+10D006
+consonant + vowel,poi,poi,07,U+10D007
+consonant + vowel,ti,ti,08,U+10D008
+consonant + vowel,te,te,09,U+10D009
+consonant + vowel,ta,ta,0A,U+10D00A
+consonant + vowel,to,to,0B,U+10D00B
+consonant + vowel,tu,tu,0C,U+10D00C
+consonant + vowel,tai,tai,0D,U+10D00D
+consonant + vowel,tau,tau,0E,U+10D00E
+consonant + vowel,toi,toi,0F,U+10D00F
+consonant + vowel,ki,ki,10,U+10D010
+consonant + vowel,ke,ke,11,U+10D011
+consonant + vowel,ka,ka,12,U+10D012
+consonant + vowel,ko,ko,13,U+10D013
+consonant + vowel,ku,ku,14,U+10D014
+consonant + vowel,kai,kai,15,U+10D015
+consonant + vowel,kau,kau,16,U+10D016
+consonant + vowel,koi,koi,17,U+10D017
+consonant + vowel,bi,bi,18,U+10D018
+consonant + vowel,be,be,19,U+10D019
+consonant + vowel,ba,ba,1A,U+10D01A
+consonant + vowel,bo,bo,1B,U+10D01B
+consonant + vowel,bu,bu,1C,U+10D01C
+consonant + vowel,bai,bai,1D,U+10D01D
+consonant + vowel,bau,bau,1E,U+10D01E
+consonant + vowel,boi,boi,1F,U+10D01F
+consonant + vowel,di,di,20,U+10D020
+consonant + vowel,de,de,21,U+10D021
+consonant + vowel,da,da,22,U+10D022
+consonant + vowel,do,do,23,U+10D023
+consonant + vowel,du,du,24,U+10D024
+consonant + vowel,dai,dai,25,U+10D025
+consonant + vowel,dau,dau,26,U+10D026
+consonant + vowel,doi,doi,27,U+10D027
+consonant + vowel,gi,gi,28,U+10D028
+consonant + vowel,ge,ge,29,U+10D029
+consonant + vowel,ga,ga,2A,U+10D02A
+consonant + vowel,go,go,2B,U+10D02B
+consonant + vowel,gu,gu,2C,U+10D02C
+consonant + vowel,gai,gai,2D,U+10D02D
+consonant + vowel,gau,gau,2E,U+10D02E
+consonant + vowel,goi,goi,2F,U+10D02F
+consonant + vowel,mi,mi,30,U+10D030
+consonant + vowel,me,me,31,U+10D031
+consonant + vowel,ma,ma,32,U+10D032
+consonant + vowel,mo,mo,33,U+10D033
+consonant + vowel,mu,mu,34,U+10D034
+consonant + vowel,mai,mai,35,U+10D035
+consonant + vowel,mau,mau,36,U+10D036
+consonant + vowel,moi,moi,37,U+10D037
+consonant + vowel,ni,ni,38,U+10D038
+consonant + vowel,ne,ne,39,U+10D039
+consonant + vowel,na,na,3A,U+10D03A
+consonant + vowel,no,no,3B,U+10D03B
+consonant + vowel,nu,nu,3C,U+10D03C
+consonant + vowel,nai,nai,3D,U+10D03D
+consonant + vowel,nau,nau,3E,U+10D03E
+consonant + vowel,noi,noi,3F,U+10D03F
+consonant + vowel,li,li,40,U+10D040
+consonant + vowel,le,le,41,U+10D041
+consonant + vowel,la,la,42,U+10D042
+consonant + vowel,lo,lo,43,U+10D043
+consonant + vowel,lu,lu,44,U+10D044
+consonant + vowel,lai,lai,45,U+10D045
+consonant + vowel,lau,lau,46,U+10D046
+consonant + vowel,loi,loi,47,U+10D047
+consonant + vowel,ji,ji,48,U+10D048
+consonant + vowel,je,je,49,U+10D049
+consonant + vowel,ja,ja,4A,U+10D04A
+consonant + vowel,jo,jo,4B,U+10D04B
+consonant + vowel,ju,ju,4C,U+10D04C
+consonant + vowel,jai,jai,4D,U+10D04D
+consonant + vowel,jau,jau,4E,U+10D04E
+consonant + vowel,joi,joi,4F,U+10D04F
+consonant + vowel,wi,wi,50,U+10D050
+consonant + vowel,we,we,51,U+10D051
+consonant + vowel,wa,wa,52,U+10D052
+consonant + vowel,wo,wo,53,U+10D053
+consonant + vowel,wu,wu,54,U+10D054
+consonant + vowel,wai,wai,55,U+10D055
+consonant + vowel,wau,wau,56,U+10D056
+consonant + vowel,woi,woi,57,U+10D057
+consonant + vowel,hi,hi,58,U+10D058
+consonant + vowel,he,he,59,U+10D059
+consonant + vowel,ha,ha,5A,U+10D05A
+consonant + vowel,ho,ho,5B,U+10D05B
+consonant + vowel,hu,hu,5C,U+10D05C
+consonant + vowel,hai,hai,5D,U+10D05D
+consonant + vowel,hau,hau,5E,U+10D05E
+consonant + vowel,hoi,hoi,5F,U+10D05F
+consonant + vowel,ci,ci,60,U+10D060
+consonant + vowel,ce,ce,61,U+10D061
+consonant + vowel,ca,ca,62,U+10D062
+consonant + vowel,co,co,63,U+10D063
+consonant + vowel,cu,cu,64,U+10D064
+consonant + vowel,cai,cai,65,U+10D065
+consonant + vowel,cau,cau,66,U+10D066
+consonant + vowel,coi,coi,67,U+10D067
+consonant + vowel,si,si,68,U+10D068
+consonant + vowel,se,se,69,U+10D069
+consonant + vowel,sa,sa,6A,U+10D06A
+consonant + vowel,so,so,6B,U+10D06B
+consonant + vowel,su,su,6C,U+10D06C
+consonant + vowel,sai,sai,6D,U+10D06D
+consonant + vowel,sau,sau,6E,U+10D06E
+consonant + vowel,soi,soi,6F,U+10D06F
+glide,j,j,70,U+10D070
+glide,w,w,71,U+10D071
+final,n,n,72,U+10D072
+final,l,l,73,U+10D073
+final,k,k,74,U+10D074
+other,0,0,76,U+10D076
+other,1,1,77,U+10D077
+other,2,2,78,U+10D078
+other,3,3,79,U+10D079
+other,4,4,7A,U+10D07A
+other,5,5,7B,U+10D07B
+other,6,6,7C,U+10D07C
+other,7,7,7D,U+10D07D
+other,8,8,7E,U+10D07E
+other,9,9,7F,U+10D07F
+other,space between words, ,80,U+10D080
+other,',',81,U+10D081
+other,",",",",82,U+10D082
+other,.,.,83,U+10D083
+other,?,?,84,U+10D084
+other,!,!,85,U+10D085
+other,:,:,86,U+10D086
+other,…,…,87,U+10D087
+other,«,«,88,U+10D088
+other,»,»,89,U+10D089
+other,(,(,8A,U+10D08A
+other,),),8B,U+10D08B
+other,decimal point,.,8C,U+10D08C
+other,new line,\n,8D,U+10D08D
+other,−,−,8E,U+10D08E
+other,power of ten,e,8F,U+10D08F
+other,%,%,90,U+10D090
+other,emphasis (opens and closes),*,91,U+10D091
+other,title,# ,92,U+10D092
+other,subtitle,## ,93,U+10D093
+other,list item,- ,94,U+10D094
+other,note mark,[^n],95,U+10D095
+other,a proper name begins,capital,96,U+10D096
+other,-,-,97,U+10D097
+block with length,ext,ext,A0,
+block with length,mat,mat,A1,
+block with length,qui,qui,A2,

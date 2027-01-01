@@ -1,0 +1,1557 @@
+item	word	syllables	phonemes
+greetings-01	Bienvenido	4	b i e n v e n i d o
+greetings-01	a	1	a
+greetings-01	Tatoeba	4	t a t o e b a
+greetings-02	Tienes	2	t i e n e s
+greetings-02	un	1	u n
+greetings-02	buen	1	b u e n
+greetings-02	sentido	3	s e n t i d o
+greetings-02	del	1	d e l
+greetings-02	humor	2	u m o r
+greetings-03	Lo	1	l o
+greetings-03	siento	2	s i e n t o
+greetings-03	no	1	n o
+greetings-03	puedo	2	p u e d o
+greetings-03	quedarme	3	k e d a r m e
+greetings-03	mucho	2	m u C o
+greetings-03	tiempo	2	t i e m p o
+greetings-04	Te	1	t e
+greetings-04	veo	2	v e o
+greetings-04	mañana	3	m a ñ a n a
+greetings-04	en	1	e n
+greetings-04	la	1	l a
+greetings-04	biblioteca	4	b i b l i o t e c a
+greetings-05	Buenas	2	b u e n a s
+greetings-05	noches	2	n o C e s
+greetings-05	Dulces	2	d u l c e s
+greetings-05	sueños	2	s u e ñ o s
+greetings-06	Buena	2	b u e n a
+greetings-06	suerte	2	s u e r t e
+greetings-07	Te	1	t e
+greetings-07	veo	2	v e o
+greetings-07	luego	2	l u e g o
+greetings-08	Lamento	3	l a m e n t o
+greetings-08	haberte	3	a b e r t e
+greetings-08	entendido	4	e n t e n d i d o
+greetings-08	mal	1	m a l
+greetings-09	Hola	2	o l a
+greetings-10	Gracias	2	g r a c i a s
+greetings-10	por	1	p o r
+greetings-10	lo	1	l o
+greetings-10	de	1	d e
+greetings-10	ayer	2	a y e r
+greetings-11	Salud	2	s a l u d
+greetings-12	Cómo	2	c ó m o
+greetings-12	estás	2	e s t á s
+greetings-13	Hola	2	o l a
+greetings-13	Todavía	4	t o d a v í a
+greetings-13	estás	2	e s t á s
+greetings-13	aquí	2	a k í
+greetings-15	Buenos	2	b u e n o s
+greetings-15	días	2	d í a s
+greetings-16	Feliz	2	f e l i z
+greetings-16	Año	2	a ñ o
+greetings-16	Nuevo	2	n u e v o
+greetings-17	Adiós	2	a d i ó s
+introductions-01	Yo	1	y o
+introductions-01	vivo	2	v i v o
+introductions-01	en	1	e n
+introductions-01	Chile	2	C i l e
+introductions-02	Me	1	m e
+introductions-02	llamo	2	L a m o
+introductions-02	Jack	1	j a c k
+introductions-03	Soy	1	s o i
+introductions-03	doctora	3	d o c t o r a
+introductions-04	Soy	1	s o i
+introductions-04	un	1	u n
+introductions-04	humano	3	u m a n o
+introductions-05	Soy	1	s o i
+introductions-05	ateo	3	a t e o
+introductions-08	Me	1	m e
+introductions-08	gusta	2	g u s t a
+introductions-08	mucho	2	m u C o
+introductions-08	mi	1	m i
+introductions-08	trabajo	3	t r a b a j o
+introductions-09	Mi	1	m i
+introductions-09	pasatiempo	4	p a s a t i e m p o
+introductions-09	es	1	e s
+introductions-09	la	1	l a
+introductions-09	lectura	3	l e c t u r a
+introductions-10	Soy	1	s o i
+introductions-10	aficionado	5	a f i c i o n a d o
+introductions-10	a	1	a
+introductions-10	coleccionar	4	c o l e c c i o n a r
+introductions-10	monedas	3	m o n e d a s
+introductions-10	antiguas	3	a n t i g u a s
+introductions-15	Yo	1	y o
+introductions-15	nací	2	n a c í
+introductions-15	en	1	e n
+introductions-15	Osaka	3	o s a k a
+introductions-15	en	1	e n
+introductions-15	mil	1	m i l
+introductions-15	novecientos	4	n o v e c i e n t o s
+introductions-15	setenta	3	s e t e n t a
+introductions-15	y	1	i
+introductions-15	siete	2	s i e t e
+introductions-16	Soy	1	s o i
+introductions-16	un	1	u n
+introductions-16	hombre	2	o m b r e
+introductions-16	libre	2	l i b r e
+introductions-17	Soy	1	s o i
+introductions-17	periodista	4	p e r i o d i s t a
+introductions-19	Complete	3	c o m p l e t e
+introductions-19	con	1	c o n
+introductions-19	su	1	s u
+introductions-19	nombre	2	n o m b r e
+introductions-19	y	1	i
+introductions-19	dirección	3	d i r e c c i ó n
+introductions-20	Vivo	2	v i v o
+introductions-20	en	1	e n
+introductions-20	un	1	u n
+introductions-20	apartamento	5	a p a r t a m e n t o
+basic_needs-01	La	1	l a
+basic_needs-01	comida	3	c o m i d a
+basic_needs-01	para	2	p a r a
+basic_needs-01	perros	2	p e r o s
+basic_needs-01	es	1	e s
+basic_needs-01	cara	2	c a r a
+basic_needs-02	Me	1	m e
+basic_needs-02	duele	2	d u e l e
+basic_needs-02	la	1	l a
+basic_needs-02	cabeza	3	c a b e z a
+basic_needs-03	Cuándo	2	c u á n d o
+basic_needs-03	comemos	3	c o m e m o s
+basic_needs-03	Tengo	2	t e n g o
+basic_needs-03	hambre	2	a m b r e
+basic_needs-04	Cómo	2	c ó m o
+basic_needs-04	encuentras	3	e n c u e n t r a s
+basic_needs-04	comida	3	c o m i d a
+basic_needs-04	en	1	e n
+basic_needs-04	el	1	e l
+basic_needs-04	espacio	3	e s p a c i o
+basic_needs-05	Dame	2	d a m e
+basic_needs-05	un	1	u n
+basic_needs-05	vaso	2	v a s o
+basic_needs-05	de	1	d e
+basic_needs-05	agua	2	a g u a
+basic_needs-05	por	1	p o r
+basic_needs-05	favor	2	f a v o r
+basic_needs-06	Estamos	3	e s t a m o s
+basic_needs-06	hirviendo	3	i r v i e n d o
+basic_needs-06	agua	2	a g u a
+basic_needs-07	Tienes	2	t i e n e s
+basic_needs-07	fiebre	2	f i e b r e
+basic_needs-08	Hace	2	a c e
+basic_needs-08	frío	2	f r í o
+basic_needs-09	Necesito	4	n e c e s i t o
+basic_needs-09	un	1	u n
+basic_needs-09	nuevo	2	n u e v o
+basic_needs-09	ordenador	4	o r d e n a d o r
+basic_needs-10	Necesitas	4	n e c e s i t a s
+basic_needs-10	protección	3	p r o t e c c i ó n
+basic_needs-12	Es	1	e s
+basic_needs-12	tan	1	t a n
+basic_needs-12	frío	2	f r í o
+basic_needs-12	como	2	c o m o
+basic_needs-12	el	1	e l
+basic_needs-12	hielo	2	i e l o
+basic_needs-13	Ayúdame	4	a y ú d a m e
+basic_needs-16	El	1	e l
+basic_needs-16	agua	2	a g u a
+basic_needs-16	es	1	e s
+basic_needs-16	líquida	3	l í k i d a
+basic_needs-17	Estoy	2	e s t o i
+basic_needs-17	tan	1	t a n
+basic_needs-17	cansado	3	c a n s a d o
+basic_needs-17	que	1	k e
+basic_needs-17	no	1	n o
+basic_needs-17	puedo	2	p u e d o
+basic_needs-17	andar	2	a n d a r
+basic_needs-17	más	1	m á s
+basic_needs-18	Los	1	l o s
+basic_needs-18	niños	2	n i ñ o s
+basic_needs-18	necesitan	4	n e c e s i t a n
+basic_needs-18	mucho	2	m u C o
+basic_needs-18	sueño	2	s u e ñ o
+basic_needs-19	Mi	1	m i
+basic_needs-19	hermano	3	e r m a n o
+basic_needs-19	es	1	e s
+basic_needs-19	un	1	u n
+basic_needs-19	doctor	2	d o c t o r
+everyday_actions-01	Puede	2	p u e d e
+everyday_actions-01	que	1	k e
+everyday_actions-01	ya	1	y a
+everyday_actions-01	hayas	2	a y a s
+everyday_actions-01	leído	3	l e í d o
+everyday_actions-01	este	2	e s t e
+everyday_actions-01	libro	2	l i b r o
+everyday_actions-02	Compré	2	c o m p r é
+everyday_actions-02	flores	2	f l o r e s
+everyday_actions-03	Normalmente	4	n o r m a l m e n t e
+everyday_actions-03	me	1	m e
+everyday_actions-03	levanto	3	l e v a n t o
+everyday_actions-03	a	1	a
+everyday_actions-03	las	1	l a s
+everyday_actions-03	ocho	2	o C o
+everyday_actions-04	Me	1	m e
+everyday_actions-04	gustaría	4	g u s t a r í a
+everyday_actions-04	ir	1	i r
+everyday_actions-04	a	1	a
+everyday_actions-04	Austria	2	a u s t r i a
+everyday_actions-04	para	2	p a r a
+everyday_actions-04	estudiar	3	e s t u d i a r
+everyday_actions-04	música	3	m ú s i c a
+everyday_actions-05	Él	1	é l
+everyday_actions-05	se	1	s e
+everyday_actions-05	comió	2	c o m i ó
+everyday_actions-05	una	2	u n a
+everyday_actions-05	caja	2	c a j a
+everyday_actions-05	de	1	d e
+everyday_actions-05	chocolates	4	C o c o l a t e s
+everyday_actions-06	Ella	2	e L a
+everyday_actions-06	me	1	m e
+everyday_actions-06	dio	1	d i o
+everyday_actions-06	un	1	u n
+everyday_actions-06	reloj	2	r e l o j
+everyday_actions-07	Comí	2	c o m í
+everyday_actions-07	arena	3	a r e n a
+everyday_actions-08	Tom	1	t o m
+everyday_actions-08	estudió	3	e s t u d i ó
+everyday_actions-08	francés	2	f r a n c é s
+everyday_actions-09	Suelo	2	s u e l o
+everyday_actions-09	ir	1	i r
+everyday_actions-09	al	1	a l
+everyday_actions-09	colegio	3	c o l e g i o
+everyday_actions-09	en	1	e n
+everyday_actions-09	autobús	3	a u t o b ú s
+everyday_actions-10	Compré	2	c o m p r é
+everyday_actions-10	un	1	u n
+everyday_actions-10	par	1	p a r
+everyday_actions-10	de	1	d e
+everyday_actions-10	zapatos	3	z a p a t o s
+everyday_actions-11	Mi	1	m i
+everyday_actions-11	padre	2	p a d r e
+everyday_actions-11	va	1	v a
+everyday_actions-11	al	1	a l
+everyday_actions-11	trabajo	3	t r a b a j o
+everyday_actions-11	en	1	e n
+everyday_actions-11	coche	2	c o C e
+everyday_actions-12	Normalmente	4	n o r m a l m e n t e
+everyday_actions-12	camino	3	c a m i n o
+everyday_actions-12	hacia	2	a c i a
+everyday_actions-12	el	1	e l
+everyday_actions-12	colegio	3	c o l e g i o
+everyday_actions-13	Puedes	2	p u e d e s
+everyday_actions-13	escribir	3	e s c r i b i r
+everyday_actions-13	en	1	e n
+everyday_actions-13	la	1	l a
+everyday_actions-13	lengua	2	l e n g u a
+everyday_actions-13	que	1	k e
+everyday_actions-13	quieras	2	k i e r a s
+everyday_actions-13	En	1	e n
+everyday_actions-13	Tatoeba	4	t a t o e b a
+everyday_actions-13	todas	2	t o d a s
+everyday_actions-13	las	1	l a s
+everyday_actions-13	lenguas	2	l e n g u a s
+everyday_actions-13	son	1	s o n
+everyday_actions-13	iguales	3	i g u a l e s
+everyday_actions-14	Puedo	2	p u e d o
+everyday_actions-14	ir	1	i r
+everyday_actions-14	caminando	4	c a m i n a n d o
+everyday_actions-14	a	1	a
+everyday_actions-14	la	1	l a
+everyday_actions-14	escuela	3	e s c u e l a
+everyday_actions-14	en	1	e n
+everyday_actions-14	diez	1	d i e z
+everyday_actions-14	minutos	3	m i n u t o s
+everyday_actions-15	Disfruto	3	d i s f r u t o
+everyday_actions-15	ver	1	v e r
+everyday_actions-15	el	1	e l
+everyday_actions-15	fútbol	2	f ú t b o l
+everyday_actions-15	en	1	e n
+everyday_actions-15	la	1	l a
+everyday_actions-15	televisión	4	t e l e v i s i ó n
+everyday_actions-17	Él	1	é l
+everyday_actions-17	es	1	e s
+everyday_actions-17	un	1	u n
+everyday_actions-17	excelente	4	e k s c e l e n t e
+everyday_actions-17	jugador	3	j u g a d o r
+everyday_actions-17	de	1	d e
+everyday_actions-17	tenis	2	t e n i s
+descriptions-01	La	1	l a
+descriptions-01	bicicleta	4	b i c i c l e t a
+descriptions-01	que	1	k e
+descriptions-01	está	2	e s t á
+descriptions-01	al	1	a l
+descriptions-01	lado	2	l a d o
+descriptions-01	de	1	d e
+descriptions-01	la	1	l a
+descriptions-01	puerta	2	p u e r t a
+descriptions-01	es	1	e s
+descriptions-01	mía	2	m í a
+descriptions-02	Llevaba	3	L e v a b a
+descriptions-02	un	1	u n
+descriptions-02	sombrero	3	s o m b r e r o
+descriptions-02	negro	2	n e g r o
+descriptions-03	Mi	1	m i
+descriptions-03	reloj	2	r e l o j
+descriptions-03	ha	1	a
+descriptions-03	sido	2	s i d o
+descriptions-03	robado	3	r o b a d o
+descriptions-04	Ella	2	e L a
+descriptions-04	tiene	2	t i e n e
+descriptions-04	una	2	u n a
+descriptions-04	personalidad	5	p e r s o n a l i d a d
+descriptions-04	fuerte	2	f u e r t e
+descriptions-05	Esta	2	e s t a
+descriptions-05	rosa	2	r o s a
+descriptions-05	es	1	e s
+descriptions-05	bonita	3	b o n i t a
+descriptions-06	Él	1	é l
+descriptions-06	está	2	e s t á
+descriptions-06	leyendo	3	l e y e n d o
+descriptions-06	un	1	u n
+descriptions-06	libro	2	l i b r o
+descriptions-07	El	1	e l
+descriptions-07	dragón	2	d r a g ó n
+descriptions-07	es	1	e s
+descriptions-07	una	2	u n a
+descriptions-07	criatura	3	c r i a t u r a
+descriptions-07	imaginaria	5	i m a g i n a r i a
+descriptions-08	Va	1	v a
+descriptions-08	a	1	a
+descriptions-08	llover	2	L o v e r
+descriptions-08	dentro	2	d e n t r o
+descriptions-08	de	1	d e
+descriptions-08	poco	2	p o c o
+descriptions-10	Este	2	e s t e
+descriptions-10	lugar	2	l u g a r
+descriptions-10	tiene	2	t i e n e
+descriptions-10	una	2	u n a
+descriptions-10	atmósfera	4	a t m ó s f e r a
+descriptions-10	misteriosa	4	m i s t e r i o s a
+descriptions-11	La	1	l a
+descriptions-11	temperatura	5	t e m p e r a t u r a
+descriptions-11	cayó	2	c a y ó
+descriptions-11	repentinamente	6	r e p e n t i n a m e n t e
+descriptions-12	Tom	1	t o m
+descriptions-12	está	2	e s t á
+descriptions-12	tomando	3	t o m a n d o
+descriptions-12	jugo	2	j u g o
+descriptions-12	de	1	d e
+descriptions-12	manzana	3	m a n z a n a
+descriptions-13	Él	1	é l
+descriptions-13	ya	1	y a
+descriptions-13	ha	1	a
+descriptions-13	terminado	4	t e r m i n a d o
+descriptions-13	sus	1	s u s
+descriptions-13	deberes	3	d e b e r e s
+descriptions-14	Mary	2	m a r i
+descriptions-14	es	1	e s
+descriptions-14	una	2	u n a
+descriptions-14	chica	2	C i c a
+descriptions-14	muy	1	m u i
+descriptions-14	linda	2	l i n d a
+descriptions-15	Tiene	2	t i e n e
+descriptions-15	ojos	2	o j o s
+descriptions-15	verdes	2	v e r d e s
+descriptions-16	Él	1	é l
+descriptions-16	me	1	m e
+descriptions-16	dijo	2	d i j o
+descriptions-16	que	1	k e
+descriptions-16	ella	2	e L a
+descriptions-16	estaba	3	e s t a b a
+descriptions-16	enferma	3	e n f e r m a
+descriptions-17	El	1	e l
+descriptions-17	perro	2	p e r o
+descriptions-17	está	2	e s t á
+descriptions-17	ladrando	3	l a d r a n d o
+locations-01	Vivo	2	v i v o
+locations-01	aquí	2	a k í
+locations-02	Me	1	m e
+locations-02	bajo	2	b a j o
+locations-02	en	1	e n
+locations-02	la	1	l a
+locations-02	siguiente	3	s i g i e n t e
+locations-02	estación	3	e s t a c i ó n
+locations-03	Me	1	m e
+locations-03	habló	2	a b l ó
+locations-03	un	1	u n
+locations-03	extraño	3	e k s t r a ñ o
+locations-03	en	1	e n
+locations-03	el	1	e l
+locations-03	autobús	3	a u t o b ú s
+locations-04	Nosotros	3	n o s o t r o s
+locations-04	tomamos	3	t o m a m o s
+locations-04	un	1	u n
+locations-04	taxi	2	t a k s i
+locations-04	para	2	p a r a
+locations-04	llegar	2	L e g a r
+locations-04	a	1	a
+locations-04	tiempo	2	t i e m p o
+locations-05	Dónde	2	d ó n d e
+locations-05	vives	2	v i v e s
+locations-06	El	1	e l
+locations-06	tren	1	t r e n
+locations-06	viaja	2	v i a j a
+locations-06	a	1	a
+locations-06	una	2	u n a
+locations-06	velocidad	4	v e l o c i d a d
+locations-06	de	1	d e
+locations-06	cincuenta	3	c i n c u e n t a
+locations-06	millas	2	m i L a s
+locations-06	por	1	p o r
+locations-06	hora	2	o r a
+locations-07	Yo	1	y o
+locations-07	también	2	t a m b i é n
+locations-07	estoy	2	e s t o i
+locations-07	aquí	2	a k í
+locations-10	En	1	e n
+locations-10	teoría	4	t e o r í a
+locations-10	no	1	n o
+locations-10	hay	1	a i
+locations-10	ninguna	3	n i n g u n a
+locations-10	diferencia	4	d i f e r e n c i a
+locations-10	entre	2	e n t r e
+locations-10	la	1	l a
+locations-10	teoría	4	t e o r í a
+locations-10	y	1	i
+locations-10	la	1	l a
+locations-10	práctica	3	p r á c t i c a
+locations-10	Pero	2	p e r o
+locations-10	en	1	e n
+locations-10	la	1	l a
+locations-10	práctica	3	p r á c t i c a
+locations-10	sí	1	s í
+locations-11	Voy	1	v o i
+locations-11	a	1	a
+locations-11	esperar	3	e s p e r a r
+locations-11	aquí	2	a k í
+locations-11	hasta	2	a s t a
+locations-11	que	1	k e
+locations-11	venga	2	v e n g a
+locations-12	En	1	e n
+locations-12	días	2	d í a s
+locations-12	sin	1	s i n
+locations-12	nubes	2	n u b e s
+locations-12	se	1	s e
+locations-12	puede	2	p u e d e
+locations-12	ver	1	v e r
+locations-12	el	1	e l
+locations-12	Monte	2	m o n t e
+locations-12	Fuji	2	f u j i
+locations-13	Vienes	2	v i e n e s
+locations-13	aquí	2	a k í
+locations-13	todos	2	t o d o s
+locations-13	los	1	l o s
+locations-13	días	2	d í a s
+locations-14	Me	1	m e
+locations-14	subí	2	s u b í
+locations-14	al	1	a l
+locations-14	tren	1	t r e n
+locations-14	equivocado	5	e k i v o c a d o
+locations-15	Pasé	2	p a s é
+locations-15	doce	2	d o c e
+locations-15	horas	2	o r a s
+locations-15	en	1	e n
+locations-15	el	1	e l
+locations-15	tren	1	t r e n
+locations-16	Qué	1	k é
+locations-16	hay	1	a i
+locations-16	en	1	e n
+locations-16	este	2	e s t e
+locations-16	bolso	2	b o l s o
+locations-17	Tengo	2	t e n g o
+locations-17	que	1	k e
+locations-17	entregar	3	e n t r e g a r
+locations-17	hoy	1	o i
+locations-17	el	1	e l
+locations-17	informe	3	i n f o r m e
+locations-18	Puedo	2	p u e d o
+locations-18	poner	2	p o n e r
+locations-18	las	1	l a s
+locations-18	palmas	2	p a l m a s
+locations-18	de	1	d e
+locations-18	mis	1	m i s
+locations-18	manos	2	m a n o s
+locations-18	sobre	2	s o b r e
+locations-18	el	1	e l
+locations-18	piso	2	p i s o
+locations-18	sin	1	s i n
+locations-18	doblar	2	d o b l a r
+locations-18	las	1	l a s
+locations-18	rodillas	3	r o d i L a s
+relationships-01	A	1	a
+relationships-01	mi	1	m i
+relationships-01	padre	2	p a d r e
+relationships-01	le	1	l e
+relationships-01	gusta	2	g u s t a
+relationships-01	el	1	e l
+relationships-01	tenis	2	t e n i s
+relationships-02	Su	1	s u
+relationships-02	padre	2	p a d r e
+relationships-02	es	1	e s
+relationships-02	un	1	u n
+relationships-02	taxista	3	t a k s i s t a
+relationships-04	Estoy	2	e s t o i
+relationships-04	casada	3	c a s a d a
+relationships-04	y	1	i
+relationships-04	tengo	2	t e n g o
+relationships-04	dos	1	d o s
+relationships-04	niños	2	n i ñ o s
+relationships-05	Mi	1	m i
+relationships-05	padre	2	p a d r e
+relationships-05	se	1	s e
+relationships-05	hizo	2	i z o
+relationships-05	mayor	2	m a y o r
+relationships-06	Eres	2	e r e s
+relationships-06	mi	1	m i
+relationships-06	hija	2	i j a
+relationships-07	Se	1	s e
+relationships-07	lo	1	l o
+relationships-07	mostraste	3	m o s t r a s t e
+relationships-07	a	1	a
+relationships-07	tus	1	t u s
+relationships-07	padres	2	p a d r e s
+relationships-08	Él	1	é l
+relationships-08	la	1	l a
+relationships-08	quiere	2	k i e r e
+relationships-09	Ella	2	e L a
+relationships-09	perdió	2	p e r d i ó
+relationships-09	su	1	s u
+relationships-09	dinero	3	d i n e r o
+relationships-09	su	1	s u
+relationships-09	familia	3	f a m i l i a
+relationships-09	sus	1	s u s
+relationships-09	amigos	3	a m i g o s
+relationships-10	Mi	1	m i
+relationships-10	familia	3	f a m i l i a
+relationships-10	va	1	v a
+relationships-10	a	1	a
+relationships-10	esquiar	2	e s k i a r
+relationships-10	cada	2	c a d a
+relationships-10	invierno	3	i n v i e r n o
+relationships-11	Amo	2	a m o
+relationships-11	a	1	a
+relationships-11	mi	1	m i
+relationships-11	esposa	3	e s p o s a
+relationships-12	María	3	m a r í a
+relationships-12	se	1	s e
+relationships-12	parece	3	p a r e c e
+relationships-12	a	1	a
+relationships-12	su	1	s u
+relationships-12	madre	2	m a d r e
+relationships-13	Ella	2	e L a
+relationships-13	está	2	e s t á
+relationships-13	casada	3	c a s a d a
+relationships-13	con	1	c o n
+relationships-13	un	1	u n
+relationships-13	estadounidense	6	e s t a d o u n i d e n s e
+relationships-14	Cuántas	2	c u á n t a s
+relationships-14	personas	3	p e r s o n a s
+relationships-14	hay	1	a i
+relationships-14	en	1	e n
+relationships-14	tu	1	t u
+relationships-14	familia	3	f a m i l i a
+relationships-15	Es	1	e s
+relationships-15	mi	1	m i
+relationships-15	amigo	3	a m i g o
+relationships-16	Te	1	t e
+relationships-16	quiero	2	k i e r o
+relationships-17	Su	1	s u
+relationships-17	hijo	2	i j o
+relationships-17	quiere	2	k i e r e
+relationships-17	ser	1	s e r
+relationships-17	abogado	4	a b o g a d o
+questions-01	Es	1	e s
+questions-01	realmente	4	r e a l m e n t e
+questions-01	inteligente	5	i n t e l i g e n t e
+questions-01	verdad	2	v e r d a d
+questions-02	Sabes	2	s a b e s
+questions-02	quién	1	k i é n
+questions-02	inventó	3	i n v e n t ó
+questions-02	el	1	e l
+questions-02	telégrafo	4	t e l é g r a f o
+questions-03	Tú	1	t ú
+questions-03	juegas	2	j u e g a s
+questions-03	fútbol	2	f ú t b o l
+questions-04	Cuál	1	c u á l
+questions-04	es	1	e s
+questions-04	su	1	s u
+questions-04	nombre	2	n o m b r e
+questions-05	Me	1	m e
+questions-05	mostrarías	4	m o s t r a r í a s
+questions-05	lo	1	l o
+questions-05	que	1	k e
+questions-05	has	1	a s
+questions-05	comprado	3	c o m p r a d o
+questions-06	Alguna	3	a l g u n a
+questions-06	vez	1	v e z
+questions-06	has	1	a s
+questions-06	visto	2	v i s t o
+questions-06	un	1	u n
+questions-06	koala	3	k o a l a
+questions-07	Qué	1	k é
+questions-07	acabas	3	a c a b a s
+questions-07	de	1	d e
+questions-07	decir	2	d e c i r
+questions-08	Qué	1	k é
+questions-08	ómnibus	3	ó m n i b u s
+questions-08	debo	2	d e b o
+questions-08	tomar	2	t o m a r
+questions-08	para	2	p a r a
+questions-08	llegar	2	L e g a r
+questions-08	a	1	a
+questions-08	Waikiki	3	w a i k i k i
+questions-09	Son	1	s o n
+questions-09	hermanos	3	e r m a n o s
+questions-10	Eso	2	e s o
+questions-10	es	1	e s
+questions-10	sangre	2	s a n g r e
+questions-11	Te	1	t e
+questions-11	gusta	2	g u s t a
+questions-11	cantar	2	c a n t a r
+questions-12	Qué	1	k é
+questions-12	piensas	2	p i e n s a s
+questions-12	que	1	k e
+questions-12	estaba	3	e s t a b a
+questions-12	haciendo	3	a c i e n d o
+questions-13	Qué	1	k é
+questions-13	quieres	2	k i e r e s
+questions-14	Cuántos	2	c u á n t o s
+questions-14	años	2	a ñ o s
+questions-14	tendrás	2	t e n d r á s
+questions-14	el	1	e l
+questions-14	próximo	3	p r ó k s i m o
+questions-14	año	2	a ñ o
+questions-15	Entiendes	3	e n t i e n d e s
+questions-17	Cuánto	2	c u á n t o
+questions-17	cuesta	2	c u e s t a
+questions-17	este	2	e s t e
+questions-17	pañuelo	3	p a ñ u e l o
+negations-01	No	1	n o
+negations-01	olvides	3	o l v i d e s
+negations-01	tu	1	t u
+negations-01	dinero	3	d i n e r o
+negations-03	No	1	n o
+negations-03	hable	2	a b l e
+negations-03	tan	1	t a n
+negations-03	rápido	3	r á p i d o
+negations-03	por	1	p o r
+negations-03	favor	2	f a v o r
+negations-04	No	1	n o
+negations-04	sabéis	2	s a b é i s
+negations-04	quién	1	k i é n
+negations-04	soy	1	s o i
+negations-05	No	1	n o
+negations-05	tienes	2	t i e n e s
+negations-05	que	1	k e
+negations-05	comerlo	3	c o m e r l o
+negations-06	No	1	n o
+negations-06	entiendo	3	e n t i e n d o
+negations-06	lo	1	l o
+negations-06	que	1	k e
+negations-06	quiere	2	k i e r e
+negations-06	decir	2	d e c i r
+negations-07	Ningún	2	n i n g ú n
+negations-07	problema	3	p r o b l e m a
+negations-08	No	1	n o
+negations-08	creo	2	c r e o
+negations-08	en	1	e n
+negations-08	la	1	l a
+negations-08	existencia	4	e k s i s t e n c i a
+negations-08	de	1	d e
+negations-08	fantasmas	3	f a n t a s m a s
+negations-09	No	1	n o
+negations-09	te	1	t e
+negations-09	preocupes	4	p r e o c u p e s
+negations-10	No	1	n o
+negations-10	es	1	e s
+negations-10	importante	4	i m p o r t a n t e
+negations-11	Él	1	é l
+negations-11	no	1	n o
+negations-11	pudo	2	p u d o
+negations-11	abrir	2	a b r i r
+negations-11	la	1	l a
+negations-11	caja	2	c a j a
+negations-12	No	1	n o
+negations-12	te	1	t e
+negations-12	preocupes	4	p r e o c u p e s
+negations-12	por	1	p o r
+negations-12	el	1	e l
+negations-12	pasado	3	p a s a d o
+negations-13	No	1	n o
+negations-13	confíes	3	c o n f í e s
+negations-13	en	1	e n
+negations-13	nadie	2	n a d i e
+negations-13	aquí	2	a k í
+negations-14	Ya	1	y a
+negations-14	no	1	n o
+negations-14	le	1	l e
+negations-14	quiero	2	k i e r o
+negations-15	Eso	2	e s o
+negations-15	no	1	n o
+negations-15	quiere	2	k i e r e
+negations-15	decir	2	d e c i r
+negations-15	nada	2	n a d a
+negations-16	No	1	n o
+negations-16	tengáis	2	t e n g á i s
+negations-16	miedo	2	m i e d o
+negations-17	Las	1	l a s
+negations-17	armas	2	a r m a s
+negations-17	no	1	n o
+negations-17	matan	2	m a t a n
+negations-17	gente	2	g e n t e
+negations-17	La	1	l a
+negations-17	gente	2	g e n t e
+negations-17	mata	2	m a t a
+negations-17	gente	2	g e n t e
+instructions-01	No	1	n o
+instructions-01	lo	1	l o
+instructions-01	hagas	2	a g a s
+instructions-02	Abra	2	a b r a
+instructions-02	la	1	l a
+instructions-02	boca	2	b o c a
+instructions-03	Dejá	2	d e j á
+instructions-03	de	1	d e
+instructions-03	mentir	2	m e n t i r
+instructions-04	Pensemos	3	p e n s e m o s
+instructions-04	en	1	e n
+instructions-04	lo	1	l o
+instructions-04	peor	2	p e o r
+instructions-04	que	1	k e
+instructions-04	podría	3	p o d r í a
+instructions-04	pasar	2	p a s a r
+instructions-05	No	1	n o
+instructions-05	se	1	s e
+instructions-05	rían	2	r í a n
+instructions-05	de	1	d e
+instructions-05	él	1	é l
+instructions-05	por	1	p o r
+instructions-05	cometer	3	c o m e t e r
+instructions-05	un	1	u n
+instructions-05	error	2	e r o r
+instructions-06	Llámame	3	L á m a m e
+instructions-06	mañana	3	m a ñ a n a
+instructions-06	a	1	a
+instructions-06	las	1	l a s
+instructions-06	seis	1	s e i s
+instructions-06	de	1	d e
+instructions-06	la	1	l a
+instructions-06	mañana	3	m a ñ a n a
+instructions-07	Dímelo	3	d í m e l o
+instructions-08	Sigue	2	s i g e
+instructions-08	sonriendo	3	s o n r i e n d o
+instructions-09	Lávate	3	l á v a t e
+instructions-09	las	1	l a s
+instructions-09	manos	2	m a n o s
+instructions-09	antes	2	a n t e s
+instructions-09	de	1	d e
+instructions-09	comer	2	c o m e r
+instructions-10	Cierra	2	c i e r a
+instructions-10	la	1	l a
+instructions-10	puerta	2	p u e r t a
+instructions-10	por	1	p o r
+instructions-10	favor	2	f a v o r
+instructions-11	Mírame	3	m í r a m e
+instructions-11	cuando	2	c u a n d o
+instructions-11	te	1	t e
+instructions-11	hablo	2	a b l o
+instructions-12	Déjame	3	d é j a m e
+instructions-12	ver	1	v e r
+instructions-12	eso	2	e s o
+instructions-14	Déjame	3	d é j a m e
+instructions-14	en	1	e n
+instructions-14	paz	1	p a z
+instructions-15	Vete	2	v e t e
+instructions-15	a	1	a
+instructions-15	casa	2	c a s a
+instructions-16	No	1	n o
+instructions-16	te	1	t e
+instructions-16	vayas	2	v a y a s
+instructions-17	Doble	2	d o b l e
+instructions-17	a	1	a
+instructions-17	la	1	l a
+instructions-17	izquierda	3	i z k i e r d a
+time-01	Mañana	3	m a ñ a n a
+time-01	será	2	s e r á
+time-01	libre	2	l i b r e
+time-02	Mañana	3	m a ñ a n a
+time-02	iré	2	i r é
+time-02	a	1	a
+time-02	estudiar	3	e s t u d i a r
+time-02	a	1	a
+time-02	la	1	l a
+time-02	biblioteca	4	b i b l i o t e c a
+time-03	Anoche	3	a n o C e
+time-03	tuve	2	t u v e
+time-03	un	1	u n
+time-03	sueño	2	s u e ñ o
+time-03	divertido	4	d i v e r t i d o
+time-04	Las	1	l a s
+time-04	despedidas	4	d e s p e d i d a s
+time-04	siempre	2	s i e m p r e
+time-04	son	1	s o n
+time-04	tristes	2	t r i s t e s
+time-05	Son	1	s o n
+time-05	casi	2	c a s i
+time-05	las	1	l a s
+time-05	doce	2	d o c e
+time-06	Ya	1	y a
+time-06	llega	2	L e g a
+time-06	el	1	e l
+time-06	invierno	3	i n v i e r n o
+time-08	Ya	1	y a
+time-08	puedes	2	p u e d e s
+time-08	irte	2	i r t e
+time-08	a	1	a
+time-08	casa	2	c a s a
+time-10	Nevó	2	n e v ó
+time-10	desde	2	d e s d e
+time-10	el	1	e l
+time-10	lunes	2	l u n e s
+time-10	hasta	2	a s t a
+time-10	el	1	e l
+time-10	viernes	2	v i e r n e s
+time-11	Alimentaste	5	a l i m e n t a s t e
+time-11	al	1	a l
+time-11	perro	2	p e r o
+time-11	esta	2	e s t a
+time-11	mañana	3	m a ñ a n a
+time-13	Tengo	2	t e n g o
+time-13	demasiadas	4	d e m a s i a d a s
+time-13	cosas	2	c o s a s
+time-13	en	1	e n
+time-13	la	1	l a
+time-13	cabeza	3	c a b e z a
+time-13	estos	2	e s t o s
+time-13	días	2	d í a s
+time-14	Puedes	2	p u e d e s
+time-14	usar	2	u s a r
+time-14	mi	1	m i
+time-14	diccionario	4	d i c c i o n a r i o
+time-14	siempre	2	s i e m p r e
+time-15	Feliz	2	f e l i z
+time-15	Día	2	d í a
+time-15	Internacional	5	i n t e r n a c i o n a l
+time-15	de	1	d e
+time-15	la	1	l a
+time-15	Mujer	2	m u j e r
+time-16	Todavía	4	t o d a v í a
+time-16	no	1	n o
+time-16	he	1	e
+time-16	leído	3	l e í d o
+time-16	el	1	e l
+time-16	periódico	4	p e r i ó d i c o
+time-16	de	1	d e
+time-16	hoy	1	o i
+time-17	Ha	1	a
+time-17	estado	3	e s t a d o
+time-17	lloviendo	3	L o v i e n d o
+time-17	desde	2	d e s d e
+time-17	el	1	e l
+time-17	domingo	3	d o m i n g o
+time-18	Ella	2	e L a
+time-18	lloró	2	L o r ó
+time-18	toda	2	t o d a
+time-18	la	1	l a
+time-18	noche	2	n o C e
+time-19	La	1	l a
+time-19	semana	3	s e m a n a
+time-19	pasada	3	p a s a d a
+time-19	empecé	3	e m p e c é
+time-19	a	1	a
+time-19	aprender	3	a p r e n d e r
+time-19	chino	2	C i n o
+cause-02	Eso	2	e s o
+cause-02	es	1	e s
+cause-02	porque	2	p o r k e
+cause-02	eres	2	e r e s
+cause-02	una	2	u n a
+cause-02	chica	2	C i c a
+cause-03	No	1	n o
+cause-03	importa	3	i m p o r t a
+cause-03	cuanto	2	c u a n t o
+cause-03	llueva	2	L u e v a
+cause-03	que	1	k e
+cause-03	yo	1	y o
+cause-03	iré	2	i r é
+cause-04	Si	1	s i
+cause-04	dos	1	d o s
+cause-04	hombres	2	o m b r e s
+cause-04	tienen	2	t i e n e n
+cause-04	siempre	2	s i e m p r e
+cause-04	la	1	l a
+cause-04	misma	2	m i s m a
+cause-04	opinión	3	o p i n i ó n
+cause-04	uno	2	u n o
+cause-04	de	1	d e
+cause-04	ellos	2	e L o s
+cause-04	es	1	e s
+cause-04	inútil	3	i n ú t i l
+cause-05	Si	1	s i
+cause-05	piensas	2	p i e n s a s
+cause-05	que	1	k e
+cause-05	la	1	l a
+cause-05	educación	4	e d u c a c i ó n
+cause-05	es	1	e s
+cause-05	cara	2	c a r a
+cause-05	espera	3	e s p e r a
+cause-05	a	1	a
+cause-05	ver	1	v e r
+cause-05	lo	1	l o
+cause-05	que	1	k e
+cause-05	te	1	t e
+cause-05	cuesta	2	c u e s t a
+cause-05	la	1	l a
+cause-05	ignorancia	4	i g n o r a n c i a
+cause-06	No	1	n o
+cause-06	creo	2	c r e o
+cause-06	que	1	k e
+cause-06	los	1	l o s
+cause-06	gatos	2	g a t o s
+cause-06	negros	2	n e g r o s
+cause-06	den	1	d e n
+cause-06	mala	2	m a l a
+cause-06	suerte	2	s u e r t e
+cause-08	Pienso	2	p i e n s o
+cause-08	luego	2	l u e g o
+cause-08	existo	3	e k s i s t o
+cause-09	Si	1	s i
+cause-09	ves	1	v e s
+cause-09	un	1	u n
+cause-09	error	2	e r o r
+cause-09	entonces	3	e n t o n c e s
+cause-09	corrígelo	4	c o r í g e l o
+cause-09	por	1	p o r
+cause-09	favor	2	f a v o r
+cause-10	Si	1	s i
+cause-10	estás	2	e s t á s
+cause-10	cansado	3	c a n s a d o
+cause-10	por	1	p o r
+cause-10	qué	1	k é
+cause-10	no	1	n o
+cause-10	te	1	t e
+cause-10	vas	1	v a s
+cause-10	a	1	a
+cause-10	dormir	2	d o r m i r
+cause-10	Porque	2	p o r k e
+cause-10	si	1	s i
+cause-10	me	1	m e
+cause-10	voy	1	v o i
+cause-10	a	1	a
+cause-10	dormir	2	d o r m i r
+cause-10	ahora	3	a o r a
+cause-10	me	1	m e
+cause-10	despertaré	4	d e s p e r t a r é
+cause-10	demasiado	4	d e m a s i a d o
+cause-10	pronto	2	p r o n t o
+cause-11	A	1	a
+cause-11	mi	1	m i
+cause-11	profesor	3	p r o f e s o r
+cause-11	de	1	d e
+cause-11	física	3	f í s i c a
+cause-11	no	1	n o
+cause-11	le	1	l e
+cause-11	importa	3	i m p o r t a
+cause-11	si	1	s i
+cause-11	me	1	m e
+cause-11	salto	2	s a l t o
+cause-11	las	1	l a s
+cause-11	clases	2	c l a s e s
+cause-12	Si	1	s i
+cause-12	no	1	n o
+cause-12	lo	1	l o
+cause-12	hago	2	a g o
+cause-12	ahora	3	a o r a
+cause-12	nunca	2	n u n c a
+cause-12	lo	1	l o
+cause-12	haré	2	a r é
+cause-14	Hablas	2	a b l a s
+cause-14	como	2	c o m o
+cause-14	si	1	s i
+cause-14	lo	1	l o
+cause-14	supieras	3	s u p i e r a s
+cause-14	todo	2	t o d o
+cause-15	No	1	n o
+cause-15	sé	1	s é
+cause-15	si	1	s i
+cause-15	todavía	4	t o d a v í a
+cause-15	lo	1	l o
+cause-15	tengo	2	t e n g o
+cause-16	Si	1	s i
+cause-16	se	1	s e
+cause-16	parece	3	p a r e c e
+cause-16	a	1	a
+cause-16	una	2	u n a
+cause-16	manzana	3	m a n z a n a
+cause-16	y	1	i
+cause-16	sabe	2	s a b e
+cause-16	a	1	a
+cause-16	manzana	3	m a n z a n a
+cause-16	probablemente	5	p r o b a b l e m e n t e
+cause-16	es	1	e s
+cause-16	una	2	u n a
+cause-16	manzana	3	m a n z a n a
+compound-01	Con	1	c o n
+compound-01	quién	1	k i é n
+compound-01	quieres	2	k i e r e s
+compound-01	hablar	2	a b l a r
+compound-02	Ella	2	e L a
+compound-02	tiene	2	t i e n e
+compound-02	dos	1	d o s
+compound-02	gatos	2	g a t o s
+compound-02	Uno	2	u n o
+compound-02	es	1	e s
+compound-02	blanco	2	b l a n c o
+compound-02	y	1	i
+compound-02	el	1	e l
+compound-02	otro	2	o t r o
+compound-02	es	1	e s
+compound-02	negro	2	n e g r o
+compound-03	Generalmente	5	g e n e r a l m e n t e
+compound-03	los	1	l o s
+compound-03	hombres	2	o m b r e s
+compound-03	son	1	s o n
+compound-03	más	1	m á s
+compound-03	fuertes	2	f u e r t e s
+compound-03	que	1	k e
+compound-03	las	1	l a s
+compound-03	mujeres	3	m u j e r e s
+compound-04	Hoy	1	o i
+compound-04	es	1	e s
+compound-04	dieciocho	3	d i e c i o C o
+compound-04	de	1	d e
+compound-04	junio	2	j u n i o
+compound-04	y	1	i
+compound-04	es	1	e s
+compound-04	el	1	e l
+compound-04	cumpleaños	4	c u m p l e a ñ o s
+compound-04	de	1	d e
+compound-04	Muiriel	2	m u i r i e l
+compound-05	No	1	n o
+compound-05	es	1	e s
+compound-05	pobre	2	p o b r e
+compound-05	quien	1	k i e n
+compound-05	tiene	2	t i e n e
+compound-05	muy	1	m u i
+compound-05	poco	2	p o c o
+compound-05	sino	2	s i n o
+compound-05	quien	1	k i e n
+compound-05	ansía	3	a n s í a
+compound-05	demasiado	4	d e m a s i a d o
+compound-07	Bueno	2	b u e n o
+compound-07	la	1	l a
+compound-07	noche	2	n o C e
+compound-07	es	1	e s
+compound-07	muy	1	m u i
+compound-07	larga	2	l a r g a
+compound-07	no	1	n o
+compound-08	Mi	1	m i
+compound-08	auto	2	a u t o
+compound-08	es	1	e s
+compound-08	chico	2	C i c o
+compound-08	comparado	4	c o m p a r a d o
+compound-08	con	1	c o n
+compound-08	el	1	e l
+compound-08	tuyo	2	t u y o
+compound-10	Aunque	2	a u n k e
+compound-10	él	1	é l
+compound-10	se	1	s e
+compound-10	disculpó	3	d i s c u l p ó
+compound-10	aún	2	a ú n
+compound-10	estoy	2	e s t o i
+compound-10	enojada	4	e n o j a d a
+compound-11	Cuando	2	c u a n d o
+compound-11	yo	1	y o
+compound-11	tenía	3	t e n í a
+compound-11	tu	1	t u
+compound-11	edad	2	e d a d
+compound-11	Plutón	2	p l u t ó n
+compound-11	era	2	e r a
+compound-11	un	1	u n
+compound-11	planeta	3	p l a n e t a
+compound-12	Se	1	s e
+compound-12	casaron	3	c a s a r o n
+compound-12	cuando	2	c u a n d o
+compound-12	eran	2	e r a n
+compound-12	jóvenes	3	j ó v e n e s
+compound-14	La	1	l a
+compound-14	democracia	4	d e m o c r a c i a
+compound-14	es	1	e s
+compound-14	la	1	l a
+compound-14	peor	2	p e o r
+compound-14	forma	2	f o r m a
+compound-14	de	1	d e
+compound-14	gobierno	3	g o b i e r n o
+compound-14	con	1	c o n
+compound-14	excepción	3	e k s c e p c i ó n
+compound-14	de	1	d e
+compound-14	todas	2	t o d a s
+compound-14	las	1	l a s
+compound-14	otras	2	o t r a s
+compound-14	que	1	k e
+compound-14	se	1	s e
+compound-14	ha	1	a
+compound-14	probado	3	p r o b a d o
+compound-15	A	1	a
+compound-15	qué	1	k é
+compound-15	club	1	c l u b
+compound-15	perteneces	4	p e r t e n e c e s
+compound-16	Abrí	2	a b r í
+compound-16	la	1	l a
+compound-16	caja	2	c a j a
+compound-16	y	1	i
+compound-16	miré	2	m i r é
+compound-16	adentro	3	a d e n t r o
+compound-17	La	1	l a
+compound-17	vida	2	v i d a
+compound-17	no	1	n o
+compound-17	es	1	e s
+compound-17	larga	2	l a r g a
+compound-17	sino	2	s i n o
+compound-17	ancha	2	a n C a
+compound-18	Usted	2	u s t e d
+compound-18	no	1	n o
+compound-18	va	1	v a
+compound-18	a	1	a
+compound-18	llegar	2	L e g a r
+compound-18	tarde	2	t a r d e
+compound-18	verdad	2	v e r d a d
+compound-19	Perdone	3	p e r d o n e
+compound-19	habla	2	a b l a
+compound-19	usted	2	u s t e d
+compound-19	inglés	2	i n g l é s
+complex-01	Se	1	s e
+complex-01	condenó	3	c o n d e n ó
+complex-01	a	1	a
+complex-01	Blake	2	b l a k e
+complex-01	por	1	p o r
+complex-01	intento	3	i n t e n t o
+complex-01	de	1	d e
+complex-01	obstrucción	3	o b s t r u c c i ó n
+complex-01	de	1	d e
+complex-01	justicia	3	j u s t i c i a
+complex-02	La	1	l a
+complex-02	solución	3	s o l u c i ó n
+complex-02	viene	2	v i e n e
+complex-02	de	1	d e
+complex-02	la	1	l a
+complex-02	mano	2	m a n o
+complex-02	de	1	d e
+complex-02	la	1	l a
+complex-02	tecnología	5	t e c n o l o g í a
+complex-02	a	1	a
+complex-02	través	2	t r a v é s
+complex-02	de	1	d e
+complex-02	las	1	l a s
+complex-02	excursiones	4	e k s c u r s i o n e s
+complex-02	virtuales	3	v i r t u a l e s
+complex-02	Los	1	l o s
+complex-02	alumnos	3	a l u m n o s
+complex-02	pueden	2	p u e d e n
+complex-02	observar	3	o b s e r v a r
+complex-02	los	1	l o s
+complex-02	objetos	3	o b j e t o s
+complex-02	exhibidos	4	e k s i b i d o s
+complex-02	en	1	e n
+complex-02	un	1	u n
+complex-02	museo	3	m u s e o
+complex-02	visitar	3	v i s i t a r
+complex-02	un	1	u n
+complex-02	acuario	3	a c u a r i o
+complex-02	o	1	o
+complex-02	contemplar	3	c o n t e m p l a r
+complex-02	hermosas	3	e r m o s a s
+complex-02	obras	2	o b r a s
+complex-02	de	1	d e
+complex-02	arte	2	a r t e
+complex-02	sentados	3	s e n t a d o s
+complex-02	con	1	c o n
+complex-02	su	1	s u
+complex-02	clase	2	c l a s e
+complex-03	Si	1	s i
+complex-03	bien	1	b i e n
+complex-03	se	1	s e
+complex-03	han	1	a n
+complex-03	encontrado	4	e n c o n t r a d o
+complex-03	rastros	2	r a s t r o s
+complex-03	de	1	d e
+complex-03	bipedestación	5	b i p e d e s t a c i ó n
+complex-03	en	1	e n
+complex-03	fósiles	3	f ó s i l e s
+complex-03	de	1	d e
+complex-03	Australopitecos	6	a u s t r a l o p i t e c o s
+complex-03	de	1	d e
+complex-03	hace	2	a c e
+complex-03	cuatro	2	c u a t r o
+complex-03	punto	2	p u n t o
+complex-03	dos	1	d o s
+complex-03	a	1	a
+complex-03	tres	1	t r e s
+complex-03	punto	2	p u n t o
+complex-03	nueve	2	n u e v e
+complex-03	millones	3	m i L o n e s
+complex-03	de	1	d e
+complex-03	años	2	a ñ o s
+complex-03	es	1	e s
+complex-03	posible	3	p o s i b l e
+complex-03	que	1	k e
+complex-03	el	1	e l
+complex-03	Sahelanthropus	5	s a e l a n t r o p u s
+complex-03	haya	2	a y a
+complex-03	caminado	4	c a m i n a d o
+complex-03	sobre	2	s o b r e
+complex-03	dos	1	d o s
+complex-03	patas	2	p a t a s
+complex-03	hace	2	a c e
+complex-03	siete	2	s i e t e
+complex-03	millones	3	m i L o n e s
+complex-03	de	1	d e
+complex-03	años	2	a ñ o s
+complex-04	El	1	e l
+complex-04	clima	2	c l i m a
+complex-04	severo	3	s e v e r o
+complex-04	puede	2	p u e d e
+complex-04	darse	2	d a r s e
+complex-04	en	1	e n
+complex-04	cualquier	2	c u a l k i e r
+complex-04	punto	2	p u n t o
+complex-04	del	1	d e l
+complex-04	planeta	3	p l a n e t a
+complex-04	y	1	i
+complex-04	existen	3	e k s i s t e n
+complex-04	diferentes	4	d i f e r e n t e s
+complex-04	tipos	2	t i p o s
+complex-04	en	1	e n
+complex-04	función	2	f u n c i ó n
+complex-04	de	1	d e
+complex-04	la	1	l a
+complex-04	geografía	5	g e o g r a f í a
+complex-04	topografía	5	t o p o g r a f í a
+complex-04	y	1	i
+complex-04	condiciones	4	c o n d i c i o n e s
+complex-04	atmosféricas	5	a t m o s f é r i c a s
+complex-05	Si	1	s i
+complex-05	tienen	2	t i e n e n
+complex-05	tiempo	2	t i e m p o
+complex-05	de	1	d e
+complex-05	más	1	m á s
+complex-05	durante	3	d u r a n t e
+complex-05	el	1	e l
+complex-05	viaje	2	v i a j e
+complex-05	averigüe	4	a v e r i g ü e
+complex-05	cómo	2	c ó m o
+complex-05	se	1	s e
+complex-05	compara	3	c o m p a r a
+complex-05	la	1	l a
+complex-05	cotización	4	c o t i z a c i ó n
+complex-05	de	1	d e
+complex-05	su	1	s u
+complex-05	tarifa	3	t a r i f a
+complex-05	total	2	t o t a l
+complex-05	a	1	a
+complex-05	África	3	á f r i c a
+complex-05	con	1	c o n
+complex-05	una	2	u n a
+complex-05	tarifa	3	t a r i f a
+complex-05	para	2	p a r a
+complex-05	viajar	2	v i a j a r
+complex-05	alrededor	4	a l r e d e d o r
+complex-05	del	1	d e l
+complex-05	mundo	2	m u n d o
+complex-06	Se	1	s e
+complex-06	exige	3	e k s i g e
+complex-06	que	1	k e
+complex-06	la	1	l a
+complex-06	vigencia	3	v i g e n c i a
+complex-06	de	1	d e
+complex-06	su	1	s u
+complex-06	pasaporte	4	p a s a p o r t e
+complex-06	se	1	s e
+complex-06	extienda	3	e k s t i e n d a
+complex-06	por	1	p o r
+complex-06	al	1	a l
+complex-06	menos	2	m e n o s
+complex-06	seis	1	s e i s
+complex-06	meses	2	m e s e s
+complex-06	más	1	m á s
+complex-06	después	2	d e s p u é s
+complex-06	de	1	d e
+complex-06	sus	1	s u s
+complex-06	fechas	2	f e C a s
+complex-06	de	1	d e
+complex-06	viaje	2	v i a j e
+complex-06	Se	1	s e
+complex-06	quiere	2	k i e r e
+complex-06	además	3	a d e m á s
+complex-06	que	1	k e
+complex-06	cuente	2	c u e n t e
+complex-06	con	1	c o n
+complex-06	un	1	u n
+complex-06	pasaje	3	p a s a j e
+complex-06	de	1	d e
+complex-06	ida	2	i d a
+complex-06	y	1	i
+complex-06	de	1	d e
+complex-06	vuelta	2	v u e l t a
+complex-06	ello	2	e L o
+complex-06	a	1	a
+complex-06	fin	1	f i n
+complex-06	de	1	d e
+complex-06	comprobar	3	c o m p r o b a r
+complex-06	la	1	l a
+complex-06	extensión	3	e k s t e n s i ó n
+complex-06	de	1	d e
+complex-06	su	1	s u
+complex-06	estadía	4	e s t a d í a
+complex-07	La	1	l a
+complex-07	principal	3	p r i n c i p a l
+complex-07	causa	2	c a u s a
+complex-07	de	1	d e
+complex-07	este	2	e s t e
+complex-07	fenómeno	4	f e n ó m e n o
+complex-07	es	1	e s
+complex-07	el	1	e l
+complex-07	producto	3	p r o d u c t o
+complex-07	de	1	d e
+complex-07	los	1	l o s
+complex-07	sueños	2	s u e ñ o s
+complex-07	lúcidos	3	l ú c i d o s
+complex-07	que	1	k e
+complex-07	extienden	3	e k s t i e n d e n
+complex-07	el	1	e l
+complex-07	tiempo	2	t i e m p o
+complex-07	entre	2	e n t r e
+complex-07	estados	3	e s t a d o s
+complex-07	REM	1	r e m
+complex-08	Fue	1	f u e
+complex-08	destruida	3	d e s t r u i d a
+complex-08	y	1	i
+complex-08	reconstruida	4	r e c o n s t r u i d a
+complex-08	por	1	p o r
+complex-08	los	1	l o s
+complex-08	portugueses	4	p o r t u g e s e s
+complex-08	con	1	c o n
+complex-08	el	1	e l
+complex-08	nombre	2	n o m b r e
+complex-08	de	1	d e
+complex-08	Casa	2	c a s a
+complex-08	Branca	2	b r a n c a
+complex-08	pero	2	p e r o
+complex-08	en	1	e n
+complex-08	mil	1	m i l
+complex-08	setecientos	4	s e t e c i e n t o s
+complex-08	cincuenta	3	c i n c u e n t a
+complex-08	y	1	i
+complex-08	cinco	2	c i n c o
+complex-08	la	1	l a
+complex-08	abandonaron	5	a b a n d o n a r o n
+complex-08	después	2	d e s p u é s
+complex-08	del	1	d e l
+complex-08	acaecimiento	6	a c a e c i m i e n t o
+complex-08	de	1	d e
+complex-08	un	1	u n
+complex-08	terremoto	4	t e r e m o t o
+complex-09	El	1	e l
+complex-09	Ministerio	4	m i n i s t e r i o
+complex-09	de	1	d e
+complex-09	Economía	5	e c o n o m í a
+complex-09	Comercio	3	c o m e r c i o
+complex-09	e	1	e
+complex-09	Industria	3	i n d u s t r i a
+complex-09	japonés	3	j a p o n é s
+complex-09	METI	2	m e t i
+complex-09	informó	3	i n f o r m ó
+complex-09	haber	2	a b e r
+complex-09	registrado	4	r e g i s t r a d o
+complex-09	veintisiete	4	v e i n t i s i e t e
+complex-09	accidentes	4	a c c i d e n t e s
+complex-09	que	1	k e
+complex-09	involucraban	5	i n v o l u c r a b a n
+complex-09	a	1	a
+complex-09	estos	2	e s t o s
+complex-09	aparatos	4	a p a r a t o s
+complex-10	En	1	e n
+complex-10	Francia	2	f r a n c i a
+complex-10	las	1	l a s
+complex-10	elecciones	4	e l e c c i o n e s
+complex-10	han	1	a n
+complex-10	sido	2	s i d o
+complex-10	tradicionalmente	6	t r a d i c i o n a l m e n t e
+complex-10	una	2	u n a
+complex-10	experiencia	4	e k s p e r i e n c i a
+complex-10	poco	2	p o c o
+complex-10	tecnológica	5	t e c n o l ó g i c a
+complex-10	los	1	l o s
+complex-10	votantes	3	v o t a n t e s
+complex-10	se	1	s e
+complex-10	aíslan	3	a í s l a n
+complex-10	en	1	e n
+complex-10	un	1	u n
+complex-10	cubículo	4	c u b í c u l o
+complex-10	e	1	e
+complex-10	introducen	4	i n t r o d u c e n
+complex-10	en	1	e n
+complex-10	un	1	u n
+complex-10	sobre	2	s o b r e
+complex-10	una	2	u n a
+complex-10	hoja	2	o j a
+complex-10	preimpresa	3	p r e i m p r e s a
+complex-10	que	1	k e
+complex-10	indica	3	i n d i c a
+complex-10	el	1	e l
+complex-10	candidato	4	c a n d i d a t o
+complex-10	que	1	k e
+complex-10	han	1	a n
+complex-10	elegido	4	e l e g i d o
+complex-11	Las	1	l a s
+complex-11	manadas	3	m a n a d a s
+complex-11	están	2	e s t á n
+complex-11	formadas	3	f o r m a d a s
+complex-11	por	1	p o r
+complex-11	uno	2	u n o
+complex-11	a	1	a
+complex-11	tres	1	t r e s
+complex-11	machos	2	m a C o s
+complex-11	adultos	3	a d u l t o s
+complex-11	del	1	d e l
+complex-11	mismo	2	m i s m o
+complex-11	grupo	2	g r u p o
+complex-11	familiar	3	f a m i l i a r
+complex-11	unidos	3	u n i d o s
+complex-11	con	1	c o n
+complex-11	hasta	2	a s t a
+complex-11	treinta	2	t r e i n t a
+complex-11	hembras	2	e m b r a s
+complex-11	y	1	i
+complex-11	sus	1	s u s
+complex-11	crías	2	c r í a s
+complex-12	Hoy	1	o i
+complex-12	en	1	e n
+complex-12	día	2	d í a
+complex-12	se	1	s e
+complex-12	sigue	2	s i g e
+complex-12	produciendo	4	p r o d u c i e n d o
+complex-12	pero	2	p e r o
+complex-12	lo	1	l o
+complex-12	más	1	m á s
+complex-12	importante	4	i m p o r t a n t e
+complex-12	es	1	e s
+complex-12	que	1	k e
+complex-12	su	1	s u
+complex-12	relación	3	r e l a c i ó n
+complex-12	dimensional	4	d i m e n s i o n a l
+complex-12	se	1	s e
+complex-12	trasladó	3	t r a s l a d ó
+complex-12	a	1	a
+complex-12	los	1	l o s
+complex-12	formatos	3	f o r m a t o s
+complex-12	de	1	d e
+complex-12	sensor	2	s e n s o r
+complex-12	de	1	d e
+complex-12	imagen	3	i m a g e n
+complex-12	de	1	d e
+complex-12	las	1	l a s
+complex-12	cámaras	3	c á m a r a s
+complex-12	digitales	4	d i g i t a l e s
+complex-13	Experimentamos	6	e k s p e r i m e n t a m o s
+complex-13	el	1	e l
+complex-13	tiempo	2	t i e m p o
+complex-13	como	2	c o m o
+complex-13	una	2	u n a
+complex-13	serie	2	s e r i e
+complex-13	de	1	d e
+complex-13	acontecimientos	6	a c o n t e c i m i e n t o s
+complex-13	que	1	k e
+complex-13	pasan	2	p a s a n
+complex-13	desde	2	d e s d e
+complex-13	el	1	e l
+complex-13	futuro	3	f u t u r o
+complex-13	a	1	a
+complex-13	través	2	t r a v é s
+complex-13	del	1	d e l
+complex-13	presente	3	p r e s e n t e
+complex-13	hacia	2	a c i a
+complex-13	el	1	e l
+complex-13	pasado	3	p a s a d o
+complex-14	Un	1	u n
+complex-14	terremoto	4	t e r e m o t o
+complex-14	de	1	d e
+complex-14	intensidad	4	i n t e n s i d a d
+complex-14	moderada	4	m o d e r a d a
+complex-14	hizo	2	i z o
+complex-14	temblar	2	t e m b l a r
+complex-14	el	1	e l
+complex-14	oeste	3	o e s t e
+complex-14	de	1	d e
+complex-14	Montana	3	m o n t a n a
+complex-14	a	1	a
+complex-14	las	1	l a s
+complex-14	diez	1	d i e z
+complex-14	ocho	2	o C o
+complex-14	p	1	p e
+complex-14	m	2	e m e
+complex-14	del	1	d e l
+complex-14	lunes	2	l u n e s
+complex-15	Hacia	2	a c i a
+complex-15	el	1	e l
+complex-15	norte	2	n o r t e
+complex-15	y	1	i
+complex-15	a	1	a
+complex-15	fácil	2	f á c i l
+complex-15	alcance	3	a l c a n c e
+complex-15	se	1	s e
+complex-15	ubica	3	u b i c a
+complex-15	la	1	l a
+complex-15	romántica	4	r o m á n t i c a
+complex-15	y	1	i
+complex-15	alucinante	5	a l u c i n a n t e
+complex-15	ciudad	2	c i u d a d
+complex-15	de	1	d e
+complex-15	Sintra	2	s i n t r a
+complex-15	que	1	k e
+complex-15	ganó	2	g a n ó
+complex-15	popularidad	5	p o p u l a r i d a d
+complex-15	entre	2	e n t r e
+complex-15	los	1	l o s
+complex-15	extranjeros	4	e k s t r a n j e r o s
+complex-15	a	1	a
+complex-15	raíz	2	r a í z
+complex-15	de	1	d e
+complex-15	un	1	u n
+complex-15	vívido	3	v í v i d o
+complex-15	relato	3	r e l a t o
+complex-15	que	1	k e
+complex-15	de	1	d e
+complex-15	sus	1	s u s
+complex-15	esplendores	4	e s p l e n d o r e s
+complex-15	hizo	2	i z o
+complex-15	Lord	1	l o r d
+complex-15	Byron	2	b i r o n
+complex-16	Turquía	3	t u r k í a
+complex-16	asumiría	5	a s u m i r í a
+complex-16	además	3	a d e m á s
+complex-16	la	1	l a
+complex-16	vigilancia	4	v i g i l a n c i a
+complex-16	de	1	d e
+complex-16	los	1	l o s
+complex-16	militantes	4	m i l i t a n t e s
+complex-16	del	1	d e l
+complex-16	ISIS	2	i s i s
+complex-16	que	1	k e
+complex-16	fueron	2	f u e r o n
+complex-16	capturados	4	c a p t u r a d o s
+complex-16	a	1	a
+complex-16	quienes	2	k i e n e s
+complex-16	las	1	l a s
+complex-16	naciones	3	n a c i o n e s
+complex-16	europeas	4	e u r o p e a s
+complex-16	conforme	3	c o n f o r m e
+complex-16	indica	3	i n d i c a
+complex-16	el	1	e l
+complex-16	comunicado	5	c o m u n i c a d o
+complex-16	les	1	l e s
+complex-16	denegó	3	d e n e g ó
+complex-16	su	1	s u
+complex-16	repatriación	4	r e p a t r i a c i ó n

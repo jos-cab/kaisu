@@ -1,0 +1,35 @@
+{
+ "kaisu_syllables": {
+  "person and time": 326,
+  "single roots: things, events, qualities": 711,
+  "link words, quantities, adverbs, negation and others": 442,
+  "names and international words": 102,
+  "compounds": 221,
+  "question word": 17
+ },
+ "kaisu_total": 1819,
+ "english_without_counterpart": {
+  "articles": 98,
+  "copula “be”": 47,
+  "auxiliaries of tense, question and negation": 66
+ },
+ "english_total": 2100,
+ "subsets": {
+  "sentences with the question word": {
+   "items": 17,
+   "against_english": -0.03508771929824561
+  },
+  "sentences with at least one compound": {
+   "items": 73,
+   "against_english": -0.12446351931330468
+  },
+  "sentences without compounds": {
+   "items": 145,
+   "against_english": -0.14126712328767121
+  },
+  "negations": {
+   "items": 16,
+   "against_english": -0.2376237623762376
+  }
+ }
+}

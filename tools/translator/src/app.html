@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaisu · Traductor y diccionario</title>
+<style>
+@font-face{font-family:Columna;src:url(data:font/woff2;base64,/*FONT*/) format('woff2')}
+:root{--bg:#fff;--ink:#1f2328;--mut:#656d76;--line:#d9dee3;--soft:#f5f7f9;--acc:#1e5fa8;--accs:#e8f0fa;--warn:#8a4b08;--warns:#fdf3e4}
+@media (prefers-color-scheme:dark){:root{--bg:#191919;--ink:#e8e8e6;--mut:#a3a3a0;--line:#3a3a38;--soft:#232322;--acc:#7fb2f0;--accs:#1f2c3d;--warn:#f0b878;--warns:#33281a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+h1{font-size:26px;margin:0}h1+span{color:var(--mut)}h2{font-size:17px;margin:22px 0 8px}.col{font-family:Columna;font-size:26px;line-height:1.35;word-spacing:.1em}header .col{color:var(--acc)}
+nav{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}button{font:inherit;color:inherit;cursor:pointer}nav button,.chip{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 14px}
+nav button[aria-selected=true]{background:var(--accs);border-color:var(--acc);color:var(--acc);font-weight:600}.chip{font-size:14px;padding:3px 10px;border-radius:14px}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+textarea,input,select{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px}textarea{min-height:76px;resize:vertical;font-size:18px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 4px}.card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:14px}.src{color:var(--mut)}.big{font-size:24px;line-height:1.35;font-weight:600;margin:2px 0}
+.mut{color:var(--mut)}.small{font-size:14px}.err{background:var(--warns);color:var(--warn);border-radius:8px;padding:10px 12px;margin-top:8px}.okk{color:var(--mut);font-size:14px;margin-top:8px}.alts button{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:7px 12px;margin-top:6px}
+ul{margin:6px 0;padding-left:20px}li{margin:3px 0}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:13px}
+details{margin-top:12px}summary{cursor:pointer;color:var(--acc)}pre{white-space:pre-wrap;background:var(--soft);border-radius:8px;padding:10px 12px;font-size:13px;overflow-x:auto}.row{display:grid;grid-template-columns:1fr 200px 200px;gap:8px}@media(max-width:640px){.row{grid-template-columns:1fr 1fr}.row>:first-child{grid-column:1/-1}}
+.e{border-bottom:1px solid var(--line)}.e>button{width:100%;text-align:left;background:none;border:0;padding:10px 4px;display:grid;grid-template-columns:130px 1fr auto;gap:12px;align-items:baseline}.e>button b{font-size:18px}.e>button:hover{background:var(--soft)}.body{padding:2px 4px 16px;display:grid;gap:8px}.body dl{display:grid;grid-template-columns:130px 1fr;gap:5px 12px;margin:0}dt{color:var(--mut);font-size:14px}dd{margin:0}
+.link{border:0;background:none;color:var(--acc);padding:0;text-decoration:underline;text-underline-offset:3px}@media(max-width:520px){.e>button{grid-template-columns:96px 1fr}.e>button .cl{display:none}.body dl{grid-template-columns:1fr}dt{margin-top:4px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Kaisu</h1><span>Traductor y diccionario, versión <span id="ver"></span></span><span class="col" aria-hidden="true">Kaisu</span></header>
+<nav role="tablist">
+<button role="tab" id="t0" aria-selected="true">Español → Kaisu</button><button role="tab" id="t1" aria-selected="false">Kaisu → español</button><button role="tab" id="t2" aria-selected="false">Diccionario</button>
+</nav>
+<section id="v-tr">
+<label for="in" class="mut small" id="lab"></label>
+<textarea id="in" spellcheck="false"></textarea>
+<div class="chips" id="ex"></div>
+<div id="out" aria-live="polite"></div>
+<details class="small"><summary>Qué puede y qué no puede traducir</summary><div id="scope"></div></details>
+</section>
+<section id="v-di" hidden>
+<div class="row"><input id="q" type="search" placeholder="Busca en Kaisu o en español" aria-label="Buscar palabra"><select id="fc" aria-label="Filtrar por clase"></select><select id="ff" aria-label="Filtrar por tema"></select></div>
+<p class="mut small" id="count"></p><div id="list"></div>
+</section>
+</main>
+<script>/*SCRIPTS*/</script>
+<script>
+const DATA=/*DATA*/null, RULES=/*RULES*/null;
+</script>
+<script>/*UI*/</script>
+</body>
+</html>

@@ -1,0 +1,2107 @@
+# item = greetings-01
+# text = Tatoeba'ya hoş geldiniz.
+1	Tatoeba'ya	Tatoeba	PROPN	_	Case=Dat|Number=Sing|Person=3	2	obl	_	_
+2	hoş	hoş	ADJ	_	_	0	root	_	_
+3	geldiniz	gel	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=2|Polarity=Pos|Tense=Past	2	compound	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-02
+# text = İyi bir mizah duygusuna sahipsin.
+1	İyi	iyi	ADJ	Adj	_	4	amod	_	_
+2	bir	bir	DET	Indef	_	4	det	_	_
+3	mizah	mizah	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	_
+4	duygusuna	duygu	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	obl	_	_
+5	sahipsin	sahip	VERB	_	Mood=Imp|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = greetings-03
+# text = Üzgünüm, uzun kalamam.
+1	Üzgünüm	üzgün	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	4	punct	_	_
+3	uzun	uzun	ADV	Adj	_	4	advmod	_	_
+4	kalamam	kal	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	1	conj	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = greetings-04
+# text = Yarın kütüphanede görüşürüz.
+1	Yarın	yarın	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	kütüphanede	kütüphane	NOUN	_	Case=Loc|Number=Sing|Person=3	3	obl	_	_
+3	görüşürüz	görüş	VERB	_	Aspect=Hab|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = greetings-05
+# text = İyi geceler. Tatlı rüyalar
+1	İyi	iyi	ADJ	Adj	_	2	amod	_	_
+2	geceler	gece	NOUN	_	Case=Nom|Number=Plur|Person=3	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	_
+4	Tatlı	tatlı	ADJ	Adj	_	5	amod	_	_
+5	rüyalar	rüya	NOUN	_	Case=Nom|Number=Plur|Person=3	2	conj	_	SpacesAfter=\n
+
+# item = greetings-06
+# text = İyi şanslar!
+1	İyi	iyi	ADJ	Adj	_	2	amod	_	_
+2	şanslar	şans	NOUN	_	Case=Nom|Number=Plur|Person=3	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	Excl	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-07
+# text = Daha sonra görüşürüz.
+1	Daha	daha	ADV	_	_	2	advmod	_	_
+2	sonra	sonra	ADV	_	_	3	advmod	_	_
+3	görüşürüz	görüş	VERB	_	Aspect=Hab|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = greetings-08
+# text = Seni yanlış anladığım için üzgünüm.
+1	Seni	sen	PRON	Pers	Case=Acc|Number=Sing|Person=2|PronType=Prs	3	obj	_	_
+2	yanlış	yanlış	ADJ	Adj	_	3	advmod	_	_
+3	anladığım	anla	VERB	Ptcp	Aspect=Perf|Number[psor]=Sing|Person[psor]=1|Polarity=Pos|Tense=Past|VerbForm=Part	5	advcl	_	_
+4	için	için	ADP	PCNom	_	3	case	_	_
+5	üzgünüm	üzgün	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = greetings-09
+# text = Selam.
+1	Selam	Selam	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	Stop	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-10
+# text = Dün için teşekkürler.
+1	Dün	dün	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	için	için	ADP	PCNom	_	1	case	_	_
+3	teşekkürler	teşekkür	NOUN	_	Case=Nom|Number=Plur|Person=3	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = greetings-11
+# text = Şerefe!
+1	Şerefe	şeref	NOUN	_	Case=Dat|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	Excl	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-12
+# text = Nasılsın?
+1	Nasılsın	nasıl	VERB	_	Mood=Imp|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	Ques	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-13
+# text = Merhaba? Hâlâ burada mısın?
+1	Merhaba	merhaba	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	Ques	_	1	punct	_	_
+3	Hâlâ	Hâlâ	ADV	_	_	4	advmod	_	_
+4	burada	bura	PRON	_	Case=Loc|Number=Sing|Person=3|PronType=Loc	1	conj	_	_
+5	mısın	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	4	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = greetings-15
+# text = Günaydın.
+1	Günaydın	Günaydin	PROPN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	Stop	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-16
+# text = Mutlu yıllar!
+1	Mutlu	mutlu	ADJ	Adj	_	2	amod	_	_
+2	yıllar	yıl	NOUN	_	Case=Nom|Number=Plur|Person=3	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	Excl	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-17
+# text = Hoşça kal.
+1	Hoşça	hoşça	ADV	_	_	2	advmod	_	_
+2	kal	kal	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-01
+# text = Şili'de yaşıyorum.
+1	Şili'de	Şili	PROPN	Place	Case=Loc|Number=Sing|Person=3	2	obl	_	_
+2	yaşıyorum	yaşa	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-02
+# text = Benim adım Jack.
+1	Benim	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	2	nmod:poss	_	_
+2	adım	adım	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	_
+3	Jack	Jack	PROPN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-03
+# text = Ben bir doktorum.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	doktorum	doktor	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-04
+# text = Ben bir insanım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	insanım	insan	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-05
+# text = Ben bir ateistim.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	ateistim	ateist	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-08
+# text = İşimi çok seviyorum.
+1	İşimi	iş	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	3	obj	_	_
+2	çok	çok	ADV	_	_	3	advmod	_	_
+3	seviyorum	sev	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-09
+# text = Benim hobim okumaktır.
+1	Benim	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	2	nmod:poss	_	_
+2	hobim	hobi	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	3	nsubj	_	_
+3	okumaktır	oku	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-10
+# text = Hobim eski para toplamaktır.
+1	Hobim	hobi	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	4	nsubj	_	_
+2	eski	eski	ADJ	Adj	_	3	amod	_	_
+3	para	para	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	toplamaktır	topla	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-15
+# text = 1977 yılında Osaka'da doğdum.
+1	1977	1977	NUM	Year	NumType=Card	2	nmod:poss	_	_
+2	yılında	yıl	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obl	_	_
+3	Osaka'da	Osaka	PROPN	Place	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+4	doğdum	doğ	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-16
+# text = Ben özgür bir insanım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	özgür	özgür	ADJ	Adj	_	4	amod	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	insanım	insan	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-17
+# text = Ben bir gazeteciyim.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3-4	gazeteciyim	_	_	_	_	_	_	_	SpaceAfter=No
+3	gazeteci	gazeteci	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+4	yim	null	AUX	Zero	Number=Sing|Person=1|Polarity=Pos|Tense=Pres	3	cop	_	_
+5	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-19
+# text = Adınızı ve adresinizi doldurun.
+1	Adınızı	ad	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	4	obj	_	_
+2	ve	ve	CCONJ	_	_	3	cc	_	_
+3	adresinizi	adres	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	1	conj	_	_
+4	doldurun	dol	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos|Voice=Cau	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-20
+# text = Bir apartman dairesinde yaşıyorum.
+1	Bir	bir	DET	Det	_	2	det	_	_
+2	apartman	apartman	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nmod:poss	_	_
+3	dairesinde	daire	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obl	_	_
+4	yaşıyorum	yaşa	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-01
+# text = Köpek maması pahalıdır.
+1	Köpek	köpek	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	maması	mama	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	nsubj	_	_
+3	pahalıdır	pahalı	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-02
+# text = Başım ağrıyor.
+1	Başım	baş	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	2	nsubj	_	_
+2	ağrıyor	ağrı	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-03
+# text = Ne zaman yiyoruz? Ben açım!
+1	Ne	ne	PRON	Ques	Case=Nom|Number=Sing|Person=3|PronType=Int	2	amod	_	_
+2	zaman	zaman	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+3	yiyoruz	ye	VERB	_	Aspect=Imp|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	3	punct	_	_
+5	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	açım	aç	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	3	conj	_	SpaceAfter=No
+7	!	!	PUNCT	Excl	_	6	punct	_	SpacesAfter=\n
+
+# item = basic_needs-04
+# text = Uzayda nasıl yiyecek bulursun?
+1	Uzayda	uzay	NOUN	_	Case=Loc|Number=Sing|Person=3	3	obl	_	_
+2	nasıl	nasıl	ADV	_	_	3	advmod	_	_
+3	yiyecek	yiyecek	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+4	bulursun	bul	VERB	_	Aspect=Hab|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	3	compound	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-05
+# text = Lütfen bana bir bardak su ver.
+1	Lütfen	lütfen	ADV	_	_	6	advmod	_	_
+2	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	6	obl	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	bardak	bardak	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod	_	_
+5	su	su	NOUN	_	Case=Acc|Number=Sing|Person=3	6	obj	_	_
+6	ver	ver	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = basic_needs-06
+# text = Su kaynatıyoruz.
+1	Su	su	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	_
+2	kaynatıyoruz	kayna	VERB	_	Aspect=Imp|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-07
+# text = Ateşin var mı?
+1	Ateşin	ateş	NOUN	_	Case=Gen|Number=Sing|Person=3	2	nsubj	_	_
+2	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	_
+3	mı	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	2	discourse:q	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-08
+# text = Hava soğuk.
+1	Hava	hava	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	_
+2	soğuk	soğuk	ADJ	Adj	_	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-09
+# text = Yeni bir bilgisayara ihtiyacım var.
+1	Yeni	yeni	ADJ	Adj	_	3	amod	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	bilgisayara	bilgisayar	NOUN	_	Case=Dat|Number=Sing|Person=3	5	obl	_	_
+4	ihtiyacım	ihtiyaç	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	5	nsubj	_	_
+5	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = basic_needs-10
+# text = Korunmaya ihtiyacın var.
+1	Korunmaya	koru	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	2	nmod	_	_
+2	ihtiyacın	ihtiyaç	NOUN	_	Case=Gen|Number=Sing|Person=3	3	nsubj	_	_
+3	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-12
+# text = O buz gibi soğuk.
+1	O	o	PRON	Det	_	4	nsubj	_	_
+2	buz	buz	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+3	gibi	gibi	ADP	PCNom	_	2	case	_	_
+4	soğuk	soğuk	ADJ	Adj	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-13
+# text = Yardım edin!
+1	Yardım	yardım	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+2	edin	et	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos	1	compound:lvc	_	SpaceAfter=No
+3	!	!	PUNCT	Excl	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-16
+# text = Su sıvıdır.
+1	Su	su	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	_
+2	sıvıdır	sıvı	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-17
+# text = O kadar yorgunum ki daha fazla yürüyemem.
+1	O	o	ADV	Det	_	3	advmod	_	_
+2	kadar	kadar	ADP	PCDat	_	1	case	_	_
+3-4	yorgunum	_	_	_	_	_	_	_	_
+3	yorgun	yorgun	ADJ	_	Case=Nom|Number=Sing|Person=3	8	advcl	_	_
+4	um	y	AUX	Zero	Number=Sing|Person=1|Polarity=Pos|Tense=Pres	3	cop	_	_
+5	ki	ki	SCONJ	_	_	3	mark	_	_
+6	daha	daha	ADV	_	_	7	advmod	_	_
+7	fazla	fazla	ADV	_	_	8	advmod	_	_
+8	yürüyemem	yürü	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	Stop	_	8	punct	_	SpacesAfter=\n
+
+# item = basic_needs-18
+# text = Çocukların çok uykuya ihtiyacı vardır.
+1	Çocukların	çocuk	NOUN	_	Case=Gen|Number=Plur|Person=3	4	nmod:poss	_	_
+2	çok	çok	ADV	_	_	3	advmod	_	_
+3	uykuya	uyku	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+4	ihtiyacı	ihtiyaç	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	nsubj	_	_
+5-6	vardır	_	_	_	_	_	_	_	SpaceAfter=No
+5	var	var	NOUN	Exist	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	_
+6	dır	i	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	5	cop	_	_
+7	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = basic_needs-19
+# text = Erkek kardeşim bir doktor.
+1	Erkek	erkek	ADJ	Adj	_	2	amod	_	_
+2	kardeşim	kardeş	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	4	nsubj	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	doktor	doktor	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-01
+# text = Bu kitabı önceden okumuş olabilirsin.
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	kitabı	kitap	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+3	önceden	önce	NOUN	_	Case=Abl|Number=Sing|Person=3	4	obl	_	_
+4	okumuş	oku	VERB	Ptcp	Evident=Nfh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	5	ccomp	_	_
+5	olabilirsin	olabilir	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-02
+# text = Çiçekler aldım.
+1	Çiçekler	çiçek	NOUN	_	Case=Acc|Number=Plur|Person=3	2	obj	_	_
+2	aldım	al	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-03
+# text = Genellikle saat sekizde kalkarım.
+1	Genellikle	genellikle	ADV	_	_	4	advmod	_	_
+2	saat	saat	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+3	sekizde	sekiz	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+4	kalkarım	kalk	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-04
+# text = Müzik eğitimi almak için Avusturya'ya gitmek istiyorum.
+1	Müzik	müzik	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	eğitimi	eğitim	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obj	_	_
+3	almak	al	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	7	advcl	_	_
+4	için	için	ADP	PCNom	_	3	case	_	_
+5	Avusturya'ya	Avusturya	PROPN	Place	Case=Dat|Number=Sing|Person=3	6	obl	_	_
+6	gitmek	git	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	7	xcomp	_	_
+7	istiyorum	iste	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-05
+# text = O bir kutu çikolata yedi.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	bir	bir	NUM	ANum	NumType=Card	3	nummod	_	_
+3	kutu	kutu	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod	_	_
+4	çikolata	çikolata	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	yedi	ye	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-06
+# text = O bana bir saat verdi.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	5	obl	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	saat	saat	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl	_	_
+5	verdi	ver	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-07
+# text = Kum yedim.
+1	Kum	kum	NOUN	_	Case=Nom|Number=Sing|Person=3	2	obj	_	_
+2	yedim	ye	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-08
+# text = Tom Fransızca okudu.
+1	Tom	Tom	PROPN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+2	Fransızca	Fransizca	PROPN	_	Case=Nom|Number=Sing|Person=3	1	flat	_	_
+3	okudu	oku	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-09
+# text = Okula genellikle otobüsle giderim.
+1	Okula	okul	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+2	genellikle	genellikle	ADV	_	_	4	advmod	_	_
+3	otobüsle	otobüs	NOUN	_	Case=Ins|Number=Sing|Person=3	4	obl	_	_
+4	giderim	git	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-10
+# text = Bir çift ayakkabı aldım.
+1	Bir	bir	NUM	ANum	NumType=Card	2	nummod	_	_
+2	çift	çift	ADJ	Adj	_	3	amod	_	_
+3	ayakkabı	ayakkabı	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	aldım	al	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-11
+# text = Babam işe arabayla gider.
+1	Babam	baba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	4	nsubj	_	_
+2	işe	iş	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+3	arabayla	araba	NOUN	_	Case=Ins|Number=Sing|Person=3	4	obl	_	_
+4	gider	git	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-12
+# text = Okula genellikle yürüyerek giderim.
+1	Okula	okul	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+2	genellikle	genellikle	ADV	_	_	4	advmod	_	_
+3	yürüyerek	yürü	VERB	Conv	Aspect=Prog|Polarity=Pos|VerbForm=Conv	4	advcl	_	_
+4	giderim	git	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-13
+# text = İstediğiniz herhangi bir dilde yazabilirsiniz. Tatoeba'da bütün diller eşittir.
+1	İstediğiniz	iste	VERB	Ptcp	Aspect=Perf|Number[psor]=Plur|Person[psor]=2|Polarity=Pos|Tense=Past|VerbForm=Part	4	acl	_	_
+2	herhangi	herhangi	ADJ	Adj	_	4	det	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	dilde	dil	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	_
+5	yazabilirsiniz	yaz	VERB	_	Aspect=Hab|Mood=Pot|Number=Plur|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	_
+7	Tatoeba'da	Tatoeba	PROPN	Place	Case=Loc|Number=Sing|Person=3	10	obl	_	_
+8	bütün	bütün	DET	Det	_	9	det	_	_
+9	diller	dil	NOUN	_	Case=Nom|Number=Plur|Person=3	10	nsubj	_	_
+10	eşittir	eşit	NOUN	_	Case=Nom|Number=Sing|Person=3	5	conj	_	SpaceAfter=No
+11	.	.	PUNCT	Stop	_	10	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-14
+# text = On dakikada okula yürüyebilirim.
+1	On	on	NUM	ANum	Case=Nom|Number=Sing|NumType=Card|Person=3	2	nummod	_	_
+2	dakikada	dakika	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+3	okula	okul	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+4	yürüyebilirim	yürü	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-15
+# text = Ben televizyonda futbol izlemekten hoşlanırım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+2	televizyonda	televizyon	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+3	futbol	futbol	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	izlemekten	izle	VERB	Vnoun	Case=Abl|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	5	ccomp	_	_
+5	hoşlanırım	hoşlan	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-17
+# text = O mükemmel bir tenis oyuncusudur.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	mükemmel	mükemmel	ADJ	Adj	_	5	amod	_	_
+3	bir	bir	DET	Indef	_	5	det	_	_
+4	tenis	tenis	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod:poss	_	_
+5-6	oyuncusudur	_	_	_	_	_	_	_	SpaceAfter=No
+5	oyuncusu	oyuncu	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	_
+6	dur	y	AUX	Zero	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	5	cop	_	_
+7	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-01
+# text = Kapının yanındaki bisiklet benimdir.
+1	Kapının	kapı	NOUN	_	Case=Gen|Number=Sing|Person=3	2	nmod:poss	_	_
+2-3	yanındaki	_	_	_	_	_	_	_	_
+2	yanında	yan	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	nmod	_	_
+3	ki	ki	PART	Attr	_	2	dep:der	_	_
+4	bisiklet	bisiklet	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	_
+5	benimdir	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-02
+# text = O, siyah bir şapka giyiyordu.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	6	punct	_	_
+3	siyah	siyah	ADJ	Adj	_	5	amod	_	_
+4	bir	bir	DET	Indef	_	5	det	_	_
+5	şapka	şapka	NOUN	_	Case=Acc|Number=Sing|Person=3	6	obj	_	_
+6-7	giyiyordu	_	_	_	_	_	_	_	SpaceAfter=No
+6	giyiyor	giy	VERB	Ptcp	Aspect=Imp|Polarity=Pos|VerbForm=Part	0	root	_	_
+7	du	y	AUX	Zero	Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	6	cop	_	_
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = descriptions-03
+# text = Saatim çalındı.
+1	Saatim	saat	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	2	nsubj	_	_
+2	çalındı	çal	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past|Voice=Pass	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-04
+# text = Onun güçlü bir kişiliği vardır.
+1	Onun	o	PRON	Pers	Case=Gen|Number=Sing|Person=3|PronType=Prs	4	nmod:poss	_	_
+2	güçlü	güçlü	ADJ	Adj	_	4	amod	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	kişiliği	kişilik	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	nsubj	_	_
+5-6	vardır	_	_	_	_	_	_	_	SpaceAfter=No
+5	var	var	NOUN	Exist	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	_
+6	dır	i	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	5	cop	_	_
+7	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-05
+# text = Bu gül güzel.
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	gül	gül	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+3	güzel	güzel	ADJ	Adj	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-06
+# text = O bir kitap okuyor.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	kitap	kitap	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	okuyor	oku	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-07
+# text = Ejderha hayali bir yaratıktır.
+1	Ejderha	Ejderha	PROPN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	_
+2	hayali	hayali	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	amod	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	yaratıktır	yaratık	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-08
+# text = Yakında yağmur yağacak.
+1	Yakında	yakın	NOUN	_	Case=Loc|Number=Sing|Person=3	3	obl	_	_
+2	yağmur	yağmur	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+3	yağacak	yağ	VERB	_	Aspect=Prosp|Number=Sing|Person=3|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-10
+# text = Bu yerin gizemli bir atmosferi var.
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	yerin	yer	NOUN	_	Case=Gen|Number=Sing|Person=3	5	nmod:poss	_	_
+3	gizemli	gizemli	ADJ	Adj	_	5	amod	_	_
+4	bir	bir	DET	Indef	_	5	det	_	_
+5	atmosferi	atmosfer	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	nsubj	_	_
+6	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = descriptions-11
+# text = Sıcaklık aniden düştü.
+1	Sıcaklık	sıcaklık	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+2	aniden	aniden	ADV	_	_	3	advmod	_	_
+3	düştü	düş	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-12
+# text = Tom elma suyu içiyor.
+1	Tom	Tom	PROPN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	_
+2	elma	elma	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	_
+3	suyu	su	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obj	_	_
+4	içiyor	iç	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-13
+# text = O, ev ödevini daha önce bitirdi.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	7	punct	_	_
+3	ev	ev	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	_
+4	ödevini	ödev	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obj	_	_
+5	daha	daha	ADV	_	_	6	advmod	_	_
+6	önce	önce	ADV	_	_	7	advmod	_	_
+7	bitirdi	bit	VERB	Ptcp	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past|Voice=Cau	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = descriptions-14
+# text = Mary çok güzel bir kız.
+1	Mary	Mary	PROPN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	_
+2	çok	çok	ADV	_	_	3	advmod	_	_
+3	güzel	güzel	ADJ	Adj	_	5	amod	_	_
+4	bir	bir	DET	Indef	_	5	det	_	_
+5	kız	kız	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-15
+# text = Yeşil gözleri var.
+1	Yeşil	yeşil	ADJ	Adj	_	2	amod	_	_
+2	gözleri	göz	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	3	nsubj	_	_
+3	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-16
+# text = O bana hasta olduğunu söyledi.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	3	obl	_	_
+3	hasta	hasta	ADJ	Adj	_	5	ccomp	_	_
+4	olduğunu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	3	cop	_	_
+5	söyledi	söyle	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-17
+# text = Köpek havlıyor.
+1	Köpek	köpek	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	_
+2	havlıyor	havla	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-01
+# text = Burada yaşıyorum.
+1	Burada	bura	PRON	_	Case=Loc|Number=Sing|Person=3|PronType=Loc	2	obl	_	_
+2	yaşıyorum	yaşa	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-02
+# text = Bir sonraki istasyonda iniyorum.
+1	Bir	bir	DET	Det	_	2	det	_	_
+2-3	sonraki	_	_	_	_	_	_	_	_
+2	sonra	sonra	NOUN	_	Case=Nom|Number=Sing|Person=3	4	amod	_	_
+3	ki	ki	PART	Attr	_	2	dep:der	_	_
+4	istasyonda	istasyon	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	_
+5	iniyorum	in	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-03
+# text = Otobüste bir yabancı benimle konuştu.
+1	Otobüste	otobüs	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	yabancı	yabancı	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	_
+4	benimle	ben	PRON	Pers	Case=Ins|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	5	obl	_	_
+5	konuştu	konuş	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-04
+# text = Zamanında oraya ulaşmak için bir taksiye bindik.
+1	Zamanında	zaman	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obl	_	_
+2	oraya	ora	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Loc	3	obl	_	_
+3	ulaşmak	ulaş	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	7	advcl	_	_
+4	için	için	ADP	PCNom	_	3	case	_	_
+5	bir	bir	DET	Indef	_	6	det	_	_
+6	taksiye	taksi	NOUN	_	Case=Dat|Number=Sing|Person=3	7	obl	_	_
+7	bindik	bin	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = locations-05
+# text = Nerede yaşıyorsun?
+1	Nerede	nere	PRON	Ques	Case=Loc|Number=Sing|Person=3|PronType=Int	2	obl	_	_
+2	yaşıyorsun	yaşa	VERB	_	Aspect=Imp|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-06
+# text = Tren saatte 50 mil hızla gidiyordu.
+1	Tren	tren	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nsubj	_	_
+2	saatte	saat	NOUN	_	Case=Loc|Number=Sing|Person=3	6	obl	_	_
+3	50	50	NUM	ANum	NumType=Card	4	nummod	_	_
+4	mil	mil	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod	_	_
+5	hızla	hız	NOUN	_	Case=Ins|Number=Sing|Person=3	6	obl	_	_
+6-7	gidiyordu	_	_	_	_	_	_	_	SpaceAfter=No
+6	gidiyor	git	VERB	Ptcp	Aspect=Imp|Polarity=Pos|VerbForm=Part	0	root	_	_
+7	du	y	AUX	Zero	Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	6	cop	_	_
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = locations-07
+# text = Ben de buradayım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	de	de	PART	Emph	_	1	advmod:emph	_	_
+3	buradayım	bura	VERB	_	Mood=Opt|Number=Sing|Person=1|Polarity=Pos	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-10
+# text = Teoride, teori ve pratik arasında hiçbir fark yoktur. Fakat pratikte var.
+1	Teoride	teori	NOUN	_	Case=Loc|Number=Sing|Person=3	9	obl	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	3	punct	_	_
+3	teori	teori	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nmod:poss	_	_
+4	ve	ve	CCONJ	_	_	5	cc	_	_
+5	pratik	pratik	NOUN	_	Case=Nom|Number=Sing|Person=3	3	conj	_	_
+6	arasında	ara	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	9	obl	_	_
+7	hiçbir	hiçbir	DET	Det	_	8	det	_	_
+8	fark	fark	NOUN	_	Case=Nom|Number=Sing|Person=3	9	nsubj	_	_
+9-10	yoktur	_	_	_	_	_	_	_	SpaceAfter=No
+9	yok	yok	NOUN	Exist	Number=Sing|Person=3|Polarity=Neg	0	root	_	_
+10	tur	y	AUX	Zero	Case=Nom|Number=Sing|Person=3	9	cop	_	_
+11	.	.	PUNCT	Stop	_	9	punct	_	_
+12	Fakat	fakat	CCONJ	_	_	14	cc	_	_
+13	pratikte	pratik	NOUN	_	Case=Loc|Number=Sing|Person=3	14	obl	_	_
+14	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	9	conj	_	SpaceAfter=No
+15	.	.	PUNCT	Stop	_	14	punct	_	SpacesAfter=\n
+
+# item = locations-11
+# text = O gelene kadar burada bekleyeceğim.
+1	O	o	DET	Det	_	2	det	_	_
+2	gelene	gel	VERB	Ptcp	Case=Dat|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Part	5	advcl	_	_
+3	kadar	kadar	ADP	PCDat	_	2	case	_	_
+4	burada	bura	PRON	_	Case=Loc|Number=Sing|Person=3|PronType=Loc	5	obl	_	_
+5	bekleyeceğim	bekle	VERB	_	Aspect=Prosp|Number=Sing|Person=1|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-12
+# text = Bulutsuz bir günde Fuji dağını görebilirsiniz.
+1	Bulutsuz	bulutsuz	ADJ	Adj	_	3	amod	_	_
+2	bir	bir	DET	Indef	_	3	det	_	_
+3	günde	gün	NOUN	_	Case=Loc|Number=Sing|Person=3	6	obl	_	_
+4	Fuji	Fuji	PROPN	_	Case=Nom|Number=Sing|Person=3	5	nmod:poss	_	_
+5	dağını	dağ	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	obj	_	_
+6	görebilirsiniz	gör	VERB	_	Aspect=Hab|Mood=Pot|Number=Plur|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = locations-13
+# text = Her gün buraya geliyor musun?
+1	Her	her	DET	Det	_	2	det	_	_
+2	gün	gün	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+3	buraya	bura	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Loc	4	obl	_	_
+4	geliyor	gel	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+5	musun	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	4	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = locations-14
+# text = Ben yanlış trene bindim.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	yanlış	yanlış	ADJ	Adj	_	3	amod	_	_
+3	trene	tren	NOUN	_	Case=Dat|Number=Sing|Person=3	4	obl	_	_
+4	bindim	bin	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = locations-15
+# text = Trende on iki saat geçirdim.
+1	Trende	trend	NOUN	_	Case=Dat|Number=Sing|Person=3	5	obl	_	_
+2	on	on	NUM	ANum	NumType=Card	4	nummod	_	_
+3	iki	iki	NUM	ANum	NumType=Card	2	flat	_	_
+4	saat	saat	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl	_	_
+5	geçirdim	geç	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-16
+# text = Bu çantada ne var?
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	çantada	çanta	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+3	ne	ne	PRON	Ques	Case=Nom|Number=Sing|Person=3|PronType=Int	4	nsubj	_	_
+4	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = locations-17
+# text = Bugün raporu teslim etmeliyim.
+1	Bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	raporu	rapor	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obj	_	_
+3	teslim	teslim	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+4	etmeliyim	et	VERB	_	Mood=Nec|Number=Sing|Person=1|Polarity=Pos	3	compound:lvc	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-18
+# text = Ellerimin avuç içlerini dizlerimi bükmeden yere değdirebilirim.
+1	Ellerimin	el	NOUN	_	Case=Gen|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=1	3	nmod:poss	_	_
+2	avuç	avuç	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nmod:poss	_	_
+3	içlerini	iç	NOUN	_	Case=Acc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	5	obj	_	_
+4	dizlerimi	diz	NOUN	_	Case=Acc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=1	5	obj	_	_
+5	bükmeden	bük	VERB	Conv	Case=Abl|Number=Sing|Person=3|Polarity=Pos|VerbForm=Conv	7	advcl	_	_
+6	yere	yer	NOUN	_	Case=Dat|Number=Sing|Person=3	7	obl	_	_
+7	değdirebilirim	değdir	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = relationships-01
+# text = Babam tenisi sever.
+1	Babam	baba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	3	nsubj	_	_
+2	tenisi	teni	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obj	_	_
+3	sever	sev	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-02
+# text = Onların babası bir taksi şoförüdür.
+1	Onların	o	PRON	Pers	Case=Gen|Number=Plur|Person=3|PronType=Prs	2	nmod:poss	_	_
+2	babası	baba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	nsubj	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	taksi	taksi	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod:poss	_	_
+5	şoförüdür	şoför	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-04
+# text = Evliyim ve iki çocuğum var.
+1	Evliyim	ev	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	5	nsubj	_	_
+2	ve	ve	CCONJ	_	_	4	cc	_	_
+3	iki	iki	NUM	ANum	NumType=Card	4	nummod	_	_
+4	çocuğum	çocuk	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	1	conj	_	_
+5	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-05
+# text = Babam yaşlandı.
+1	Babam	baba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	2	nsubj	_	_
+2	yaşlandı	yaşlan	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-06
+# text = Sen benim kızımsın.
+1	Sen	sen	PRON	Pers	Case=Nom|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+2	benim	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	3	nmod:poss	_	_
+3-4	kızımsın	_	_	_	_	_	_	_	SpaceAfter=No
+3	kızım	kız	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	_
+4	sın	null	AUX	Zero	Number=Sing|Person=1|Polarity=Pos|Tense=Pres	3	cop	_	_
+5	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-07
+# text = Onu ebeveynlerine gösterdin mi?
+1	Onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+2	ebeveynlerine	ebeveyn	NOUN	_	Case=Dat|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	3	obl	_	_
+3-4	gösterdin	_	_	_	_	_	_	_	_
+3	göster	göster	VERB	Ptcp	Aspect=Hab|Polarity=Pos|VerbForm=Part	0	root	_	_
+4	din	y	AUX	Zero	Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	3	cop	_	_
+5	mi	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	3	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-08
+# text = O onu seviyor.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	seviyor	sev	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-09
+# text = O, parasını ailesini, arkadaşlarını kaybetti.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	7	punct	_	_
+3	parasını	para	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obj	_	_
+4	ailesini	aile	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obj	_	SpaceAfter=No
+5	,	,	PUNCT	Comma	_	6	punct	_	_
+6	arkadaşlarını	arkadaş	NOUN	_	Case=Acc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	4	conj	_	_
+7	kaybetti	kaybet	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = relationships-10
+# text = Ailem her kış kayak yapmaya gider.
+1	Ailem	aile	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	6	nsubj	_	_
+2	her	her	DET	Det	_	3	det	_	_
+3	kış	kış	NOUN	_	Case=Nom|Number=Sing|Person=3	6	obl	_	_
+4	kayak	kayak	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	yapmaya	yap	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	ccomp	_	_
+6	gider	git	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = relationships-11
+# text = Karımı seviyorum.
+1	Karımı	karı	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	2	obj	_	_
+2	seviyorum	sev	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-12
+# text = Mary annesine benziyor.
+1	Mary	Mary	PROPN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+2	annesine	anne	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obl	_	_
+3	benziyor	benze	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-13
+# text = O, bir Amerikalı ile evlidir.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	6	punct	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	Amerikalı	Amerikali	PROPN	_	Case=Nom|Number=Sing|Person=3	6	obl	_	_
+5	ile	ile	CCONJ	_	_	4	case	_	_
+6-7	evlidir	_	_	_	_	_	_	_	SpaceAfter=No
+6	evli	evli	ADJ	Adj	_	0	root	_	_
+7	dir	i	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	6	cop	_	_
+8	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = relationships-14
+# text = Ailenizde kaç kişi var?
+1	Ailenizde	aile	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	4	obl	_	_
+2	kaç	kaç	NUM	Ques	NumType=Card	3	nummod	_	_
+3	kişi	kişi	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nsubj	_	_
+4	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = relationships-15
+# text = O benim arkadaşım.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	benim	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	3	nmod:poss	_	_
+3	arkadaşım	arkadaş	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-16
+# text = Seni seviyorum.
+1	Seni	sen	PRON	Pers	Case=Acc|Number=Sing|Person=2|PronType=Prs	2	obj	_	_
+2	seviyorum	sev	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-17
+# text = Onun oğlu bir avukat olmak istiyor.
+1	Onun	o	PRON	Pers	Case=Gen|Number=Sing|Person=3|PronType=Prs	2	nmod:poss	_	_
+2	oğlu	oğul	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	6	nsubj	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	avukat	avukat	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	olmak	ol	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	xcomp	_	_
+6	istiyor	iste	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = questions-01
+# text = O gerçekten zeki, değil mi?
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	gerçekten	gerçekten	ADV	_	_	3	advmod	_	_
+3	zeki	zeki	ADJ	Adj	_	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	Comma	_	3	punct	_	_
+5	değil	değil	AUX	Neg	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	3	aux	_	_
+6	mi	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	3	discourse:q	_	SpaceAfter=No
+7	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-02
+# text = Telgrafı kimin icat ettiğini biliyor musun?
+1	Telgrafı	telgraf	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obj	_	_
+2	kimin	kim	PRON	Ques	Case=Gen|Number=Sing|Person=3	3	nsubj	_	_
+3	icat	icat	NOUN	_	Case=Nom|Number=Sing|Person=3	5	ccomp	_	_
+4	ettiğini	et	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	3	compound:lvc	_	_
+5	biliyor	bil	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+6	musun	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	5	discourse:q	_	SpaceAfter=No
+7	?	?	PUNCT	Ques	_	5	punct	_	SpacesAfter=\n
+
+# item = questions-03
+# text = Futbol oynar mısın?
+1	Futbol	futbol	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	_
+2	oynar	oyna	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+3	mısın	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	2	discourse:q	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-04
+# text = Adın ne?
+1	Adın	ad	NOUN	_	Case=Gen|Number=Sing|Person=3	2	nsubj	_	_
+2	ne	ne	PRON	Ques	Case=Nom|Number=Sing|Person=3|PronType=Int	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-05
+# text = Aldığını bana gösterir misin?
+1	Aldığını	al	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	3	ccomp	_	_
+2	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	3	obl	_	_
+3	gösterir	göster	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+4	misin	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	3	discourse:q	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-06
+# text = Hiç koala gördün mü?
+1	Hiç	hiç	ADV	_	_	3	advmod	_	_
+2	koala	koala	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+3	gördün	gör	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=2|Polarity=Pos|Tense=Past	0	root	_	_
+4	mü	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	3	discourse:q	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-07
+# text = Az önce ne dedin?
+1	Az	az	ADV	_	_	2	advmod	_	_
+2	önce	önce	ADV	_	_	4	advmod	_	_
+3	ne	ne	PRON	Ques	Case=Acc|Number=Sing|Person=3|PronType=Int	4	obj	_	_
+4	dedin	de	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=2|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-08
+# text = Waikiki'ye gitmek için kaç numaralı otobüse bineceğim?
+1	Waikiki'ye	Waikiki	PROPN	Place	Case=Dat|Number=Sing|Person=3	2	obl	_	_
+2	gitmek	git	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	7	advcl	_	_
+3	için	için	ADP	PCNom	_	2	case	_	_
+4	kaç	kaç	NUM	Adj	NumType=Card	5	nummod	_	_
+5	numaralı	numaralı	ADJ	Adj	_	6	amod	_	_
+6	otobüse	otobüs	NOUN	_	Case=Dat|Number=Sing|Person=3	7	obl	_	_
+7	bineceğim	bin	VERB	_	Aspect=Prosp|Number=Sing|Person=1|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+8	?	?	PUNCT	Ques	_	7	punct	_	SpacesAfter=\n
+
+# item = questions-09
+# text = Onlar kardeş mi?
+1	Onlar	o	PRON	Pers	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	kardeş	kardeş	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+3	mi	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	2	discourse:q	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-10
+# text = O kan mı?
+1	O	o	DET	Det	_	2	det	_	_
+2	kan	kan	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+3	mı	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	2	discourse:q	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-11
+# text = Şarkı söylemeyi sever misin?
+1	Şarkı	şarkı	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	_
+2	söylemeyi	söyle	VERB	Vnoun	Case=Acc|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	ccomp	_	_
+3	sever	sev	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+4	misin	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	3	discourse:q	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-12
+# text = Ne yapmakta olduğumu düşünüyorsun?
+1	Ne	ne	PRON	Ques	Case=Acc|Number=Sing|Person=3|PronType=Int	2	obj	_	_
+2	yapmakta	yap	VERB	Vnoun	Case=Loc|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	4	ccomp	_	_
+3	olduğumu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1|Polarity=Pos|Tense=Past|VerbForm=Part	2	aux	_	_
+4	düşünüyorsun	düşün	VERB	_	Aspect=Imp|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-13
+# text = Ne istiyorsunuz?
+1	Ne	ne	PRON	Ques	Case=Acc|Number=Sing|Person=3|PronType=Int	2	obj	_	_
+2	istiyorsunuz	iste	VERB	_	Aspect=Imp|Number=Plur|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-14
+# text = Gelecek yıl kaç yaşında olacaksın.
+1	Gelecek	gelecek	ADJ	Adj	_	2	amod	_	_
+2	yıl	yıl	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl	_	_
+3	kaç	kaç	NUM	Ques	NumType=Card	4	nummod	_	_
+4	yaşında	yaş	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	obl	_	_
+5	olacaksın	ol	VERB	_	Aspect=Prosp|Number=Sing|Person=2|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = questions-15
+# text = Anlıyor musun?
+1	Anlıyor	anla	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	_
+2	musun	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=2|Tense=Pres	1	discourse:q	_	SpaceAfter=No
+3	?	?	PUNCT	Ques	_	1	punct	_	SpacesAfter=\n
+
+# item = questions-17
+# text = Bu mendil ne kadar?
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	mendil	mendil	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+3	ne	ne	PRON	Ques	Case=Nom|Number=Sing|Person=3|PronType=Int	0	root	_	_
+4	kadar	kadar	ADP	PCDat	_	3	case	_	SpaceAfter=No
+5	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-01
+# text = Paranı unutma.
+1	Paranı	para	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	_
+2	unutma	unut	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-03
+# text = Lütfen çok hızlı konuşma.
+1	Lütfen	lütfen	ADV	_	_	4	advmod	_	_
+2	çok	çok	ADV	_	_	3	advmod	_	_
+3	hızlı	hızlı	ADJ	Adj	_	4	amod	_	_
+4	konuşma	konuş	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-04
+# text = Kim olduğumu bilmiyorsun.
+1	Kim	kim	PRON	Ques	Case=Acc|Number=Sing|Person=3|PronType=Int	2	obj	_	_
+2	olduğumu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1|Polarity=Pos|Tense=Past|VerbForm=Part	3	ccomp	_	_
+3	bilmiyorsun	bil	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Neg	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-05
+# text = Onu yemek zorunda değilsiniz.
+1	Onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	2	obj	_	_
+2	yemek	yemek	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	nmod:poss	_	_
+3	zorunda	zor	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	_
+4	değilsiniz	değil	AUX	Overt	Case=Nom|Number=Plur|Person=2	3	cop	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-06
+# text = Ne demek istediğini anlamıyorum.
+1	Ne	ne	PRON	Ques	Case=Acc|Number=Sing|Person=3|PronType=Int	2	obj	_	_
+2	demek	de	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	xcomp	_	_
+3	istediğini	iste	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	4	ccomp	_	_
+4	anlamıyorum	anla	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-07
+# text = Sorun yok!
+1	Sorun	sorun	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	_
+2	yok	yok	NOUN	Exist	Number=Sing|Person=3|Polarity=Neg	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	Excl	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-08
+# text = Ben, hayaletlerin var olduklarına inanmıyorum.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	6	punct	_	_
+3	hayaletlerin	hayalet	NOUN	_	Case=Gen|Number=Plur|Person=3	4	nsubj	_	_
+4	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	6	ccomp	_	_
+5	olduklarına	ol	VERB	Ptcp	Aspect=Perf|Case=Dat|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	4	cop	_	_
+6	inanmıyorum	inan	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = negations-09
+# text = Endişelenme.
+1	Endişelenme	endişe	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	Stop	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-10
+# text = Bu önemli değil.
+1	Bu	bu	PRON	Demons	Case=Nom|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	_
+2	önemli	önemli	ADJ	Adj	_	0	root	_	_
+3	değil	değil	AUX	Neg	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	2	aux	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-11
+# text = O, kutuyu açamadı.
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	4	punct	_	_
+3	kutuyu	kutu	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	açamadı	aç	VERB	_	Aspect=Perf|Evident=Fh|Mood=Pot|Number=Sing|Person=3|Polarity=Neg|Tense=Past	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-12
+# text = Geçmiş hakkında üzülme.
+1	Geçmiş	geçmiş	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	hakkında	Hak	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	obl	_	_
+3	üzülme	üz	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-13
+# text = Burada kimseye güvenme!
+1	Burada	bura	PRON	_	Case=Loc|Number=Sing|Person=3|PronType=Loc	3	obl	_	_
+2	kimseye	kimse	PRON	_	Case=Dat|Number=Sing|Person=3	3	obl	_	_
+3	güvenme	güven	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	Excl	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-14
+# text = Artık onu sevmiyorum.
+1	Artık	artık	ADV	_	_	3	advmod	_	_
+2	onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	sevmiyorum	sev	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-15
+# text = O hiçbir şey demek değildir!
+1	O	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	hiçbir	hiçbir	DET	Det	_	3	det	_	_
+3	şey	şey	NOUN	_	Case=Acc|Number=Sing|Person=3	4	obj	_	_
+4	demek	de	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	0	root	_	_
+5	değildir	değil	AUX	Neg	Case=Nom|Number=Sing|Person=3	4	aux	_	SpaceAfter=No
+6	!	!	PUNCT	Excl	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-16
+# text = Korkma!
+1	Korkma	kork	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	Excl	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-17
+# text = Silahlar insanları öldürmez. İnsanlar insanları öldürür.
+1	Silahlar	silah	NOUN	_	Case=Nom|Number=Plur|Person=3	3	nsubj	_	_
+2	insanları	insan	NOUN	_	Case=Acc|Number=Plur|Person=3	3	obj	_	_
+3	öldürmez	öl	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	_
+5	İnsanlar	insan	NOUN	_	Case=Nom|Number=Plur|Person=3	7	nsubj	_	_
+6	insanları	insan	NOUN	_	Case=Acc|Number=Plur|Person=3	7	obj	_	_
+7	öldürür	öl	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|Voice=Cau	3	conj	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = instructions-01
+# text = Onu yapma.
+1	Onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	2	obj	_	_
+2	yapma	yap	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-02
+# text = Ağzını aç!
+1	Ağzını	ağız	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	2	obj	_	_
+2	aç	aç	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	Excl	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-03
+# text = Yalan söylemeyi bırak.
+1	Yalan	yalan	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+2	söylemeyi	söyle	VERB	Vnoun	Case=Acc|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	ccomp	_	_
+3	bırak	bırak	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-04
+# text = Olabilecek en kötü şeyi düşünelim.
+1	Olabilecek	ol	VERB	_	Aspect=Prosp|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Fut	4	acl	_	_
+2	en	en	ADV	_	_	3	advmod	_	_
+3	kötü	kötü	ADJ	Adj	_	4	amod	_	_
+4	şeyi	şey	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	düşünelim	düşün	VERB	_	Mood=Opt|Number=Plur|Person=1|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-05
+# text = Hata yaptığı için ona gülme.
+1	Hata	hata	NOUN	_	Case=Nom|Number=Sing|Person=3	2	obj	_	_
+2	yaptığı	yap	VERB	Ptcp	Aspect=Perf|Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	5	advcl	_	_
+3	için	için	ADP	PCNom	_	2	case	_	_
+4	ona	o	PRON	Pers	Case=Dat|Number=Sing|Person=3|PronType=Prs	5	obl	_	_
+5	gülme	gül	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-06
+# text = Yarın sabah altıda beni ara.
+1	Yarın	yarın	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	sabah	sabah	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl:tmod	_	_
+3	altıda	altı	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	_
+4	beni	ben	PRON	Pers	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	obj	_	_
+5	ara	ara	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-07
+# text = Söyle bana.
+1	Söyle	söyle	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	_
+2	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	obl	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-08
+# text = Gülümsemeye devam et.
+1	Gülümsemeye	gülümse	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	2	ccomp	_	_
+2	devam	devam	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+3	et	et	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	2	compound:lvc	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-09
+# text = Yemekten önce ellerinizi yıkayın.
+1	Yemekten	yemek	NOUN	_	Case=Abl|Number=Sing|Person=3	4	obl	_	_
+2	önce	önce	ADP	PCAbl	_	1	case	_	_
+3	ellerinizi	el	NOUN	_	Case=Acc|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=2	4	obj	_	_
+4	yıkayın	yıka	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = instructions-10
+# text = Lütfen kapıyı kapat.
+1	Lütfen	lütfen	ADV	_	_	3	advmod	_	_
+2	kapıyı	kapı	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+3	kapat	kapat	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-11
+# text = Seninle konuşurken bana bak!
+1	Seninle	sen	PRON	Pers	Case=Ins|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=2	2	obl	_	_
+2-3	konuşurken	_	_	_	_	_	_	_	_
+2	konuşur	konuş	VERB	Ptcp	Aspect=Hab|Polarity=Pos|Tense=Pres|VerbForm=Part	5	advcl	_	_
+3	ken	y	AUX	Conv	Polarity=Pos|VerbForm=Conv	2	cop	_	_
+4	bana	ben	PRON	Pers	Case=Dat|Number=Sing|Person=1|PronType=Prs	5	obl	_	_
+5	bak	bak	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+6	!	!	PUNCT	Excl	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-12
+# text = Onu görmeme izin ver.
+1	Onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	2	obj	_	_
+2	görmeme	gör	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	ccomp	_	_
+3	izin	izin	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+4	ver	ver	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	3	compound	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-14
+# text = Beni yalnız bırak!
+1	Beni	ben	PRON	Pers	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	obj	_	_
+2	yalnız	yalnız	ADV	_	_	3	advmod	_	_
+3	bırak	bırak	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	Excl	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-15
+# text = Eve git.
+1	Eve	ev	NOUN	_	Case=Dat|Number=Sing|Person=3	2	obl	_	_
+2	git	git	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-16
+# text = Ayrılmayın!
+1	Ayrılmayın	ayrıl	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Neg	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	Excl	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-17
+# text = Sola dön.
+1	Sola	sol	NOUN	_	Case=Dat|Number=Sing|Person=3	0	root	_	_
+2	dön	dön	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	1	compound	_	SpaceAfter=No
+3	.	.	PUNCT	Stop	_	1	punct	_	SpacesAfter=\n
+
+# item = time-01
+# text = O yarın boş olacak.
+1	O	o	DET	Det	_	2	det	_	_
+2	yarın	yarın	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+3	boş	boş	ADJ	Adj	_	4	amod	_	_
+4	olacak	ol	VERB	_	Aspect=Prosp|Number=Sing|Person=3|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = time-02
+# text = Yarın, ben kütüphanede çalışacağım.
+1	Yarın	yarın	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	5	punct	_	_
+3	ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+4	kütüphanede	kütüphane	NOUN	_	Case=Loc|Number=Sing|Person=3	5	obl	_	_
+5	çalışacağım	çalış	VERB	_	Aspect=Prosp|Number=Sing|Person=1|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = time-03
+# text = Dün gece komik bir rüya gördüm.
+1	Dün	dün	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	gece	gece	NOUN	_	Case=Nom|Number=Sing|Person=3	6	obl	_	_
+3	komik	komik	ADJ	Adj	_	5	amod	_	_
+4	bir	bir	DET	Indef	_	5	det	_	_
+5	rüya	rüya	NOUN	_	Case=Acc|Number=Sing|Person=3	6	obj	_	_
+6	gördüm	gör	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = time-04
+# text = Vedalar her zaman üzücüdür.
+1	Vedalar	veda	NOUN	_	Case=Nom|Number=Plur|Person=3	4	nsubj	_	_
+2	her	her	DET	Det	_	3	det	_	_
+3	zaman	zaman	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+4	üzücüdür	üzücü	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = time-05
+# text = Saat yaklaşık 12:00.
+1	Saat	saat	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+2	yaklaşık	yaklaşık	ADJ	Adj	_	3	amod	_	_
+3	12	12	NUM	ANum	NumType=Card	0	root	_	SpaceAfter=No
+4	:	:	PUNCT	Punc	_	3	punct	_	SpaceAfter=No
+5	00.	0	NUM	ANum	NumType=Ord	3	conj	_	SpacesAfter=\n
+
+# item = time-06
+# text = Kış yakında geliyor.
+1	Kış	kış	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nsubj	_	_
+2	yakında	yakın	NOUN	_	Case=Loc|Number=Sing|Person=3	3	obl	_	_
+3	geliyor	gel	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = time-08
+# text = Şimdi eve gidebilirsiniz.
+1	Şimdi	şimdi	ADV	_	_	3	advmod	_	_
+2	eve	ev	NOUN	_	Case=Dat|Number=Sing|Person=3	3	obl	_	_
+3	gidebilirsiniz	git	VERB	_	Aspect=Hab|Mood=Pot|Number=Plur|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = time-10
+# text = Pazartesiden Cumaya kadar kar yağdı.
+1	Pazartesiden	pazartesi	NOUN	_	Case=Abl|Number=Sing|Person=3	5	obl	_	_
+2	Cumaya	cuma	NOUN	_	Case=Dat|Number=Sing|Person=3	5	obl	_	_
+3	kadar	kadar	ADP	PCDat	_	2	case	_	_
+4	kar	kar	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	_
+5	yağdı	yağ	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = time-11
+# text = Bu sabah köpeği doyurdun mu?
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	sabah	sabah	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+3	köpeği	köpek	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obj	_	_
+4	doyurdun	doy	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=2|Polarity=Pos|Tense=Past	0	root	_	_
+5	mu	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	4	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = time-13
+# text = Bu günlerde aklımda çok fazla şey var.
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	günlerde	gün	NOUN	_	Case=Loc|Number=Plur|Person=3	7	obl	_	_
+3	aklımda	akıl	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	7	obl	_	_
+4	çok	çok	ADV	_	_	5	advmod	_	_
+5	fazla	fazla	ADV	_	_	6	amod	_	_
+6	şey	şey	NOUN	_	Case=Nom|Number=Sing|Person=3	7	nsubj	_	_
+7	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = time-14
+# text = Sözlüğümü her zaman kullanabilirsin.
+1	Sözlüğümü	sözlük	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	4	obj	_	_
+2	her	her	DET	Det	_	3	det	_	_
+3	zaman	zaman	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+4	kullanabilirsin	kullan	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	4	punct	_	SpacesAfter=\n
+
+# item = time-15
+# text = Uluslararası Kadınlar Günü kutlu olsun!
+1	Uluslararası	Uluslararasi	ADJ	Adj	_	2	amod	_	_
+2	Kadınlar	kadın	NOUN	_	Case=Nom|Number=Plur|Person=3	3	nmod:poss	_	_
+3	Günü	gün	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	obj	_	_
+4	kutlu	kutlu	ADJ	Adj	_	0	root	_	_
+5	olsun	ol	VERB	_	Mood=Imp|Number=Sing|Person=3|Polarity=Pos	4	compound:lvc	_	SpaceAfter=No
+6	!	!	PUNCT	Excl	_	4	punct	_	SpacesAfter=\n
+
+# item = time-16
+# text = Ben henüz bugünkü gazeteyi okumadım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+2	henüz	henüz	ADV	_	_	6	advmod	_	_
+3-4	bugünkü	_	_	_	_	_	_	_	_
+3	bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod	_	_
+4	kü	ki	PART	Attr	_	3	dep:der	_	_
+5	gazeteyi	gazete	NOUN	_	Case=Acc|Number=Sing|Person=3	6	obj	_	_
+6	okumadım	oku	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Neg|Tense=Past	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = time-17
+# text = Pazar gününden beri yağmur yağıyor.
+1	Pazar	pazar	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	gününden	gün	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	obl	_	_
+3	beri	beri	ADP	PCAbl	_	2	case	_	_
+4	yağmur	yağmur	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nsubj	_	_
+5	yağıyor	yağ	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = time-18
+# text = Bütün gece ağladı.
+1	Bütün	bütün	DET	Adj	_	2	det	_	_
+2	gece	gece	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+3	ağladı	ağla	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = time-19
+# text = Ben geçen hafta Çince öğrenmeye başladım.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+2	geçen	geçen	ADJ	Adj	_	3	amod	_	_
+3	hafta	hafta	NOUN	_	Case=Nom|Number=Sing|Person=3	6	obl	_	_
+4	Çince	Çince	PROPN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	öğrenmeye	öğren	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	ccomp	_	_
+6	başladım	başla	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-02
+# text = Sebebi senin bir kız olmandır.
+1	Sebebi	sebep	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	nsubj	_	_
+2	senin	sen	PRON	Pers	Case=Gen|Number=Sing|Person=2|PronType=Prs	4	nmod:poss	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	kız	kız	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	olmandır	ol	VERB	_	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-03
+# text = Yağmur yağsa bile oraya gideceğim.
+1	Yağmur	yağmur	NOUN	_	Case=Acc|Number=Sing|Person=3	2	nsubj	_	_
+2	yağsa	yağ	VERB	_	Mood=Des|Number=Sing|Person=3|Polarity=Pos	5	advcl	_	_
+3	bile	bile	ADV	Emph	_	2	advmod:emph	_	_
+4	oraya	ora	PRON	_	Case=Dat|Number=Sing|Person=3|PronType=Loc	5	obl	_	_
+5	gideceğim	git	VERB	_	Aspect=Prosp|Number=Sing|Person=1|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-04
+# text = İki insan her zaman aynı görüşe sahipse, bunlardan biri gereksizdir.
+1	İki	iki	NUM	ANum	NumType=Card	2	nummod	_	_
+2	insan	insan	NOUN	_	Case=Nom|Number=Sing|Person=3	7	nsubj	_	_
+3	her	her	DET	Det	_	4	det	_	_
+4	zaman	zaman	NOUN	_	Case=Nom|Number=Sing|Person=3	7	obl	_	_
+5	aynı	aynı	ADJ	Adj	_	6	amod	_	_
+6	görüşe	görüş	NOUN	_	Case=Dat|Number=Sing|Person=3	7	obl	_	_
+7	sahipse	sahip	VERB	_	Mood=Des|Number=Sing|Person=3|Polarity=Pos	11	advcl	_	SpaceAfter=No
+8	,	,	PUNCT	Comma	_	11	punct	_	_
+9	bunlardan	bu	PRON	Demons	Case=Abl|Number=Plur|Person=3|PronType=Dem	10	nmod:part	_	_
+10	biri	biri	PRON	Quant	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	11	nsubj	_	_
+11	gereksizdir	gerek	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	Stop	_	11	punct	_	SpacesAfter=\n
+
+# item = cause-05
+# text = Eğitimin pahalı olduğunu düşünüyorsan,cahilliğin sana neye mâl olduğunu görene kadar bekle.
+1	Eğitimin	eğitim	NOUN	_	Case=Gen|Number=Sing|Person=3	3	nsubj	_	_
+2	pahalı	pahalı	ADJ	Adj	_	3	amod	_	_
+3	olduğunu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	4	ccomp	_	_
+4-5	düşünüyorsan	_	_	_	_	_	_	_	SpaceAfter=No
+4	düşünüyor	düşün	VERB	Ptcp	Aspect=Imp|Polarity=Pos|Tense=Pres|VerbForm=Part	14	advcl	_	_
+5	san	y	AUX	Zero	Mood=Cnd|Number=Sing|Person=2|Polarity=Pos	4	cop	_	_
+6	,	,	PUNCT	Comma	_	14	punct	_	SpaceAfter=No
+7	cahilliğin	cahillik	NOUN	_	Case=Gen|Number=Sing|Person=3	10	nsubj	_	_
+8	sana	sen	PRON	Pers	Case=Dat|Number=Sing|Person=3|PronType=Prs	10	obl	_	_
+9	neye	ne	PRON	Ques	Case=Dat|Number=Sing|Person=3|PronType=Int	10	obl	_	_
+10	mâl	mâl	NOUN	_	Case=Acc|Number=Sing|Person=3	12	ccomp	_	_
+11	olduğunu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	10	compound:lvc	_	_
+12	görene	gör	VERB	Ptcp	Case=Dat|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Part	14	advcl	_	_
+13	kadar	kadar	ADP	PCDat	_	12	case	_	_
+14	bekle	bekle	VERB	_	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	Stop	_	14	punct	_	SpacesAfter=\n
+
+# item = cause-06
+# text = Kara kedilerin kötü şans getirdiklerine inanmıyorum.
+1	Kara	kara	ADJ	Adj	_	2	amod	_	_
+2	kedilerin	kedi	NOUN	_	Case=Gen|Number=Plur|Person=3	5	nsubj	_	_
+3	kötü	kötü	ADJ	Adj	_	4	amod	_	_
+4	şans	şans	NOUN	_	Case=Acc|Number=Sing|Person=3	5	obj	_	_
+5	getirdiklerine	getir	VERB	Ptcp	Aspect=Perf|Case=Dat|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	6	ccomp	_	_
+6	inanmıyorum	inan	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-08
+# text = Düşünüyorum, öyleyse varım.
+1	Düşünüyorum	düşün	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	5	punct	_	_
+3-4	öyleyse	_	_	_	_	_	_	_	_
+3	öyle	öyle	ADV	NAdj	_	5	advcl	_	_
+4	yse	y	AUX	Zero	Aspect=Perf|Mood=Cnd|Number=Sing|Person=3|Tense=Pres	3	cop	_	_
+5	varım	var	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Pos|Tense=Pres	1	conj	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-09
+# text = Bir hata görürseniz lütfen düzeltin.
+1	Bir	bir	DET	Det	_	2	det	_	_
+2	hata	hata	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+3	görürseniz	gör	VERB	_	Aspect=Hab|Mood=CndGen|Number=Plur|Person=2|Polarity=Pos|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+4	lütfen	lütfen	ADV	_	_	5	advmod	_	_
+5	düzeltin	düzel	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos|Voice=Cau	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-10
+# text = Eğer yorgunsan, niçin yatmaya gitmiyorsun? " Ben şimdi yatmaya gidersem çok erken kalkacağım.
+1	Eğer	eğer	CCONJ	_	_	2	cc	_	_
+2	yorgunsan	yorgun	VERB	_	Mood=Imp|Number=Sing|Person=3|Polarity=Pos	6	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	Comma	_	6	punct	_	_
+4	niçin	niçin	ADV	_	_	6	advmod	_	_
+5	yatmaya	yat	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	ccomp	_	_
+6	gitmiyorsun	git	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Neg	0	root	_	SpaceAfter=No
+7	?	?	PUNCT	Ques	_	6	punct	_	_
+8	"	"	PUNCT	Punc	_	15	punct	_	_
+9	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	_
+10	şimdi	şimdi	ADV	_	_	15	advmod	_	_
+11	yatmaya	yat	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	12	ccomp	_	_
+12	gidersem	gider	VERB	_	Mood=Des|Number=Sing|Person=1|Polarity=Pos	15	advcl	_	_
+13	çok	çok	ADV	_	_	14	advmod	_	_
+14	erken	erken	ADV	_	_	15	advmod	_	_
+15	kalkacağım	kalk	VERB	_	Aspect=Prosp|Number=Sing|Person=1|Polarity=Pos|Tense=Fut	6	conj	_	SpaceAfter=No
+16	.	.	PUNCT	Stop	_	15	punct	_	SpacesAfter=\n
+
+# item = cause-11
+# text = Derslere gitmezsem fizik öğretmenim umursamaz.
+1	Derslere	ders	NOUN	_	Case=Dat|Number=Plur|Person=3	2	obl	_	_
+2-3	gitmezsem	_	_	_	_	_	_	_	_
+2	gitmez	git	VERB	Ptcp	Aspect=Hab|Polarity=Neg|Tense=Pres|VerbForm=Part	6	advcl	_	_
+3	sem	y	AUX	Zero	Mood=Cnd|Number=Sing|Person=1|Polarity=Pos	2	cop	_	_
+4	fizik	fizik	NOUN	_	Case=Nom|Number=Sing|Person=3	5	nmod:poss	_	_
+5	öğretmenim	öğretmen	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	6	nsubj	_	_
+6	umursamaz	umursa	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-12
+# text = Onu şimdi yapmazsam, asla yapamam.
+1	Onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+2	şimdi	şimdi	ADV	_	_	3	advmod	_	_
+3	yapmazsam	yap	VERB	_	Mood=Des|Number=Sing|Person=1|Polarity=Pos	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	Comma	_	6	punct	_	_
+5	asla	asla	ADV	_	_	6	advmod	_	_
+6	yapamam	yap	VERB	_	Aspect=Hab|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	3	conj	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-14
+# text = Her şeyi biliyormuşsun gibi konuşuyorsun.
+1	Her	her	DET	Det	_	2	det	_	_
+2	şeyi	şey	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+3	biliyormuşsun	bil	VERB	_	Aspect=Imp|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	5	advcl	_	_
+4	gibi	gibi	ADP	PCNom	_	3	case	_	_
+5	konuşuyorsun	konuş	VERB	_	Aspect=Imp|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-15
+# text = Ona hâlâ sahip olup olmadığımı bilmiyorum.
+1	Ona	o	PRON	Pers	Case=Dat|Number=Sing|Person=3|PronType=Prs	3	obl	_	_
+2	hâlâ	hâlâ	ADV	_	_	3	advmod	_	_
+3	sahip	sahip	NOUN	_	Case=Nom|Number=Sing|Person=3	6	ccomp	_	_
+4	olup	ol	VERB	Conv	Polarity=Pos|VerbForm=Conv	3	compound:lvc	_	_
+5	olmadığımı	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Neg|Tense=Past|VerbForm=Part	3	compound:lvc	_	_
+6	bilmiyorum	bil	VERB	_	Aspect=Imp|Number=Sing|Person=1|Polarity=Neg|Tense=Pres	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-16
+# text = Eğer elmaya benziyorsa ve elme gibi tadı varsa, o, muhtemelen bir elmadır.
+1	Eğer	eğer	CCONJ	_	_	3	cc	_	_
+2	elmaya	elma	VERB	_	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	obl	_	_
+3	benziyorsa	benze	VERB	_	Aspect=Prog|Mood=Cnd|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Fin	8	advcl	_	_
+4	ve	ve	CCONJ	_	_	8	cc	_	_
+5	elme	elme	NOUN	_	Case=Nom|Number=Sing|Person=3	7	amod	_	_
+6	gibi	gibi	ADP	PCNom	_	5	case	_	_
+7	tadı	tat	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	8	nsubj	_	_
+8	varsa	var	VERB	_	Mood=Des|Number=Sing|Person=3|Polarity=Pos	14	advcl	_	SpaceAfter=No
+9	,	,	PUNCT	Comma	_	14	punct	_	_
+10	o	o	PRON	Pers	Case=Nom|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	SpaceAfter=No
+11	,	,	PUNCT	Comma	_	14	punct	_	_
+12	muhtemelen	muhtemelen	ADV	_	_	14	advmod	_	_
+13	bir	bir	DET	Indef	_	14	det	_	_
+14	elmadır	elma	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	Stop	_	14	punct	_	SpacesAfter=\n
+
+# item = compound-01
+# text = Kimle konuşmak istiyorsun?
+1	Kimle	kim	PRON	_	Case=Ins|Number=Sing|Person=3	2	obl	_	_
+2	konuşmak	konuş	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	3	xcomp	_	_
+3	istiyorsun	iste	VERB	_	Aspect=Imp|Number=Sing|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-02
+# text = Onun iki kedisi var. Biri beyaz ve diğeri siyah.
+1	Onun	o	PRON	Pers	Case=Gen|Number=Sing|Person=3|PronType=Prs	3	nmod:poss	_	_
+2	iki	iki	NUM	ANum	NumType=Card	3	nummod	_	_
+3	kedisi	kedi	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	4	nsubj	_	_
+4	var	var	NOUN	Exist	Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	Stop	_	7	punct	_	_
+6	Biri	biri	PRON	Quant	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	nsubj	_	_
+7	beyaz	beyaz	ADJ	Adj	_	4	conj	_	_
+8	ve	ve	CCONJ	_	_	10	cc	_	_
+9	diğeri	diğer	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	10	nsubj	_	_
+10	siyah	siyah	ADJ	Adj	_	7	conj	_	SpaceAfter=No
+11	.	.	PUNCT	Stop	_	10	punct	_	SpacesAfter=\n
+
+# item = compound-03
+# text = Genelde erkekler kadınlardan daha güçlüdür.
+1	Genelde	genel	ADV	_	_	5	advmod	_	_
+2	erkekler	erkek	NOUN	_	Case=Nom|Number=Plur|Person=3	5	nsubj	_	_
+3	kadınlardan	kadın	NOUN	_	Case=Abl|Number=Plur|Person=3	5	obl	_	_
+4	daha	daha	ADV	_	_	5	advmod	_	_
+5-6	güçlüdür	_	_	_	_	_	_	_	SpaceAfter=No
+5	güçlü	güçlü	ADJ	Adj	_	0	root	_	_
+6	dür	y	AUX	Zero	Mood=Imp|Number=Sing|Person=2|Polarity=Pos	5	cop	_	_
+7	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-04
+# text = Bugün Haziran'ın 18'i ve bugün Muiriel'in doğum günü!
+1	Bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	Haziran'ın	Haziran	PROPN	_	Case=Gen|Number=Sing|Person=3	3	nmod:poss	_	_
+3	18'i	18	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	_
+4	ve	ve	CCONJ	_	_	8	cc	_	_
+5	bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	8	obl	_	_
+6	Muiriel'in	Muiriel	PROPN	_	Case=Gen|Number=Sing|Person=3	8	nmod:poss	_	_
+7	doğum	doğum	NOUN	_	Case=Nom|Number=Sing|Person=3	8	nmod:poss	_	_
+8	günü	gün	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	conj	_	SpaceAfter=No
+9	!	!	PUNCT	Excl	_	8	punct	_	SpacesAfter=\n
+
+# item = compound-05
+# text = Fakir, çok az şeye sahip olan değildir fakat çok isteyendir.
+1	Fakir	Fakir	PROPN	_	Case=Nom|Number=Sing|Person=3	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	6	punct	_	_
+3	çok	çok	ADV	_	_	4	advmod	_	_
+4	az	az	ADJ	Adj	_	5	amod	_	_
+5	şeye	şey	NOUN	_	Case=Dat|Number=Sing|Person=3	6	obj	_	_
+6	sahip	sahip	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+7	olan	ol	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	6	compound:lvc	_	_
+8	değildir	değil	AUX	Overt	Case=Nom|Number=Sing|Person=3	6	aux	_	_
+9	fakat	fakat	CCONJ	_	_	11	cc	_	_
+10	çok	çok	ADV	_	_	11	advmod	_	_
+11	isteyendir	iste	NOUN	_	Case=Nom|Number=Sing|Person=3	6	conj	_	SpaceAfter=No
+12	.	.	PUNCT	Stop	_	11	punct	_	SpacesAfter=\n
+
+# item = compound-07
+# text = Güzel, gece çok uzun, değil mi?
+1	Güzel	güzel	ADJ	Adj	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	5	punct	_	_
+3	gece	gece	NOUN	_	Case=Nom|Number=Sing|Person=3	5	obl	_	_
+4	çok	çok	ADV	_	_	5	advmod	_	_
+5	uzun	uzun	ADJ	Adj	_	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	Comma	_	5	punct	_	_
+7	değil	değil	AUX	Neg	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	5	conj	_	_
+8	mi	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	7	discourse:q	_	SpaceAfter=No
+9	?	?	PUNCT	Ques	_	7	punct	_	SpacesAfter=\n
+
+# item = compound-08
+# text = Seninki ile karşılaştırıldığında benim arabam küçük.
+1	Seninki	sen	PRON	Pers	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	ile	ile	CCONJ	_	_	1	case	_	_
+3	karşılaştırıldığında	karşılaştır	VERB	Ptcp	Aspect=Perf|Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part|Voice=Pass	6	advcl	_	_
+4	benim	ben	PRON	Pers	Case=Gen|Number=Sing|Person=1|PronType=Prs	5	nmod:poss	_	_
+5	arabam	araba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	6	nsubj	_	_
+6	küçük	küçük	ADJ	Adj	_	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = compound-10
+# text = Özür dilemesine rağmen, hâlâ öfkeliyim.
+1	Özür	özür	NOUN	_	Case=Nom|Number=Sing|Person=3	6	advcl	_	_
+2	dilemesine	dile	VERB	Vnoun	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun	1	compound	_	_
+3	rağmen	rağmen	ADP	PCDat	_	1	case	_	SpaceAfter=No
+4	,	,	PUNCT	Comma	_	6	punct	_	_
+5	hâlâ	hâlâ	ADV	_	_	6	advmod	_	_
+6	öfkeliyim	öfkeli	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	Stop	_	6	punct	_	SpacesAfter=\n
+
+# item = compound-11
+# text = Ben senin yaşındayken Plüton bir gezegendi.
+1	Ben	ben	PRON	Pers	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+2	senin	sen	PRON	Pers	Case=Gen|Number=Sing|Person=2|PronType=Prs	3	nmod:poss	_	_
+3-4	yaşındayken	_	_	_	_	_	_	_	_
+3	yaşında	yaş	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	advcl	_	_
+4	yken	y	AUX	Conv	Aspect=Perf|Mood=Ind|Tense=Pres|VerbForm=Conv	3	cop	_	_
+5	Plüton	Plüton	PROPN	_	Case=Nom|Number=Sing|Person=3	7	nsubj	_	_
+6	bir	bir	DET	Indef	_	7	det	_	_
+7	gezegendi	gezegen	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	Stop	_	7	punct	_	SpacesAfter=\n
+
+# item = compound-12
+# text = Onlar gençken evlendiler.
+1	Onlar	o	PRON	Pers	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	gençken	genç	ADV	_	_	3	advmod	_	_
+3	evlendiler	ev	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	Stop	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-14
+# text = Denenmiş olan tüm diğerleri hariç, demokrasi yönetimin en kötü şeklidir.
+1	Denenmiş	denen	VERB	Ptcp	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Voice=Pass	2	acl	_	_
+2	olan	ol	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	4	acl	_	_
+3	tüm	tüm	DET	Det	_	4	det	_	_
+4	diğerleri	diğer	NOUN	_	Case=Acc|Number=Plur|Person=3	5	obj	_	_
+5	hariç	hariç	NOUN	_	Case=Nom|Number=Sing|Person=3	11	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	Comma	_	11	punct	_	_
+7	demokrasi	demokrasi	NOUN	_	Case=Nom|Number=Sing|Person=3	11	nsubj	_	_
+8	yönetimin	yönetim	NOUN	_	Case=Gen|Number=Sing|Person=3	11	nmod:poss	_	_
+9	en	en	ADV	_	_	10	advmod	_	_
+10	kötü	kötü	ADJ	Adj	_	11	amod	_	_
+11	şeklidir	şekil	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	Stop	_	11	punct	_	SpacesAfter=\n
+
+# item = compound-15
+# text = Hangi kulübe üyesin?
+1	Hangi	hangi	DET	Det	_	2	det	_	_
+2	kulübe	kulübe	NOUN	_	Case=Dat|Number=Sing|Person=3	3	obl	_	_
+3	üyesin	üye	VERB	_	Mood=Imp|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	Ques	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-16
+# text = Kutuyu açtım ve içine baktım.
+1	Kutuyu	kutu	NOUN	_	Case=Acc|Number=Sing|Person=3	2	obj	_	_
+2	açtım	aç	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	0	root	_	_
+3	ve	ve	CCONJ	_	_	5	cc	_	_
+4	içine	iç	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	obl	_	_
+5	baktım	bak	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=1|Polarity=Pos|Tense=Past	2	conj	_	SpaceAfter=No
+6	.	.	PUNCT	Stop	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-17
+# text = Yaşam uzun değil geniştir!
+1	Yaşam	yaşam	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nsubj	_	_
+2	uzun	uzun	ADJ	Adj	_	0	root	_	_
+3	değil	değil	AUX	Overt	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	2	aux	_	_
+4	geniştir	geniş	NOUN	_	Case=Nom|Number=Sing|Person=3	2	conj	_	SpaceAfter=No
+5	!	!	PUNCT	Excl	_	4	punct	_	SpacesAfter=\n
+
+# item = compound-18
+# text = Geç kalmayacaksın, değil mi?
+1	Geç	geç	ADV	_	_	2	advmod	_	_
+2	kalmayacaksın	kal	VERB	_	Aspect=Prosp|Number=Sing|Person=2|Polarity=Pos|Tense=Fut	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	Comma	_	2	punct	_	_
+4	değil	değil	AUX	Overt	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Polarity=Neg|Tense=Pres	2	conj	_	_
+5	mi	mi	AUX	Ques	Aspect=Imp|Number=Sing|Person=3|Tense=Pres	4	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-19
+# text = Affedersiniz. İngilizce konuşur musunuz?
+1	Affedersiniz	affet	VERB	_	Aspect=Hab|Number=Plur|Person=2|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	Stop	_	1	punct	_	_
+3	İngilizce	İngilizce	PROPN	_	Case=Nom|Number=Sing|Person=3	4	obl	_	_
+4	konuşur	konuş	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	1	conj	_	_
+5	musunuz	mi	AUX	Ques	Aspect=Imp|Number=Plur|Person=2|Tense=Pres	4	discourse:q	_	SpaceAfter=No
+6	?	?	PUNCT	Ques	_	4	punct	_	SpacesAfter=\n
+
+# item = complex-01
+# text = Blake ayrıca adalet sürecini bozmaya teşebbüs etmekten hüküm giydi.
+1	Blake	Blake	PROPN	_	Case=Nom|Number=Sing|Person=3	8	nsubj	_	_
+2	ayrıca	ayrıca	ADV	_	_	8	advmod	_	_
+3	adalet	adalet	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	_
+4	sürecini	süreç	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	5	obj	_	_
+5	bozmaya	boz	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	ccomp	_	_
+6	teşebbüs	teşebbüs	NOUN	_	Case=Nom|Number=Sing|Person=3	8	ccomp	_	_
+7	etmekten	et	VERB	Vnoun	Case=Abl|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	6	compound:lvc	_	_
+8	hüküm	hüküm	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+9	giydi	giy	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	8	compound	_	SpaceAfter=No
+10	.	.	PUNCT	Stop	_	8	punct	_	SpacesAfter=\n
+
+# item = complex-02
+# text = Teknoloji, çözümü sanal bir tur sunarak getirir. Öğrenciler müzedeki yapıları inceleyebilir, bir akvaryumu ziyaret edebilir veya sınıfta otururken güzel sanat eserlerinin büyüsüne kapılabilir.
+1	Teknoloji	teknoloji	NOUN	_	Case=Nom|Number=Sing|Person=3	8	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	8	punct	_	_
+3	çözümü	çözüm	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=1	8	obj	_	_
+4	sanal	sanal	ADJ	Adj	_	6	amod	_	_
+5	bir	bir	DET	Indef	_	6	det	_	_
+6	tur	tur	NOUN	_	Case=Nom|Number=Sing|Person=3	7	obj	_	_
+7	sunarak	sun	VERB	Conv	Aspect=Prog|Polarity=Pos|VerbForm=Conv	8	advcl	_	_
+8	getirir	getir	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	Stop	_	8	punct	_	_
+10	Öğrenciler	öğrenci	NOUN	_	Case=Nom|Number=Plur|Person=3	14	nsubj	_	_
+11-12	müzedeki	_	_	_	_	_	_	_	_
+11	müzede	müze	NOUN	_	Case=Loc|Number=Sing|Person=3	13	nmod	_	_
+12	ki	ki	PART	Attr	_	11	dep:der	_	_
+13	yapıları	yapı	NOUN	_	Case=Acc|Number=Plur|Person=3	14	obj	_	_
+14	inceleyebilir	incele	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	8	conj	_	SpaceAfter=No
+15	,	,	PUNCT	Comma	_	18	punct	_	_
+16	bir	bir	DET	Indef	_	17	det	_	_
+17	akvaryumu	akvaryum	NOUN	_	Case=Acc|Number=Sing|Person=3	18	obj	_	_
+18	ziyaret	ziyaret	NOUN	_	Case=Nom|Number=Sing|Person=3	8	conj	_	_
+19	edebilir	et	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	18	compound:lvc	_	_
+20	veya	veya	CCONJ	_	_	27	cc	_	_
+21	sınıfta	sınıf	NOUN	_	Case=Loc|Number=Sing|Person=3	22	obl	_	_
+22	otururken	otur	VERB	Conv	Aspect=Hab|Mood=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|VerbForm=Conv	27	advcl	_	_
+23	güzel	güzel	ADJ	Adj	_	25	amod	_	_
+24	sanat	sanat	NOUN	_	Case=Nom|Number=Sing|Person=3	25	nmod:poss	_	_
+25	eserlerinin	eser	NOUN	_	Case=Gen|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	26	nmod:poss	_	_
+26	büyüsüne	büyü	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	27	obl	_	_
+27	kapılabilir	kap	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|Voice=Pass	8	conj	_	SpaceAfter=No
+28	.	.	PUNCT	Stop	_	27	punct	_	SpacesAfter=\n
+
+# item = complex-03
+# text = İki ayağın kullanılmaya başladığı dönemler 4,2-3,9 milyon yıl öncesine ait Australopitek fosillerinde görülür. Buna rağmen Sahelanthropus yedi milyon yıl önce iki ayak üzerinde yürümüş olabilir.
+1	İki	iki	NUM	ANum	NumType=Card	2	nummod	_	_
+2	ayağın	ayak	NOUN	_	Case=Gen|Number=Sing|Person=3	4	nsubj	_	_
+3	kullanılmaya	kullan	VERB	Vnoun	Case=Dat|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	4	obl	_	_
+4	başladığı	başla	VERB	Ptcp	Aspect=Perf|Number[psor]=Sing|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	5	acl	_	_
+5	dönemler	dönem	NOUN	_	Case=Nom|Number=Plur|Person=3	18	nsubj	_	_
+6	4	4	NUM	ANum	NumType=Card	13	nummod	_	SpaceAfter=No
+7	,2	,2	NUM	ANum	NumType=Card	6	flat	_	SpaceAfter=No
+8	-	-	PUNCT	Punc	_	9	punct	_	SpaceAfter=No
+9	3	3	NUM	ANum	Case=Nom|Number=Sing|NumType=Card|Person=3	6	flat	_	SpaceAfter=No
+10	,	,	PUNCT	Comma	_	11	punct	_	SpaceAfter=No
+11	9	9	NUM	ANum	NumType=Card	6	conj	_	_
+12	milyon	milyon	NUM	ANum	NumType=Card	6	flat	_	_
+13	yıl	yıl	NOUN	_	Case=Nom|Number=Sing|Person=3	14	nmod:poss	_	_
+14	öncesine	önce	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	17	amod	_	_
+15	ait	ait	ADP	PCDat	_	14	case	_	_
+16	Australopitek	Australopitek	PROPN	_	Case=Nom|Number=Sing|Person=3	17	nmod:poss	_	_
+17	fosillerinde	fosil	NOUN	_	Case=Loc|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	18	obl	_	_
+18	görülür	gör	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|Voice=Pass	0	root	_	SpaceAfter=No
+19	.	.	PUNCT	Stop	_	18	punct	_	_
+20	Buna	bu	PRON	Demons	Case=Dat|Number=Sing|Person=3|PronType=Dem	30	obl	_	_
+21	rağmen	rağmen	ADP	PCDat	_	20	case	_	_
+22	Sahelanthropus	Sahelanthropus	PROPN	_	Case=Nom|Number=Sing|Person=3	30	nsubj	_	_
+23	yedi	yedi	NUM	ANum	NumType=Card	25	nummod	_	_
+24	milyon	milyon	NUM	ANum	NumType=Card	23	flat	_	_
+25	yıl	yıl	NOUN	_	Case=Nom|Number=Sing|Person=3	30	obl	_	_
+26	önce	önce	ADP	PCAbl	_	25	case	_	_
+27	iki	iki	NUM	ANum	NumType=Card	28	nummod	_	_
+28	ayak	ayak	NOUN	_	Case=Nom|Number=Sing|Person=3	29	nmod:poss	_	_
+29	üzerinde	Üzer	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	30	obl	_	_
+30	yürümüş	yürü	VERB	Ptcp	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Voice=Pass	18	conj	_	_
+31	olabilir	ol	AUX	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	18	conj	_	SpaceAfter=No
+32	.	.	PUNCT	Stop	_	31	punct	_	SpacesAfter=\n
+
+# item = complex-04
+# text = Yeryüzünün her yerinde ağır hava koşulları görülebilir ve coğrafyaya, topografyaya ve atmosferik şartlara bağlı olabilen değişik tipleri vardır.
+1	Yeryüzünün	yeryüz	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	3	nmod:poss	_	_
+2	her	her	DET	Det	_	3	det	_	_
+3	yerinde	yer	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	7	obl	_	_
+4	ağır	ağır	ADJ	Adj	_	6	amod	_	_
+5	hava	hava	NOUN	_	Case=Nom|Number=Sing|Person=3	6	nmod:poss	_	_
+6	koşulları	koşul	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	7	nsubj	_	_
+7	görülebilir	gör	VERB	_	Aspect=Hab|Mood=Pot|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|Voice=Pass	0	root	_	_
+8	ve	ve	CCONJ	_	_	19	cc	_	_
+9	coğrafyaya	coğrafya	NOUN	_	Case=Dat|Number=Sing|Person=3	15	obl	_	SpaceAfter=No
+10	,	,	PUNCT	Comma	_	11	punct	_	_
+11	topografyaya	topografya	NOUN	_	Case=Dat|Number=Sing|Person=3	9	conj	_	_
+12	ve	ve	CCONJ	_	_	14	cc	_	_
+13	atmosferik	atmosferik	ADJ	Adj	_	14	amod	_	_
+14	şartlara	şart	NOUN	_	Case=Dat|Number=Plur|Person=3	9	conj	_	_
+15	bağlı	bağlı	ADJ	Adj	_	18	acl	_	_
+16	olabilen	ol	VERB	Ptcp	Mood=Pot|Polarity=Pos|Tense=Pres|VerbForm=Part	15	compound:lvc	_	_
+17	değişik	değişik	ADJ	Adj	_	18	amod	_	_
+18	tipleri	tip	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	19	nsubj	_	_
+19-20	vardır	_	_	_	_	_	_	_	SpaceAfter=No
+19	var	var	NOUN	Exist	Case=Nom|Number=Sing|Person=3|Polarity=Pos	7	conj	_	_
+20	dır	i	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	19	cop	_	_
+21	.	.	PUNCT	Stop	_	19	punct	_	SpacesAfter=\n
+
+# item = complex-05
+# text = Eğer ek seyahat süreniz varsa, Afrika için toplam fiyat teklifinizin dünya çapındaki fiyatlarla karşılaştırıldığına nasıl olduğunu görmek için kontrol edin.
+1	Eğer	eğer	CCONJ	_	_	5	cc	_	_
+2	ek	ek	ADJ	Adj	_	3	amod	_	_
+3	seyahat	seyahat	NOUN	_	Case=Nom|Number=Sing|Person=3	4	obj	_	_
+4	süreniz	süre	VERB	_	Case=Nom|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	5	nsubj	_	_
+5	varsa	var	VERB	_	Mood=Des|Number=Sing|Person=3|Polarity=Pos	21	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	Comma	_	21	punct	_	_
+7	Afrika	Afrika	PROPN	Place	Case=Nom|Number=Sing|Person=3	11	obl	_	_
+8	için	için	ADP	PCNom	_	7	case	_	_
+9	toplam	toplam	NOUN	_	Case=Nom|Number=Sing|Person=3	11	amod	_	_
+10	fiyat	fiyat	NOUN	_	Case=Nom|Number=Sing|Person=3	11	nmod:poss	_	_
+11	teklifinizin	teklif	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	16	nsubj	_	_
+12	dünya	dünya	NOUN	_	Case=Nom|Number=Sing|Person=3	13	nmod:poss	_	_
+13-14	çapındaki	_	_	_	_	_	_	_	_
+13	çapında	çap	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	15	nmod	_	_
+14	ki	ki	PART	Attr	_	13	dep:der	_	_
+15	fiyatlarla	fiyat	NOUN	_	Case=Ins|Number=Plur|Person=3	16	obl	_	_
+16	karşılaştırıldığına	karşı	VERB	Ptcp	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	18	obl	_	_
+17	nasıl	nasıl	ADV	_	_	18	advmod	_	_
+18	olduğunu	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	19	ccomp	_	_
+19	görmek	gör	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	21	advcl	_	_
+20	için	için	ADP	PCNom	_	19	case	_	_
+21	kontrol	kontrol	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+22	edin	et	VERB	_	Mood=Imp|Number=Plur|Person=2|Polarity=Pos	21	compound:lvc	_	SpaceAfter=No
+23	.	.	PUNCT	Stop	_	21	punct	_	SpacesAfter=\n
+
+# item = complex-06
+# text = Pasaportunuz seyahat tarihlerinizden sonraki en az 6 ay geçerli olmalıdır. Konaklamanızın süresini kanıtlamak için bir gidiş dönüş seyahat bileti gerekmektedir.
+1	Pasaportunuz	pasaport	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	11	nsubj	_	_
+2	seyahat	seyahat	NOUN	_	Case=Nom|Number=Sing|Person=3	3	nmod:poss	_	_
+3	tarihlerinizden	tarih	NOUN	_	Case=Abl|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	9	nmod	_	_
+4-5	sonraki	_	_	_	_	_	_	_	_
+4	sonra	sonra	ADP	PCAbl	_	3	case	_	_
+5	ki	ki	PART	Attr	_	3	dep:der	_	_
+6	en	en	ADV	_	_	7	advmod	_	_
+7	az	az	ADJ	_	_	8	advmod	_	_
+8	6	6	NUM	ANum	NumType=Card	9	nummod	_	_
+9	ay	ay	NOUN	_	Case=Nom|Number=Sing|Person=3	11	obl	_	_
+10	geçerli	geçerli	ADJ	Adj	_	11	amod	_	_
+11	olmalıdır	ol	VERB	_	Mood=Nec|Number=Sing|Person=3|Polarity=Pos	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	Stop	_	11	punct	_	_
+13	Konaklamanızın	konakla	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Plur|Person=3|Person[psor]=2	14	nmod:poss	_	_
+14	süresini	süre	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	15	obj	_	_
+15	kanıtlamak	kanıtla	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	22	advcl	_	_
+16	için	için	ADP	PCNom	_	15	case	_	_
+17	bir	bir	DET	Indef	_	21	det	_	_
+18	gidiş	git	NOUN	_	Case=Nom|Number=Sing|Person=3	21	nmod:poss	_	_
+19	dönüş	dön	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	18	compound	_	_
+20	seyahat	seyahat	NOUN	_	Case=Nom|Number=Sing|Person=3	21	nmod:poss	_	_
+21	bileti	bilet	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	22	nsubj	_	_
+22	gerekmektedir	gerek	VERB	_	Aspect=Prog|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	11	conj	_	SpaceAfter=No
+23	.	.	PUNCT	Stop	_	22	punct	_	SpacesAfter=\n
+
+# item = complex-07
+# text = Bu fenomenin ana nedeni, REM evreleri arasındaki süreyi uzatan bilinçli rüyalardır.
+1	Bu	bu	DET	Det	_	2	det	_	_
+2	fenomenin	fenome	NOUN	_	Case=Gen|Number=Sing|Person=3	4	nmod:poss	_	_
+3	ana	ana	ADJ	Adj	_	4	amod	_	_
+4	nedeni	neden	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	Comma	_	13	punct	_	_
+6	REM	REM	PROPN	_	Case=Nom|Number=Sing|Person=3	7	nmod:poss	_	_
+7	evreleri	evre	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	8	nmod:poss	_	_
+8-9	arasındaki	_	_	_	_	_	_	_	_
+8	arasında	ara	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	10	nmod	_	_
+9	ki	ki	PART	Attr	_	8	dep:der	_	_
+10	süreyi	süre	NOUN	_	Case=Acc|Number=Sing|Person=3	11	obj	_	_
+11	uzatan	uza	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	13	acl	_	_
+12	bilinçli	bilinçli	ADJ	Adj	_	13	amod	_	_
+13-14	rüyalardır	_	_	_	_	_	_	_	SpaceAfter=No
+13	rüya	rüya	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+14	lardır	y	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Plur|Person=3|Tense=Pres	13	cop	_	_
+15	.	.	PUNCT	Stop	_	13	punct	_	SpacesAfter=\n
+
+# item = complex-08
+# text = Portekizliler onu yıktılar ve Casa Branca adıyla yeniden inşa ettiler, ancak 1755'teki bir depremden sonra onu terk ettiler.
+1	Portekizliler	portekizli	PROPN	_	Case=Nom|Number=Plur|Person=3	3	nsubj	_	_
+2	onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	yıktılar	yık	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	0	root	_	_
+4	ve	ve	CCONJ	_	_	9	cc	_	_
+5	Casa	Casa	PROPN	_	Case=Nom|Number=Sing|Person=3	7	nmod:poss	_	_
+6	Branca	Branca	PROPN	_	Case=Nom|Number=Sing|Person=3	5	flat	_	_
+7	adıyla	ad	NOUN	_	Case=Ins|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	9	obl	_	_
+8	yeniden	yeniden	ADV	_	_	9	advmod	_	_
+9	inşa	inşa	NOUN	_	Case=Nom|Number=Sing|Person=3	3	conj	_	_
+10	ettiler	et	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	9	compound:lvc	_	SpaceAfter=No
+11	,	,	PUNCT	Comma	_	19	punct	_	_
+12	ancak	ancak	CCONJ	_	_	19	cc	_	_
+13-14	1755'teki	_	_	_	_	_	_	_	_
+13	1755'te	1755	NUM	Year	Case=Loc|Number=Sing|Person=3	16	nmod	_	_
+14	ki	ki	PART	Attr	_	13	dep:der	_	_
+15	bir	bir	DET	Indef	_	16	det	_	_
+16	depremden	deprem	NOUN	_	Case=Abl|Number=Sing|Person=3	19	obl	_	_
+17	sonra	sonra	ADP	PCAbl	_	16	case	_	_
+18	onu	o	PRON	Pers	Case=Acc|Number=Sing|Person=3|PronType=Prs	19	obj	_	_
+19	terk	terk	NOUN	_	Case=Nom|Number=Sing|Person=3	3	conj	_	_
+20	ettiler	et	VERB	_	Aspect=Perf|Evident=Fh|Number=Plur|Person=3|Polarity=Pos|Tense=Past	19	compound:lvc	_	SpaceAfter=No
+21	.	.	PUNCT	Stop	_	19	punct	_	SpacesAfter=\n
+
+# item = complex-09
+# text = Japonya Ekonomi, Ticaret ve Sanayi Bakanlığı (METI), cihazlarla ilgili 27 kazadan haberdar olduklarını açıkladı.
+1	Japonya	Japonya	PROPN	Place	Case=Nom|Number=Sing|Person=3	7	nmod:poss	_	_
+2	Ekonomi	ekonomi	PROPN	_	Case=Nom|Number=Sing|Person=3	7	nmod:poss	_	SpaceAfter=No
+3	,	,	PUNCT	Comma	_	4	punct	_	_
+4	Ticaret	ticaret	NOUN	_	Case=Nom|Number=Sing|Person=3	2	conj	_	_
+5	ve	ve	CCONJ	_	_	6	cc	_	_
+6	Sanayi	sanayi	PROPN	_	Case=Nom|Number=Sing|Person=3	2	conj	_	_
+7	Bakanlığı	bakanlık	PROPN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	18	nsubj	_	_
+8	(	(	PUNCT	OPar	_	9	punct	_	SpaceAfter=No
+9	METI	METI	PROPN	_	Case=Nom|Number=Sing|Person=3	7	appos	_	SpaceAfter=No
+10	)	)	PUNCT	CPar	_	9	punct	_	SpaceAfter=No
+11	,	,	PUNCT	Comma	_	18	punct	_	_
+12	cihazlarla	cihaz	NOUN	_	Case=Ins|Number=Plur|Person=3	13	obj	_	_
+13	ilgili	ilgili	ADJ	Adj	_	15	amod	_	_
+14	27	27	NUM	ANum	NumType=Card	15	nummod	_	_
+15	kazadan	kaza	NOUN	_	Case=Abl|Number=Sing|Person=3	16	obl	_	_
+16	haberdar	haberdar	NOUN	_	Case=Nom|Number=Sing|Person=3	18	ccomp	_	_
+17	olduklarını	ol	VERB	Ptcp	Aspect=Perf|Case=Acc|Number=Plur|Number[psor]=Plur|Person=3|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	16	compound:lvc	_	_
+18	açıkladı	açıkla	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+19	.	.	PUNCT	Stop	_	18	punct	_	SpacesAfter=\n
+
+# item = complex-10
+# text = Fransa'da oy verme geleneksel olarak bir düşük teknoloji deneyimidir: seçmenler bir kabinde yalnız kalırlar. Seçtikleri adayı gösteren önceden basılmış bir kağıt parçasını bir zarfa koyarlar.
+1	Fransa'da	Fransa	PROPN	Place	Case=Loc|Number=Sing|Person=3	3	obl	_	_
+2	oy	oy	NOUN	_	Case=Acc|Number=Sing|Person=3	3	obj	_	_
+3	verme	ver	VERB	Vnoun	Case=Nom|Number=Sing|Person=3|Polarity=Pos|VerbForm=Vnoun	9	nsubj	_	_
+4	geleneksel	geleneksel	ADJ	Adj	_	9	advcl	_	_
+5	olarak	ol	AUX	Conv	Polarity=Pos|VerbForm=Conv	4	aux	_	_
+6	bir	bir	DET	Indef	_	9	det	_	_
+7	düşük	düşük	ADJ	Adj	_	8	amod	_	_
+8	teknoloji	teknoloji	NOUN	_	Case=Nom|Number=Sing|Person=3	9	nmod:poss	_	_
+9	deneyimidir	deneyim	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	0	root	_	SpaceAfter=No
+10	:	:	PUNCT	Punc	_	9	punct	_	_
+11	seçmenler	seçmen	NOUN	_	Case=Nom|Number=Plur|Person=3	15	nsubj	_	_
+12	bir	bir	DET	Indef	_	13	det	_	_
+13	kabinde	kabin	NOUN	_	Case=Loc|Number=Sing|Person=3	15	obl	_	_
+14	yalnız	yalnız	ADV	_	_	15	advmod	_	_
+15	kalırlar	kal	VERB	_	Aspect=Hab|Number=Plur|Person=3|Polarity=Pos|Tense=Pres	9	conj	_	SpaceAfter=No
+16	.	.	PUNCT	Stop	_	15	punct	_	_
+17	Seçtikleri	seç	VERB	Ptcp	Aspect=Perf|Number[psor]=Plur|Person[psor]=3|Polarity=Pos|Tense=Past|VerbForm=Part	18	acl	_	_
+18	adayı	aday	NOUN	_	Case=Acc|Number=Sing|Person=3	19	obj	_	_
+19	gösteren	göster	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	24	acl	_	_
+20	önceden	önce	NOUN	_	Case=Abl|Number=Sing|Person=3	21	obl	_	_
+21	basılmış	bas	VERB	Ptcp	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Voice=Pass	24	acl	_	_
+22	bir	bir	DET	Indef	_	23	det	_	_
+23	kağıt	kağıt	NOUN	_	Case=Nom|Number=Sing|Person=3	24	nmod:poss	_	_
+24	parçasını	parça	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	27	obj	_	_
+25	bir	bir	DET	Indef	_	26	det	_	_
+26	zarfa	zarf	NOUN	_	Case=Dat|Number=Sing|Person=3	27	obl	_	_
+27	koyarlar	koy	VERB	_	Aspect=Hab|Number=Plur|Person=3|Polarity=Pos|Tense=Pres	9	conj	_	SpaceAfter=No
+28	.	.	PUNCT	Stop	_	27	punct	_	SpacesAfter=\n
+
+# item = complex-11
+# text = Aslan sürüleri otuz civarında dişi ve yavruyla birlikte bir ila üç arasında değişen yetişkin akraba erkekten oluşur.
+1	Aslan	Aslan	NOUN	_	Case=Nom|Number=Sing|Person=3	2	nmod:poss	_	_
+2	sürüleri	sürü	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	17	nsubj	_	_
+3	otuz	otuz	NUM	NNum	Case=Nom|Number=Sing|NumType=Card|Person=3	4	nummod	_	_
+4	civarında	civar	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	obl	_	_
+5	dişi	dişi	NOUN	_	Case=Nom|Number=Sing|Person=3	12	obl	_	_
+6	ve	ve	CCONJ	_	_	7	cc	_	_
+7	yavruyla	yavru	NOUN	_	Case=Ins|Number=Sing|Person=3	5	conj	_	_
+8	birlikte	birlikte	ADP	PCIns	_	5	case	_	_
+9	bir	bir	NUM	ANum	NumType=Card	12	nummod	_	_
+10	ila	ila	CCONJ	_	_	11	cc	_	_
+11	üç	üç	NUM	ANum	NumType=Card	9	conj	_	_
+12	arasında	ara	NOUN	_	Case=Loc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	obl	_	_
+13	değişen	değiş	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	15	acl	_	_
+14	yetişkin	yetişkin	ADJ	Adj	_	15	amod	_	_
+15	akraba	akraba	NOUN	_	Case=Nom|Number=Sing|Person=3	17	nsubj	_	_
+16	erkekten	erkek	NOUN	_	Case=Abl|Number=Sing|Person=3	17	obl	_	_
+17	oluşur	oluş	VERB	_	Aspect=Hab|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	Stop	_	17	punct	_	SpacesAfter=\n
+
+# item = complex-12
+# text = Bugün hala üretilmekte fakat daha da önemlisi en-boy oranını, dijital kamera görüntü sensörü formatlarından alıyor.
+1	Bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	3	obl	_	_
+2	hala	hala	ADV	_	_	3	advmod	_	_
+3	üretilmekte	üret	VERB	_	Aspect=Prog|Number=Sing|Person=3|Polarity=Pos|Tense=Pres|Voice=Pass	0	root	_	_
+4	fakat	fakat	CCONJ	_	_	18	cc	_	_
+5	daha	daha	ADV	_	_	7	advmod	_	_
+6	da	da	PART	Emph	_	5	advmod:emph	_	_
+7	önemlisi	önemli	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	18	nsubj	_	_
+8	en	en	ADV	_	_	7	advmod	_	SpaceAfter=No
+9	-	-	PUNCT	Punc	_	11	punct	_	SpaceAfter=No
+10	boy	boy	NOUN	_	Case=Nom|Number=Sing|Person=3	11	nmod:poss	_	_
+11	oranını	oran	NOUN	_	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	18	obj	_	SpaceAfter=No
+12	,	,	PUNCT	Comma	_	18	punct	_	_
+13	dijital	dijital	ADJ	Adj	_	16	amod	_	_
+14	kamera	kamera	NOUN	_	Case=Nom|Number=Sing|Person=3	16	nmod:poss	_	_
+15	görüntü	görüntü	NOUN	_	Case=Nom|Number=Sing|Person=3	16	nmod:poss	_	_
+16	sensörü	sensör	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	17	nmod:poss	_	_
+17	formatlarından	format	NOUN	_	Case=Abl|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	18	obl	_	_
+18	alıyor	al	VERB	_	Aspect=Imp|Number=Sing|Person=3|Polarity=Pos|Tense=Pres	3	conj	_	SpaceAfter=No
+19	.	.	PUNCT	Stop	_	18	punct	_	SpacesAfter=\n
+
+# item = complex-13
+# text = Zamanı, bugün üzerinden, gelecekten geçmişe, uzanan olaylar serisi olarak deneyimliyoruz.
+1	Zamanı	zaman	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	obj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	13	punct	_	_
+3	bugün	bugün	NOUN	_	Case=Nom|Number=Sing|Person=3	4	nmod:poss	_	_
+4	üzerinden	Üzer	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	obl	_	SpaceAfter=No
+5	,	,	PUNCT	Comma	_	7	punct	_	_
+6	gelecekten	gelecek	NOUN	_	Case=Abl|Number=Sing|Person=3	7	obl	_	_
+7	geçmişe	geçmiş	NOUN	_	Case=Dat|Number=Sing|Person=3	13	obl	_	SpaceAfter=No
+8	,	,	PUNCT	Comma	_	10	punct	_	_
+9	uzanan	uza	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part|Voice=Pass	10	acl	_	_
+10	olaylar	olay	NOUN	_	Case=Nom|Number=Plur|Person=3	11	nmod:poss	_	_
+11	serisi	seri	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	13	advcl	_	_
+12	olarak	ol	AUX	Conv	Polarity=Pos|VerbForm=Conv	11	aux	_	_
+13	deneyimliyoruz	deneyimle	VERB	_	Aspect=Imp|Number=Plur|Person=1|Polarity=Pos|Tense=Pres	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	Stop	_	13	punct	_	SpacesAfter=\n
+
+# item = complex-14
+# text = Orta şiddette bir deprem Pazartesi 22:08'de Batı Montana'yı salladı.
+1	Orta	orta	ADJ	Adj	_	2	amod	_	_
+2	şiddette	şiddet	NOUN	_	Case=Loc|Number=Sing|Person=3	10	obl	_	_
+3	bir	bir	DET	Indef	_	4	det	_	_
+4	deprem	deprem	NOUN	_	Case=Nom|Number=Sing|Person=3	10	nsubj	_	_
+5	Pazartesi	pazartesi	NOUN	_	Case=Nom|Number=Sing|Person=3	10	obl	_	_
+6	22	22	NUM	ANum	NumType=Card	7	nummod	_	SpaceAfter=No
+7	:08'de	:08	NOUN	_	Case=Loc|Number=Sing|Person=3	10	obl	_	_
+8	Batı	Bati	PROPN	Adj	Case=Nom|Number=Sing|Person=3	10	obj	_	_
+9	Montana'yı	Montana	PROPN	Place	Case=Acc|Number=Sing|Person=3	8	flat	_	_
+10	salladı	salla	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	Stop	_	10	punct	_	SpacesAfter=\n
+
+# item = complex-15
+# text = Kuzeyde ve kolayca ulaşılabilecek mesafede romantik ve büyüleyici Sintra kasabası vardır ve Lord Byron tarafından ihtişamına olan övgüsünün kaydedilmesinin ardından yabancılar tarafından ünlenmiştir.
+1	Kuzeyde	kuzey	NOUN	_	Case=Loc|Number=Sing|Person=3	4	obl	_	_
+2	ve	ve	CCONJ	_	_	5	cc	_	_
+3	kolayca	kolayca	ADV	_	_	4	advmod	_	_
+4	ulaşılabilecek	ulaş	VERB	Ptcp	_	5	acl	_	_
+5	mesafede	mesafe	NOUN	_	Case=Loc|Number=Sing|Person=3	11	obl	_	_
+6	romantik	romantik	ADJ	Adj	_	10	amod	_	_
+7	ve	ve	CCONJ	_	_	8	cc	_	_
+8	büyüleyici	büyüleyici	ADJ	Adj	_	6	conj	_	_
+9	Sintra	Sintra	PROPN	_	Case=Nom|Number=Sing|Person=3	10	nmod:poss	_	_
+10	kasabası	kasaba	NOUN	_	Case=Nom|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	11	nsubj	_	_
+11-12	vardır	_	_	_	_	_	_	_	_
+11	var	var	NOUN	Exist	Case=Nom|Number=Sing|Person=3|Polarity=Pos	0	root	_	_
+12	dır	i	AUX	Zero	Aspect=Perf|Mood=Gen|Number=Sing|Person=3|Tense=Pres	11	cop	_	_
+13	ve	ve	CCONJ	_	_	24	cc	_	_
+14	Lord	Lord	PROPN	_	Case=Nom|Number=Sing|Person=3	16	nmod:poss	_	_
+15	Byron	Byron	PROPN	_	Case=Nom|Number=Sing|Person=3	14	flat	_	_
+16	tarafından	taraf	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	18	obl	_	_
+17	ihtişamına	ihtişam	NOUN	_	Case=Dat|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	18	obl	_	_
+18	olan	ol	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part	19	acl	_	_
+19	övgüsünün	övgü	NOUN	_	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	20	nsubj	_	_
+20	kaydedilmesinin	kaydet	VERB	Vnoun	Case=Gen|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	21	nmod:poss	_	_
+21	ardından	art	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	24	obl	_	_
+22	yabancılar	yabancı	NOUN	_	Case=Nom|Number=Plur|Person=3	23	nmod:poss	_	_
+23	tarafından	taraf	NOUN	_	Case=Abl|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3	24	obl	_	_
+24	ünlenmiştir	ünle	VERB	_	Evident=Nfh|Number=Sing|Person=3|Polarity=Pos|Tense=Past|Voice=Pass	11	conj	_	SpaceAfter=No
+25	.	.	PUNCT	Stop	_	24	punct	_	SpacesAfter=\n
+
+# item = complex-16
+# text = Türkiye, ele geçirilen İŞİD savaşçılarının korunmasını da üstenecektir, diye demeç verdi, ancak Avrupa ülkeleri onların geri gönderilmesini reddetti.
+1	Türkiye	Türkiye	PROPN	Place	Case=Nom|Number=Sing|Person=3	12	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	Comma	_	12	punct	_	_
+3	ele	el	NOUN	_	Case=Dat|Number=Sing|Person=3	6	acl	_	_
+4	geçirilen	geçir	VERB	Ptcp	Polarity=Pos|Tense=Pres|VerbForm=Part|Voice=Pass	3	compound	_	_
+5	İŞİD	İŞİD	PROPN	_	Case=Nom|Number=Sing|Person=3	6	nmod:poss	_	_
+6	savaşçılarının	savaşçı	NOUN	_	Case=Gen|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	7	nsubj	_	_
+7	korunmasını	koru	VERB	Vnoun	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	9	obj	_	_
+8	da	da	PART	Emph	_	7	advmod:emph	_	_
+9	üstenecektir	üste	VERB	_	Aspect=Prosp|Number=Sing|Person=3|Polarity=Pos|Tense=Fut|Voice=Pass	12	advcl	_	SpaceAfter=No
+10	,	,	PUNCT	Comma	_	9	punct	_	_
+11	diye	diye	ADP	PCNom	_	9	case	_	_
+12	demeç	demeç	NOUN	_	Case=Nom|Number=Sing|Person=3	0	root	_	_
+13	verdi	ver	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	12	compound	_	SpaceAfter=No
+14	,	,	PUNCT	Comma	_	21	punct	_	_
+15	ancak	ancak	CCONJ	_	_	21	cc	_	_
+16	Avrupa	Avrupa	PROPN	Place	Case=Nom|Number=Sing|Person=3	17	nmod:poss	_	_
+17	ülkeleri	ülke	NOUN	_	Case=Nom|Number=Plur|Number[psor]=Sing|Person=3|Person[psor]=3	21	nsubj	_	_
+18	onların	o	PRON	Pers	Case=Gen|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	_
+19	geri	geri	ADV	_	_	21	ccomp	_	_
+20	gönderilmesini	gönder	VERB	Vnoun	Case=Acc|Number=Sing|Number[psor]=Sing|Person=3|Person[psor]=3|Polarity=Pos|VerbForm=Vnoun|Voice=Pass	19	compound	_	_
+21	reddetti	reddet	VERB	_	Aspect=Perf|Evident=Fh|Number=Sing|Person=3|Polarity=Pos|Tense=Past	12	conj	_	SpaceAfter=No
+22	.	.	PUNCT	Stop	_	21	punct	_	SpaceAfter=No
+

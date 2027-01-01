@@ -1,0 +1,5 @@
+# Optional. The language, the dictionary tools, the translator and the benchmark need only Python 3.11.
+numpy            # read the signs back from an image (tests/test_script.py)
+pillow           # the same, and PNG files
+fonttools        # build and test the font
+matplotlib       # benchmarks/scripts/plot.py

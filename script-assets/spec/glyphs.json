@@ -1,0 +1,872 @@
+{
+ "nombre": "Escritura en columnas",
+ "version": "2.0",
+ "fecha": "2027-01-01",
+ "nota": "Fuente de verdad de la geometria. Unidad u = grosor del trazo. Eje x a la derecha, y hacia abajo. Cada trazo va en orden de escritura: M x y (apoyar), L x y (recta), A cx cy grados (arco desde el punto actual, positivo = sentido horario). Puntas y uniones redondas. 'relleno' = cuadrados llenos [x, y, ancho, alto].",
+ "metrica": {
+  "trazo": 1,
+  "ancho_eje": 3,
+  "alto_eje": 6.75,
+  "zona_consonante": [
+   0,
+   3
+  ],
+  "zona_vocal": [
+   4.75,
+   6.75
+  ],
+  "eje_mates": 3.375,
+  "hueco_silabas": 1.5,
+  "hueco_palabras": 3.25,
+  "paso_linea": 11,
+  "escala_menor": 0.62,
+  "amplia": {
+   "hueco_silabas": 2.5,
+   "hueco_palabras": 6,
+   "paso_linea": 13
+  }
+ },
+ "consonantes": {
+  "p": {
+   "apodo": "portal",
+   "trazos": [
+    "M 0 3 L 0 0 L 3 0 L 3 3"
+   ]
+  },
+  "t": {
+   "apodo": "martillo",
+   "trazos": [
+    "M 0 0 L 3 0",
+    "M 1.5 0 L 1.5 3"
+   ]
+  },
+  "k": {
+   "apodo": "cuña",
+   "trazos": [
+    "M 0 0 L 1.5 3 L 3 0"
+   ]
+  },
+  "b": {
+   "apodo": "portal cerrado",
+   "trazos": [
+    "M 0 3 L 0 0 L 3 0 L 3 3 L 0 3"
+   ]
+  },
+  "d": {
+   "apodo": "martillo con base",
+   "trazos": [
+    "M 0 0 L 3 0",
+    "M 1.5 0 L 1.5 3",
+    "M 0 3 L 3 3"
+   ]
+  },
+  "g": {
+   "apodo": "cuña cerrada",
+   "trazos": [
+    "M 0 0 L 1.5 3 L 3 0 L 0 0"
+   ]
+  },
+  "m": {
+   "apodo": "rieles",
+   "trazos": [
+    "M 0 0.25 L 3 0.25",
+    "M 0 2.75 L 3 2.75"
+   ]
+  },
+  "n": {
+   "apodo": "cruce",
+   "trazos": [
+    "M 0 0 L 3 3",
+    "M 3 0 L 0 3"
+   ]
+  },
+  "l": {
+   "apodo": "poste",
+   "trazos": [
+    "M 1.5 0 L 1.5 3"
+   ]
+  },
+  "j": {
+   "apodo": "escuadra alta",
+   "trazos": [
+    "M 0 0 L 0 3 L 3 3"
+   ]
+  },
+  "w": {
+   "apodo": "onda alta",
+   "trazos": [
+    "M 0 1.8 L 0 1.25 A 0.75 1.25 180 L 1.5 1.75 A 2.25 1.75 -180 L 3 1.2"
+   ]
+  },
+  "h": {
+   "apodo": "raya",
+   "trazos": [
+    "M 0 1.5 L 3 1.5"
+   ]
+  },
+  "c": {
+   "apodo": "arco",
+   "trazos": [
+    "M 2.561 0.439 A 1.5 1.5 -270"
+   ]
+  },
+  "s": {
+   "apodo": "rombo",
+   "trazos": [
+    "M 1.5 0 L 0 1.5 L 1.5 3 L 3 1.5 L 1.5 0"
+   ]
+  }
+ },
+ "vocales": {
+  "i": {
+   "apodo": "escuadra",
+   "trazos": [
+    "M 0 4.75 L 0 6.75 L 3 6.75"
+   ]
+  },
+  "e": {
+   "apodo": "horquilla",
+   "trazos": [
+    "M 3 4.75 L 0 4.75 L 0 6.75 L 3 6.75"
+   ]
+  },
+  "a": {
+   "apodo": "rampa",
+   "trazos": [
+    "M 3 4.75 L 0 6.75"
+   ]
+  },
+  "o": {
+   "apodo": "lazo",
+   "trazos": [
+    "M 0 6.75 L 2 6.75 A 2 5.75 -360"
+   ]
+  },
+  "u": {
+   "apodo": "onda",
+   "trazos": [
+    "M 0 6.05 L 0 5.5 A 0.75 5.5 180 L 1.5 6 A 2.25 6 -180 L 3 5.45"
+   ]
+  },
+  "ai": {
+   "apodo": "rampa con base",
+   "trazos": [
+    "M 3 4.75 L 0 6.75 L 3 6.75"
+   ]
+  },
+  "au": {
+   "apodo": "rampa con techo",
+   "trazos": [
+    "M 0 4.75 L 3 4.75 L 0 6.75"
+   ]
+  },
+  "oi": {
+   "apodo": "poste y aro",
+   "trazos": [
+    "M 0 4.75 L 0 6.75",
+    "M 3 5.75 A 2 5.75 360"
+   ]
+  }
+ },
+ "digitos": {
+  "0": {
+   "apodo": "anillo alto",
+   "trazos": [
+    "M 1.5 0 A 1.5 1.5 -90 L 0 5.25 A 1.5 5.25 -180 L 3 1.5 A 1.5 1.5 -90"
+   ]
+  },
+  "1": {
+   "apodo": "poste cruzado",
+   "trazos": [
+    "M 1.9 0 L 1.9 6.75",
+    "M 0 5.5 L 3 4"
+   ]
+  },
+  "2": {
+   "apodo": "ángulo",
+   "trazos": [
+    "M 3 0 L 0 6.75 L 3 6.75"
+   ]
+  },
+  "3": {
+   "apodo": "quebrado",
+   "trazos": [
+    "M 0 0 L 3 0 L 0 4 L 3 4 L 3 6.75"
+   ]
+  },
+  "4": {
+   "apodo": "silla",
+   "trazos": [
+    "M 0 0 L 0 6.75",
+    "M 0 3.25 L 3 3.25 L 3 6.75"
+   ]
+  },
+  "5": {
+   "apodo": "escalón",
+   "trazos": [
+    "M 0 0 L 0 3.25 L 3 3.25 L 3 6.75 L 0 6.75"
+   ]
+  },
+  "6": {
+   "apodo": "bandera",
+   "trazos": [
+    "M 0 6.75 L 0 0 L 3 1.7 L 0 3.4"
+   ]
+  },
+  "7": {
+   "apodo": "escuadra colgada",
+   "trazos": [
+    "M 3 0 L 0 0 L 0 6.75"
+   ]
+  },
+  "8": {
+   "apodo": "rama",
+   "trazos": [
+    "M 0 0 L 0 6.75",
+    "M 0 1.75 L 3 4"
+   ]
+  },
+  "9": {
+   "apodo": "gancho",
+   "trazos": [
+    "M 3 3 L 3 1.5 A 1.5 1.5 -180 L 0 6.75"
+   ]
+  }
+ },
+ "puntuacion": {
+  ",": {
+   "nombre": "pausa",
+   "relleno": [
+    [
+     -0.5,
+     2.575,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  ".": {
+   "nombre": "cierre de oracion",
+   "relleno": [
+    [
+     -0.5,
+     1.0,
+     1.6,
+     1.6
+    ],
+    [
+     -0.5,
+     4.65,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "?": {
+   "nombre": "cierre de pregunta",
+   "trazos": [
+    "M 1 0 A 1 1 -360"
+   ],
+   "relleno": [
+    [
+     0.2,
+     4.65,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "!": {
+   "nombre": "cierre fuerte",
+   "trazos": [
+    "M 0.3 0 L 0.3 3"
+   ],
+   "relleno": [
+    [
+     -0.5,
+     4.65,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  ":": {
+   "nombre": "anuncio",
+   "trazos": [
+    "M 2.4 3.375 L 4.8 3.375"
+   ],
+   "relleno": [
+    [
+     -0.5,
+     2.575,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "…": {
+   "nombre": "omision",
+   "relleno": [
+    [
+     -0.5,
+     2.575,
+     1.6,
+     1.6
+    ],
+    [
+     1.9,
+     2.575,
+     1.6,
+     1.6
+    ],
+    [
+     4.3,
+     2.575,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "«": {
+   "nombre": "abre cita",
+   "trazos": [
+    "M 1.5 0 L 0 0 L 0 2.5"
+   ]
+  },
+  "»": {
+   "nombre": "cierra cita",
+   "trazos": [
+    "M 1.5 4.25 L 1.5 6.75 L 0 6.75"
+   ]
+  },
+  "(": {
+   "nombre": "abre parentesis",
+   "trazos": [
+    "M 1.2 0 A 5.95 3.375 -70.8"
+   ]
+  },
+  ")": {
+   "nombre": "cierra parentesis",
+   "trazos": [
+    "M 0 0 A -4.75 3.375 70.8"
+   ]
+  },
+  "'": {
+   "nombre": "corte: abreviatura o variable",
+   "trazos": [
+    "M 0 0 L 0 1.6"
+   ]
+  },
+  "nom": {
+   "nombre": "marca de nombre",
+   "trazos": [
+    "M 0 0 L 0 6.75"
+   ]
+  },
+  "-": {
+   "nombre": "guion: une las palabras de un compuesto",
+   "trazos": [
+    "M 0 3.375 L 1 3.375"
+   ]
+  }
+ },
+ "signos": {
+  "decimal": {
+   "u": "002E",
+   "trazos": [
+    "M 0 4.9 L 0 6.75"
+   ]
+  },
+  "+": {
+   "u": "002B",
+   "latex": "+",
+   "trazos": [
+    "M 0 3.375 L 3 3.375",
+    "M 1.5 1.875 L 1.5 4.875"
+   ]
+  },
+  "−": {
+   "u": "2212",
+   "latex": "-",
+   "trazos": [
+    "M 0 3.375 L 3 3.375"
+   ]
+  },
+  "×": {
+   "u": "00D7",
+   "latex": "\\times",
+   "trazos": [
+    "M 0.3 2.175 L 2.7 4.575",
+    "M 2.7 2.175 L 0.3 4.575"
+   ]
+  },
+  "÷": {
+   "u": "00F7",
+   "latex": "\\div",
+   "trazos": [
+    "M 0 3.375 L 3 3.375"
+   ],
+   "relleno": [
+    [
+     0.9,
+     0.9,
+     1.2,
+     1.2
+    ],
+    [
+     0.9,
+     4.65,
+     1.2,
+     1.2
+    ]
+   ]
+  },
+  "±": {
+   "u": "00B1",
+   "latex": "\\pm",
+   "trazos": [
+    "M 0 2.6 L 3 2.6",
+    "M 1.5 1.1 L 1.5 4.1",
+    "M 0 5.9 L 3 5.9"
+   ]
+  },
+  "%": {
+   "u": "0025",
+   "latex": "\\%",
+   "trazos": [
+    "M 3 0.6 L 0 6.15"
+   ],
+   "relleno": [
+    [
+     -0.5,
+     0.6,
+     1.6,
+     1.6
+    ],
+    [
+     1.9,
+     4.55,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "=": {
+   "u": "003D",
+   "latex": "=",
+   "trazos": [
+    "M 0 2.45 L 3 2.45",
+    "M 0 4.3 L 3 4.3"
+   ]
+  },
+  "≠": {
+   "u": "2260",
+   "latex": "\\neq",
+   "trazos": [
+    "M 0 2.45 L 3 2.45",
+    "M 0 4.3 L 3 4.3",
+    "M 2.5 0.9 L 0.5 5.85"
+   ]
+  },
+  "≈": {
+   "u": "2248",
+   "latex": "\\approx",
+   "trazos": [
+    "M 0 2.5 A 0.75 2.5 180 A 2.25 2.5 -180",
+    "M 0 4.75 A 0.75 4.75 180 A 2.25 4.75 -180"
+   ]
+  },
+  "≡": {
+   "u": "2261",
+   "latex": "\\equiv",
+   "trazos": [
+    "M 0 1.475 L 3 1.475",
+    "M 0 3.375 L 3 3.375",
+    "M 0 5.275 L 3 5.275"
+   ]
+  },
+  "<": {
+   "u": "003C",
+   "latex": "<",
+   "trazos": [
+    "M 3 1.575 L 0 3.375 L 3 5.175"
+   ]
+  },
+  ">": {
+   "u": "003E",
+   "latex": ">",
+   "trazos": [
+    "M 0 1.575 L 3 3.375 L 0 5.175"
+   ]
+  },
+  "≤": {
+   "u": "2264",
+   "latex": "\\leq",
+   "trazos": [
+    "M 3 0.8 L 0 2.5 L 3 4.2",
+    "M 0 5.95 L 3 5.95"
+   ]
+  },
+  "≥": {
+   "u": "2265",
+   "latex": "\\geq",
+   "trazos": [
+    "M 0 0.8 L 3 2.5 L 0 4.2",
+    "M 0 5.95 L 3 5.95"
+   ]
+  },
+  "∝": {
+   "u": "221D",
+   "latex": "\\propto",
+   "trazos": [
+    "M 3.6 2.1 L 2.9 2.1 L 1.9 3.9 A 1.25 3.375 250",
+    "M 3.6 4.65 L 2.9 4.65 L 1.9 2.85"
+   ]
+  },
+  "∞": {
+   "u": "221E",
+   "latex": "\\infty",
+   "trazos": [
+    "M 2.5 3.375 A 1.25 3.375 360 A 3.75 3.375 -360"
+   ]
+  },
+  "∈": {
+   "u": "2208",
+   "latex": "\\in",
+   "trazos": [
+    "M 3 1.5 L 1.875 1.5 A 1.875 3.375 -180 L 3 5.25",
+    "M 0 3.375 L 2.8 3.375"
+   ]
+  },
+  "∉": {
+   "u": "2209",
+   "latex": "\\notin",
+   "trazos": [
+    "M 3 1.5 L 1.875 1.5 A 1.875 3.375 -180 L 3 5.25",
+    "M 0 3.375 L 2.8 3.375",
+    "M 2.9 0.4 L 0.5 6.35"
+   ]
+  },
+  "⊂": {
+   "u": "2282",
+   "latex": "\\subset",
+   "trazos": [
+    "M 3 1.5 L 1.875 1.5 A 1.875 3.375 -180 L 3 5.25"
+   ]
+  },
+  "⊆": {
+   "u": "2286",
+   "latex": "\\subseteq",
+   "trazos": [
+    "M 3 0.8 L 1.5 0.8 A 1.5 2.3 -180 L 3 3.8",
+    "M 0 5.75 L 3 5.75"
+   ]
+  },
+  "∪": {
+   "u": "222A",
+   "latex": "\\cup",
+   "trazos": [
+    "M 0 1.5 L 0 3.75 A 1.5 3.75 -180 L 3 1.5"
+   ]
+  },
+  "∩": {
+   "u": "2229",
+   "latex": "\\cap",
+   "trazos": [
+    "M 0 5.25 L 0 3 A 1.5 3 180 L 3 5.25"
+   ]
+  },
+  "∅": {
+   "u": "2205",
+   "latex": "\\emptyset",
+   "trazos": [
+    "M 1.75 1.625 A 1.75 3.375 -360",
+    "M 3.6 1.1 L -0.1 5.65"
+   ]
+  },
+  "¬": {
+   "u": "00AC",
+   "latex": "\\neg",
+   "trazos": [
+    "M 0 2.6 L 3 2.6 L 3 4.6"
+   ]
+  },
+  "∧": {
+   "u": "2227",
+   "latex": "\\land",
+   "trazos": [
+    "M 0 5.1 L 1.5 1.65 L 3 5.1"
+   ]
+  },
+  "∨": {
+   "u": "2228",
+   "latex": "\\lor",
+   "trazos": [
+    "M 0 1.65 L 1.5 5.1 L 3 1.65"
+   ]
+  },
+  "∀": {
+   "u": "2200",
+   "latex": "\\forall",
+   "trazos": [
+    "M 0 0 L 1.75 6.75 L 3.5 0",
+    "M 0.6 2.3 L 2.9 2.3"
+   ]
+  },
+  "∃": {
+   "u": "2203",
+   "latex": "\\exists",
+   "trazos": [
+    "M 0 0 L 3 0 L 3 6.75 L 0 6.75",
+    "M 0.4 3.375 L 3 3.375"
+   ]
+  },
+  "→": {
+   "u": "2192",
+   "latex": "\\to",
+   "trazos": [
+    "M 0 3.375 L 4.2 3.375",
+    "M 2.7 1.875 L 4.2 3.375 L 2.7 4.875"
+   ]
+  },
+  "↔": {
+   "u": "2194",
+   "latex": "\\leftrightarrow",
+   "trazos": [
+    "M 0 3.375 L 5 3.375",
+    "M 1.5 1.875 L 0 3.375 L 1.5 4.875",
+    "M 3.5 1.875 L 5 3.375 L 3.5 4.875"
+   ]
+  },
+  "⇌": {
+   "u": "21CC",
+   "latex": "\\rightleftharpoons",
+   "trazos": [
+    "M 0 2.4 L 5 2.4 L 3.5 0.9",
+    "M 5 4.35 L 0 4.35 L 1.5 5.85"
+   ]
+  },
+  "⇒": {
+   "u": "21D2",
+   "latex": "\\Rightarrow",
+   "trazos": [
+    "M 0 2.4 L 3.6 2.4",
+    "M 0 4.35 L 3.6 4.35",
+    "M 2.6 0.9 L 5 3.375 L 2.6 5.85"
+   ]
+  },
+  "⇔": {
+   "u": "21D4",
+   "latex": "\\Leftrightarrow",
+   "trazos": [
+    "M 1.4 2.4 L 5 2.4",
+    "M 1.4 4.35 L 5 4.35",
+    "M 2.4 0.9 L 0 3.375 L 2.4 5.85",
+    "M 4 0.9 L 6.4 3.375 L 4 5.85"
+   ]
+  },
+  "↑": {
+   "u": "2191",
+   "latex": "\\uparrow",
+   "trazos": [
+    "M 1.5 6.2 L 1.5 0.6",
+    "M 0 2.1 L 1.5 0.6 L 3 2.1"
+   ]
+  },
+  "↓": {
+   "u": "2193",
+   "latex": "\\downarrow",
+   "trazos": [
+    "M 1.5 0.6 L 1.5 6.2",
+    "M 0 4.7 L 1.5 6.2 L 3 4.7"
+   ]
+  },
+  "∂": {
+   "u": "2202",
+   "latex": "\\partial",
+   "trazos": [
+    "M 0.45 1 A 1.5 2 125 L 3 5.25 A 1.5 5.25 360"
+   ]
+  },
+  "∇": {
+   "u": "2207",
+   "latex": "\\nabla",
+   "trazos": [
+    "M 0 0.4 L 3.6 0.4 L 1.8 6.35 L 0 0.4"
+   ]
+  },
+  "Δ": {
+   "u": "0394",
+   "latex": "\\Delta",
+   "trazos": [
+    "M 1.8 0.4 L 3.6 6.35 L 0 6.35 L 1.8 0.4"
+   ]
+  },
+  "d": {
+   "u": "2146",
+   "latex": "\\mathrm{d}",
+   "nombre": "diferencial",
+   "trazos": [
+    "M 1.4 3.55 L 2.8 6.75 L 0 6.75 L 1.4 3.55"
+   ]
+  },
+  "∫": {
+   "u": "222B",
+   "latex": "\\int",
+   "trazos": [
+    "M 3.2 -0.6 A 2.35 -0.6 -180 L 1.5 7.35 A 0.65 7.35 180"
+   ]
+  },
+  "∑": {
+   "u": "2211",
+   "latex": "\\sum",
+   "trazos": [
+    "M 3.6 -0.4 L 0 -0.4 L 2.2 3.375 L 0 7.15 L 3.6 7.15"
+   ]
+  },
+  "∏": {
+   "u": "220F",
+   "latex": "\\prod",
+   "trazos": [
+    "M 0 7.15 L 0 -0.4 L 3.4 -0.4 L 3.4 7.15"
+   ]
+  },
+  "⇥": {
+   "u": "21E5",
+   "latex": "\\lim",
+   "nombre": "limite",
+   "trazos": [
+    "M 0 3.375 L 3.4 3.375",
+    "M 2.1 2.075 L 3.4 3.375 L 2.1 4.675",
+    "M 5 1.6 L 5 5.15"
+   ]
+  },
+  "|": {
+   "u": "007C",
+   "latex": "\\mid",
+   "trazos": [
+    "M 0 -0.3 L 0 7.05"
+   ]
+  },
+  "°": {
+   "u": "00B0",
+   "latex": "^\\circ",
+   "trazos": [
+    "M 0.8 0 A 0.8 0.8 -360"
+   ]
+  },
+  "[": {
+   "u": "005B",
+   "latex": "[",
+   "trazos": [
+    "M 1.2 -0.3 L 0 -0.3 L 0 7.05 L 1.2 7.05"
+   ]
+  },
+  "]": {
+   "u": "005D",
+   "latex": "]",
+   "trazos": [
+    "M 0 -0.3 L 1.2 -0.3 L 1.2 7.05 L 0 7.05"
+   ]
+  },
+  "{": {
+   "u": "007B",
+   "latex": "\\{",
+   "trazos": [
+    "M 1.6 -0.3 L 0.9 0.4 L 0.9 2.5 L 0 3.375 L 0.9 4.25 L 0.9 6.35 L 1.6 7.05"
+   ]
+  },
+  "}": {
+   "u": "007D",
+   "latex": "\\}",
+   "trazos": [
+    "M 0 -0.3 L 0.7 0.4 L 0.7 2.5 L 1.6 3.375 L 0.7 4.25 L 0.7 6.35 L 0 7.05"
+   ]
+  }
+ },
+ "estados": {
+  "s": {
+   "nombre": "solido",
+   "trazos": [
+    "M 0 3.75 L 3 3.75 L 3 6.75 L 0 6.75 L 0 3.75"
+   ]
+  },
+  "l": {
+   "nombre": "liquido",
+   "trazos": [
+    "M 0 4.5 A 0.75 4.5 180 A 2.25 4.5 -180",
+    "M 0 6.75 L 3 6.75"
+   ]
+  },
+  "g": {
+   "nombre": "gas",
+   "relleno": [
+    [
+     0.7,
+     2.9,
+     1.6,
+     1.6
+    ],
+    [
+     -0.5,
+     5.65,
+     1.6,
+     1.6
+    ],
+    [
+     1.9,
+     5.65,
+     1.6,
+     1.6
+    ]
+   ]
+  },
+  "aq": {
+   "nombre": "en agua",
+   "trazos": [
+    "M 0 6.1 A 0.75 6.1 180 A 2.25 6.1 -180"
+   ],
+   "relleno": [
+    [
+     0.7,
+     2.4,
+     1.6,
+     1.6
+    ]
+   ]
+  }
+ },
+ "lado": {
+  "hueco": 0.75,
+  "j": {
+   "nombre": "deslizante j: poste arriba",
+   "trazos": [
+    "M 0 0 L 0 2"
+   ]
+  },
+  "w": {
+   "nombre": "deslizante w: raya arriba",
+   "trazos": [
+    "M 0 1 L 1.25 1"
+   ]
+  },
+  "l": {
+   "nombre": "final l: poste abajo",
+   "trazos": [
+    "M 0 4.75 L 0 6.75"
+   ]
+  },
+  "n": {
+   "nombre": "final n: raya abajo",
+   "trazos": [
+    "M 0 5.75 L 1.25 5.75"
+   ]
+  },
+  "k": {
+   "nombre": "final k: gancho abajo",
+   "trazos": [
+    "M 0 4.75 L 1.25 4.75 L 1.25 6.75"
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+item	type	note
+*	rule	Number, gender and articles are added only when the sentence needs them. "He" and "she" are both l- except in descriptions-16, where two people are contrasted.
+*	rule	A shared owner is said once (introductions-19, relationships-09), as in Vietnamese and Esperanto.
+*	gap	The language has no fixed names for weekdays or months. They are said by number: day-week one, month six.
+*	gap	Plants, animals, sports and terms without a root are said with their international name (rose, koala, tennis, telegraph, taxi), adapted as any foreign name.
+greetings-01	paraphrase	No formula for "welcome": "it is good that you come to Tatoeba".
+greetings-02	paraphrase	"Sense of humor" = funniness (property-funny).
+greetings-11	paraphrase	"Cheers" = health, as in Spanish and Esperanto.
+introductions-05	paraphrase	"Atheist" = "I do not believe in God".
+introductions-09	compound	"Hobby" = do-like_v, a compound already used in the earlier corpus.
+introductions-10	compound	"Coin" = metal money.
+basic_needs-06	paraphrase	"Boil" = heat until it becomes gas.
+basic_needs-07	paraphrase	"Fever" = the body is too hot.
+everyday_actions-03	loss	"Usually" = often.
+everyday_actions-09	loss	"Usually" = often.
+everyday_actions-12	loss	"Usually" = often.
+descriptions-04	compound	"Personality" = way-person.
+descriptions-10	paraphrase	"Has a mysterious atmosphere" = "seems to have secrets".
+descriptions-17	loss	"Bark" = shout.
+locations-03	paraphrase	"Stranger" = "person I do not know".
+locations-10	compound	"Theory" = idea-science; "practice" = doing.
+relationships-10	paraphrase	"Ski" = slide on snow.
+relationships-11	loss	"Wife" = spouse; the sex is not said.
+questions-01	loss	"Really smart" = very smart.
+questions-06	paraphrase	"Ever" = at any time.
+questions-17	compound	"Handkerchief" = cloth-nose.
+instructions-04	loss	"Let's consider" = think about.
+instructions-17	form	The dictionary's left_side.
+time-13	paraphrase	"These days" = at these days, with the plural marked because "this day" means today.
+time-14	compound	"Dictionary" = book-word.
+time-19	compound	"Last week" = week-before, on the model of day-before.
+compound-10	paraphrase	"Even though X, Y" = "X, but Y".
+compound-14	compound	"Democracy" = government-community.
+complex-01	paraphrase	"Convicted of attempting to pervert the course of justice" = "the judgment also said he was guilty because he tried to break the way of justice".
+complex-02	paraphrase	"Virtual field trips" = travel by screen; "aquarium" = house of fish; "artifacts" = old things.
+complex-03	paraphrase	"Bipedal specializations" = signs of walking on two legs; "fossils" = stone bones.
+complex-04	loss	"Geography, topography" = the place and the shape of the ground.
+complex-06	compound	"Passport" = paper-country.
+complex-07	loss	"Lucid dreams" = clear dreams, as in the Chinese translation.
+complex-12	paraphrase	"Aspect ratio of image sensor formats" = the kinds of light-sensing surface took its shape. "Inherited" = took.
+complex-14	loss	"Moderate" = middle; "p.m." = at night.
+complex-15	paraphrase	"Romantic and fascinating" = "makes people feel love and much interest".

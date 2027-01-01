@@ -1,0 +1,85 @@
+# id	gloss	source: a number is a Tatoeba sentence, dev or devtest a FLORES-200 one	en	es
+con51	MA write to LO .	3905776	I wrote to him.	Le escribí.
+con52	ME like_v hear TI play table-music .	5781124	I would like to hear you play the piano.	Me gustaría oírte tocar el piano.
+con53	DI want opp-war .	2011285	We want peace.	Queremos la paz.
+con54	" MI person-stupid . " " no , TI no person-stupid . "	3248441	\"I'm an idiot.\" \"No, you're not.\"	\"Soy idiota.\" \"No lo eres.\"
+con55	father LO LA die .	874943	Her father died.	Su padre murió.
+con56	LI at =Berlin .	6149778	He is in Berlin.	Está en Berlín.
+con57	sun LA now rise .	3403445	The sun just came up.	El sol ha apenas salido.
+psn51	MI live at =Yokohama .	256310	I live in Yokohama.	Vivo en Yokohama.
+psn52	MI feel worry with father MO .	318879	I feel uneasy in my father's presence.	Cuando estoy con mi padre no me siento cómodo.
+psn53	father MO LI already live at =Nagoya for year more from ten five .	319368	My father has lived in Nagoya for more than fifteen years.	Mi papá ha vivido en Nagoya durante más de quince años.
+psn54	person no LI know MI =furry .	9696093	No one knows I'm a furry.	Nadie sabe que soy furro.
+psn55	tree this LI old year more from thousand five hundred .	2517193	This tree is over 1,500 years old.	Este árbol tiene más de mil quinientos años.
+psn56	name MO LI =Emily .	2566189	My name is Emily.	Me llamo Emily.
+psn57	mother MO LI stone-light MO .	1012181	My mother is my jewel.	Mi madre es mi joya.
+prg51	MI speak language strange q ?	11940032	Am I talking double Dutch?	¿Acaso estoy hablando chino?
+prg52	TI speak =Dutch q ?	1529595	Do you speak Dutch?	¿Hablas holandés?
+prg53	TI know at language-=France GI no hear property-different of " =the =symmetry " and " =the =asymmetry " q ?	851804	Did you know that, in French, one doesn't hear the difference between \"the symmetry\" and \"the asymmetry\"?	¿Sabías que en francés uno no escucha la diferencia entre \"la simetría\" y \"la asimetría\"?
+prg54	TE want see DO today q ?	5881699	Would you like to see us today?	¿Le gustaría vernos hoy?
+prg55	TE do what ?	1357347	What would you do?	¿Tú qué harías?
+prg56	TE want grain q ?	10054271	Would you like some corn?	¿Querrías maíz?
+prg57	MI can start q ?	2245038	Can I begin?	¿Puedo comenzar?
+ins51	no stop learn-do .	2084633	Don't get out of practice.	No pierdas la práctica.
+ins52	no do thing to other if TI no want LO for self .	430467	Don't do to others that which you would not wish done to yourself.	No le hagas a los demás lo que no te gustaría que te hagan.
+ins53	no rise cat .	282084	Don't pick up the cat.	No cojas el gato.
+ins54	no become angry !	354565	Don't get upset!	¡No te enfades!
+ins55	no worry , MA already fix LO .	1230435	Don't worry, I have already fixed it.	No te preocupes, ya lo he arreglado.
+ins56	no forget again call MO .	318232	Don't fail to call me back.	No te olvides de volver a llamarme.
+ins57	listen this .	1898342	Listen to this.	Escuchá esto.
+nar51	=Tom LA go =Australia before year three .	10270879	It's been three years since Tom went to Australia.	Hace tres años desde que Tom se fue a Australia.
+nar52	only MO LI can do LO . MA do LO by self .	1969220	Only I can do it. I did it alone.	Sólo yo puedo hacerlo. Lo hice solo.
+nar53	this LA hurt much name LO .	899866	Her reputation was hurt a lot by this.	Su reputación se vio muy afectada por esto.
+nar54	LA wake and can speak .	803279	He regained consciousness and was able to talk.	Él recuperó la conciencia y fue capaz de hablar.
+nar55	=Tom LA open eye LO and see =Mary .	1868009	Tom opened his eyes and saw Mary.	Tom abrió los ojos y vio a María.
+nar56	LA speak only if GA speak to LO .	304845	He did not speak unless spoken to.	Él no hablaba a menos que le hablaran.
+nar57	=Mary LA person-love =John through place-learn nth two whole .	501176	Mary was John's girlfriend all through high school.	Mary fue la novia de John durante toda la escuela secundaria.
+des51	war at =Europe LA spread to =Africa .	30016	The war in Europe was carried into Africa.	La guerra europea fue llevada a África.
+des52	time-rest LA now end .	1809	The vacation is over now.	Las vacaciones se acabaron.
+des53	know-live LA strong too for MO .	10064879	The experience was too intense for me.	La experiencia fue demasiado intensa para mí.
+des54	GA draw cloud under roof .	11063611	The ceiling was painted with clouds.	El techo estaba pintado de nubes.
+des55	=penis LI one of part-body male for make child .	402576	The penis is one of the male reproductive organs.	El pene es uno de los órganos reproductores masculinos.
+des56	machine-record this LI no new .	60853	This tape recorder is not new.	Esta grabadora no es nueva.
+des57	week LA bad much .	1522195	It was an awful week.	Fue una semana terrible.
+tec51	at end , after year thousand or even million some , group two LU seem different much so GI no can say GI kind same .	devtest376	Eventually, after thousands or even millions of years, the two populations will look so different that they can't be called the same species.	Finalmente, tras miles o, incluso, millones de años, las dos poblaciones lucirán tan distintas que no será posible catalogarlas como de la misma especie. 
+tec52	=tornado LI hit area small more from wind-bad strong other , but GI can break thing all at way LO .	dev581	Tornadoes strike a small area compared to other violent storms, but they can destroy everything in their path.	Si bien las superficies que azotan los tornados son pequeñas, comparadas con otras tormentas agresivas, pueden destruir todo en su camino.
+tec53	at group-island and water-big TI no always need =yacht .	devtest918	In the archipelagos and lakes you do not necessarily need a yacht.	No siempre se precisa un yate en los archipiélagos y lagos.
+tec54	at =Finland country whole like_v drive ship-small , with ship-small one per person seven or eight .	devtest920	Boating is a national pastime in Finland, with a boat to every seven or eight people.	Navegar constituye una actividad recreativa a nivel nacional en Finlandia, con un bote cada siete u ocho habitantes.
+tec55	person-science insect LI use word " =bug " by mean exact for group insect this .	devtest582	The term bug is used by entomologists in a formal sense for this group of insects.	Los entomólogos emplean el término insecto parásito en un sentido formal para referirse a este grupo de artrópodos.
+tec56	group-two LI maybe think grow child LI no good for self or child .	devtest588	A couple may decide it is not in their best interest, or in the interest of their child, to raise a baby.	Una pareja podría concluir que criar a un bebé no sería lo más conveniente para ellos o para el niño.
+tec57	test of =Hershey and =Chase LA one of sign important most CO =DNA LI material of plan-live .	devtest599	The Hershey and Chase experiment was one of the leading suggestions that DNA was a genetic material.	Uno de los indicadores clave de que el ADN consistía en un material de tipo genético fue el experimento conducido por Hershey y Chase.
+cie51	door hole-mountain all CO GA call " sister seven " closer LI wide =meter hundred to two hundred five ten or more ( foot three hundred two ten eight to eight hundred two ten ) .	devtest158	All of the cave entrances, which were named \"The Seven Sisters\", are at least 100 to 250 meters (328 to 820 feet) in diameter.	El diámetro de todas las entradas a la cueva, conocidas como «Las Siete Hermanas», es de, cuando menos, 100 m a 250 m (328 a 820 pies).
+cie52	from stone-sky two ten four thousand nearly CO GI know LA fall to world , GA prove only three ten four nearly LI from =Mars .	dev154	Out of the approximately 24,000 known meteorites to have fallen to Earth, only about 34 have been verified to be martian in origin.	De los cerca de 24 000 meteoritos que se sabe han impactado sobre la Tierra, se ha corroborado que tan solo 34 son de provienen de Marte.
+cie53	person-science LI guess =Enceladus LI have ground CI move , and LI maybe place-start of ring ice =E =Saturn .	dev116	Scientists have suspected Enceladus as geologically active and a possible source of Saturn's icy E ring.	Los científicos sospechan que Encélado es geológicamente activo y una posible fuente del anillo E de hielo de Saturno.
+cie54	business electricity =Hokuriku LA tell shake-ground LA no have effect , and =reactor number one and two at place-make-electricity =atom =Shika LA stop .	devtest250	Hokuriku Electric Power Co. reported no effects from the earthquake and that the Number 1 and 2 reactors at its Shika nuclear power plant were shut down.	Hokuriku Electric Power Co declaró que el terremoto no ocasionó incidencias y que se cerraron los reactores 1 y 2 de su planta nuclear de Shika.
+cie55	GI believe this LI time nth five CO person LA see material fall to world , and science-material LA prove LI from =Mars .	dev153	This is believed to be the fifth time in history that people have observed what turned out to be chemically confirmed martian material falling to Earth.	Se cree que esta es la quinta oportunidad en la historia en que las personas han podido ver la caída sobre la Tierra de lo que fue químicamente confirmado como material marciano.
+cie56	with tool science important three , ship-moon LA also carry picture of cloth-country =India at side all .	dev242	Besides carrying three important scientific instruments, the lunar probe also carried the image of the Indian national flag, painted on all sides.	Además de tres equipos científicos de gran importancia, la sonda lunar también fue protagonizada por la bandera nacional india, visible en todos los lados.
+cie57	" bone-stone this LI show separate LA happen early much more from thing CO prove of part-material LA guess .	dev143	\"Based on this fossil, that means the split is much earlier than has been anticipated by the molecular evidence.	Basándose en este fósil, puede concluirse que la división ocurrió mucho antes de lo que indica la evidencia molecular.
+soc51	please no do that .	1898274	Please don't do that.	No hagas eso, por favor.
+soc52	=Kate LA go celebrate for see friend LO .	535289	Kate went to the party to see her friends.	Kate fue a la fiesta a juntarse con sus amigos.
+soc53	please change-language word this to language-=Japan .	38544	Please translate this sentence into Japanese.	Por favor, traduzca esta frase al japonés.
+soc54	hey , person beautiful !	13216595	Hello, gorgeous!	¡Hola guapo!
+soc55	thing-give for work LI always good .	1293254	Incentives are always welcome.	Un incentivo es siempre bienvenido.
+soc56	speak slow , please .	514834	Speak slowly, please.	Habla despacio, por favor.
+soc57	say sign-word each of name TO , please .	70363	Spell your name, please.	Por favor, deletree su nombre.
+neg51	TI want true sell =guitar TO q ?	1874048	Do you really want to sell your guitar?	¿Realmente quieres vender tu guitarra?
+neg52	MI agree with plan of TO .	257119	I agree to your proposal.	Estoy de acuerdo con tu propuesta.
+neg53	MI want buy wheel-two new .	269178	I want to buy a new bicycle.	Quiero comprar una bicicleta nueva.
+neg54	time some , property-true-heart LI no give money .	271684	Honesty sometimes doesn't pay.	La honestidad a veces no paga.
+neg55	buy fruit =lemon five and get one more free .	10780857	Buy five lemons and get one more for free.	Compre cinco limones y reciba uno más, gratis.
+neg56	sorry , MI no can agree with TO .	697829	Regrettably, I cannot agree with you.	Lo lamento, pero no puedo estar de acuerdo.
+neg57	MI wear tool-time expensive .	1828570	I am wearing an expensive watch.	Estoy usando un reloj caro.
+emo51	time for start way-god of love LA come .	1539946	It's time to establish the religion of love.	Es hora de establecer la religión del amor.
+emo52	MI love sound of rain CI fall .	2303407	I love the sound of rain falling.	Adoro el sonido de la lluvia.
+emo53	MA person-hurt of love .	11360788	I was a victim of love.	Fui víctima del amor.
+emo54	LI feel happy much .	292096	He feels very happy.	Él se siente muy feliz.
+emo55	why TA worry much ?	10202433	Why were you so worried?	¿Por qué estabas tan preocupado?
+emo56	MI feel tired .	1495914	I feel tired.	Me siento cansado.
+emo57	GI hate rule .	2343786	They hate laws.	Ellos odian las leyes.
+com51	=Tom like_v more clean self under water at morning while =Mary like_v more clean self inside water now before go sleep .	2334926	Tom prefers to take a shower in the morning while Mary prefers to take a bath just before going to bed.	Tom prefiere ducharse en la mañana, mientras que María prefiere tomar un baño justo antes de ir a la cama.
+com52	MA hear GI can stay healthy by avoid eat food CI include thing with name difficult .	953491	I heard that one way to stay healthy is to avoid eating any food with unpronounceable ingredients.	He oído que una manera de estar sano es evitar comer cualquier alimento con ingredientes impronunciables.
+com53	part dust no and =atom no LI can become thing no , but person LI believe die LI make self LI end .	3085296	There is not a grain of dust, not an atom that can become nothing, yet man believes that death is the annihilation of his being.	No hay ni un grano de polvo, ni un átomo que pueda convertirse en nada, sin embargo el hombre cree que la muerte es la aniquilación de su ser.
+com54	LI no true parent two LA search much girl GO .	1730291	It is not true that both of the parents tried hard in search of their daughter.	No es cierto que ambos padres se hayan esforzado por encontrar a su hija.
+com55	then =Boaz LA say to person-serve LO CI lead person-cut-grain , " woman young this LI of who ? "	7965830	Then Boaz said to his servant who was set over the reapers, \"Whose young lady is this?\"	Preguntó Booz al criado que estaba al mando de los segadores: \"¿De quién es esta muchacha?\"
+com56	child new LI part small of dust-star CO god LA push-air from hand . woman CI know hurt of born closer LI have luck , because LA hold star .	3525837	Babies are bits of star-dust blown from the hand of God. Lucky the woman who knows the pangs of birth, for she has held a star.	Los bebés son granos de polvo estelar que sale por la mano de Dios. Feliz de la mujer que conoce el dolor del parto porque ella albergó una estrella.
+com57	play private LI often end equal , and person-play each LI want more from all stop work of opp-friend .	9984701	A draw is the most frequent result of closed matches, in which each player seeks, above all, to restrict the opponent's actions.	Las tablas son el resultado más frecuente de los partidos cerrados, en los que cada jugador busca, sobre todo, restringir las acciones del oponente.

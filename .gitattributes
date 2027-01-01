@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+*.woff2 binary
+tools/translator/kaisu.html linguist-generated
+tools/translator/data.json linguist-generated
+dictionary/dictionary.json linguist-generated
+docs/en/*.md linguist-generated
+docs/es/*.md linguist-generated
+benchmarks/data/** linguist-generated

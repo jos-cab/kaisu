@@ -1,0 +1,78 @@
+level	gloss	es	en	note_es	note_en
+1	yes	sí	yes	Responde a una pregunta con **{q}**.	Answers a question with **{q}**.
+1	no	no	no	También niega: va delante de lo que niega.	It also negates: it goes before what it negates.
+1	hey !	¡hola!	hello!	Sirve para saludar y para llamar la atención.	For greeting and for calling attention.
+1	please	por favor	please	Va al principio o al final.	It goes at the beginning or at the end.
+1	thank !	¡gracias!	thank you!	Es el evento «agradecer».	It is the event “to thank”.
+1	goodbye !	¡adiós!	goodbye!	Palabra suelta: no necesita nada más.	A word on its own: it needs nothing else.
+1	good	bueno, bien	good, well	La misma palabra sirve para las dos cosas.	The same word does both jobs.
+1	water	agua	water	Sin artículo: «agua», «el agua» o «un agua».	No article: “water”, “the water”, “some water”.
+1	food	comida	food	Lleva una *s* dentro: todo es una sola palabra.	It has an inner *s*: it is all one word.
+1	house	casa	house	Una casa o varias: el número se dice solo si importa.	One house or several: number is said only if it matters.
+1	friend	amigo, amiga	friend	No hay género.	There is no gender.
+1	here	aquí	here	La *j* suena como la «i» de «hielo».	*j* sounds like the y in “yes”.
+1	now	ahora	now	Delante de un evento significa «estar haciendo».	Before an event it means “to be doing”.
+1	today	hoy	today	Puede abrir la oración.	It can open a sentence.
+2	day good !	¡Buen día!	Good morning!	«Día bueno»: lo que describe va detrás.	“Day good”: what describes goes behind.
+2	night good .	Buenas noches.	Good night.	El mismo molde que el anterior.	The same pattern.
+2	thank much !	¡Muchas gracias!	Thank you very much!	El grado va detrás del evento.	The degree goes after the event.
+2	water cold .	agua fría	cold water	Cosa + cualidad.	Thing + quality.
+2	house MO .	mi casa	my house	Dueño = forma en **-o** detrás de la cosa.	Owner = the **-o** form after the thing.
+2	friend good TO .	tu buen amigo	your good friend	Cualidad primero, dueño después.	Quality first, owner next.
+2	book this .	este libro	this book	«Este» también va detrás.	“This” goes behind too.
+2	day three .	tres días	three days	El número va detrás y no hay plural.	The number goes behind and there is no plural.
+2	day nth three .	el tercer día	the third day	**{nth}** convierte el número en orden.	**{nth}** turns the number into an order.
+2	house =Ana .	la casa de Ana	Ana's house	Un nombre detrás de una cosa es su dueño.	A name after a thing is its owner.
+2	coffee two , please .	Dos cafés, por favor.	Two coffees, please.	Basta con decir la cosa.	Saying the thing is enough.
+2	with family MO .	con mi familia	with my family	Palabra de enlace + cosa.	Link word + thing.
+3	MI want water .	Quiero agua.	I want water.	Quién, qué hace, a qué.	Who, what they do, to what.
+3	LI eat bread .	Come pan.	He or she eats bread.	**li** es «él», «ella» o «eso».	**li** is “he”, “she” or “it”.
+3	dog sleep .	El perro duerme.	The dog sleeps.	En presente, tras un sujeto simple, **li** no se dice.	In the present, after a simple subject, **li** is not said.
+3	mother MO LA come .	Vino mi madre.	My mother came.	En pasado sí hace falta **la**: lleva el tiempo.	In the past **la** is needed: it carries the tense.
+3	MI person-teach .	Soy maestra.	I am a teacher.	No hay verbo «ser»: lo que eres ocupa su lugar.	There is no verb “to be”: what you are takes its place.
+3	house this LI big .	Esta casa es grande.	This house is big.	Ante una cualidad, **li** siempre se dice.	Before a quality, **li** is always said.
+3	key LI at table .	Las llaves están en la mesa.	The keys are on the table.	«Estar en» es solo **{at}**.	“To be at” is just **{at}**.
+3	MI no know .	No sé.	I don't know.	**{no}** va justo delante de lo que niega.	The negation goes right before what it negates.
+3	MA see LO .	Lo vi.	I saw him.	**ma** = yo + pasado; **lo** no es sujeto.	**ma** = I + past; **lo** is not the subject.
+3	DU go .	Iremos.	We will go.	**du** = nosotros + futuro.	**du** = we + future.
+3	problem LI exist .	Hay un problema.	There is a problem.	«Hay» se dice con «existir».	“There is” is said with “exist”.
+3	no touch LO !	¡No lo toques!	Don't touch it!	Una orden es el evento sin sujeto.	A command is the event without a subject.
+4	MI need-food .	Tengo hambre.	I'm hungry.	«Necesitar-comida»: un compuesto fijado.	“Need-food”: a fixed compound.
+4	MI tired much .	Estoy muy cansado.	I'm very tired.	«Muy» va detrás de la cualidad.	“Very” goes behind.
+4	MA already eat .	Ya comí.	I have already eaten.	El adverbio va entre la persona y el evento.	The adverb goes between the person and the event.
+4	LI now rain .	Está lloviendo.	It is raining.	«Ahora» + evento = está pasando.	“Now” + event = it is happening.
+4	today MI no work .	Hoy no trabajo.	I'm not working today.	El tiempo puede abrir la oración.	The time can open the sentence.
+4	MI live at city with family MO .	Vivo en la ciudad con mi familia.	I live in the city with my family.	Dos frases de enlace seguidas dependen del evento.	Two link phrases in a row depend on the event.
+4	MI like_v coffee .	Me gusta el café.	I like coffee.	En Kaisu «yo gusto el café»: el sujeto soy yo.	The subject is the person, as in English.
+4	head MO hurt .	Me duele la cabeza.	My head hurts.	«Cabeza mía duele».	“Head mine hurts”.
+4	water LI hot too .	El agua está demasiado caliente.	The water is too hot.	«Demasiado» va detrás de la cualidad.	“Too” goes after the quality.
+4	MA lose phone MO .	Perdí mi teléfono.	I lost my phone.	**mo** detrás de una cosa es «mi».	**mo** after a thing is “my”.
+4	MI wake at hour seven .	Me despierto a las siete.	I wake up at seven.	«A las siete» = «en hora siete».	“At seven” = “at hour seven”.
+4	please close door .	Cierra la puerta, por favor.	Please close the door.	**{please}** abre la orden y la suaviza.	“Please” opens the command and softens it.
+5	TI how ?	¿Cómo estás?	How are you?	La palabra de pregunta va en el lugar de la respuesta.	The question word stands where the answer goes.
+5	MI good , thank .	Bien, gracias.	I'm fine, thanks.	Responde en el mismo lugar: **mi** + cómo estoy.	It answers in the same place: **mi** + how I am.
+5	TI understand q ?	¿Entiendes?	Do you understand?	**{q}** es obligatoria en las preguntas de sí o no.	**{q}** is obligatory in yes or no questions.
+5	yes , MI understand .	Sí, entiendo.	Yes, I understand.	Con **{yes}** solo ya basta.	“Yes” alone is enough.
+5	where TI live ?	¿Dónde vives?	Where do you live?	Las demás preguntas no llevan **{q}**.	The other questions do not take **{q}**.
+5	MI live near to sea .	Vivo cerca del mar.	I live near the sea.	«Cerca de» = **{near}** + **{to}**.	**{near}** + **{to}**.
+5	TI want tea or coffee q ?	¿Quieres té o café?	Do you want tea or coffee?	Al ofrecer opciones también va **{q}**.	Offering options also takes **{q}**.
+5	tea , please .	Té, por favor.	Tea, please.	Una respuesta puede ser una sola cosa.	An answer can be a single thing.
+5	LI hour what ?	¿Qué hora es?	What time is it?	«Es hora qué».	“It is hour what”.
+5	LI hour three .	Son las tres.	It is three o'clock.	La respuesta ocupa el lugar de «qué».	The answer takes the place of “what”.
+5	why TA leave ?	¿Por qué te fuiste?	Why did you leave?	**ta** = tú + pasado.	**ta** = you + past.
+5	because MA tired .	Porque estaba cansado.	Because I was tired.	**{because}** + una oración normal.	“Because” + a normal sentence.
+5	who LA call ?	¿Quién llamó?	Who called?	**{who}** es el sujeto, así que va primero.	“Who” is the subject, so it goes first.
+5	MI see person no .	No veo a nadie.	I don't see anyone.	**{no}** detrás de una cosa es «ninguno». Basta una negación.	The negation after a thing is “none”. One negation is enough.
+6	if LI rain , DI stay at house .	Si llueve, nos quedamos en casa.	If it rains, we stay at home.	La oración que va primero se cierra con coma.	The sentence that goes first is closed with a comma.
+6	book CO MA read , LI good .	El libro que leí es bueno.	The book that I read is good.	**co** = «que», con otro sujeto dentro (**ma**).	**co** = “that”, with another subject inside (**ma**).
+6	person CA call , LI sister MO .	La persona que llamó es mi hermana.	The person who called is my sister.	**ca** = «que» + pasado: ella misma llamó.	**ca** = “who” + past: she herself called.
+6	house CO MI live at , LI old .	La casa en la que vivo es vieja.	The house that I live in is old.	La palabra de enlace se queda en su sitio.	The link word stays in its place.
+6	MI want TO help MO .	Quiero que me ayudes.	I want you to help me.	Tras «querer», quien actúa va en **-o**.	After “want”, the one who acts takes **-o**.
+6	MI think TI right .	Creo que tienes razón.	I think you are right.	Tras «pensar», una oración normal, sin «que».	After “think”, a normal sentence, with no “that”.
+6	LA say LI want water .	Dijo que quería agua.	He said he wanted water.	El tiempo se cuenta desde «dijo»: lo quería entonces.	The tense counts from “said”: he wanted it then.
+6	MI no know where LI live .	No sé dónde vive.	I don't know where he lives.	La pregunta entra tal cual.	The question goes in as it is.
+6	while MA sleep , LA leave .	Mientras dormía, se fue.	While I was sleeping, he left.	**{while}** sirve también para «cuando».	“While” also serves for “when”.
+6	MA make LO laugh .	Lo hice reír.	I made him laugh.	«Hacer» + quien ríe en **-o** + evento.	“Make” + who laughs in **-o** + event.
+6	cat LI small more from dog .	El gato es más pequeño que el perro.	The cat is smaller than the dog.	**{more}** + **{from}**: la comparación va detrás.	**{more}** + **{from}**: the comparison goes behind.
+6	if TE ask , ME help TO .	Si preguntaras, te ayudaría.	If you asked, I would help you.	La **-e** dice lo que pasaría.	The **-e** says what would happen.
+6	MI know LA come , because LA tell MO .	Sé que vino, porque me lo contó.	I know that he came, because he told me.	La coma devuelve la frase a «sé». Sin ella: «vino porque me lo contó».	The comma returns the phrase to “I know”. Without it: “he came because he told me”.

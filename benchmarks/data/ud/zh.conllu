@@ -1,0 +1,2590 @@
+# item = greetings-01
+# text = 欢迎来到 Tatoeba。
+1	欢迎	欢迎	VERB	VV	_	0	root	_	SpaceAfter=No
+2	来到	来到	VERB	VV	_	1	xcomp	_	_
+3	Tatoeba	Tatoeba	X	FW	_	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-02
+# text = 你很有幽默感。
+1	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+2	很	很	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+4	幽默	幽默	ADJ	JJ	_	5	compound	_	SpaceAfter=No
+5	感	感	PART	SFN	_	3	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = greetings-03
+# text = 对不起，我不能待很久。
+1	对	对	ADP	IN	_	2	case	_	SpaceAfter=No
+2	不起	不起	NOUN	NN	_	6	obl	_	SpaceAfter=No
+3	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+5	不	不	ADV	RB	Polarity=Neg	6	advmod	_	SpaceAfter=No
+6	能待	能待	VERB	VV	_	0	root	_	SpaceAfter=No
+7	很久	很久	ADJ	JJ	_	6	xcomp	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = greetings-04
+# text = 明天图书馆见。
+1	明	明	PROPN	NNP	_	4	nmod	_	SpaceAfter=No
+2	天	天	PROPN	NNP	_	4	nmod	_	SpaceAfter=No
+3	图书	图书	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+4	馆见	馆见	NOUN	NN	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = greetings-05
+# text = 晚安。祝你做個好夢。
+1	晚安	晚安	NOUN	NN	_	0	root	_	SpaceAfter=No
+2	。	。	PUNCT	.	_	1	punct	_	SpaceAfter=No
+3	祝	祝	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	你	你	PRON	PRP	Person=2	3	obj	_	SpaceAfter=No
+5	做	做	VERB	VV	_	1	dislocated	_	SpaceAfter=No
+6	個	個	NOUN	NNB	_	8	nmod	_	SpaceAfter=No
+7	好	好	PART	PFA	_	8	case	_	SpaceAfter=No
+8	夢	夢	NOUN	NN	_	5	obj	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = greetings-06
+# text = 祝你好運！
+1	祝	祝	VERB	VV	_	0	root	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	4	nsubj	_	SpaceAfter=No
+3	好	好	ADJ	JJ	_	4	advmod	_	SpaceAfter=No
+4	運	運	VERB	VV	_	1	ccomp	_	SpaceAfter=No
+5	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-07
+# text = 等會兒見。
+1	等	等	NOUN	NN	_	4	nmod:tmod	_	SpaceAfter=No
+2	會	會	AUX	MD	_	4	aux	_	SpaceAfter=No
+3	兒	兒	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+4	見	見	VERB	VV	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = greetings-08
+# text = 我很抱歉误会了您。
+1	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+2	很	很	ADV	RB	_	4	advmod	_	SpaceAfter=No
+3	抱歉	抱歉	VERB	VV	_	4	advcl	_	SpaceAfter=No
+4	误会	误会	VERB	VV	_	0	root	_	SpaceAfter=No
+5	了	了	AUX	AS	Aspect=Perf	4	aux	_	SpaceAfter=No
+6	您	您	PRON	PRP	Person=2	4	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = greetings-09
+# text = 你好。
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	好	好	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-10
+# text = 昨天的事真的要谢谢您了。
+1	昨天	昨天	NOUN	NN	_	3	nmod	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	事真	事真	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+4	的	的	PART	DEC	_	3	case	_	SpaceAfter=No
+5	要	要	AUX	MD	_	6	aux	_	SpaceAfter=No
+6	谢谢	谢谢	VERB	VV	_	0	root	_	SpaceAfter=No
+7	您	您	PRON	PRP	Person=2	6	obj	_	SpaceAfter=No
+8	了	了	PART	UH	_	6	discourse	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = greetings-11
+# text = 干杯！
+1	干杯	干杯	NOUN	NN	_	0	root	_	SpaceAfter=No
+2	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-12
+# text = 你好吗？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	好吗	好吗	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-13
+# text = 喂？你还在吗？
+1	喂	喂	VERB	VV	_	0	root	_	SpaceAfter=No
+2	？	？	PUNCT	,	_	5	punct	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+4	还	还	ADV	RB	_	5	mark	_	SpaceAfter=No
+5	在	在	VERB	VV	_	1	parataxis	_	SpaceAfter=No
+6	吗	吗	PART	UH	PartType=Int	5	discourse:sp	_	SpaceAfter=No
+7	？	？	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-15
+# text = 早上好！
+1	早上	早上	NOUN	NN	_	2	obl	_	SpaceAfter=No
+2	好	好	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-16
+# text = 新年快乐！
+1	新年	新年	NOUN	NN	_	2	nmod	_	SpaceAfter=No
+2	快乐	快乐	NOUN	NN	_	0	root	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-17
+# text = 再见！
+1	再见	再见	VERB	VV	_	0	root	_	SpaceAfter=No
+2	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = introductions-01
+# text = 我住在智利。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	住	住	VERB	VV	_	0	root	_	SpaceAfter=No
+3	在	在	ADP	IN	_	2	mark	_	SpaceAfter=No
+4	智利	智利	PROPN	NNP	_	2	obl	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-02
+# text = 我叫Jack。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	叫	叫	VERB	VV	_	0	root	_	SpaceAfter=No
+3	Jack	Jack	X	FW	_	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-03
+# text = 我是医生。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	3	cop	_	SpaceAfter=No
+3	医生	医生	NOUN	NN	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-04
+# text = 我是人类。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	3	cop	_	SpaceAfter=No
+3	人类	人类	NOUN	NN	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-05
+# text = 我是无神论者。
+1	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	5	cop	_	SpaceAfter=No
+3	无	无	VERB	VV	_	5	compound	_	SpaceAfter=No
+4	神论	神论	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	者	者	PART	SFN	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = introductions-08
+# text = 我非常喜欢我的工作。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	非常	非常	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	喜欢	喜欢	VERB	VV	_	0	root	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	6	det	_	SpaceAfter=No
+5	的	的	PART	DEC	Case=Gen	4	case	_	SpaceAfter=No
+6	工作	工作	NOUN	NN	_	3	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-09
+# text = 我的爱好是阅读。
+1	我	我	PRON	PRP	Person=1	3	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	爱好	爱好	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+4	是	是	AUX	VC	_	5	cop	_	SpaceAfter=No
+5	阅读	阅读	VERB	VV	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = introductions-10
+# text = 我的嗜好是收集古錢幣。
+1	我	我	PRON	PRP	Person=1	3	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	嗜好	嗜好	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+4	是	是	VERB	VC	_	0	root	_	SpaceAfter=No
+5	收集	收集	VERB	VV	_	4	xcomp	_	SpaceAfter=No
+6	古	古	PART	PFA	_	7	case	_	SpaceAfter=No
+7	錢	錢	NOUN	NN	_	8	compound	_	SpaceAfter=No
+8	幣	幣	PART	SFN	_	5	obj	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-15
+# text = 我1977年在大阪市出生。
+1	我	我	PRON	PRP	Person=1	7	nsubj	_	SpaceAfter=No
+2	1977	1977	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	年	年	NOUN	NNB	_	7	nmod:tmod	_	SpaceAfter=No
+4	在	在	VERB	VV	_	7	advcl	_	SpaceAfter=No
+5	大阪	大阪	PROPN	NNP	_	6	compound	_	SpaceAfter=No
+6	市	市	PART	SFN	_	4	obj	_	SpaceAfter=No
+7	出生	出生	VERB	VV	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = introductions-16
+# text = 我是一個自由的人。
+1	我	我	PRON	PRP	Person=1	7	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+3	一	一	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	個	個	NOUN	NNB	_	7	clf	_	SpaceAfter=No
+5	自由	自由	ADJ	JJ	_	7	amod	_	SpaceAfter=No
+6	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No
+7	人	人	NOUN	NN	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = introductions-17
+# text = 我是记者。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	3	cop	_	SpaceAfter=No
+3	记者	记者	NOUN	NN	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-19
+# text = 填上你的姓名和地址。
+1	填上	填上	VERB	VV	_	0	root	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	4	det	_	SpaceAfter=No
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No
+4	姓名	姓名	NOUN	NN	_	1	obj	_	SpaceAfter=No
+5	和	和	CCONJ	CC	_	6	cc	_	SpaceAfter=No
+6	地址	地址	NOUN	NN	_	4	conj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = introductions-20
+# text = 我住在一間公寓裡。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	住	住	VERB	VV	_	0	root	_	SpaceAfter=No
+3	在	在	ADP	IN	_	6	case	_	SpaceAfter=No
+4	一	一	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No
+5	間	間	NOUN	NNB	_	6	clf	_	SpaceAfter=No
+6	公寓	公寓	NOUN	NN	_	2	obl	_	SpaceAfter=No
+7	裡	裡	NOUN	NN	_	6	acl	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-01
+# text = 狗糧很貴。
+1	狗	狗	NOUN	NN	_	2	compound	_	SpaceAfter=No
+2	糧	糧	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+3	很	很	ADV	RB	_	4	advmod	_	SpaceAfter=No
+4	貴	貴	ADJ	JJ	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-02
+# text = 我头痛。
+1	我	我	PRON	PRP	Person=1	2	nmod	_	SpaceAfter=No
+2	头痛	头痛	NOUN	NN	_	0	root	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-03
+# text = 甚麼時候吃飯啊？我快餓死了啦！
+1	甚	甚	ADV	RB	_	4	advmod	_	SpaceAfter=No
+2	麼	麼	ADV	RB	_	4	advmod	_	SpaceAfter=No
+3	時	時	ADP	IN	_	2	mark	_	SpaceAfter=No
+4	候	候	VERB	VV	_	0	root	_	SpaceAfter=No
+5	吃	吃	VERB	VV	_	4	xcomp	_	SpaceAfter=No
+6	飯	飯	NOUN	NN	_	5	obj	_	SpaceAfter=No
+7	啊	啊	PART	UH	_	5	discourse	_	SpaceAfter=No
+8	？	？	PUNCT	,	_	12	punct	_	SpaceAfter=No
+9	我	我	PRON	PRP	Person=1	12	nsubj	_	SpaceAfter=No
+10	快	快	ADV	RB	_	12	advmod	_	SpaceAfter=No
+11	餓	餓	ADV	RB	_	12	advmod	_	SpaceAfter=No
+12	死	死	VERB	VV	_	5	parataxis	_	SpaceAfter=No
+13	了	了	PART	UH	_	12	discourse	_	SpaceAfter=No
+14	啦	啦	ADJ	JJ	_	12	discourse:sp	_	SpaceAfter=No
+15	！	！	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = basic_needs-04
+# text = 你怎么在太空里找到食物？
+1	你	你	PRON	PRP	Person=2	6	nsubj	_	SpaceAfter=No
+2	怎么	怎么	ADV	RB	_	6	advmod	_	SpaceAfter=No
+3	在	在	VERB	VV	_	6	advcl	_	SpaceAfter=No
+4	太空	太空	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	里	里	ADP	IN	_	4	case	_	SpaceAfter=No
+6	找到	找到	VERB	VV	_	0	root	_	SpaceAfter=No
+7	食物	食物	NOUN	NN	_	6	obj	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = basic_needs-05
+# text = 请你给我一杯水。
+1	请	请	VERB	VV	Voice=Cau	0	root	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+3	给	给	VERB	VV	_	1	ccomp	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	3	obj	_	SpaceAfter=No
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	杯水	杯水	NOUN	NN	_	3	obl	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-06
+# text = 我們在燒水。
+1	我	我	PRON	PRP	Person=1	2	compound	_	SpaceAfter=No
+2	們	們	PART	SFN	Number=Plur	3	nsubj	_	SpaceAfter=No
+3	在燒	在燒	VERB	VV	_	0	root	_	SpaceAfter=No
+4	水	水	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-07
+# text = 你發燒了嗎？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	發	發	VERB	VV	_	0	root	_	SpaceAfter=No
+3	燒	燒	VERB	VV	_	2	xcomp	_	SpaceAfter=No
+4	了	了	PART	UH	_	2	discourse	_	SpaceAfter=No
+5	嗎	嗎	PART	UH	PartType=Int	2	discourse:sp	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-08
+# text = 天很冷。
+1	天	天	NOUN	NN	_	2	nsubj	_	SpaceAfter=No
+2	很冷	很冷	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-09
+# text = 我需要有台新电脑。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	需要	需要	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+4	台新	台新	ADJ	JJ	_	5	amod	_	SpaceAfter=No
+5	电脑	电脑	NOUN	NN	_	3	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-10
+# text = 你需要保護。
+1	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+2	需要	需要	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	保	保	VERB	VV	_	0	root	_	SpaceAfter=No
+4	護	護	VERB	VV	_	3	xcomp	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-12
+# text = 它冷得像冰一樣。
+1	它	它	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No
+2	冷	冷	ADJ	JJ	_	3	nsubj	_	SpaceAfter=No
+3	得像	得像	VERB	VV	_	0	root	_	SpaceAfter=No
+4	冰一	冰一	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+5	樣	樣	ADJ	JJ	_	3	ccomp	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-13
+# text = 救命呀！
+1	救命	救命	VERB	VV	_	0	root	_	SpaceAfter=No
+2	呀	呀	PART	UH	_	1	discourse	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-16
+# text = 水是液体。
+1	水	水	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	3	cop	_	SpaceAfter=No
+3	液体	液体	NOUN	NN	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-17
+# text = 我累得走不動了。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	累得	累得	VERB	VV	_	0	root	_	SpaceAfter=No
+3	走	走	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	不	不	ADV	RB	Polarity=Neg	5	advmod	_	SpaceAfter=No
+5	動	動	ADJ	JJ	_	2	xcomp	_	SpaceAfter=No
+6	了	了	PART	UH	_	2	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-18
+# text = 孩子需要很多睡眠。
+1	孩子	孩子	NOUN	NN	_	2	nsubj	_	SpaceAfter=No
+2	需要	需要	VERB	VV	_	0	root	_	SpaceAfter=No
+3	很多	很多	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	睡眠	睡眠	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-19
+# text = 我哥是醫生。
+1	我哥	我哥	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	4	cop	_	SpaceAfter=No
+3	醫	醫	NOUN	NN	_	4	compound	_	SpaceAfter=No
+4	生	生	PART	SFN	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-01
+# text = 你可能已經看過這本書。
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	可能	可能	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	已	已	ADV	RB	_	5	advmod	_	SpaceAfter=No
+4	經	經	ADP	IN	_	5	case	_	SpaceAfter=No
+5	看	看	VERB	VV	_	0	root	_	SpaceAfter=No
+6	過	過	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No
+7	這	這	DET	DT	_	8	det	_	SpaceAfter=No
+8	本	本	NOUN	NNB	_	9	clf	_	SpaceAfter=No
+9	書	書	NOUN	NN	_	5	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-02
+# text = 我买了花。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	买	买	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	花	花	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-03
+# text = 我通常8点钟起来。
+1	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+2	通常	通常	ADV	RB	_	6	advmod	_	SpaceAfter=No
+3	8	8	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	点	点	NOUN	NNB	_	5	clf	_	SpaceAfter=No
+5	钟	钟	NOUN	NN	_	6	obl	_	SpaceAfter=No
+6	起来	起来	VERB	VV	_	0	root	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-04
+# text = 我想去奥地利学习音乐。
+1	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+2	想	想	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	去	去	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	奥地利	奥地利	PROPN	NNP	_	3	obj	_	SpaceAfter=No
+5	学习	学习	VERB	VV	_	0	root	_	SpaceAfter=No
+6	音乐	音乐	NOUN	NN	_	5	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-05
+# text = 他吃了一盒巧克力。
+1	他	他	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	吃	吃	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	一盒	一盒	ADJ	JJ	_	6	amod	_	SpaceAfter=No
+5	巧克	巧克	VERB	VV	_	6	compound	_	SpaceAfter=No
+6	力	力	PART	SFN	_	2	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-06
+# text = 她給了我一支手錶。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	給	給	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	2	iobj	_	SpaceAfter=No
+5	一	一	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No
+6	支手	支手	NOUN	NN	_	7	compound	_	SpaceAfter=No
+7	錶	錶	PART	SFN	_	2	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-07
+# text = 我吃了沙子。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	吃	吃	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	沙子	沙子	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-08
+# text = 汤姆学习了法语。
+1	汤姆	汤姆	PROPN	NNP	_	2	nsubj	_	SpaceAfter=No
+2	学习	学习	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	法语	法语	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-09
+# text = 我經常搭公車上學。
+1	我	我	PRON	PRP	Person=1	7	nsubj	_	SpaceAfter=No
+2	經	經	ADP	IN	_	3	case	_	SpaceAfter=No
+3	常搭	常搭	VERB	VV	_	7	advcl	_	SpaceAfter=No
+4	公	公	NOUN	NN	_	5	compound	_	SpaceAfter=No
+5	車	車	PART	SFN	_	3	obj	_	SpaceAfter=No
+6	上	上	VERB	VV	_	7	advcl	_	SpaceAfter=No
+7	學	學	VERB	VV	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-10
+# text = 我買了一雙鞋子。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	買	買	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+5	雙	雙	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	鞋子	鞋子	NOUN	NN	_	2	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-11
+# text = 我父親開車去上班。
+1	我父	我父	NOUN	NN	_	2	nsubj	_	SpaceAfter=No
+2	親	親	PART	NN	_	6	nsubj	_	SpaceAfter=No
+3	開	開	VERB	VV	_	6	advcl	_	SpaceAfter=No
+4	車	車	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	去	去	VERB	VV	_	6	advcl	_	SpaceAfter=No
+6	上班	上班	VERB	VV	_	0	root	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-12
+# text = 我通常走去学校。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	通常	通常	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	走去	走去	VERB	VV	_	0	root	_	SpaceAfter=No
+4	学校	学校	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-13
+# text = 你可以用任何你想要用的语言写。在Tatoeba，所有语言都是平等的。
+1	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+2	可以	可以	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	用	用	VERB	VV	_	0	root	_	SpaceAfter=No
+4	任	任	VERB	VV	_	11	acl:relcl	_	SpaceAfter=No
+5	何	何	DET	DT	_	11	det	_	SpaceAfter=No
+6	你	你	PRON	PRP	Person=2	9	nsubj	_	SpaceAfter=No
+7	想	想	AUX	MD	_	9	aux	_	SpaceAfter=No
+8	要	要	AUX	MD	_	9	aux	_	SpaceAfter=No
+9	用	用	VERB	VV	_	11	acl:relcl	_	SpaceAfter=No
+10	的	的	PART	DEC	_	9	mark:rel	_	SpaceAfter=No
+11	语言	语言	NOUN	NN	_	12	nsubj	_	SpaceAfter=No
+12	写	写	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+13	。	。	PUNCT	.	_	20	punct	_	SpaceAfter=No
+14	在	在	VERB	VV	_	20	advcl	_	SpaceAfter=No
+15	Tatoeba	Tatoeba	X	FW	_	14	obj	_	SpaceAfter=No
+16	，	，	PUNCT	,	_	14	punct	_	SpaceAfter=No
+17	所有	所有	DET	DT	_	18	det	_	SpaceAfter=No
+18	语言	语言	NOUN	NN	_	20	nsubj	_	SpaceAfter=No
+19	都是	是	AUX	VC	_	20	cop	_	SpaceAfter=No
+20	平等	平等	ADJ	JJ	_	3	parataxis	_	SpaceAfter=No
+21	的	的	PART	UH	_	20	discourse	_	SpaceAfter=No
+22	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-14
+# text = 我走路10分钟能到学校 。
+1	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+2	走路	走路	VERB	VV	_	6	advcl	_	SpaceAfter=No
+3	10	10	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	分钟	分钟	NOUN	NNB	_	2	obl	_	SpaceAfter=No
+5	能	能	AUX	MD	_	6	aux	_	SpaceAfter=No
+6	到	到	VERB	VV	_	0	root	_	SpaceAfter=No
+7	学校	学校	NOUN	NN	_	6	obj	_	_
+8	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-15
+# text = 我喜歡在電視上看足球比賽。
+1	我喜	我喜	NOUN	PRP	_	6	nsubj	_	SpaceAfter=No
+2	歡	歡	ADP	IN	_	4	case	_	SpaceAfter=No
+3	在電	在電	VERB	VV	_	4	amod	_	SpaceAfter=No
+4	視	視	NOUN	NN	_	6	obl	_	SpaceAfter=No
+5	上	上	ADP	IN	_	4	case	_	SpaceAfter=No
+6	看	看	VERB	VV	_	0	root	_	SpaceAfter=No
+7	足球	足球	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+8	比	比	VERB	VV	_	9	compound	_	SpaceAfter=No
+9	賽	賽	PART	SFN	_	6	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-17
+# text = 他是个很棒的网球选手。
+1	他	他	PRON	PRP	Person=3	7	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+3	个	个	NOUN	NNB	_	7	nmod	_	SpaceAfter=No
+4	很棒	很棒	ADJ	JJ	_	7	amod	_	SpaceAfter=No
+5	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No
+6	网球	网球	NOUN	NN	_	7	nmod	_	SpaceAfter=No
+7	选手	选手	NOUN	NN	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = descriptions-01
+# text = 在門口的自行車是我的。
+1	在	在	VERB	VV	_	6	acl:relcl	_	SpaceAfter=No
+2	門	門	NOUN	NN	_	3	compound	_	SpaceAfter=No
+3	口	口	PART	SFN	_	1	obj	_	SpaceAfter=No
+4	的	的	PART	DEC	_	1	mark:rel	_	SpaceAfter=No
+5	自行	自行	VERB	VV	_	6	compound	_	SpaceAfter=No
+6	車	車	PART	SFN	_	8	nsubj	_	SpaceAfter=No
+7	是	是	AUX	VC	_	8	cop	_	SpaceAfter=No
+8	我	我	PRON	PRP	Person=1	0	root	_	SpaceAfter=No
+9	的	的	PART	UH	_	8	discourse	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = descriptions-02
+# text = 她戴着黑帽子。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	戴	戴	VERB	VV	_	0	root	_	SpaceAfter=No
+3	着	着	AUX	AS	Aspect=Prog	2	aux	_	SpaceAfter=No
+4	黑	黑	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+5	帽子	帽子	NOUN	NN	_	2	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-03
+# text = 我的表被偷了。
+1	我	我	PRON	PRP	Person=1	3	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	表	表	NOUN	NN	_	5	nsubj:pass	_	SpaceAfter=No
+4	被	被	AUX	BB	Voice=Pass	5	aux:pass	_	SpaceAfter=No
+5	偷了	偷了	VERB	VV	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-04
+# text = 她有很强的个性。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+3	很强	很强	ADJ	JJ	_	5	amod	_	SpaceAfter=No
+4	的	的	PART	DEC	_	3	mark:rel	_	SpaceAfter=No
+5	个性	个性	NOUN	NN	_	2	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-05
+# text = 這玫瑰花很美麗。
+1	這	這	DET	DT	_	2	det	_	SpaceAfter=No
+2	玫瑰	玫瑰	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+3	花很美	花很美	ADJ	JJ	_	4	advcl	_	SpaceAfter=No
+4	麗	麗	ADJ	JJ	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-06
+# text = 他在看书。
+1	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No
+2	在	在	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	看书	看书	VERB	VV	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-07
+# text = 龍是人幻想出來的生物。
+1	龍	龍	PROPN	NNP	_	7	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+3	人幻	人幻	NOUN	NN	_	4	obl	_	SpaceAfter=No
+4	想出	想出	VERB	VV	_	7	acl:relcl	_	SpaceAfter=No
+5	來	來	VERB	VV	_	4	mark	_	SpaceAfter=No
+6	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No
+7	生物	生物	NOUN	NN	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = descriptions-08
+# text = 天快要下雨了。
+1	天快	天快	NOUN	NN	_	3	advmod	_	SpaceAfter=No
+2	要	要	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	下雨	下雨	VERB	VV	_	0	root	_	SpaceAfter=No
+4	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-10
+# text = 这个地方有一种神秘的气氛。
+1	这	这	DET	DT	_	2	det	_	SpaceAfter=No
+2	个	个	NOUN	NNB	_	3	clf	_	SpaceAfter=No
+3	地方	地方	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+4	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	种	种	NOUN	NNB	_	10	nmod	_	SpaceAfter=No
+7	神秘	神秘	ADJ	JJ	_	10	amod	_	SpaceAfter=No
+8	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No
+9	气	气	NOUN	NN	_	10	compound	_	SpaceAfter=No
+10	氛	氛	PART	SFN	_	4	obj	_	SpaceAfter=No
+11	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-11
+# text = 气温突然下降了。
+1	气温	气温	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+2	突然	突然	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	下降	下降	VERB	VV	_	0	root	_	SpaceAfter=No
+4	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-12
+# text = Tom正在喝蘋果汁。
+1	Tom正	Tom正	X	FW	_	3	nsubj	_	SpaceAfter=No
+2	在	在	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	喝	喝	VERB	VV	_	0	root	_	SpaceAfter=No
+4	蘋	蘋	PROPN	NNP	_	5	nmod	_	SpaceAfter=No
+5	果汁	果汁	NOUN	NN	_	3	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-13
+# text = 他已經做完功課了。
+1	他已	他已	PRON	RB	_	3	nsubj	_	SpaceAfter=No
+2	經	經	ADP	IN	_	3	case	_	SpaceAfter=No
+3	做	做	VERB	VV	_	0	root	_	SpaceAfter=No
+4	完功	完功	ADJ	JJ	_	5	compound	_	SpaceAfter=No
+5	課	課	PART	SFN	_	3	obj	_	SpaceAfter=No
+6	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-14
+# text = 瑪麗是一個非常漂亮的姑娘。
+1	瑪	瑪	PROPN	NNP	_	9	nsubj	_	SpaceAfter=No
+2	麗	麗	PROPN	NNP	_	1	flat:name	_	SpaceAfter=No
+3	是	是	AUX	VC	_	9	cop	_	SpaceAfter=No
+4	一	一	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No
+5	個	個	NOUN	NNB	_	9	clf	_	SpaceAfter=No
+6	非常	非常	ADV	RB	_	7	advmod	_	SpaceAfter=No
+7	漂亮	漂亮	ADJ	JJ	_	9	amod	_	SpaceAfter=No
+8	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No
+9	姑娘	姑娘	NOUN	NN	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = descriptions-15
+# text = 她有绿色的眼睛。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+3	绿色	绿色	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No
+5	眼睛	眼睛	NOUN	NN	_	2	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-16
+# text = 他告诉我她生病了。
+1	他	他	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	告诉	告诉	VERB	VV	_	0	root	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+4	她	她	PRON	PRP	Person=3	5	nsubj	_	SpaceAfter=No
+5	生病	生病	VERB	VV	_	2	ccomp	_	SpaceAfter=No
+6	了	了	PART	UH	_	2	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-17
+# text = 狗在叫。
+1	狗	狗	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+2	在	在	VERB	VV	_	3	advmod	_	SpaceAfter=No
+3	叫	叫	VERB	VV	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-01
+# text = 我住在這。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	住	住	VERB	VV	_	0	root	_	SpaceAfter=No
+3	在	在	VERB	VV	_	2	mark	_	SpaceAfter=No
+4	這	這	PRON	PRD	_	2	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-02
+# text = 我在下一站下车。
+1	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+2	在	在	ADP	IN	_	5	case	_	SpaceAfter=No
+3	下	下	DET	DT	_	5	det	_	SpaceAfter=No
+4	一	一	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No
+5	站	站	NOUN	NN	_	6	obl	_	SpaceAfter=No
+6	下车	下车	VERB	VV	_	0	root	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = locations-03
+# text = 在公车上，一个陌生人和我说了话。
+1	在	在	VERB	VV	_	12	advcl	_	SpaceAfter=No
+2	公车	公车	NOUN	NN	_	1	obj	_	SpaceAfter=No
+3	上	上	NOUN	NN	_	2	acl	_	SpaceAfter=No
+4	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	个	个	NOUN	NNB	_	9	nmod	_	SpaceAfter=No
+7	陌	陌	PART	PFA	_	8	case	_	SpaceAfter=No
+8	生	生	VERB	VV	_	9	compound	_	SpaceAfter=No
+9	人	人	PART	SFN	_	12	nsubj	_	SpaceAfter=No
+10	和	和	ADP	IN	_	11	case	_	SpaceAfter=No
+11	我	我	PRON	PRP	Person=1	12	obl	_	SpaceAfter=No
+12	说	说	VERB	VV	_	0	root	_	SpaceAfter=No
+13	了话	了话	AUX	AS	_	12	aux	_	SpaceAfter=No
+14	。	。	PUNCT	.	_	12	punct	_	SpacesAfter=\n
+
+# item = locations-04
+# text = 为了准时到达那里，我们叫了出租车。
+1	为了	为了	ADP	IN	_	4	case	_	SpaceAfter=No
+2	准	准	VERB	VV	_	4	advcl	_	SpaceAfter=No
+3	时	时	ADP	IN	_	2	mark	_	SpaceAfter=No
+4	到	到	VERB	VV	_	8	xcomp	_	SpaceAfter=No
+5	达那里	达那里	NOUN	NN	_	4	obj	_	SpaceAfter=No
+6	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No
+7	我们	我	PRON	PRP	Number=Plur|Person=1	8	nsubj	_	SpaceAfter=No
+8	叫	叫	VERB	VV	_	0	root	_	SpaceAfter=No
+9	了	了	AUX	AS	Aspect=Perf	8	aux	_	SpaceAfter=No
+10	出	出	VERB	VV	_	12	compound	_	SpaceAfter=No
+11	租	租	VERB	VV	_	10	obj	_	SpaceAfter=No
+12	车	车	PART	SFN	_	8	obj	_	SpaceAfter=No
+13	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = locations-05
+# text = 你住在哪里？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	住	住	VERB	VV	_	0	root	_	SpaceAfter=No
+3	在	在	VERB	IN	_	2	mark	_	SpaceAfter=No
+4	哪里	哪里	PRON	WP	_	2	obl	_	SpaceAfter=No
+5	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-06
+# text = 火车以每小时50英里的速度前行。
+1	火车	火车	NOUN	NN	_	9	nsubj	_	SpaceAfter=No
+2	以	以	ADP	IN	_	8	case	_	SpaceAfter=No
+3	每	每	DET	DT	_	4	det	_	SpaceAfter=No
+4	小时	小时	NOUN	NN	_	6	nmod	_	SpaceAfter=No
+5	50	50	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	英里	英里	NOUN	NNB	_	8	nmod	_	SpaceAfter=No
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No
+8	速度	速度	NOUN	NN	_	9	obl	_	SpaceAfter=No
+9	前行	前行	VERB	VV	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = locations-07
+# text = 我也在这里。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	也	也	ADV	RB	_	3	mark	_	SpaceAfter=No
+3	在	在	VERB	VV	_	0	root	_	SpaceAfter=No
+4	这里	这里	PRON	PRD	_	3	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-10
+# text = 理论上说，理论和实践没有区别。但实践上说，是有的。
+1	理论	理论	NOUN	NN	_	3	obl	_	SpaceAfter=No
+2	上	上	ADP	IN	_	1	case	_	SpaceAfter=No
+3	说	说	VERB	VV	_	0	root	_	SpaceAfter=No
+4	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No
+5	理论	理论	NOUN	NN	_	8	nsubj	_	SpaceAfter=No
+6	和	和	CCONJ	CC	_	7	cc	_	SpaceAfter=No
+7	实践	实践	NOUN	NN	_	5	conj	_	SpaceAfter=No
+8	没有	有	VERB	VV	Polarity=Neg	3	ccomp	_	SpaceAfter=No
+9	区别	区别	NOUN	NN	_	8	xcomp	_	SpaceAfter=No
+10	。	。	PUNCT	,	_	8	punct	_	SpaceAfter=No
+11	但	但	ADV	RB	_	15	mark	_	SpaceAfter=No
+12	实践	实践	NOUN	NN	_	13	nsubj	_	SpaceAfter=No
+13	上说	上说	VERB	VV	_	15	csubj	_	SpaceAfter=No
+14	，	，	PUNCT	,	_	13	punct	_	SpaceAfter=No
+15	是	是	VERB	VC	_	3	ccomp	_	SpaceAfter=No
+16	有	有	VERB	VV	_	15	xcomp	_	SpaceAfter=No
+17	的	的	PART	UH	_	15	discourse	_	SpaceAfter=No
+18	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-11
+# text = 我會在這兒等著直到她來。
+1	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+2	會	會	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	在這	在這	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	兒	兒	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	等著	等著	VERB	VV	_	0	root	_	SpaceAfter=No
+6	直到	直到	ADP	IN	_	7	case	_	SpaceAfter=No
+7	她	她	PRON	PRP	Person=3	8	obl	_	SpaceAfter=No
+8	來	來	VERB	VV	_	5	xcomp	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-12
+# text = 睛天的時候，就可以看見富士山了。
+1	睛天	睛天	NOUN	NN	_	3	nmod	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	時候	時候	NOUN	NN	_	7	nmod:tmod	_	SpaceAfter=No
+4	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No
+5	就	就	ADV	RB	_	7	mark	_	SpaceAfter=No
+6	可以	可以	AUX	MD	_	7	aux	_	SpaceAfter=No
+7	看	看	VERB	VV	_	0	root	_	SpaceAfter=No
+8	見	見	VERB	VV	_	7	xcomp	_	SpaceAfter=No
+9	富士	富士	PROPN	NNP	_	10	compound	_	SpaceAfter=No
+10	山	山	PART	SFN	_	8	obj	_	SpaceAfter=No
+11	了	了	PART	UH	_	7	discourse	_	SpaceAfter=No
+12	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = locations-13
+# text = 你每天来这里吗？
+1	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+2	每天	每天	DET	DT	_	3	nmod:tmod	_	SpaceAfter=No
+3	来	来	VERB	VV	_	0	root	_	SpaceAfter=No
+4	这里	这里	PRON	PRD	_	3	obj	_	SpaceAfter=No
+5	吗	吗	PART	UH	PartType=Int	3	discourse:sp	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-14
+# text = 我上錯了火車。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	上	上	ADP	IN	_	1	case	_	SpaceAfter=No
+3	錯	錯	VERB	VV	_	0	root	_	SpaceAfter=No
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No
+5	火	火	NOUN	NN	_	6	compound	_	SpaceAfter=No
+6	車	車	PART	SFN	_	3	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-15
+# text = 我在火车上待了12小时。
+1	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+2	在	在	VERB	VV	_	4	advcl	_	SpaceAfter=No
+3	火车	火车	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	上待	上待	VERB	VV	_	0	root	_	SpaceAfter=No
+5	了	了	AUX	AS	Aspect=Perf	4	aux	_	SpaceAfter=No
+6	12	12	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No
+7	小时	小时	NOUN	NNB	_	4	obl	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = locations-16
+# text = 這個袋子裡是什麼？
+1	這	這	DET	DT	_	2	det	_	SpaceAfter=No
+2	個	個	NOUN	NNB	_	3	clf	_	SpaceAfter=No
+3	袋子	袋子	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+4	裡	裡	NOUN	NN	_	3	acl	_	SpaceAfter=No
+5	是什	是什	AUX	VC	_	6	cop	_	SpaceAfter=No
+6	麼	麼	PRON	WP	_	0	root	_	SpaceAfter=No
+7	？	？	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = locations-17
+# text = 我今天必須交報告。
+1	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+2	今	今	NOUN	NN	_	5	nmod:tmod	_	SpaceAfter=No
+3	天必	天必	VERB	VV	_	5	nmod:tmod	_	SpaceAfter=No
+4	須	須	AUX	MD	_	5	aux	_	SpaceAfter=No
+5	交	交	VERB	VV	_	0	root	_	SpaceAfter=No
+6	報	報	VERB	VV	_	7	compound	_	SpaceAfter=No
+7	告	告	VERB	VV	_	5	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-18
+# text = 我不彎膝也能把手掌平放在地上。
+1	我	我	PRON	PRP	Person=1	7	nsubj	_	SpaceAfter=No
+2	不彎	彎	VERB	VV	Polarity=Neg	7	advcl	_	SpaceAfter=No
+3	膝也	膝也	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	能	能	AUX	MD	_	7	aux	_	SpaceAfter=No
+5	把	把	ADP	BB	_	6	case	_	SpaceAfter=No
+6	手掌	手掌	NOUN	NN	_	7	obl:patient	_	SpaceAfter=No
+7	平放	平放	VERB	VV	_	0	root	_	SpaceAfter=No
+8	在	在	VERB	VV	_	7	mark	_	SpaceAfter=No
+9	地上	地上	NOUN	NN	_	7	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = relationships-01
+# text = 我爸爸喜歡網球。
+1	我	我	PRON	PRP	Person=1	2	nmod	_	SpaceAfter=No
+2	爸爸	爸爸	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+3	喜	喜	VERB	VV	_	0	root	_	SpaceAfter=No
+4	歡	歡	VERB	VV	_	3	mark	_	SpaceAfter=No
+5	網	網	NOUN	NN	_	6	compound	_	SpaceAfter=No
+6	球	球	PART	SFN	_	3	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-02
+# text = 他們的父親是一個計程車司機。
+1	他	他	PRON	PRP	Person=3	2	compound	_	SpaceAfter=No
+2	們	們	PART	SFN	Number=Plur	5	nmod	_	SpaceAfter=No
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No
+4	父	父	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+5	親	親	PART	NN	_	13	nsubj	_	SpaceAfter=No
+6	是	是	AUX	VC	_	13	cop	_	SpaceAfter=No
+7	一	一	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No
+8	個	個	NOUN	NNB	_	13	nmod	_	SpaceAfter=No
+9	計	計	VERB	VV	_	13	amod	_	SpaceAfter=No
+10	程	程	NOUN	NN	_	11	compound	_	SpaceAfter=No
+11	車	車	PART	SFN	_	12	compound	_	SpaceAfter=No
+12	司	司	PART	SFN	_	13	compound	_	SpaceAfter=No
+13	機	機	PART	SFN	_	0	root	_	SpaceAfter=No
+14	。	。	PUNCT	.	_	13	punct	_	SpacesAfter=\n
+
+# item = relationships-04
+# text = 我结婚了，而且有两个孩子。
+1	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+2	结婚	结婚	VERB	VV	_	6	advcl	_	SpaceAfter=No
+3	了	了	PART	UH	_	2	discourse	_	SpaceAfter=No
+4	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No
+5	而且	而且	ADV	RB	_	6	mark	_	SpaceAfter=No
+6	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+7	两	两	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No
+8	个	个	NOUN	NNB	_	9	clf	_	SpaceAfter=No
+9	孩子	孩子	NOUN	NN	_	6	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = relationships-05
+# text = 我父亲变老了。
+1	我	我	PRON	PRP	Person=1	2	nmod	_	SpaceAfter=No
+2	父亲	父亲	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+3	变	变	VERB	VV	_	0	root	_	SpaceAfter=No
+4	老	老	ADJ	JJ	_	3	xcomp	_	SpaceAfter=No
+5	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-06
+# text = 你是我的女儿。
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	5	cop	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	5	det	_	SpaceAfter=No
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No
+5	女儿	女儿	NOUN	NN	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-07
+# text = 你給你父母看了嗎？
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	給	給	VERB	VV	_	5	advcl	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	4	nmod	_	SpaceAfter=No
+4	父母	父母	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	看	看	VERB	VV	_	0	root	_	SpaceAfter=No
+6	了	了	PART	UH	_	5	discourse	_	SpaceAfter=No
+7	嗎	嗎	PART	UH	PartType=Int	5	discourse:sp	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-08
+# text = 他愛她。
+1	他	他	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	愛	愛	VERB	VV	_	0	root	_	SpaceAfter=No
+3	她	她	PRON	PRP	Person=3	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-09
+# text = 她失去了她的金钱，她的家人，她的朋友。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	失去	失去	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	她	她	PRON	PRP	Person=3	6	det	_	SpaceAfter=No
+5	的	的	PART	DEC	Case=Gen	4	case	_	SpaceAfter=No
+6	金钱	金钱	NOUN	NN	_	2	obj	_	SpaceAfter=No
+7	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No
+8	她	她	PRON	PRP	Person=3	10	det	_	SpaceAfter=No
+9	的	的	PART	DEC	Case=Gen	8	case	_	SpaceAfter=No
+10	家人	家人	NOUN	NN	_	6	conj	_	SpaceAfter=No
+11	，	，	PUNCT	,	_	14	punct	_	SpaceAfter=No
+12	她	她	PRON	PRP	Person=3	14	det	_	SpaceAfter=No
+13	的	的	PART	DEC	Case=Gen	12	case	_	SpaceAfter=No
+14	朋友	朋友	NOUN	NN	_	6	conj	_	SpaceAfter=No
+15	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-10
+# text = 我的家人每年冬天去滑雪。
+1	我	我	PRON	PRP	Person=1	3	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	家人	家人	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+4	每年	每年	DET	DT	_	6	nmod:tmod	_	SpaceAfter=No
+5	冬天	冬天	NOUN	NN	_	6	nmod:tmod	_	SpaceAfter=No
+6	去	去	VERB	VV	_	0	root	_	SpaceAfter=No
+7	滑雪	滑雪	NOUN	NN	_	6	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = relationships-11
+# text = 我爱我的妻子。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	爱	爱	VERB	VV	_	0	root	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	5	det	_	SpaceAfter=No
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No
+5	妻子	妻子	NOUN	NN	_	2	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-12
+# text = 瑪麗長得像她媽媽。
+1	瑪	瑪	PROPN	NNP	_	4	nsubj	_	SpaceAfter=No
+2	麗	麗	PROPN	NNP	_	1	flat:name	_	SpaceAfter=No
+3	長	長	ADJ	JJ	_	4	advcl	_	SpaceAfter=No
+4	得像	得像	VERB	VV	_	0	root	_	SpaceAfter=No
+5	她	她	PRON	PRP	Person=3	7	nmod	_	SpaceAfter=No
+6	媽	媽	NOUN	NN	_	7	compound	_	SpaceAfter=No
+7	媽	媽	PART	SFN	_	4	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = relationships-13
+# text = 她嫁給了美國人。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	嫁給	嫁給	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	AUX	AS	Aspect=Perf	2	aux	_	SpaceAfter=No
+4	美	美	PROPN	NNP	_	5	compound	_	SpaceAfter=No
+5	國	國	PART	SFN	_	6	compound	_	SpaceAfter=No
+6	人	人	PART	SFN	_	2	obj	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-14
+# text = 你家有多少人？
+1	你	你	PRON	PRP	Person=2	2	nmod	_	SpaceAfter=No
+2	家	家	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+3	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+4	多少	多少	NUM	CD	NumType=Card	5	nummod	_	SpaceAfter=No
+5	人	人	NOUN	NN	_	3	obj	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-15
+# text = 他是我的朋友。
+1	他	他	PRON	PRP	Person=3	5	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	5	cop	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	5	det	_	SpaceAfter=No
+4	的	的	PART	DEC	Case=Gen	3	case	_	SpaceAfter=No
+5	朋友	朋友	NOUN	NN	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-16
+# text = 我爱你。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	爱	爱	VERB	VV	_	0	root	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-17
+# text = 他儿子想当律师。
+1	他	他	PRON	PRP	Person=3	2	nmod	_	SpaceAfter=No
+2	儿子	儿子	NOUN	NN	_	4	nsubj	_	SpaceAfter=No
+3	想	想	AUX	MD	_	4	aux	_	SpaceAfter=No
+4	当	当	VERB	VV	_	0	root	_	SpaceAfter=No
+5	律师	律师	NOUN	NN	_	4	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-01
+# text = 她真的很聪明，不是吗？
+1	她	她	PRON	PRP	Person=3	4	nsubj	_	SpaceAfter=No
+2	真的	真的	ADV	RB	_	4	advmod	_	SpaceAfter=No
+3	很	很	ADV	RB	_	4	advmod	_	SpaceAfter=No
+4	聪明	聪明	ADJ	JJ	_	7	acl	_	SpaceAfter=No
+5	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No
+6	不是	是	AUX	VC	Polarity=Neg	7	cop	_	SpaceAfter=No
+7	吗	吗	PART	UH	PartType=Int	0	root	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = questions-02
+# text = 你知道誰發明了電報機嗎？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	知道	知道	VERB	VV	_	0	root	_	SpaceAfter=No
+3	誰	誰	PRON	WP	_	4	nsubj	_	SpaceAfter=No
+4	發	發	VERB	VV	_	2	ccomp	_	SpaceAfter=No
+5	明	明	VERB	VV	_	4	xcomp	_	SpaceAfter=No
+6	了	了	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No
+7	電	電	NOUN	NN	_	8	compound	_	SpaceAfter=No
+8	報	報	PART	SFN	_	9	compound	_	SpaceAfter=No
+9	機	機	PART	SFN	_	5	obj	_	SpaceAfter=No
+10	嗎	嗎	PART	UH	PartType=Int	4	discourse:sp	_	SpaceAfter=No
+11	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-03
+# text = 你踢足球嗎?
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	踢	踢	VERB	VV	_	0	root	_	SpaceAfter=No
+3	足球	足球	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	嗎	嗎	PART	UH	_	2	discourse:sp	_	SpaceAfter=No
+5	?	?	PART	.	_	2	discourse:sp	_	SpacesAfter=\n
+
+# item = questions-04
+# text = 你叫什么名字？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	叫	叫	VERB	VV	_	0	root	_	SpaceAfter=No
+3	什么	什么	PRON	WP	_	4	nmod	_	SpaceAfter=No
+4	名字	名字	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-05
+# text = 你愿意给我看看你买了什么吗？
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	愿意	愿意	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	给	给	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	3	obj	_	SpaceAfter=No
+5	看看	看看	VERB	VV	_	0	root	_	SpaceAfter=No
+6	你	你	PRON	PRP	Person=2	7	nsubj	_	SpaceAfter=No
+7	买	买	VERB	VV	_	5	ccomp	_	SpaceAfter=No
+8	了	了	AUX	AS	Aspect=Perf	7	aux	_	SpaceAfter=No
+9	什么	什么	PRON	WP	_	7	obj	_	SpaceAfter=No
+10	吗	吗	PART	UH	PartType=Int	7	discourse:sp	_	SpaceAfter=No
+11	？	？	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = questions-06
+# text = 您曾经见过考拉吗？
+1	您	您	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	曾	曾	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	经见	经见	VERB	VV	_	0	root	_	SpaceAfter=No
+4	过	过	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No
+5	考拉吗	考拉吗	PROPN	NNP	_	3	obj	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-07
+# text = 你剛才在說啥？
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	剛	剛	ADV	RB	_	5	advmod	_	SpaceAfter=No
+3	才	才	ADV	RB	_	5	mark	_	SpaceAfter=No
+4	在	在	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	說	說	VERB	VV	_	0	root	_	SpaceAfter=No
+6	啥	啥	PRON	WP	_	5	discourse:sp	_	SpaceAfter=No
+7	？	？	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = questions-08
+# text = 我乘几路车去怀基基？
+1	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+2	乘	乘	VERB	VV	_	4	advcl	_	SpaceAfter=No
+3	几路	几路	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	车去	车去	VERB	VV	_	0	root	_	SpaceAfter=No
+5	怀基基	怀基基	PROPN	NNP	_	4	obj	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-09
+# text = 他们是兄弟吗？
+1	他们	他	PRON	PRP	Number=Plur|Person=3	4	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	4	cop	_	SpaceAfter=No
+3	兄	兄	NOUN	NN	_	4	compound	_	SpaceAfter=No
+4	弟	弟	PART	SFN	_	0	root	_	SpaceAfter=No
+5	吗	吗	PART	UH	_	4	discourse	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-10
+# text = 那是血嗎？
+1	那	那	PRON	PRD	_	3	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	3	cop	_	SpaceAfter=No
+3	血	血	NOUN	NN	_	0	root	_	SpaceAfter=No
+4	嗎	嗎	PART	UH	PartType=Int	3	discourse	_	SpaceAfter=No
+5	？	？	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-11
+# text = 你喜欢唱歌吗？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	喜欢	喜欢	VERB	VV	_	0	root	_	SpaceAfter=No
+3	唱	唱	VERB	VV	_	2	xcomp	_	SpaceAfter=No
+4	歌吗	歌吗	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-12
+# text = 你觉得我之前在做什么？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	觉得	觉得	VERB	VV	_	0	root	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+4	之前	之前	ADP	IN	_	3	case	_	SpaceAfter=No
+5	在	在	ADV	RB	_	6	advmod	_	SpaceAfter=No
+6	做	做	VERB	VV	_	2	ccomp	_	SpaceAfter=No
+7	什么	什么	PRON	WP	_	6	obj	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-13
+# text = 你想要什么？
+1	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+2	想	想	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	要	要	VERB	VV	_	0	root	_	SpaceAfter=No
+4	什么	什么	PRON	WP	_	3	obj	_	SpaceAfter=No
+5	？	？	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-14
+# text = 明年你会是几岁？
+1	明	明	PROPN	NNP	_	2	nmod	_	SpaceAfter=No
+2	年	年	NOUN	NNB	_	7	nmod:tmod	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	7	nsubj	_	SpaceAfter=No
+4	会	会	AUX	MD	_	7	aux	_	SpaceAfter=No
+5	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+6	几	几	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No
+7	岁	岁	NOUN	NNB	_	0	root	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = questions-15
+# text = 你明白了嗎?
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	明白	明白	VERB	VV	_	0	root	_	SpaceAfter=No
+3	了	了	PART	UH	_	2	discourse	_	SpaceAfter=No
+4	嗎	嗎	PART	UH	_	2	discourse:sp	_	SpaceAfter=No
+5	?	?	PUNCT	.	_	2	discourse:sp	_	SpacesAfter=\n
+
+# item = questions-17
+# text = 请问这个手帕多少钱？
+1	请	请	VERB	VV	_	0	root	_	SpaceAfter=No
+2	问	问	VERB	VV	_	1	xcomp	_	SpaceAfter=No
+3	这	这	DET	DT	_	4	det	_	SpaceAfter=No
+4	个	个	NOUN	NNB	_	6	clf	_	SpaceAfter=No
+5	手帕多	手帕多	ADJ	JJ	_	6	amod	_	SpaceAfter=No
+6	少钱	少钱	NOUN	NN	_	2	obj	_	SpaceAfter=No
+7	？	？	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-01
+# text = 不要忘记您的钱。
+1	不要	要	AUX	MD	Polarity=Neg	2	aux	_	SpaceAfter=No
+2	忘记	忘记	VERB	VV	_	0	root	_	SpaceAfter=No
+3	您	您	PRON	PRP	Person=2	2	obj	_	SpaceAfter=No
+4	的钱	的钱	PART	UH	_	2	discourse	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-03
+# text = 请不要说得那么快。
+1	请	请	VERB	VV	_	0	root	_	SpaceAfter=No
+2	不要	要	AUX	MD	Polarity=Neg	3	aux	_	SpaceAfter=No
+3	说得	说得	VERB	VV	_	1	xcomp	_	SpaceAfter=No
+4	那么	那么	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	快	快	ADJ	JJ	_	3	xcomp	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-04
+# text = 您不知道我是谁。
+1	您	您	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	不	不	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	知道	知道	VERB	VV	_	0	root	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+5	是	是	AUX	VC	_	6	cop	_	SpaceAfter=No
+6	谁	谁	PRON	WP	_	3	ccomp	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-05
+# text = 你不必吃。
+1	你	你	PRON	PRP	Person=2	4	nsubj	_	SpaceAfter=No
+2	不	不	ADV	RB	Polarity=Neg	4	advmod	_	SpaceAfter=No
+3	必	必	AUX	MD	_	4	aux	_	SpaceAfter=No
+4	吃	吃	VERB	VV	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-06
+# text = 我不懂你的意思
+1	我	我	PRON	PRP	Person=1	5	nmod	_	SpaceAfter=No
+2	不	不	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	懂你	懂你	ADJ	JJ	_	5	amod	_	SpaceAfter=No
+4	的	的	PART	DEC	_	3	mark:rel	_	SpaceAfter=No
+5	意思	意思	NOUN	NN	_	0	root	_	SpacesAfter=\n
+
+# item = negations-07
+# text = 没关系。
+1	没	没	VERB	VV	Polarity=Neg	0	root	_	SpaceAfter=No
+2	关系	关系	NOUN	NN	_	1	obj	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-08
+# text = 我不相信鬼魂存在。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	不	不	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	相信	相信	VERB	VV	_	0	root	_	SpaceAfter=No
+4	鬼魂	鬼魂	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+5	存在	存在	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-09
+# text = 不要擔心。
+1	不要	要	AUX	MD	Polarity=Neg	2	aux	_	SpaceAfter=No
+2	擔	擔	VERB	VV	_	0	root	_	SpaceAfter=No
+3	心	心	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-10
+# text = 這個不重要。
+1	這	這	DET	DT	_	2	det	_	SpaceAfter=No
+2	個	個	NOUN	NNB	_	4	obl	_	SpaceAfter=No
+3	不	不	ADV	RB	Polarity=Neg	4	advmod	_	SpaceAfter=No
+4	重要	重要	ADJ	JJ	_	0	root	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-11
+# text = 他沒有能力打開箱子。
+1	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No
+2	沒	沒	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+4	能力	能力	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+5	打	打	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+6	開	開	VERB	VV	_	5	xcomp	_	SpaceAfter=No
+7	箱子	箱子	NOUN	NN	_	6	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-12
+# text = 不要担心过去。
+1	不要	要	AUX	MD	Polarity=Neg	2	aux	_	SpaceAfter=No
+2	担心	担心	VERB	VV	_	0	root	_	SpaceAfter=No
+3	过去	过去	NOUN	NN	_	2	obj	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-13
+# text = 你在這別相信任何人。
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	在	在	ADP	IN	_	5	advcl	_	SpaceAfter=No
+3	這	這	PRON	PRD	_	5	obl	_	SpaceAfter=No
+4	別	別	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	相信	相信	VERB	VV	_	0	root	_	SpaceAfter=No
+6	任何	任何	DET	DT	_	7	det	_	SpaceAfter=No
+7	人	人	NOUN	NN	_	5	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = negations-14
+# text = 我已经不爱他了。
+1	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+2	已经	已经	ADV	RB	_	4	advmod	_	SpaceAfter=No
+3	不	不	ADV	RB	Polarity=Neg	4	advmod	_	SpaceAfter=No
+4	爱	爱	VERB	VV	_	0	root	_	SpaceAfter=No
+5	他	他	PRON	PRP	Person=3	4	obj	_	SpaceAfter=No
+6	了	了	PART	UH	_	4	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-15
+# text = 这什么都说明不了！
+1	这	这	PRON	PRD	_	4	nsubj	_	SpaceAfter=No
+2	什么	什么	PRON	WP	_	4	nsubj	_	SpaceAfter=No
+3	都	都	ADV	RB	_	4	mark	_	SpaceAfter=No
+4	说明	说明	VERB	VV	_	0	root	_	SpaceAfter=No
+5	不了	不了	PART	UH	_	4	discourse	_	SpaceAfter=No
+6	！	！	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-16
+# text = 別怕！
+1	別怕	別怕	VERB	VV	_	0	root	_	SpaceAfter=No
+2	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-17
+# text = 槍不會殺人。人才會殺人。
+1	槍	槍	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+2	不會	會	AUX	MD	Polarity=Neg	3	aux	_	SpaceAfter=No
+3	殺	殺	VERB	VV	_	0	root	_	SpaceAfter=No
+4	人	人	NOUN	NN	_	3	obj	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	8	punct	_	SpaceAfter=No
+6	人才	人才	NOUN	NN	_	8	nsubj	_	SpaceAfter=No
+7	會	會	AUX	MD	_	8	aux	_	SpaceAfter=No
+8	殺	殺	VERB	VV	_	3	parataxis	_	SpaceAfter=No
+9	人	人	NOUN	NN	_	8	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-01
+# text = 別做！
+1	別	別	ADV	RB	_	2	advmod	_	SpaceAfter=No
+2	做	做	VERB	VV	_	0	root	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-02
+# text = 把嘴张开！
+1	把	把	ADP	BB	_	2	case	_	SpaceAfter=No
+2	嘴	嘴	NOUN	NN	_	3	obl:patient	_	SpaceAfter=No
+3	张开	张开	VERB	VV	_	0	root	_	SpaceAfter=No
+4	！	！	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-03
+# text = 你可別再說瞎話了！
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	可	可	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	別	別	ADV	RB	_	5	advmod	_	SpaceAfter=No
+4	再	再	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	說	說	VERB	VV	_	0	root	_	SpaceAfter=No
+6	瞎	瞎	PART	PFA	_	7	case	_	SpaceAfter=No
+7	話	話	NOUN	NN	_	5	obj	_	SpaceAfter=No
+8	了	了	PART	UH	_	5	discourse	_	SpaceAfter=No
+9	！	！	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-04
+# text = 考虑一下最坏的情况下会发生什么。
+1	考虑	考虑	VERB	VV	_	9	advcl	_	SpaceAfter=No
+2	一	一	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	下	下	NOUN	NNB	_	6	clf	_	SpaceAfter=No
+4	最坏	最坏	ADJ	JJ	_	6	amod	_	SpaceAfter=No
+5	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No
+6	情况	情况	NOUN	NN	_	1	obj	_	SpaceAfter=No
+7	下	下	ADP	IN	_	6	case	_	SpaceAfter=No
+8	会	会	AUX	MD	_	9	aux	_	SpaceAfter=No
+9	发生	发生	VERB	VV	_	0	root	_	SpaceAfter=No
+10	什么	什么	PRON	WP	_	9	obj	_	SpaceAfter=No
+11	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = instructions-05
+# text = 不要笑他犯了错误。
+1	不	不	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+2	要	要	AUX	MD	_	3	aux	_	SpaceAfter=No
+3	笑	笑	VERB	VV	_	0	root	_	SpaceAfter=No
+4	他	他	PRON	PRP	Person=3	5	nsubj	_	SpaceAfter=No
+5	犯	犯	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+6	了	了	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No
+7	错误	错误	NOUN	NN	_	5	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-06
+# text = 明天早上6点给我打电话。
+1	明天	明天	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+2	早上	早上	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+3	6	6	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	点	点	NOUN	NNB	_	5	nmod:tmod	_	SpaceAfter=No
+5	给	给	VERB	VV	_	0	root	_	SpaceAfter=No
+6	我	我	PRON	PRP	Person=1	7	nsubj	_	SpaceAfter=No
+7	打	打	VERB	VV	_	5	ccomp	_	SpaceAfter=No
+8	电话	电话	NOUN	NN	_	7	obj	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-07
+# text = 告诉我！
+1	告诉	告诉	VERB	VV	_	0	root	_	SpaceAfter=No
+2	我	我	PRON	PRP	Person=1	1	obj	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-08
+# text = 保持微笑。
+1	保持	保持	VERB	VV	_	0	root	_	SpaceAfter=No
+2	微笑	微笑	NOUN	NN	_	1	obj	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-09
+# text = 進食前先洗手。
+1	進	進	VERB	VV	_	5	advcl	_	SpaceAfter=No
+2	食	食	NOUN	NN	_	1	obj	_	SpaceAfter=No
+3	前	前	ADP	IN	_	1	mark	_	SpaceAfter=No
+4	先洗	先洗	VERB	VV	_	5	compound	_	SpaceAfter=No
+5	手	手	PART	SFN	_	0	root	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = instructions-10
+# text = 请关门。
+1	请关门	请关门	VERB	VV	_	0	root	_	SpaceAfter=No
+2	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-11
+# text = 我跟你说话的时候看着我！
+1	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+2	跟	跟	ADP	IN	_	3	case	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	4	nsubj	_	SpaceAfter=No
+4	说话	说话	VERB	VV	_	6	acl:relcl	_	SpaceAfter=No
+5	的	的	PART	DEC	_	4	mark:rel	_	SpaceAfter=No
+6	时候	时候	NOUN	NN	_	7	obl	_	SpaceAfter=No
+7	看	看	VERB	VV	_	0	root	_	SpaceAfter=No
+8	着	着	AUX	AS	Aspect=Prog	7	aux	_	SpaceAfter=No
+9	我	我	PRON	PRP	Person=1	7	obj	_	SpaceAfter=No
+10	！	！	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = instructions-12
+# text = 讓我看看。
+1	讓	讓	VERB	VV	Voice=Cau	0	root	_	SpaceAfter=No
+2	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+3	看看	看看	VERB	VV	_	1	ccomp	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-14
+# text = 别烦我！
+1	别烦	别烦	VERB	VV	_	0	root	_	SpaceAfter=No
+2	我	我	PRON	PRP	Person=1	1	obj	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-15
+# text = 回家。
+1	回家	回家	VERB	VV	_	0	root	_	SpaceAfter=No
+2	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-16
+# text = 別走！
+1	別	別	ADV	RB	_	2	advmod	_	SpaceAfter=No
+2	走	走	VERB	VV	_	0	root	_	SpaceAfter=No
+3	！	！	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-17
+# text = 向左转。
+1	向	向	ADP	IN	_	2	case	_	SpaceAfter=No
+2	左转	左转	NOUN	NN	_	0	root	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = time-01
+# text = 他明天有空。
+1	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No
+2	明天	明天	NOUN	NN	_	3	nmod:tmod	_	SpaceAfter=No
+3	有空	有空	VERB	VV	_	0	root	_	SpaceAfter=No
+4	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = time-02
+# text = 我明天去圖書館溫習。
+1	我	我	PRON	PRP	Person=1	8	nsubj	_	SpaceAfter=No
+2	明	明	ADV	NNP	_	3	advmod	_	SpaceAfter=No
+3	天去	天去	VERB	VV	_	8	advcl	_	SpaceAfter=No
+4	圖	圖	VERB	VV	_	8	advcl	_	SpaceAfter=No
+5	書	書	NOUN	NN	_	6	compound	_	SpaceAfter=No
+6	館	館	PART	SFN	_	4	obj	_	SpaceAfter=No
+7	溫	溫	VERB	VV	_	8	advcl	_	SpaceAfter=No
+8	習	習	VERB	VV	_	0	root	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = time-03
+# text = 我昨晚做了一個有趣的夢。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	昨晚	昨晚	NOUN	NN	_	3	nmod:tmod	_	SpaceAfter=No
+3	做	做	VERB	VV	_	0	root	_	SpaceAfter=No
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No
+5	一	一	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+6	個	個	NOUN	NNB	_	9	clf	_	SpaceAfter=No
+7	有趣	有趣	ADJ	JJ	_	9	amod	_	SpaceAfter=No
+8	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No
+9	夢	夢	NOUN	NN	_	3	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = time-04
+# text = 离别总是让人悲伤。
+1	离别	离别	VERB	VV	_	3	csubj	_	SpaceAfter=No
+2	总	总	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	是	是	VERB	VC	_	0	root	_	SpaceAfter=No
+4	让	让	VERB	VV	Voice=Cau	3	xcomp	_	SpaceAfter=No
+5	人	人	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+6	悲伤	悲伤	ADJ	JJ	_	4	ccomp	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = time-05
+# text = 接近十二点了。
+1	接近	接近	VERB	VV	_	0	root	_	SpaceAfter=No
+2	十二	十二	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	点	点	NOUN	NN	_	1	obj	_	SpaceAfter=No
+4	了	了	PART	UH	_	1	discourse	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = time-06
+# text = 冬季快來了。
+1	冬季	冬季	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+2	快	快	ADV	RB	_	3	advmod	_	SpaceAfter=No
+3	來	來	VERB	VV	_	0	root	_	SpaceAfter=No
+4	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = time-08
+# text = 你現在可以回家了。
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	現	現	NOUN	NN	_	5	nmod:tmod	_	SpaceAfter=No
+3	在	在	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	可以	可以	AUX	MD	_	5	aux	_	SpaceAfter=No
+5	回家	回家	VERB	VV	_	0	root	_	SpaceAfter=No
+6	了	了	PART	UH	_	5	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = time-10
+# text = 雪从周一下到周五。
+1	雪	雪	PROPN	NNP	_	5	nsubj	_	SpaceAfter=No
+2	从周	从周	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+3	一	一	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	下	下	NOUN	NNB	_	5	obl	_	SpaceAfter=No
+5	到	到	VERB	VV	_	0	root	_	SpaceAfter=No
+6	周	周	PROPN	NNP	_	5	obj	_	SpaceAfter=No
+7	五	五	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = time-11
+# text = 你今天早上喂过狗了吗？
+1	你	你	PRON	PRP	Person=2	4	nsubj	_	SpaceAfter=No
+2	今天	今天	NOUN	NN	_	4	nmod:tmod	_	SpaceAfter=No
+3	早上	早上	NOUN	NN	_	4	nmod:tmod	_	SpaceAfter=No
+4	喂	喂	VERB	VV	_	0	root	_	SpaceAfter=No
+5	过	过	AUX	AS	Aspect=Perf	4	aux	_	SpaceAfter=No
+6	狗	狗	NOUN	NN	_	4	obj	_	SpaceAfter=No
+7	了	了	PART	UH	_	4	discourse	_	SpaceAfter=No
+8	吗	吗	PART	UH	PartType=Int	4	discourse:sp	_	SpaceAfter=No
+9	？	？	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-13
+# text = 这几天我脑袋里的事情太多了。
+1	这	这	DET	DT	_	3	det	_	SpaceAfter=No
+2	几	几	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	天我	天我	NOUN	NN	_	7	nmod	_	SpaceAfter=No
+4	脑袋里	脑袋里	NOUN	NN	_	6	nmod	_	SpaceAfter=No
+5	的	的	PART	DEC	Case=Gen	4	case	_	SpaceAfter=No
+6	事	事	NOUN	NN	_	7	nmod	_	SpaceAfter=No
+7	情	情	NOUN	NN	_	8	nsubj	_	SpaceAfter=No
+8	太多	太多	ADJ	JJ	_	0	root	_	SpaceAfter=No
+9	了	了	PART	UH	_	8	discourse	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = time-14
+# text = 你可以隨時用我的詞典。
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	可以	可以	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	隨	隨	VERB	VV	_	5	advcl	_	SpaceAfter=No
+4	時	時	ADP	IN	_	3	obj	_	SpaceAfter=No
+5	用	用	VERB	VV	_	0	root	_	SpaceAfter=No
+6	我	我	PRON	PRP	Person=1	9	det	_	SpaceAfter=No
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No
+8	詞	詞	NOUN	NN	_	9	compound	_	SpaceAfter=No
+9	典	典	PART	SFN	_	5	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = time-15
+# text = 國際婦女節快樂！
+1	國	國	NOUN	NN	_	2	compound	_	SpaceAfter=No
+2	際	際	PART	SFN	_	5	nmod	_	SpaceAfter=No
+3	婦	婦	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+4	女	女	NOUN	NN	_	5	compound	_	SpaceAfter=No
+5	節	節	PART	SFN	_	7	nsubj	_	SpaceAfter=No
+6	快	快	ADJ	JJ	_	7	advmod	_	SpaceAfter=No
+7	樂	樂	ADJ	JJ	_	0	root	_	SpaceAfter=No
+8	！	！	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = time-16
+# text = 今天的报纸我还没有看。
+1	今天	今天	NOUN	NN	_	3	nmod	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	报纸	报纸	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+5	还	还	ADV	RB	_	6	mark	_	SpaceAfter=No
+6	没有	有	VERB	VV	Polarity=Neg	0	root	_	SpaceAfter=No
+7	看	看	VERB	VV	_	6	xcomp	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = time-17
+# text = 從週日開始一直在下雨。
+1	從	從	ADP	IN	_	3	case	_	SpaceAfter=No
+2	週	週	NOUN	NNB	_	3	nmod	_	SpaceAfter=No
+3	日	日	PROPN	NNP	_	4	obl	_	SpaceAfter=No
+4	開	開	VERB	VV	_	7	advcl	_	SpaceAfter=No
+5	始	始	NOUN	NN	_	4	obj	_	SpaceAfter=No
+6	一直	一直	ADV	RB	_	7	advmod	_	SpaceAfter=No
+7	在	在	VERB	VV	_	0	root	_	SpaceAfter=No
+8	下雨	下雨	NOUN	NN	_	7	xcomp	_	SpaceAfter=No
+9	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = time-18
+# text = 她一整晚都在哭。
+1	她	她	PRON	PRP	Person=3	7	nsubj	_	SpaceAfter=No
+2	一	一	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+3	整	整	DET	DT	_	4	det	_	SpaceAfter=No
+4	晚	晚	NOUN	NN	_	7	obl	_	SpaceAfter=No
+5	都	都	ADV	RB	_	7	mark	_	SpaceAfter=No
+6	在	在	ADV	RB	_	7	advmod	_	SpaceAfter=No
+7	哭	哭	VERB	VV	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = time-19
+# text = 我上周开始学中文了。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	上周	上周	PROPN	NNP	_	3	nsubj	_	SpaceAfter=No
+3	开始	开始	VERB	VV	_	0	root	_	SpaceAfter=No
+4	学中	学中	VERB	VV	_	5	compound	_	SpaceAfter=No
+5	文	文	PART	SFN	_	3	obj	_	SpaceAfter=No
+6	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+7	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = cause-02
+# text = 那是因為妳是女生。
+1	那	那	PRON	PRD	_	7	nsubj	_	SpaceAfter=No
+2	是	是	AUX	VC	_	0	root	_	SpaceAfter=No
+3	因	因	ADP	IN	_	2	xcomp	_	SpaceAfter=No
+4	為	為	ADP	VC	_	5	case	_	SpaceAfter=No
+5	妳	妳	PRON	PRP	Person=2	7	nmod	_	SpaceAfter=No
+6	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+7	女生	女生	NOUN	NN	_	3	xcomp	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = cause-03
+# text = 即使下雨我也會去那裡。
+1	即使	即使	ADP	IN	_	6	case	_	SpaceAfter=No
+2	下	下	NOUN	NN	_	3	nmod	_	SpaceAfter=No
+3	雨我	雨我	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+4	也	也	ADV	RB	_	6	mark	_	SpaceAfter=No
+5	會	會	AUX	MD	_	6	aux	_	SpaceAfter=No
+6	去那	去那	VERB	VV	_	0	root	_	SpaceAfter=No
+7	裡	裡	NOUN	NN	_	6	mark	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-04
+# text = 如果两个人总是意见相同，那么他们其中一个就没必要了。
+1	如果	如果	ADP	IN	_	6	case	_	SpaceAfter=No
+2	两	两	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	个	个	NOUN	NNB	_	4	clf	_	SpaceAfter=No
+4	人	人	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+5	总	总	ADV	RB	_	6	advmod	_	SpaceAfter=No
+6	是	是	VERB	VC	_	17	ccomp	_	SpaceAfter=No
+7	意见	意见	NOUN	NN	_	8	nsubj	_	SpaceAfter=No
+8	相同	相同	ADJ	JJ	_	6	ccomp	_	SpaceAfter=No
+9	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No
+10	那么	那么	ADV	RB	_	17	advmod	_	SpaceAfter=No
+11	他们	他	PRON	PRP	Number=Plur|Person=3	14	nmod	_	SpaceAfter=No
+12	其中	其中	NOUN	NN	_	14	nmod	_	SpaceAfter=No
+13	一	一	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No
+14	个	个	NOUN	NNB	_	17	nsubj	_	SpaceAfter=No
+15	就	就	ADV	RB	_	17	mark	_	SpaceAfter=No
+16	没	没	ADV	RB	Polarity=Neg	17	advmod	_	SpaceAfter=No
+17	必要	必要	VERB	VV	_	0	root	_	SpaceAfter=No
+18	了	了	PART	UH	_	17	discourse	_	SpaceAfter=No
+19	。	。	PUNCT	.	_	17	punct	_	SpacesAfter=\n
+
+# item = cause-05
+# text = 如果你認為教育是昂貴的, 那麼你等著看無知讓你付出的代價。
+1	如果	如果	ADP	IN	_	3	case	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+3	認	認	VERB	VV	_	14	ccomp	_	SpaceAfter=No
+4	為	為	VERB	VC	_	3	mark	_	SpaceAfter=No
+5	教育	教育	NOUN	NN	_	7	nsubj	_	SpaceAfter=No
+6	是昂	是昂	AUX	VC	_	7	cop	_	SpaceAfter=No
+7	貴	貴	ADJ	JJ	_	3	ccomp	_	SpaceAfter=No
+8	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No
+9	,	,	PUNCT	,	_	3	obj	_	_
+10	那	那	ADV	RB	_	14	advmod	_	SpaceAfter=No
+11	麼	麼	ADV	RB	_	14	mark	_	SpaceAfter=No
+12	你	你	PRON	PRP	Person=2	14	nsubj	_	SpaceAfter=No
+13	等	等	NOUN	NN	_	12	acl	_	SpaceAfter=No
+14	著看	著看	VERB	VV	_	0	root	_	SpaceAfter=No
+15	無	無	VERB	VV	_	22	acl:relcl	_	SpaceAfter=No
+16	知	知	NOUN	NN	_	15	obj	_	SpaceAfter=No
+17	讓	讓	VERB	VV	Voice=Cau	15	xcomp	_	SpaceAfter=No
+18	你	你	PRON	PRP	Person=2	19	nsubj	_	SpaceAfter=No
+19	付出	付出	VERB	VV	_	17	ccomp	_	SpaceAfter=No
+20	的	的	PART	DEC	_	15	mark:rel	_	SpaceAfter=No
+21	代	代	NOUN	NN	_	22	compound	_	SpaceAfter=No
+22	價	價	PART	SFN	_	14	obj	_	SpaceAfter=No
+23	。	。	PUNCT	.	_	14	punct	_	SpacesAfter=\n
+
+# item = cause-06
+# text = 我不相信黑貓與厄運有關係。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	不相信	相信	VERB	VV	Polarity=Neg	0	root	_	SpaceAfter=No
+3	黑	黑	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+4	貓	貓	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+5	與	與	CCONJ	CC	_	6	cc	_	SpaceAfter=No
+6	厄	厄	PROPN	NNP	_	4	conj	_	SpaceAfter=No
+7	運	運	PROPN	NNP	_	6	flat:name	_	SpaceAfter=No
+8	有關	有關	ADJ	JJ	_	9	amod	_	SpaceAfter=No
+9	係	係	PART	SFN	_	2	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = cause-08
+# text = 我思故我在。
+1	我	我	PRON	PRP	Person=1	2	nsubj	_	SpaceAfter=No
+2	思故	思故	VERB	VV	_	0	root	_	SpaceAfter=No
+3	我	我	PRON	PRP	Person=1	4	nsubj	_	SpaceAfter=No
+4	在	在	VERB	VV	_	2	ccomp	_	SpaceAfter=No
+5	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = cause-09
+# text = 如果你发现错误，那就请你纠正它。
+1	如果	如果	ADP	IN	_	3	case	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	3	nsubj	_	SpaceAfter=No
+3	发现	发现	VERB	VV	_	8	ccomp	_	SpaceAfter=No
+4	错误	错误	ADJ	JJ	_	3	obj	_	SpaceAfter=No
+5	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No
+6	那	那	ADV	RB	_	8	advmod	_	SpaceAfter=No
+7	就	就	ADV	RB	_	8	mark	_	SpaceAfter=No
+8	请	请	VERB	VV	Voice=Cau	0	root	_	SpaceAfter=No
+9	你	你	PRON	PRP	Person=2	10	nsubj	_	SpaceAfter=No
+10	纠正	纠正	VERB	VV	_	8	ccomp	_	SpaceAfter=No
+11	它	它	PRON	PRP	Person=3	10	obj	_	SpaceAfter=No
+12	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = cause-10
+# text = 「你累的話怎麼不去睡覺？」「因為我現在去睡的話，就會太早醒過來了。」
+1	「	「	PUNCT	``	_	4	punct	_	SpaceAfter=No
+2	你累	你累	ADJ	JJ	_	4	amod	_	SpaceAfter=No
+3	的	的	PART	DEC	_	2	mark:rel	_	SpaceAfter=No
+4	話	話	NOUN	NN	_	9	nsubj	_	SpaceAfter=No
+5	怎	怎	ADV	RB	_	8	advmod	_	SpaceAfter=No
+6	麼	麼	ADV	RB	_	8	advmod	_	SpaceAfter=No
+7	不	不	ADV	RB	Polarity=Neg	8	advmod	_	SpaceAfter=No
+8	去睡	去睡	VERB	VV	_	9	advcl	_	SpaceAfter=No
+9	覺	覺	VERB	VV	_	0	root	_	SpaceAfter=No
+10	？	？	PUNCT	.	_	25	punct	_	SpaceAfter=No
+11	」	」	PUNCT	''	_	25	punct	_	SpaceAfter=No
+12	「	「	PUNCT	``	_	25	punct	_	SpaceAfter=No
+13	因	因	ADP	IN	_	20	case	_	SpaceAfter=No
+14	為	為	ADP	IN	_	15	case	_	SpaceAfter=No
+15	我	我	PRON	PRP	Person=1	18	nsubj	_	SpaceAfter=No
+16	現	現	NOUN	NN	_	18	nmod:tmod	_	SpaceAfter=No
+17	在	在	ADV	RB	_	18	advmod	_	SpaceAfter=No
+18	去睡	去睡	VERB	VV	_	20	acl:relcl	_	SpaceAfter=No
+19	的	的	PART	DEC	_	18	mark:rel	_	SpaceAfter=No
+20	話	話	NOUN	NN	_	25	obl	_	SpaceAfter=No
+21	，	，	PUNCT	,	_	20	punct	_	SpaceAfter=No
+22	就	就	ADV	RB	_	25	mark	_	SpaceAfter=No
+23	會	會	AUX	MD	_	25	aux	_	SpaceAfter=No
+24	太早	太早	ADV	RB	_	25	advmod	_	SpaceAfter=No
+25	醒	醒	VERB	VV	_	9	ccomp	_	SpaceAfter=No
+26	過	過	AUX	AS	Aspect=Perf	25	aux	_	SpaceAfter=No
+27	來	來	VERB	VV	_	25	mark	_	SpaceAfter=No
+28	了	了	PART	UH	_	25	discourse	_	SpaceAfter=No
+29	。	。	PUNCT	.	_	25	punct	_	SpaceAfter=No
+30	」	」	PUNCT	''	_	25	punct	_	SpacesAfter=\n
+
+# item = cause-11
+# text = 我的物理老师不在乎我是否逃课。
+1	我	我	PRON	PRP	Person=1	4	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	物理	物理	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+4	老师	老师	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+5	不	不	ADV	RB	Polarity=Neg	6	advmod	_	SpaceAfter=No
+6	在	在	VERB	VV	_	0	root	_	SpaceAfter=No
+7	乎	乎	VERB	VV	_	6	mark	_	SpaceAfter=No
+8	我	我	PRON	PRP	Person=1	9	nsubj	_	SpaceAfter=No
+9	是否逃课	是否逃课	VERB	VV	_	6	ccomp	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-12
+# text = 如果我現在不做，就永遠也不會做。
+1	如果	如果	ADP	IN	_	5	case	_	SpaceAfter=No
+2	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+3	現	現	NOUN	NN	_	5	nmod:tmod	_	SpaceAfter=No
+4	在	在	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	不做	做	VERB	VV	_	12	ccomp	_	SpaceAfter=No
+6	，	，	PUNCT	,	_	5	punct	_	SpaceAfter=No
+7	就	就	ADV	RB	_	12	mark	_	SpaceAfter=No
+8	永	永	NOUN	NN	_	12	nmod:tmod	_	SpaceAfter=No
+9	遠	遠	ADV	RB	_	12	advmod	_	SpaceAfter=No
+10	也	也	ADV	RB	_	12	mark	_	SpaceAfter=No
+11	不會	會	AUX	MD	Polarity=Neg	12	aux	_	SpaceAfter=No
+12	做	做	VERB	VV	_	0	root	_	SpaceAfter=No
+13	。	。	PUNCT	.	_	12	punct	_	SpacesAfter=\n
+
+# item = cause-14
+# text = 你说得你好像什么都知道似的。
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	说得	说得	VERB	VV	_	0	root	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	8	nsubj	_	SpaceAfter=No
+4	好	好	ADV	RB	_	8	advmod	_	SpaceAfter=No
+5	像	像	ADP	IN	_	6	case	_	SpaceAfter=No
+6	什么	什么	PRON	WP	_	8	obl	_	SpaceAfter=No
+7	都	都	ADV	RB	_	8	mark	_	SpaceAfter=No
+8	知道	知道	VERB	VV	_	2	ccomp	_	SpaceAfter=No
+9	似	似	VERB	VV	_	8	xcomp	_	SpaceAfter=No
+10	的	的	PART	UH	_	8	discourse	_	SpaceAfter=No
+11	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = cause-15
+# text = 我不知道我还有没有。
+1	我	我	PRON	PRP	Person=1	3	nsubj	_	SpaceAfter=No
+2	不	不	ADV	RB	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	知道	知道	VERB	VV	_	0	root	_	SpaceAfter=No
+4	我	我	PRON	PRP	Person=1	6	nsubj	_	SpaceAfter=No
+5	还	还	ADV	RB	_	6	mark	_	SpaceAfter=No
+6	有	有	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+7	没有	有	VERB	VV	Polarity=Neg	6	xcomp	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = cause-16
+# text = 如果看起来像个苹果而且吃起来也像苹果的话，可能就是苹果。
+1	如果	如果	ADP	IN	_	2	case	_	SpaceAfter=No
+2	看	看	VERB	VV	_	11	advcl	_	SpaceAfter=No
+3	起来	起来	VERB	VV	_	2	mark	_	SpaceAfter=No
+4	像	像	VERB	VV	_	2	xcomp	_	SpaceAfter=No
+5	个	个	NOUN	NNB	_	6	nmod	_	SpaceAfter=No
+6	苹果	苹果	NOUN	NN	_	4	obj	_	SpaceAfter=No
+7	而且	而且	ADV	RB	_	8	mark	_	SpaceAfter=No
+8	吃	吃	VERB	VV	_	11	advcl	_	SpaceAfter=No
+9	起来	起来	VERB	VV	_	8	mark	_	SpaceAfter=No
+10	也	也	ADV	RB	_	11	mark	_	SpaceAfter=No
+11	像	像	VERB	VV	_	17	advcl	_	SpaceAfter=No
+12	苹果	苹果	NOUN	NN	_	11	obj	_	SpaceAfter=No
+13	的话	的话	PART	UH	_	8	discourse	_	SpaceAfter=No
+14	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No
+15	可能	可能	AUX	MD	_	17	aux	_	SpaceAfter=No
+16	就是	是	AUX	VC	_	17	cop	_	SpaceAfter=No
+17	苹果	苹果	NOUN	NN	_	0	root	_	SpaceAfter=No
+18	。	。	PUNCT	.	_	17	punct	_	SpacesAfter=\n
+
+# item = compound-01
+# text = 你想跟誰說話？
+1	你	你	PRON	PRP	Person=2	5	nsubj	_	SpaceAfter=No
+2	想	想	AUX	MD	_	5	aux	_	SpaceAfter=No
+3	跟	跟	ADP	IN	_	4	case	_	SpaceAfter=No
+4	誰	誰	PRON	WP	_	5	obl	_	SpaceAfter=No
+5	說	說	VERB	VV	_	0	root	_	SpaceAfter=No
+6	話	話	NOUN	NN	_	5	obj	_	SpaceAfter=No
+7	？	？	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-02
+# text = 她有两只猫。一只是白色的，另一只是黑色的。
+1	她	她	PRON	PRP	Person=3	2	nsubj	_	SpaceAfter=No
+2	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+3	两	两	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	只	只	NOUN	NNB	_	5	clf	_	SpaceAfter=No
+5	猫	猫	NOUN	NN	_	2	obj	_	SpaceAfter=No
+6	。	。	PUNCT	.	_	10	punct	_	SpaceAfter=No
+7	一	一	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No
+8	只	只	NOUN	NNB	_	10	nsubj	_	SpaceAfter=No
+9	是	是	AUX	VC	_	10	cop	_	SpaceAfter=No
+10	白色	白色	NOUN	NN	_	2	parataxis	_	SpaceAfter=No
+11	的	的	PART	UH	_	10	discourse	_	SpaceAfter=No
+12	，	，	PUNCT	,	_	17	punct	_	SpaceAfter=No
+13	另	另	DET	DT	_	15	det	_	SpaceAfter=No
+14	一	一	NUM	CD	NumType=Card	15	nummod	_	SpaceAfter=No
+15	只	只	NOUN	NNB	_	17	nsubj	_	SpaceAfter=No
+16	是	是	AUX	VC	_	17	cop	_	SpaceAfter=No
+17	黑色	黑色	NOUN	NN	_	2	parataxis	_	SpaceAfter=No
+18	的	的	PART	UH	_	17	discourse	_	SpaceAfter=No
+19	。	。	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-03
+# text = 男人一般都比女人強壯。
+1	男人	男人	NOUN	NN	_	7	nsubj	_	SpaceAfter=No
+2	一般	一般	ADV	RB	_	7	advmod	_	SpaceAfter=No
+3	都	都	ADV	RB	_	7	mark	_	SpaceAfter=No
+4	比女	比女	VERB	VV	_	5	compound	_	SpaceAfter=No
+5	人	人	PART	SFN	_	7	nsubj	_	SpaceAfter=No
+6	強	強	ADJ	JJ	_	7	advcl	_	SpaceAfter=No
+7	壯	壯	ADJ	JJ	_	0	root	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = compound-04
+# text = 今天是６月１８号，也是Muiriel的生日！
+1	今天	今天	NOUN	NN	_	11	nmod:tmod	_	SpaceAfter=No
+2	是	是	AUX	VC	_	6	cop	_	SpaceAfter=No
+3	６	６	NUM	CD	NumType=Card	4	nummod	_	SpaceAfter=No
+4	月	月	NOUN	NNB	_	6	nmod	_	SpaceAfter=No
+5	１８	１８	NUM	CD	_	6	compound	_	SpaceAfter=No
+6	号	号	PART	SFN	_	11	acl	_	SpaceAfter=No
+7	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No
+8	也是	是	AUX	VC	_	11	cop	_	SpaceAfter=No
+9	Muiriel	Muiriel	DET	FW	_	11	det	_	SpaceAfter=No
+10	的	的	PART	DEC	Case=Gen	9	case	_	SpaceAfter=No
+11	生日	生日	NOUN	NN	_	0	root	_	SpaceAfter=No
+12	！	！	PUNCT	.	_	11	punct	_	SpacesAfter=\n
+
+# item = compound-05
+# text = 贫穷的不是拥有太少的人，而是想要太多的人。
+1	贫穷	贫穷	ADJ	JJ	_	14	csubj	_	SpaceAfter=No
+2	的	的	PART	DEC	_	1	mark:rel	_	SpaceAfter=No
+3	不是	是	VERB	VC	Polarity=Neg	14	acl	_	SpaceAfter=No
+4	拥有	拥有	VERB	VV	_	3	xcomp	_	SpaceAfter=No
+5	太少	太少	ADJ	JJ	_	7	amod	_	SpaceAfter=No
+6	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No
+7	人	人	NOUN	NN	_	4	obj	_	SpaceAfter=No
+8	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No
+9	而是	而是	ADV	RB	_	14	mark	_	SpaceAfter=No
+10	想	想	AUX	MD	_	12	aux	_	SpaceAfter=No
+11	要	要	VERB	VV	_	14	aux	_	SpaceAfter=No
+12	太多	太多	ADJ	JJ	_	14	acl:relcl	_	SpaceAfter=No
+13	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No
+14	人	人	NOUN	NN	_	0	root	_	SpaceAfter=No
+15	。	。	PUNCT	.	_	14	punct	_	SpacesAfter=\n
+
+# item = compound-07
+# text = 夜晚很长，不是吗？
+1	夜晚	夜晚	NOUN	NN	_	2	nsubj	_	SpaceAfter=No
+2	很长	很长	ADJ	JJ	_	5	acl	_	SpaceAfter=No
+3	，	，	PUNCT	,	_	2	punct	_	SpaceAfter=No
+4	不是	是	AUX	VC	Polarity=Neg	5	cop	_	SpaceAfter=No
+5	吗	吗	PART	UH	PartType=Int	0	root	_	SpaceAfter=No
+6	？	？	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-08
+# text = 和你的车比起来，我的车很小。
+1	和	和	ADP	IN	_	4	case	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	4	det	_	SpaceAfter=No
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No
+4	车比	车比	NOUN	NN	_	10	nmod	_	SpaceAfter=No
+5	起来	起来	VERB	VV	_	4	mark	_	SpaceAfter=No
+6	，	，	PUNCT	,	_	4	punct	_	SpaceAfter=No
+7	我	我	PRON	PRP	Person=1	9	det	_	SpaceAfter=No
+8	的	的	PART	DEC	Case=Gen	7	case	_	SpaceAfter=No
+9	车	车	NOUN	NN	_	10	nsubj	_	SpaceAfter=No
+10	很小	很小	ADJ	JJ	_	0	root	_	SpaceAfter=No
+11	。	。	PUNCT	.	_	10	punct	_	SpacesAfter=\n
+
+# item = compound-10
+# text = 即使他道歉了，我还是很愤怒。
+1	即使	即使	ADP	IN	_	3	case	_	SpaceAfter=No
+2	他	他	PRON	PRP	Person=3	3	nsubj	_	SpaceAfter=No
+3	道歉	道歉	VERB	VV	_	9	ccomp	_	SpaceAfter=No
+4	了	了	PART	UH	_	3	discourse	_	SpaceAfter=No
+5	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No
+6	我	我	PRON	PRP	Person=1	9	nsubj	_	SpaceAfter=No
+7	还是	还是	ADV	RB	_	9	mark	_	SpaceAfter=No
+8	很	很	ADV	RB	_	9	advmod	_	SpaceAfter=No
+9	愤怒	愤怒	ADJ	JJ	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = compound-11
+# text = 我在你这个年纪的时候，冥王星是一颗行星。
+1	我	我	PRON	PRP	Person=1	15	nsubj	_	SpaceAfter=No
+2	在	在	ADP	IN	_	8	case	_	SpaceAfter=No
+3	你	你	PRON	PRP	Person=2	6	nmod	_	SpaceAfter=No
+4	这	这	DET	DT	_	5	det	_	SpaceAfter=No
+5	个	个	NOUN	NNB	_	6	clf	_	SpaceAfter=No
+6	年纪	年纪	NOUN	NN	_	8	nmod	_	SpaceAfter=No
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No
+8	时候	时候	NOUN	NN	_	15	nmod	_	SpaceAfter=No
+9	，	，	PUNCT	,	_	8	punct	_	SpaceAfter=No
+10	冥王	冥王	PROPN	NNP	_	11	compound	_	SpaceAfter=No
+11	星	星	PART	SFN	_	15	nsubj	_	SpaceAfter=No
+12	是	是	AUX	VC	_	15	cop	_	SpaceAfter=No
+13	一	一	NUM	CD	NumType=Card	14	nummod	_	SpaceAfter=No
+14	颗	颗	NOUN	NNB	_	15	clf	_	SpaceAfter=No
+15	行星	行星	NOUN	NN	_	0	root	_	SpaceAfter=No
+16	。	。	PUNCT	.	_	15	punct	_	SpacesAfter=\n
+
+# item = compound-12
+# text = 他們在還很年輕的時候就結婚了。
+1	他	他	PRON	PRP	Person=3	2	compound	_	SpaceAfter=No
+2	們	們	PART	SFN	Number=Plur	10	nsubj	_	SpaceAfter=No
+3	在	在	ADP	IN	_	6	case	_	SpaceAfter=No
+4	還	還	ADV	RB	_	6	mark	_	SpaceAfter=No
+5	很年	很年	ADV	RB	_	6	advmod	_	SpaceAfter=No
+6	輕	輕	ADJ	JJ	_	10	xcomp	_	SpaceAfter=No
+7	的	的	PART	DEC	_	6	mark:rel	_	SpaceAfter=No
+8	時	時	ADP	IN	_	10	obl	_	SpaceAfter=No
+9	候就	候就	ADV	RB	_	10	mark	_	SpaceAfter=No
+10	結	結	VERB	VV	_	0	root	_	SpaceAfter=No
+11	婚	婚	NOUN	NN	_	10	obj	_	SpaceAfter=No
+12	了	了	PART	UH	_	10	discourse	_	SpaceAfter=No
+13	。	。	PUNCT	.	_	10	punct	_	SpacesAfter=\n
+
+# item = compound-14
+# text = 除了那些我们尝试过的政府形态，民主是最差的那种了。
+1	除	除	VERB	VV	_	16	acl	_	SpaceAfter=No
+2	了	了	AUX	AS	Aspect=Perf	1	aux	_	SpaceAfter=No
+3	那些	那些	DET	DT	_	9	det	_	SpaceAfter=No
+4	我们	我	PRON	PRP	Number=Plur|Person=1	5	nsubj	_	SpaceAfter=No
+5	尝试	尝试	VERB	VV	_	9	acl:relcl	_	SpaceAfter=No
+6	过	过	AUX	AS	Aspect=Perf	5	aux	_	SpaceAfter=No
+7	的	的	PART	DEC	_	5	mark:rel	_	SpaceAfter=No
+8	政府	政府	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+9	形态	形态	NOUN	NN	_	1	obj	_	SpaceAfter=No
+10	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No
+11	民主	民主	NOUN	NN	_	16	nsubj	_	SpaceAfter=No
+12	是	是	AUX	VC	_	16	cop	_	SpaceAfter=No
+13	最差	最差	ADJ	JJ	_	16	acl:relcl	_	SpaceAfter=No
+14	的	的	PART	DEC	_	13	mark:rel	_	SpaceAfter=No
+15	那	那	DET	DT	_	16	det	_	SpaceAfter=No
+16	种	种	NOUN	NNB	_	0	root	_	SpaceAfter=No
+17	了	了	PART	UH	_	16	discourse	_	SpaceAfter=No
+18	。	。	PUNCT	.	_	16	punct	_	SpacesAfter=\n
+
+# item = compound-15
+# text = 你屬於哪個社團？
+1	你	你	PRON	PRP	Person=2	2	nsubj	_	SpaceAfter=No
+2	屬	屬	VERB	VV	_	0	root	_	SpaceAfter=No
+3	於	於	VERB	VV	_	2	mark	_	SpaceAfter=No
+4	哪	哪	PRON	DT	_	5	det	_	SpaceAfter=No
+5	個	個	NOUN	NNB	_	7	nmod	_	SpaceAfter=No
+6	社	社	NOUN	NN	_	7	compound	_	SpaceAfter=No
+7	團	團	PART	SFN	_	2	obj	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-16
+# text = 我打開盒子看看裡面。
+1	我	我	PRON	PRP	Person=1	5	nsubj	_	SpaceAfter=No
+2	打	打	VERB	VV	_	5	advcl	_	SpaceAfter=No
+3	開	開	VERB	VV	_	2	xcomp	_	SpaceAfter=No
+4	盒子	盒子	NOUN	NN	_	2	obj	_	SpaceAfter=No
+5	看看	看看	VERB	VV	_	0	root	_	SpaceAfter=No
+6	裡	裡	NOUN	NN	_	7	nmod	_	SpaceAfter=No
+7	面	面	NOUN	NN	_	5	obj	_	SpaceAfter=No
+8	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-17
+# text = 生命不长，它是宽的！
+1	生命	生命	NOUN	NN	_	2	nsubj	_	SpaceAfter=No
+2	不长	不长	ADJ	JJ	_	0	root	_	SpaceAfter=No
+3	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No
+4	它	它	PRON	PRP	Person=3	6	nsubj	_	SpaceAfter=No
+5	是	是	AUX	VC	_	6	cop	_	SpaceAfter=No
+6	宽	宽	ADJ	JJ	_	2	parataxis	_	SpaceAfter=No
+7	的	的	PART	UH	_	6	discourse	_	SpaceAfter=No
+8	！	！	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-18
+# text = 你不會遲到，是嗎？
+1	你	你	PRON	PRP	Person=2	6	nsubj	_	SpaceAfter=No
+2	不會	會	AUX	MD	Polarity=Neg	3	aux	_	SpaceAfter=No
+3	遲	遲	VERB	VV	_	7	acl	_	SpaceAfter=No
+4	到	到	VERB	VV	_	3	mark	_	SpaceAfter=No
+5	，	，	PUNCT	,	_	3	punct	_	SpaceAfter=No
+6	是	是	AUX	VC	_	7	cop	_	SpaceAfter=No
+7	嗎	嗎	PART	UH	PartType=Int	0	root	_	SpaceAfter=No
+8	？	？	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = compound-19
+# text = 對不起。你會講英語嗎？
+1	對	對	ADP	IN	_	2	case	_	SpaceAfter=No
+2	不起	不起	NOUN	NN	_	6	obl	_	SpaceAfter=No
+3	。	。	PUNCT	.	_	2	punct	_	SpaceAfter=No
+4	你	你	PRON	PRP	Person=2	6	nsubj	_	SpaceAfter=No
+5	會	會	AUX	MD	_	6	aux	_	SpaceAfter=No
+6	講	講	VERB	VV	_	0	root	_	SpaceAfter=No
+7	英	英	PROPN	NNP	_	8	compound	_	SpaceAfter=No
+8	語	語	PART	SFN	_	6	obj	_	SpaceAfter=No
+9	嗎	嗎	PART	UH	PartType=Int	6	discourse:sp	_	SpaceAfter=No
+10	？	？	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = complex-01
+# text = 布雷克（Blake）还因企图妨碍司法公正而被定罪。
+1	布雷克	布雷克	PROPN	NNP	_	13	nsubj:pass	_	SpaceAfter=No
+2	（	（	PUNCT	(	_	3	punct	_	SpaceAfter=No
+3	Blake	Blake	X	FW	_	1	appos	_	SpaceAfter=No
+4	）	）	PUNCT	)	_	3	punct	_	SpaceAfter=No
+5	还	还	ADV	RB	_	13	mark	_	SpaceAfter=No
+6	因	因	ADP	IN	_	7	case	_	SpaceAfter=No
+7	企图	企图	VERB	VV	_	13	xcomp	_	SpaceAfter=No
+8	妨碍	妨碍	VERB	VV	_	7	xcomp	_	SpaceAfter=No
+9	司法	司法	NOUN	NN	_	10	nmod	_	SpaceAfter=No
+10	公正	公正	NOUN	NN	_	8	obj	_	SpaceAfter=No
+11	而	而	ADV	RB	_	13	mark	_	SpaceAfter=No
+12	被	被	AUX	BB	Voice=Pass	13	aux:pass	_	SpaceAfter=No
+13	定罪	定罪	VERB	VV	_	0	root	_	SpaceAfter=No
+14	。	。	PUNCT	.	_	13	punct	_	SpacesAfter=\n
+
+# item = complex-02
+# text = 虚拟实地考察是高科技的解决方案。学生可以在课堂上观看博物馆的人工制品，参观水族馆，或者欣赏精美的艺术品。
+1	虚拟	虚拟	ADJ	JJ	_	3	amod	_	SpaceAfter=No
+2	实地	实地	NOUN	NN	_	3	obl	_	SpaceAfter=No
+3	考察	考察	VERB	VV	_	9	nsubj	_	SpaceAfter=No
+4	是	是	AUX	VC	_	9	cop	_	SpaceAfter=No
+5	高	高	PART	PFA	_	6	case	_	SpaceAfter=No
+6	科技	科技	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+7	的	的	PART	DEC	Case=Gen	6	case	_	SpaceAfter=No
+8	解决	解决	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+9	方案	方案	NOUN	NN	_	0	root	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	16	punct	_	SpaceAfter=No
+11	学生	学生	NOUN	NN	_	16	nsubj	_	SpaceAfter=No
+12	可以	可以	AUX	MD	_	16	aux	_	SpaceAfter=No
+13	在	在	ADP	IN	_	14	case	_	SpaceAfter=No
+14	课堂	课堂	NOUN	NN	_	16	obl	_	SpaceAfter=No
+15	上	上	ADP	IN	_	14	acl	_	SpaceAfter=No
+16	观看	观看	VERB	VV	_	9	parataxis	_	SpaceAfter=No
+17	博物	博物	NOUN	NN	_	18	compound	_	SpaceAfter=No
+18	馆	馆	PART	SFN	_	21	nmod	_	SpaceAfter=No
+19	的	的	PART	DEC	Case=Gen	18	case	_	SpaceAfter=No
+20	人工	人工	NOUN	NN	_	21	nmod	_	SpaceAfter=No
+21	制品	制品	NOUN	NN	_	16	obj	_	SpaceAfter=No
+22	，	，	PUNCT	,	_	23	punct	_	SpaceAfter=No
+23	参观	参观	VERB	VV	_	16	conj	_	SpaceAfter=No
+24	水族	水族	NOUN	NN	_	25	compound	_	SpaceAfter=No
+25	馆	馆	PART	SFN	_	23	obj	_	SpaceAfter=No
+26	，	，	PUNCT	,	_	28	punct	_	SpaceAfter=No
+27	或者	或者	CCONJ	CC	_	28	cc	_	SpaceAfter=No
+28	欣赏	欣赏	VERB	VV	_	16	conj	_	SpaceAfter=No
+29	精美	精美	ADJ	JJ	_	32	amod	_	SpaceAfter=No
+30	的	的	PART	DEC	_	29	mark:rel	_	SpaceAfter=No
+31	艺术	艺术	NOUN	NN	_	32	compound	_	SpaceAfter=No
+32	品	品	PART	SFN	_	28	obj	_	SpaceAfter=No
+33	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = complex-03
+# text = 人们在 420 万至 390 万年前的南方古猿化石中发现了双足特化的现象，尽管乍得沙赫人（Sahelanthropus）可能早在 700 万年前就已经用双腿行走了。
+1	人们	人	NOUN	NN	Number=Plur	15	nsubj	_	SpaceAfter=No
+2	在	在	ADP	IN	_	13	case	_	_
+3	420	420	NUM	CD	NumType=Card	4	nummod	_	_
+4	万	万	NOUN	NNB	_	13	nmod	_	SpaceAfter=No
+5	至	至	CCONJ	CC	_	8	cc	_	_
+6	390	390	NUM	CD	NumType=Card	8	nummod	_	_
+7	万	万	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No
+8	年	年	NOUN	NNB	_	4	conj	_	SpaceAfter=No
+9	前	前	ADP	IN	_	8	case	_	SpaceAfter=No
+10	的	的	PART	DEC	Case=Gen	4	case	_	SpaceAfter=No
+11	南方	南方	NOUN	NN	_	13	nmod	_	SpaceAfter=No
+12	古猿	古猿	NOUN	NN	_	13	nmod	_	SpaceAfter=No
+13	化石	化石	NOUN	NN	_	15	obl	_	SpaceAfter=No
+14	中	中	ADP	IN	_	13	case	_	SpaceAfter=No
+15	发现	发现	VERB	VV	_	0	root	_	SpaceAfter=No
+16	了	了	AUX	AS	Aspect=Perf	15	aux	_	SpaceAfter=No
+17	双	双	NUM	CD	NumType=Card	18	nummod	_	SpaceAfter=No
+18	足	足	NOUN	NN	_	19	obl	_	SpaceAfter=No
+19	特化	特化	VERB	VV	_	21	acl:relcl	_	SpaceAfter=No
+20	的	的	PART	DEC	_	19	mark:rel	_	SpaceAfter=No
+21	现象	现象	NOUN	NN	_	15	obj	_	SpaceAfter=No
+22	，	，	PUNCT	,	_	41	punct	_	SpaceAfter=No
+23	尽管	尽管	ADP	IN	_	41	case	_	SpaceAfter=No
+24	乍	乍	PROPN	NNP	_	25	nmod	_	SpaceAfter=No
+25	得沙赫人	得沙赫人	PROPN	NNP	_	41	nsubj	_	SpaceAfter=No
+26	（	（	PUNCT	(	_	27	punct	_	SpaceAfter=No
+27	Sahelanthropus	Sahelanthropus	X	FW	_	25	appos	_	SpaceAfter=No
+28	）	）	PUNCT	)	_	27	punct	_	SpaceAfter=No
+29	可能	可能	AUX	MD	_	41	aux	_	SpaceAfter=No
+30	早	早	ADV	RB	_	34	advmod	_	SpaceAfter=No
+31	在	在	ADP	IN	_	34	case	_	_
+32	700	700	NUM	CD	NumType=Card	34	nummod	_	_
+33	万	万	NUM	CD	NumType=Card	34	nummod	_	SpaceAfter=No
+34	年	年	NOUN	NNB	_	41	obl	_	SpaceAfter=No
+35	前	前	ADP	IN	_	34	case	_	SpaceAfter=No
+36	就	就	ADV	RB	_	41	mark	_	SpaceAfter=No
+37	已经	已经	ADV	RB	_	41	advmod	_	SpaceAfter=No
+38	用	用	VERB	VV	_	41	advcl	_	SpaceAfter=No
+39	双	双	NUM	CD	NumType=Card	40	nummod	_	SpaceAfter=No
+40	腿	腿	NOUN	NN	_	38	obj	_	SpaceAfter=No
+41	行走	行走	VERB	VV	_	15	ccomp	_	SpaceAfter=No
+42	了	了	PART	UH	_	41	discourse	_	SpaceAfter=No
+43	。	。	PUNCT	.	_	15	punct	_	SpacesAfter=\n
+
+# item = complex-04
+# text = 世界上任何地方都可能发生恶劣天气。恶劣天气有各种不同类型，具体取决于地理位置、地形和大气条件。
+1	世界	世界	NOUN	NN	_	4	nmod	_	SpaceAfter=No
+2	上	上	ADP	IN	_	1	case	_	SpaceAfter=No
+3	任何	任何	DET	DT	_	4	det	_	SpaceAfter=No
+4	地方	地方	NOUN	NN	_	7	nsubj	_	SpaceAfter=No
+5	都	都	ADV	RB	_	7	mark	_	SpaceAfter=No
+6	可能	可能	AUX	MD	_	7	aux	_	SpaceAfter=No
+7	发生	发生	VERB	VV	_	0	root	_	SpaceAfter=No
+8	恶劣	恶劣	ADJ	JJ	_	9	amod	_	SpaceAfter=No
+9	天气	天气	NOUN	NN	_	7	obj	_	SpaceAfter=No
+10	。	。	PUNCT	.	_	19	punct	_	SpaceAfter=No
+11	恶劣	恶劣	ADJ	JJ	_	12	amod	_	SpaceAfter=No
+12	天气	天气	NOUN	NN	_	19	nsubj	_	SpaceAfter=No
+13	有	有	VERB	VV	_	19	advcl	_	SpaceAfter=No
+14	各种	各种	DET	DT	_	16	det	_	SpaceAfter=No
+15	不同	不同	ADJ	JJ	_	16	amod	_	SpaceAfter=No
+16	类型	类型	NOUN	NN	_	13	obj	_	SpaceAfter=No
+17	，	，	PUNCT	,	_	13	punct	_	SpaceAfter=No
+18	具体	具体	ADV	RB	_	19	advmod	_	SpaceAfter=No
+19	取决	取决	VERB	VV	_	7	parataxis	_	SpaceAfter=No
+20	于	于	VERB	VV	_	19	mark	_	SpaceAfter=No
+21	地理	地理	NOUN	NN	_	22	nmod	_	SpaceAfter=No
+22	位置	位置	NOUN	NN	_	19	obj	_	SpaceAfter=No
+23	、	、	PUNCT	EC	_	24	punct	_	SpaceAfter=No
+24	地形	地形	NOUN	NN	_	22	conj	_	SpaceAfter=No
+25	和	和	CCONJ	CC	_	27	cc	_	SpaceAfter=No
+26	大气	大气	NOUN	NN	_	27	nmod	_	SpaceAfter=No
+27	条件	条件	NOUN	NN	_	22	conj	_	SpaceAfter=No
+28	。	。	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = complex-05
+# text = 如果你的旅行时间有富余，请查看前往非洲的总票价跟环球旅行票价的比较情况。
+1	如果	如果	ADP	IN	_	6	case	_	SpaceAfter=No
+2	你	你	PRON	PRP	Person=2	5	det	_	SpaceAfter=No
+3	的	的	PART	DEC	Case=Gen	2	case	_	SpaceAfter=No
+4	旅行	旅行	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+5	时间	时间	NOUN	NN	_	6	nsubj	_	SpaceAfter=No
+6	有	有	VERB	VV	_	9	ccomp	_	SpaceAfter=No
+7	富余	富余	ADJ	JJ	_	6	xcomp	_	SpaceAfter=No
+8	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No
+9	请	请	VERB	VV	_	0	root	_	SpaceAfter=No
+10	查	查	NOUN	NN	_	11	nsubj	_	SpaceAfter=No
+11	看	看	VERB	VV	_	9	ccomp	_	SpaceAfter=No
+12	前往	前往	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No
+13	非洲	非洲	PROPN	NNP	_	12	obj	_	SpaceAfter=No
+14	的	的	PART	DEC	_	12	mark:rel	_	SpaceAfter=No
+15	总	总	PART	PFA	_	16	case	_	SpaceAfter=No
+16	票价	票价	NOUN	NN	_	23	nmod	_	SpaceAfter=No
+17	跟	跟	CCONJ	CC	_	20	cc	_	SpaceAfter=No
+18	环球	环球	PROPN	NNP	_	20	nmod	_	SpaceAfter=No
+19	旅行	旅行	NOUN	NN	_	20	nmod	_	SpaceAfter=No
+20	票价	票价	NOUN	NN	_	16	conj	_	SpaceAfter=No
+21	的	的	PART	DEC	Case=Gen	16	case	_	SpaceAfter=No
+22	比较	比较	NOUN	NN	_	23	amod	_	SpaceAfter=No
+23	情况	情况	NOUN	NN	_	11	obj	_	SpaceAfter=No
+24	。	。	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = complex-06
+# text = 你的护照离出发日期应至少有 6 个月，而且需要一张往返/联程机票来证明你的停留时间。
+1	你	你	PRON	PRP	Person=2	3	det	_	SpaceAfter=No
+2	的	的	PART	DEC	Case=Gen	1	case	_	SpaceAfter=No
+3	护照	护照	NOUN	NN	_	10	nsubj	_	SpaceAfter=No
+4	离	离	VERB	VV	_	7	amod	_	SpaceAfter=No
+5	出发	出发	VERB	VV	_	6	advcl	_	SpaceAfter=No
+6	日	日	VERB	VV	_	4	obj	_	SpaceAfter=No
+7	期	期	PART	SFN	_	10	nsubj	_	SpaceAfter=No
+8	应	应	AUX	MD	_	10	aux	_	SpaceAfter=No
+9	至少	至少	ADV	RB	_	10	advmod	_	SpaceAfter=No
+10	有	有	VERB	VV	_	0	root	_	_
+11	6	6	NUM	CD	NumType=Card	12	nummod	_	_
+12	个月	个月	NOUN	NNB	_	10	obj	_	SpaceAfter=No
+13	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No
+14	而且	而且	ADV	RB	_	15	mark	_	SpaceAfter=No
+15	需要	需要	VERB	VV	_	23	advcl	_	SpaceAfter=No
+16	一	一	NUM	CD	NumType=Card	17	nummod	_	SpaceAfter=No
+17	张	张	NOUN	NNB	_	21	clf	_	SpaceAfter=No
+18	往返	往返	VERB	VV	_	21	amod	_	SpaceAfter=No
+19	/	/	PUNCT	/	_	21	nmod	_	SpaceAfter=No
+20	联程	联程	NOUN	NN	_	21	nmod	_	SpaceAfter=No
+21	机票	机票	NOUN	NN	_	15	obj	_	SpaceAfter=No
+22	来	来	ADV	RB	_	23	mark	_	SpaceAfter=No
+23	证明	证明	VERB	VV	_	10	parataxis	_	SpaceAfter=No
+24	你	你	PRON	PRP	Person=2	27	det	_	SpaceAfter=No
+25	的	的	PART	DEC	Case=Gen	24	case	_	SpaceAfter=No
+26	停留	停留	NOUN	NN	_	27	nmod	_	SpaceAfter=No
+27	时间	时间	NOUN	NN	_	23	obj	_	SpaceAfter=No
+28	。	。	PUNCT	.	_	23	punct	_	SpacesAfter=\n
+
+# item = complex-07
+# text = 造成这种现象的主要原因是清晰的梦境延长了快速眼动状态之间的时间间隔。
+1	造成	造成	VERB	VV	_	7	acl:relcl	_	SpaceAfter=No
+2	这	这	DET	DT	_	3	det	_	SpaceAfter=No
+3	种	种	NOUN	NNB	_	4	clf	_	SpaceAfter=No
+4	现象	现象	NOUN	NN	_	7	nmod	_	SpaceAfter=No
+5	的	的	PART	DEC	_	4	case	_	SpaceAfter=No
+6	主要	主要	ADJ	JJ	_	7	amod	_	SpaceAfter=No
+7	原因	原因	NOUN	NN	_	8	nsubj	_	SpaceAfter=No
+8	是	是	VERB	VC	_	0	root	_	SpaceAfter=No
+9	清	清	ADJ	JJ	_	10	advcl	_	SpaceAfter=No
+10	晰	晰	ADJ	JJ	_	12	acl:relcl	_	SpaceAfter=No
+11	的	的	PART	DEC	_	10	mark:rel	_	SpaceAfter=No
+12	梦境	梦境	NOUN	NN	_	13	nsubj	_	SpaceAfter=No
+13	延长	延长	VERB	VV	_	8	ccomp	_	SpaceAfter=No
+14	了	了	AUX	AS	Aspect=Perf	13	aux	_	SpaceAfter=No
+15	快速	快速	ADJ	JJ	_	17	amod	_	SpaceAfter=No
+16	眼动	眼动	NOUN	NN	_	17	nmod	_	SpaceAfter=No
+17	状态	状态	NOUN	NN	_	21	nmod	_	SpaceAfter=No
+18	之间	之间	ADP	IN	_	17	case	_	SpaceAfter=No
+19	的	的	PART	DEC	Case=Gen	17	case	_	SpaceAfter=No
+20	时间	时间	NOUN	NN	_	21	nmod	_	SpaceAfter=No
+21	间隔	间隔	NOUN	NN	_	13	obj	_	SpaceAfter=No
+22	。	。	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = complex-08
+# text = 葡萄牙人毁灭了这座城并进行了重建，还将其命名为卡萨布兰卡 (Casa Branca) ，直到 1755 年地震后才遗弃了它。
+1	葡萄牙	葡萄牙	PROPN	NNP	_	2	compound	_	SpaceAfter=No
+2	人	人	PART	SFN	_	16	nsubj	_	SpaceAfter=No
+3	毁灭	毁灭	VERB	VV	_	16	advcl	_	SpaceAfter=No
+4	了	了	AUX	AS	Aspect=Perf	3	aux	_	SpaceAfter=No
+5	这	这	DET	DT	_	6	det	_	SpaceAfter=No
+6	座	座	NOUN	NNB	_	7	clf	_	SpaceAfter=No
+7	城	城	NOUN	NN	_	3	obj	_	SpaceAfter=No
+8	并	并	ADV	RB	_	9	mark	_	SpaceAfter=No
+9	进行	进行	VERB	VV	_	16	advcl	_	SpaceAfter=No
+10	了	了	AUX	AS	Aspect=Perf	9	aux	_	SpaceAfter=No
+11	重建	重建	NOUN	NN	_	9	obj	_	SpaceAfter=No
+12	，	，	PUNCT	,	_	9	punct	_	SpaceAfter=No
+13	还	还	ADV	RB	_	16	mark	_	SpaceAfter=No
+14	将	将	ADP	BB	_	15	case	_	SpaceAfter=No
+15	其	其	PRON	PRP	Person=3	16	obl:patient	_	SpaceAfter=No
+16	命名	命名	VERB	VV	_	0	root	_	SpaceAfter=No
+17	为	为	VERB	VC	_	16	mark	_	SpaceAfter=No
+18	卡萨布兰卡	卡萨布兰卡	PROPN	NNP	_	19	nmod	_	_
+19	(Casa	(Casa	X	FW	_	16	obj	_	_
+20	Branca)	Branca)	X	FW	_	19	flat:foreign	_	_
+21	，	，	PUNCT	,	_	27	punct	_	SpaceAfter=No
+22	直到	直到	ADP	IN	_	25	case	_	_
+23	1755	1755	NUM	CD	NumType=Card	24	nummod	_	_
+24	年	年	NOUN	NNB	_	25	clf	_	SpaceAfter=No
+25	地震后	地震后	NOUN	NN	_	27	obl	_	SpaceAfter=No
+26	才	才	ADV	RB	_	27	mark	_	SpaceAfter=No
+27	遗弃	遗弃	VERB	VV	_	16	parataxis	_	SpaceAfter=No
+28	了	了	AUX	AS	Aspect=Perf	27	aux	_	SpaceAfter=No
+29	它	它	PRON	PRP	Person=3	27	obj	_	SpaceAfter=No
+30	。	。	PUNCT	.	_	16	punct	_	SpacesAfter=\n
+
+# item = complex-09
+# text = 日本经济产业省 (METI) 表示，他们已经注意到有 27 起事故与该设备有关。
+1	日本	日本	PROPN	NNP	_	5	nmod	_	SpaceAfter=No
+2	经济	经济	NOUN	NN	_	5	nmod	_	SpaceAfter=No
+3	产业	产业	NOUN	NN	_	4	compound	_	SpaceAfter=No
+4	省	省	PART	SFN	_	5	nmod	_	_
+5	(METI)	(METI)	X	FW	_	6	nsubj	_	_
+6	表示	表示	VERB	VV	_	0	root	_	SpaceAfter=No
+7	，	，	PUNCT	,	_	10	punct	_	SpaceAfter=No
+8	他们	他	PRON	PRP	Number=Plur|Person=3	10	nsubj	_	SpaceAfter=No
+9	已经	已经	ADV	RB	_	10	advmod	_	SpaceAfter=No
+10	注意	注意	VERB	VV	_	6	ccomp	_	SpaceAfter=No
+11	到	到	VERB	VV	_	10	mark	_	SpaceAfter=No
+12	有	有	VERB	VV	_	10	xcomp	_	_
+13	27	27	NUM	CD	NumType=Card	14	nummod	_	_
+14	起事	起事	VERB	VV	_	15	compound	_	SpaceAfter=No
+15	故	故	PART	SFN	_	19	nsubj	_	SpaceAfter=No
+16	与	与	ADP	IN	_	18	case	_	SpaceAfter=No
+17	该	该	DET	DT	_	18	det	_	SpaceAfter=No
+18	设备	设备	NOUN	NN	_	19	nmod	_	SpaceAfter=No
+19	有关	有关	VERB	VV	_	10	ccomp	_	SpaceAfter=No
+20	。	。	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = complex-10
+# text = 在法国，传统上投票是一种没什么技术含量的体验：选民进到一个小隔间里，把一张预先印好的、表明了所选候选人的纸片装入信封中。
+1	在	在	VERB	VV	_	15	acl	_	SpaceAfter=No
+2	法国	法国	PROPN	NNP	_	1	obj	_	SpaceAfter=No
+3	，	，	PUNCT	,	_	1	punct	_	SpaceAfter=No
+4	传统	传统	NOUN	NN	_	15	obl	_	SpaceAfter=No
+5	上	上	ADP	IN	_	4	case	_	SpaceAfter=No
+6	投票	投票	VERB	VV	_	15	nsubj	_	SpaceAfter=No
+7	是	是	AUX	VC	_	15	cop	_	SpaceAfter=No
+8	一	一	NUM	CD	NumType=Card	9	nummod	_	SpaceAfter=No
+9	种	种	NOUN	NNB	_	15	clf	_	SpaceAfter=No
+10	没	没	VERB	VV	_	15	acl:relcl	_	SpaceAfter=No
+11	什么	什么	PRON	WP	_	13	nmod	_	SpaceAfter=No
+12	技术	技术	NOUN	NN	_	13	nmod	_	SpaceAfter=No
+13	含量	含量	NOUN	NN	_	10	obj	_	SpaceAfter=No
+14	的	的	PART	DEC	_	10	mark:rel	_	SpaceAfter=No
+15	体验	体验	NOUN	NN	_	0	root	_	SpaceAfter=No
+16	：	：	PUNCT	:	_	38	punct	_	SpaceAfter=No
+17	选民	选民	NOUN	NN	_	38	nsubj	_	SpaceAfter=No
+18	进到	进到	VERB	VV	_	38	advcl	_	SpaceAfter=No
+19	一	一	NUM	CD	NumType=Card	20	nummod	_	SpaceAfter=No
+20	个	个	NOUN	NNB	_	22	clf	_	SpaceAfter=No
+21	小	小	PART	PFA	_	22	case	_	SpaceAfter=No
+22	隔间	隔间	NOUN	NN	_	18	obj	_	SpaceAfter=No
+23	里	里	NOUN	IN	_	22	acl	_	SpaceAfter=No
+24	，	，	PUNCT	,	_	18	punct	_	SpaceAfter=No
+25	把	把	ADP	BB	_	37	case	_	SpaceAfter=No
+26	一	一	NUM	CD	NumType=Card	27	nummod	_	SpaceAfter=No
+27	张	张	NOUN	NNB	_	37	clf	_	SpaceAfter=No
+28	预先	预先	ADV	RB	_	29	advmod	_	SpaceAfter=No
+29	印好	印好	VERB	VV	_	37	acl:relcl	_	SpaceAfter=No
+30	的	的	PART	DEC	_	29	mark:rel	_	SpaceAfter=No
+31	、	、	PUNCT	EC	_	32	punct	_	SpaceAfter=No
+32	表明	表明	VERB	VV	_	29	conj	_	SpaceAfter=No
+33	了	了	AUX	AS	Aspect=Perf	32	aux	_	SpaceAfter=No
+34	所选候选	所选候选	VERB	VV	_	35	compound	_	SpaceAfter=No
+35	人	人	PART	SFN	_	32	obj	_	SpaceAfter=No
+36	的	的	PART	DEC	_	32	mark:rel	_	SpaceAfter=No
+37	纸片	纸片	NOUN	NN	_	38	obl:patient	_	SpaceAfter=No
+38	装入	装入	VERB	VV	_	15	parataxis	_	SpaceAfter=No
+39	信封中	信封中	NOUN	NN	_	38	iobj	_	SpaceAfter=No
+40	。	。	PUNCT	.	_	15	punct	_	SpacesAfter=\n
+
+# item = complex-11
+# text = 狮群由一到三只有亲属关系的成年雄性，以及可多达三十只的雌性和幼崽组成。
+1	狮	狮	NOUN	NN	_	2	compound	_	SpaceAfter=No
+2	群	群	PART	SFN	_	3	nsubj	_	SpaceAfter=No
+3	由	由	VERB	VV	_	0	root	_	SpaceAfter=No
+4	一	一	NUM	CD	NumType=Card	7	nummod	_	SpaceAfter=No
+5	到	到	CCONJ	CC	_	6	cc	_	SpaceAfter=No
+6	三	三	NUM	CD	NumType=Card	4	conj	_	SpaceAfter=No
+7	只有	只有	VERB	VV	_	12	acl:relcl	_	SpaceAfter=No
+8	亲属	亲属	NOUN	NN	_	9	nmod	_	SpaceAfter=No
+9	关系	关系	NOUN	NN	_	7	obj	_	SpaceAfter=No
+10	的	的	PART	DEC	_	7	mark:rel	_	SpaceAfter=No
+11	成年	成年	NOUN	NN	_	12	nmod	_	SpaceAfter=No
+12	雄性	雄性	NOUN	NN	_	23	nsubj	_	SpaceAfter=No
+13	，	，	PUNCT	,	_	23	punct	_	SpaceAfter=No
+14	以及	以及	CCONJ	CC	_	23	cc	_	SpaceAfter=No
+15	可	可	AUX	MD	_	16	aux	_	SpaceAfter=No
+16	多达	多达	VERB	VV	_	20	acl:relcl	_	SpaceAfter=No
+17	三十	三十	NUM	CD	NumType=Card	18	nummod	_	SpaceAfter=No
+18	只	只	NOUN	NNB	_	16	obj	_	SpaceAfter=No
+19	的	的	PART	DEC	_	16	mark:rel	_	SpaceAfter=No
+20	雌性	雌性	NOUN	NN	_	12	conj	_	SpaceAfter=No
+21	和幼	和幼	VERB	VV	_	22	compound	_	SpaceAfter=No
+22	崽	崽	PART	SFN	_	12	conj	_	SpaceAfter=No
+23	组成	组成	VERB	VV	_	3	parataxis	_	SpaceAfter=No
+24	。	。	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = complex-12
+# text = 时至今日仍有生产，但更重要的是它的长宽比应用到了数码相机图像传感器的格式上。
+1	时	时	NOUN	NN	_	5	nsubj	_	SpaceAfter=No
+2	至	至	ADP	IN	_	3	case	_	SpaceAfter=No
+3	今日	今日	NOUN	NN	_	5	obl	_	SpaceAfter=No
+4	仍	仍	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	有	有	VERB	VV	_	0	root	_	SpaceAfter=No
+6	生产	生产	VERB	VV	_	5	xcomp	_	SpaceAfter=No
+7	，	，	PUNCT	,	_	12	punct	_	SpaceAfter=No
+8	但	但	ADV	RB	_	12	mark	_	SpaceAfter=No
+9	更	更	ADV	RB	_	10	advmod	_	SpaceAfter=No
+10	重要	重要	ADJ	JJ	_	12	csubj	_	SpaceAfter=No
+11	的	的	PART	DEC	_	10	mark:rel	_	SpaceAfter=No
+12	是	是	VERB	VC	_	5	parataxis	_	SpaceAfter=No
+13	它	它	PRON	PRP	Person=3	16	det	_	SpaceAfter=No
+14	的	的	PART	DEC	Case=Gen	13	case	_	SpaceAfter=No
+15	长宽	长宽	NOUN	NN	_	16	nmod	_	SpaceAfter=No
+16	比应	比应	NOUN	NN	_	17	nsubj	_	SpaceAfter=No
+17	用到	用到	VERB	VV	_	12	ccomp	_	SpaceAfter=No
+18	了	了	AUX	AS	Aspect=Perf	17	aux	_	SpaceAfter=No
+19	数码	数码	NOUN	NN	_	23	nmod	_	SpaceAfter=No
+20	相机	相机	NOUN	NN	_	23	nmod	_	SpaceAfter=No
+21	图像	图像	NOUN	NN	_	23	nmod	_	SpaceAfter=No
+22	传感	传感	VERB	VV	_	23	compound	_	SpaceAfter=No
+23	器	器	PART	SFN	_	25	nmod	_	SpaceAfter=No
+24	的	的	PART	DEC	Case=Gen	23	case	_	SpaceAfter=No
+25	格式	格式	NOUN	NN	_	17	obj	_	SpaceAfter=No
+26	上	上	ADP	IN	_	25	case	_	SpaceAfter=No
+27	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = complex-13
+# text = 我们所经历的时间是一系列从未来到现在再到过去的事件。
+1	我们	我	PRON	PRP	Number=Plur|Person=1	3	nsubj	_	SpaceAfter=No
+2	所	所	ADV	RB	_	3	mark	_	SpaceAfter=No
+3	经历	经历	VERB	VV	_	5	acl:relcl	_	SpaceAfter=No
+4	的	的	PART	DEC	_	3	mark:rel	_	SpaceAfter=No
+5	时间	时间	NOUN	NN	_	16	nsubj	_	SpaceAfter=No
+6	是	是	AUX	VC	_	16	cop	_	SpaceAfter=No
+7	一	一	NUM	CD	NumType=Card	8	nummod	_	SpaceAfter=No
+8	系列	系列	NOUN	NN	_	16	clf	_	SpaceAfter=No
+9	从	从	ADP	IN	_	10	case	_	SpaceAfter=No
+10	未来	未来	NOUN	NN	_	11	obl	_	SpaceAfter=No
+11	到	到	VERB	VV	_	13	advcl	_	SpaceAfter=No
+12	现在	现在	NOUN	NN	_	11	obl	_	SpaceAfter=No
+13	再到	再到	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No
+14	过去	过去	NOUN	NN	_	13	obj	_	SpaceAfter=No
+15	的	的	PART	DEC	_	13	mark:rel	_	SpaceAfter=No
+16	事件	事件	NOUN	NN	_	0	root	_	SpaceAfter=No
+17	。	。	PUNCT	.	_	16	punct	_	SpacesAfter=\n
+
+# item = complex-14
+# text = 周一晚 10：08，蒙大拿州西部发生中强地震。
+1	周	周	NOUN	NN	_	3	nmod	_	SpaceAfter=No
+2	一	一	NUM	CD	NumType=Card	3	nummod	_	SpaceAfter=No
+3	晚	晚	NOUN	NNB	_	6	nmod	_	_
+4	10	10	NUM	CD	NumType=Card	6	nummod	_	SpaceAfter=No
+5	：	：	PUNCT	:	_	4	punct	_	SpaceAfter=No
+6	08	08	NUM	CD	NumType=Card	11	nmod:tmod	_	SpaceAfter=No
+7	，	，	PUNCT	,	_	6	punct	_	SpaceAfter=No
+8	蒙大拿	蒙大拿	PROPN	NNP	_	9	compound	_	SpaceAfter=No
+9	州	州	PART	SFN	_	10	nmod	_	SpaceAfter=No
+10	西部	西部	NOUN	NN	_	11	nsubj	_	SpaceAfter=No
+11	发生	发生	VERB	VV	_	0	root	_	SpaceAfter=No
+12	中	中	NOUN	NN	_	13	compound	_	SpaceAfter=No
+13	强	强	PART	SFN	_	14	nmod	_	SpaceAfter=No
+14	地震	地震	NOUN	NN	_	11	obj	_	SpaceAfter=No
+15	。	。	PUNCT	.	_	11	punct	_	SpacesAfter=\n
+
+# item = complex-15
+# text = 向北可轻松抵达浪漫迷人的辛特拉镇；它是拜伦勋爵笔下为人称道的乐土，并因此为外国人所熟知。
+1	向	向	ADP	IN	_	2	case	_	SpaceAfter=No
+2	北	北	NOUN	NN	_	5	obl	_	SpaceAfter=No
+3	可	可	AUX	MD	_	5	aux	_	SpaceAfter=No
+4	轻松	轻松	ADV	RB	_	5	advmod	_	SpaceAfter=No
+5	抵达	抵达	VERB	VV	_	0	root	_	SpaceAfter=No
+6	浪漫迷	浪漫迷	NOUN	NN	_	7	compound	_	SpaceAfter=No
+7	人	人	PART	SFN	_	10	nmod	_	SpaceAfter=No
+8	的	的	PART	DEC	Case=Gen	7	case	_	SpaceAfter=No
+9	辛特拉	辛特拉	PROPN	NNP	_	10	compound	_	SpaceAfter=No
+10	镇	镇	PART	SFN	_	5	obj	_	SpaceAfter=No
+11	；	；	PUNCT	:	_	31	punct	_	SpaceAfter=No
+12	它	它	PRON	PRP	Person=3	31	nsubj:pass	_	SpaceAfter=No
+13	是	是	AUX	VC	_	22	cop	_	SpaceAfter=No
+14	拜伦勋	拜伦勋	PROPN	NNP	_	15	nmod	_	SpaceAfter=No
+15	爵笔	爵笔	NOUN	NN	_	19	obl	_	SpaceAfter=No
+16	下	下	ADP	IN	_	15	case	_	SpaceAfter=No
+17	为	为	AUX	BB	Voice=Pass	19	aux:pass	_	SpaceAfter=No
+18	人	人	NOUN	NN	_	19	nsubj	_	SpaceAfter=No
+19	称	称	VERB	VV	_	22	acl:relcl	_	SpaceAfter=No
+20	道	道	VERB	VV	_	19	xcomp	_	SpaceAfter=No
+21	的	的	PART	DEC	_	19	mark:rel	_	SpaceAfter=No
+22	乐土	乐土	NOUN	NN	_	31	advcl	_	SpaceAfter=No
+23	，	，	PUNCT	,	_	22	punct	_	SpaceAfter=No
+24	并	并	ADV	RB	_	31	mark	_	SpaceAfter=No
+25	因	因	ADP	IN	_	26	case	_	SpaceAfter=No
+26	此	此	PRON	PRD	_	31	obl	_	SpaceAfter=No
+27	为	为	AUX	BB	Voice=Pass	31	aux:pass	_	SpaceAfter=No
+28	外国	外国	NOUN	NN	_	29	compound	_	SpaceAfter=No
+29	人	人	PART	SFN	_	31	nsubj	_	SpaceAfter=No
+30	所	所	ADV	RB	_	31	mark	_	SpaceAfter=No
+31	熟知	熟知	VERB	VV	_	5	parataxis	_	SpaceAfter=No
+32	。	。	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = complex-16
+# text = 该声明称，土耳其还将接管对被捕的伊斯兰国武装分子的看守任务；欧洲国家拒绝将他们遣送回国。
+1	该	该	DET	DT	_	2	det	_	SpaceAfter=No
+2	声明	声明	NOUN	NN	_	3	nsubj	_	SpaceAfter=No
+3	称	称	VERB	VV	_	0	root	_	SpaceAfter=No
+4	，	，	PUNCT	,	_	23	punct	_	SpaceAfter=No
+5	土耳其	土耳其	PROPN	NNP	_	8	nsubj	_	SpaceAfter=No
+6	还	还	ADV	RB	_	8	mark	_	SpaceAfter=No
+7	将	将	ADV	RB	_	8	advmod	_	SpaceAfter=No
+8	接管	接管	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+9	对	对	ADP	IN	_	19	case	_	SpaceAfter=No
+10	被	被	AUX	BB	Voice=Pass	11	aux:pass	_	SpaceAfter=No
+11	捕	捕	VERB	VV	_	16	acl:relcl	_	SpaceAfter=No
+12	的	的	PART	DEC	_	11	mark:rel	_	SpaceAfter=No
+13	伊斯兰	伊斯兰	PROPN	NNP	_	14	compound	_	SpaceAfter=No
+14	国	国	PART	SFN	_	16	nmod	_	SpaceAfter=No
+15	武装	武装	NOUN	NN	_	16	nmod	_	SpaceAfter=No
+16	分子	分子	NOUN	NN	_	19	nmod	_	SpaceAfter=No
+17	的	的	PART	DEC	Case=Gen	16	case	_	SpaceAfter=No
+18	看守	看守	NOUN	NN	_	19	nmod	_	SpaceAfter=No
+19	任务	任务	NOUN	NN	_	8	obj	_	SpaceAfter=No
+20	；	；	PUNCT	:	_	23	punct	_	SpaceAfter=No
+21	欧洲	欧洲	PROPN	NNP	_	22	nmod	_	SpaceAfter=No
+22	国家	国家	NOUN	NN	_	23	nsubj	_	SpaceAfter=No
+23	拒绝	拒绝	VERB	VV	_	3	ccomp	_	SpaceAfter=No
+24	将	将	ADP	BB	_	25	case	_	SpaceAfter=No
+25	他们	他	PRON	PRP	Number=Plur|Person=3	26	obl:patient	_	SpaceAfter=No
+26	遣送回国	遣送回国	VERB	VV	_	23	xcomp	_	SpaceAfter=No
+27	。	。	PUNCT	.	_	3	punct	_	SpaceAfter=No
+

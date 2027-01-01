@@ -1,0 +1,2564 @@
+# item = greetings-01
+# text = Bienvenido a Tatoeba.
+1	Bienvenido	bienvenido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+2	a	a	ADP	sps00	_	3	case	_	_
+3	Tatoeba	Tatoeba	PROPN	np00000	_	1	nmod	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = greetings-02
+# text = Tienes un buen sentido del humor.
+1	Tienes	tener	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+3	buen	buen	ADJ	aq0ms0	Gender=Masc|Number=Sing	4	amod	_	_
+4	sentido	sentido	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	_
+5-6	del	_	_	_	_	_	_	_	_
+5	de	de	ADP	spcms	_	7	case	_	_
+6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	humor	humor	NOUN	ncms000	Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = greetings-03
+# text = Lo siento, no puedo quedarme mucho tiempo.
+1	Lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	2	obj	_	_
+2	siento	sentir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	_	_
+4	no	no	ADV	rn	Polarity=Neg	6	advmod	_	_
+5	puedo	poder	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux	_	_
+6-7	quedarme	_	_	_	_	_	_	_	_
+6	quedar	quedar	VERB	vmn0000	VerbForm=Inf	2	advcl	_	_
+7	me	yo	PRON	_	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	6	obl:arg	_	_
+8	mucho	mucho	DET	di0ms0	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	9	det	_	_
+9	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = greetings-04
+# text = Te veo mañana en la biblioteca.
+1	Te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	veo	ver	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	mañana	mañana	ADV	rg	_	2	advmod	_	_
+4	en	en	ADP	sps00	_	6	case	_	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	biblioteca	biblioteca	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = greetings-05
+# text = Buenas noches. Dulces sueños.
+1	Buenas	bueno	ADJ	aq0fp0	Gender=Fem|Number=Plur	2	amod	_	_
+2	noches	noche	NOUN	ncfp000	Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	_
+4	Dulces	dulce	ADJ	aq0cp0	Number=Plur	5	amod	_	_
+5	sueños	sueño	NOUN	ncmp000	Gender=Masc|Number=Plur	2	appos	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = greetings-06
+# text = ¡Buena suerte!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+2	Buena	buen	ADJ	aq0fs0	Gender=Fem|Number=Sing	3	amod	_	_
+3	suerte	suerte	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = greetings-07
+# text = Te veo luego.
+1	Te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	veo	ver	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	luego	luego	ADV	rg	_	2	advmod	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = greetings-08
+# text = Lamento haberte entendido mal.
+1	Lamento	lamento	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	haberte	haberte	AUX	van0000	VerbForm=Inf	3	aux	_	_
+3	entendido	entender	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	ccomp	_	_
+4	mal	mal	ADV	rg	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = greetings-09
+# text = Hola.
+1	Hola	hola	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = greetings-10
+# text = Gracias por lo de ayer.
+1	Gracias	gracia	NOUN	ncfp000	Gender=Fem|Number=Plur	0	root	_	_
+2	por	por	ADP	sps00	_	3	case	_	_
+3	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	1	det	_	_
+4	de	de	ADP	sps00	_	3	case	_	_
+5	ayer	ayer	ADV	rg	_	3	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = greetings-11
+# text = ¡Salud!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	2	punct	_	SpaceAfter=No
+2	Salud	salud	NOUN	_	_	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	2	punct	_	SpacesAfter=\n
+
+# item = greetings-12
+# text = ¿Cómo estás?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Cómo	cómo	PRON	pt000000	PronType=Ind	3	obl	_	_
+3	estás	estar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = greetings-13
+# text = ¿Hola? ¿Todavía estás aquí?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	6	punct	_	SpaceAfter=No
+2	Hola	hola	INTJ	_	_	6	dep	_	SpaceAfter=No
+3	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	_
+4	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	6	punct	_	SpaceAfter=No
+5	Todavía	todavía	ADV	rg	_	6	advmod	_	_
+6	estás	estar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	aquí	aquí	ADV	rg	_	6	advmod	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	6	punct	_	SpacesAfter=\n
+
+# item = greetings-15
+# text = ¡Buenos días!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+2	Buenos	buen	ADJ	aq0mp0	Gender=Masc|Number=Plur	3	amod	_	_
+3	días	día	NOUN	ncmp000	Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = greetings-16
+# text = ¡Feliz Año Nuevo!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+2	Feliz	feliz	ADJ	aq0cs0	Number=Sing	3	amod	_	_
+3	Año	Año	PROPN	_	_	0	root	_	_
+4	Nuevo	nuevo	ADJ	_	_	3	flat	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = greetings-17
+# text = Adiós.
+1	Adiós	adiós	ADV	rg	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = introductions-01
+# text = Yo vivo en Chile.
+1	Yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	vivo	vivir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	4	case	_	_
+4	Chile	Chile	PROPN	np00000	_	2	obl	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-02
+# text = Me llamo Jack.
+1	Me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	llamo	llamar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	Jack	Jack	PROPN	np00000	_	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-03
+# text = Soy doctora.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	doctora	doctora	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-04
+# text = Soy un humano.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	humano	humano	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = introductions-05
+# text = Soy ateo.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	ateo	ateo	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-08
+# text = Me gusta mucho mi trabajo.
+1	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
+2	gusta	gustar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	mucho	mucho	ADV	rg	_	2	advmod	_	_
+4	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	2	nsubj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-09
+# text = Mi pasatiempo es la lectura.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	pasatiempo	pasatiempo	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	lectura	lectura	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = introductions-10
+# text = Soy aficionado a coleccionar monedas antiguas.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	aficionado	aficionado	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	_	_
+3	a	a	ADP	sps00	_	4	mark	_	_
+4	coleccionar	coleccionar	VERB	vmn0000	VerbForm=Inf	2	acl	_	_
+5	monedas	moneda	NOUN	ncfp000	Gender=Fem|Number=Plur	4	obj	_	_
+6	antiguas	antiguo	ADJ	aq0fp0	Gender=Fem|Number=Plur	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-15
+# text = Yo nací en Osaka en 1977.
+1	Yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	nací	nacer	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	4	case	_	_
+4	Osaka	Osaka	PROPN	np0000l	_	2	obl	_	_
+5	en	en	ADP	sps00	_	6	case	_	_
+6	1977	1977	NOUN	_	AdvType=Tim	2	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-16
+# text = Soy un hombre libre.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	hombre	hombre	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	_
+4	libre	libre	ADJ	aq0cs0	Number=Sing	3	amod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = introductions-17
+# text = Soy periodista.
+1	Soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	periodista	periodista	NOUN	nccs000	Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = introductions-19
+# text = Complete con su nombre y dirección.
+1	Complete	completer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	con	con	ADP	sps00	_	4	case	_	_
+3	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	det	_	_
+4	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	1	obl	_	_
+5	y	y	CCONJ	cc	_	6	cc	_	_
+6	dirección	dirección	NOUN	ncfs000	Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = introductions-20
+# text = Vivo en un apartamento.
+1	Vivo	vivo	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	_	_
+2	en	en	ADP	sps00	_	4	case	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	apartamento	apartamento	NOUN	ncms000	Gender=Masc|Number=Sing	1	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-01
+# text = La comida para perros es cara.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	comida	comida	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nsubj	_	_
+3	para	para	ADP	sps00	_	4	case	_	_
+4	perros	perro	NOUN	ncmp000	Gender=Masc|Number=Plur	2	nmod	_	_
+5	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	cara	cara	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	6	punct	_	SpacesAfter=\n
+
+# item = basic_needs-02
+# text = Me duele la cabeza.
+1	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
+2	duele	doler	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	cabeza	cabeza	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-03
+# text = ¿Cuándo comemos? ¡Tengo hambre!
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Cuándo	cuándo	ADV	pt000000	PronType=Int	3	advmod	_	_
+3	comemos	comer	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	_
+5	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+6	Tengo	tener	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	advcl	_	_
+7	hambre	hambre	NOUN	ncfs000	Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+8	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-04
+# text = ¿Cómo encuentras comida en el espacio?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Cómo	cómo	PRON	pt000000	PronType=Ind	3	obl	_	_
+3	encuentras	encontrar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	comida	comida	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	_	_
+5	en	en	ADP	sps00	_	7	case	_	_
+6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	espacio	espacio	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-05
+# text = Dame un vaso de agua, por favor.
+1	Dame	damar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	vaso	vaso	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	_
+4	de	de	ADP	sps00	_	5	case	_	_
+5	agua	agua	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	fc	PunctType=Comm	7	punct	_	_
+7	por	por	ADP	rg	_	1	advmod	_	_
+8	favor	favor	NOUN	_	_	7	fixed	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-06
+# text = Estamos hirviendo agua.
+1	Estamos	estar	AUX	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	hirviendo	hirver	VERB	vmg0000	VerbForm=Ger	0	root	_	_
+3	agua	agua	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-07
+# text = ¿Tienes fiebre?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
+2	Tienes	tener	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	fiebre	fiebre	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-08
+# text = Hace frío.
+1	Hace	hacer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	frío	frío	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-09
+# text = Necesito un nuevo ordenador.
+1	Necesito	necesitar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+3	nuevo	nuevo	ADJ	aq0ms0	Gender=Masc|Number=Sing	4	amod	_	_
+4	ordenador	ordenador	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-10
+# text = Necesitas protección.
+1	Necesitas	necesita	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	protección	protección	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-12
+# text = Es tan frío como el hielo.
+1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	tan	tanto	ADV	rg	_	3	advmod	_	_
+3	frío	frío	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	_	_
+4	como	como	SCONJ	cs	_	6	mark	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	hielo	hielo	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-13
+# text = Ayúdame.
+1	Ayúdame	ayúdamar	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-16
+# text = El agua es líquida.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	agua	agua	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	líquida	líquido	ADJ	aq0fs0	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-17
+# text = Estoy tan cansado que no puedo andar más.
+1	Estoy	estar	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	tan	tanto	ADV	rg	_	3	advmod	_	_
+3	cansado	cansado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	0	root	_	_
+4	que	que	SCONJ	cs	_	7	mark	_	_
+5	no	no	ADV	rn	Polarity=Neg	7	advmod	_	_
+6	puedo	poder	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux	_	_
+7	andar	andar	VERB	vmn0000	VerbForm=Inf	3	advcl	_	_
+8	más	más	ADV	rg	Degree=Cmp	7	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-18
+# text = Los niños necesitan mucho sueño.
+1	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	2	det	_	_
+2	niños	niño	NOUN	ncmp000	Gender=Masc|Number=Plur	3	nsubj	_	_
+3	necesitan	necesitar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	mucho	mucho	DET	di0ms0	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	5	det	_	_
+5	sueño	sueño	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-19
+# text = Mi hermano es un doctor.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	hermano	hermano	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	doctor	doctor	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-01
+# text = Puede que ya hayas leído este libro.
+1	Puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	que	que	SCONJ	cs	_	5	mark	_	_
+3	ya	ya	ADV	rg	_	5	advmod	_	_
+4	hayas	haber	AUX	vasp3s0	Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	aux	_	_
+5	leído	leer	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	1	csubj	_	_
+6	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	libro	libro	NOUN	ncms000	Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-02
+# text = Compré flores.
+1	Compré	comprar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	flores	flor	NOUN	ncfp000	Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-03
+# text = Normalmente me levanto a las ocho.
+1	Normalmente	normalmente	ADV	rg	_	3	advmod	_	_
+2	me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	levanto	levantar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	6	case	_	_
+5	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	6	det	_	_
+6	ocho	ocho	NUM	ncfp000	Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-04
+# text = Me gustaría ir a Austria para estudiar música.
+1	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
+2	gustaría	gustar	VERB	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+3	ir	ir	VERB	vmn0000	VerbForm=Inf	2	csubj	_	_
+4	a	a	ADP	sps00	_	5	case	_	_
+5	Austria	Austria	PROPN	np00000	_	3	obl	_	_
+6	para	para	ADP	sps00	_	7	mark	_	_
+7	estudiar	estudiar	VERB	vmn0000	VerbForm=Inf	3	advcl	_	_
+8	música	música	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-05
+# text = Él se comió una caja de chocolates.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	se	él	PRON	p0300000	Case=Dat|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	obl:arg	_	_
+3	comió	comer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	caja	caja	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	_	_
+6	de	de	ADP	sps00	_	7	case	_	_
+7	chocolates	chocolate	NOUN	ncmp000	Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-06
+# text = Ella me dio un reloj.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	3	obl:arg	_	_
+3	dio	dar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	reloj	reloj	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-07
+# text = Comí arena.
+1	Comí	Comí	PROPN	np00000	_	2	nsubj	_	_
+2	arena	arenar	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-08
+# text = Tom estudió francés.
+1	Tom	Tom	PROPN	np00000	_	2	nsubj	_	_
+2	estudió	estudiar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	francés	francés	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-09
+# text = Suelo ir al colegio en autobús.
+1	Suelo	soler	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	ir	ir	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	_
+3-4	al	_	_	_	_	_	_	_	_
+3	a	a	ADP	spcms	_	5	case	_	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	colegio	colegio	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	_
+6	en	en	ADP	sps00	_	7	case	_	_
+7	autobús	autobús	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-10
+# text = Compré un par de zapatos.
+1	Compré	comprar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	par	par	NOUN	ncms000	Gender=Masc|Number=Sing	5	nmod	_	_
+4	de	de	ADP	sps00	_	3	case	_	_
+5	zapatos	zapato	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-11
+# text = Mi padre va al trabajo en coche.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	padre	padre	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	_	_
+3	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4-5	al	_	_	_	_	_	_	_	_
+4	a	a	ADP	spcms	_	6	case	_	_
+5	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	trabajo	trabajo	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	_
+7	en	en	ADP	sps00	_	8	case	_	_
+8	coche	coche	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-12
+# text = Normalmente camino hacia el colegio.
+1	Normalmente	normalmente	ADV	rg	_	2	advmod	_	_
+2	camino	camino	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	_
+3	hacia	hacia	ADP	sps00	_	5	case	_	_
+4	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	colegio	colegio	NOUN	ncms000	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-13
+# text = Puedes escribir en la lengua que quieras. En Tatoeba, todas las lenguas son iguales.
+1	Puedes	poder	AUX	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	escribir	escribir	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+3	en	en	ADP	sps00	_	5	case	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	lengua	lengua	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	_
+6	que	que	PRON	pr0cn000	PronType=Rel	7	obj	_	_
+7	quieras	querer	VERB	vmsp2s0	Mood=Sub|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	acl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	_
+9	En	en	ADP	sps00	_	10	case	_	_
+10	Tatoeba	Tatoeba	PROPN	np0000a	_	16	obl	_	SpaceAfter=No
+11	,	,	PUNCT	fc	PunctType=Comm	10	punct	_	_
+12	todas	todo	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Tot	13	det	_	_
+13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	_	_
+14	lenguas	lengua	NOUN	ncfp000	Gender=Fem|Number=Plur	16	nsubj	_	_
+15	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+16	iguales	igual	ADJ	aq0cp0	Number=Plur	2	advcl	_	SpaceAfter=No
+17	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-14
+# text = Puedo ir caminando a la escuela en 10 minutos.
+1	Puedo	poder	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	ir	ir	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+3	caminando	caminar	VERB	vmg0000	VerbForm=Ger	2	xcomp	_	_
+4	a	a	ADP	sps00	_	6	case	_	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	escuela	escuela	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	_	_
+7	en	en	ADP	sps00	_	9	case	_	_
+8	10	10	NUM	_	NumForm=Digit|NumType=Card	9	nummod	_	_
+9	minutos	minuto	NOUN	ncmp000	Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-15
+# text = Disfruto ver el fútbol en la televisión.
+1	Disfruto	disfrutar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	ver	ver	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	_
+3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	fútbol	fútbol	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+5	en	en	ADP	sps00	_	7	case	_	_
+6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	televisión	televisión	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-17
+# text = Él es un excelente jugador de tenis.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	excelente	excelente	ADJ	aq0cs0	Number=Sing	5	amod	_	_
+5	jugador	jugador	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	_
+6	de	de	ADP	sps00	_	7	case	_	_
+7	tenis	tenis	NOUN	ncmn000	Gender=Masc	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-01
+# text = La bicicleta que está al lado de la puerta es mía.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	bicicleta	bicicleta	NOUN	ncfs000	Gender=Fem|Number=Sing	12	nsubj	_	_
+3	que	que	PRON	pr0cn000	PronType=Rel	4	nsubj	_	_
+4	está	estar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl	_	_
+5-6	al	_	_	_	_	_	_	_	_
+5	a	a	ADP	sps00	_	10	case	_	_
+6	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	fixed	_	_
+7	lado	lado	NOUN	_	_	5	fixed	_	_
+8	de	de	ADP	_	_	5	fixed	_	_
+9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	_	_
+11	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+12	mía	mío	PRON	aq0fs0	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+13	.	.	PUNCT	fp	PunctType=Peri	12	punct	_	SpacesAfter=\n
+
+# item = descriptions-02
+# text = Llevaba un sombrero negro.
+1	Llevaba	llevar	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+2	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	sombrero	sombrero	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	_
+4	negro	negro	ADJ	aq0ms0	Gender=Masc|Number=Sing	3	amod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = descriptions-03
+# text = Mi reloj ha sido robado.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	reloj	reloj	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	_
+4	sido	ser	AUX	vsp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	5	aux	_	_
+5	robado	robar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-04
+# text = Ella tiene una personalidad fuerte.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	personalidad	personalidad	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	_
+5	fuerte	fuerte	ADJ	aq0cs0	Number=Sing	4	amod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-05
+# text = Esta rosa es bonita.
+1	Esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	rosa	rosa	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	bonita	bonito	ADJ	aq0fs0	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-06
+# text = Él está leyendo un libro.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	leyendo	leir	VERB	vmg0000	VerbForm=Ger	0	root	_	_
+4	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	libro	libro	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-07
+# text = El dragón es una criatura imaginaria.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	dragón	dragón	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	criatura	criatura	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	_
+6	imaginaria	imaginario	ADJ	aq0fs0	Gender=Fem|Number=Sing	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-08
+# text = Va a llover dentro de poco.
+1	Va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	a	a	ADP	sps00	_	3	mark	_	_
+3	llover	llover	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	_
+4	dentro	dentro	ADV	rg	_	1	advmod	_	_
+5	de	de	ADP	sps00	_	6	case	_	_
+6	poco	poco	ADV	pi0ms000	_	4	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = descriptions-10
+# text = Este lugar tiene una atmósfera misteriosa.
+1	Este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	lugar	lugar	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	_	_
+3	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	atmósfera	atmósfera	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	_	_
+6	misteriosa	misterioso	ADJ	aq0fs0	Gender=Fem|Number=Sing	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-11
+# text = La temperatura cayó repentinamente.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	temperatura	temperatura	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	cayó	caer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	repentinamente	repentinamente	ADV	rg	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-12
+# text = Tom está tomando jugo de manzana.
+1	Tom	Tom	PROPN	np00000	_	3	nsubj	_	_
+2	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	tomando	tomar	VERB	vmg0000	VerbForm=Ger	0	root	_	_
+4	jugo	jugo	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	_
+5	de	de	ADP	sps00	_	6	case	_	_
+6	manzana	manzana	NOUN	ncfs000	Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-13
+# text = Él ya ha terminado sus deberes.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	ya	ya	ADV	rg	_	4	advmod	_	_
+3	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	_
+4	terminado	terminar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
+6	deberes	deber	NOUN	ncmp000	Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-14
+# text = Mary es una chica muy linda.
+1	Mary	Mary	PROPN	np00000	_	4	nsubj	_	_
+2	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	chica	chica	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	_
+5	muy	mucho	ADV	rg	_	6	advmod	_	_
+6	linda	lindo	ADJ	aq0fs0	Gender=Fem|Number=Sing	4	amod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-15
+# text = Tiene ojos verdes.
+1	Tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	ojos	ojo	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obj	_	_
+3	verdes	verde	ADJ	aq0cp0	Number=Plur	2	amod	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = descriptions-16
+# text = Él me dijo que ella estaba enferma.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	3	obl:arg	_	_
+3	dijo	decir	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	que	que	SCONJ	cs	_	7	mark	_	_
+5	ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	estaba	estar	AUX	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	cop	_	_
+7	enferma	enferma	ADJ	aq0fs0	Gender=Fem|Number=Sing	3	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-17
+# text = El perro está ladrando.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	perro	perro	NOUN	ncms000	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux	_	_
+4	ladrando	ladrar	VERB	vmg0000	VerbForm=Ger	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = locations-01
+# text = Vivo aquí.
+1	Vivo	vivir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	aquí	aquí	ADV	rg	_	1	advmod	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = locations-02
+# text = Me bajo en la siguiente estación.
+1	Me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	bajo	bajar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	6	case	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	siguiente	siguiente	ADJ	aq0cs0	Number=Sing	6	amod	_	_
+6	estación	estación	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = locations-03
+# text = Me habló un extraño en el autobús.
+1	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	2	obl:arg	_	_
+2	habló	hablar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	extraño	extraño	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	nsubj	_	_
+5	en	en	ADP	sps00	_	7	case	_	_
+6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	autobús	autobús	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = locations-04
+# text = Nosotros tomamos un taxi para llegar a tiempo.
+1	Nosotros	yo	PRON	pp1mp000	Case=Acc,Nom|Gender=Masc|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	tomamos	tomar	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	taxi	taxi	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+5	para	para	ADP	sps00	_	6	mark	_	_
+6	llegar	llegar	VERB	vmn0000	VerbForm=Inf	2	advcl	_	_
+7	a	a	ADP	rg	_	6	advmod	_	_
+8	tiempo	tiempo	NOUN	_	_	7	fixed	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = locations-05
+# text = ¿Dónde vives?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Dónde	dónde	ADV	pt000000	PronType=Int	3	advmod	_	_
+3	vives	vivir	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = locations-06
+# text = El tren viaja a una velocidad de 50 millas por hora.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	tren	tren	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	_	_
+3	viaja	viajar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	6	case	_	_
+5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	velocidad	velocidad	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	_	_
+7	de	de	ADP	sps00	_	9	case	_	_
+8	50	50	NUM	_	NumForm=Digit|NumType=Card	9	nummod	_	_
+9	millas	milla	NOUN	ncfp000	Gender=Fem|Number=Plur	6	nmod	_	_
+10	por	por	ADP	sps00	_	11	case	_	_
+11	hora	hora	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = locations-07
+# text = Yo también estoy aquí.
+1	Yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	también	también	ADV	rg	_	3	advmod	_	_
+3	estoy	estar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	aquí	aquí	ADV	rg	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = locations-10
+# text = En teoría, no hay ninguna diferencia entre la teoría y la práctica. Pero en la práctica sí.
+1	En	en	ADP	rg	_	5	advmod	_	_
+2	teoría	teoría	NOUN	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
+4	no	no	ADV	rn	Polarity=Neg	5	advmod	_	_
+5	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	ninguna	ninguno	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Neg	7	det	_	_
+7	diferencia	diferencia	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obj	_	_
+8	entre	entre	ADP	sps00	_	10	case	_	_
+9	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	teoría	teoría	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nmod	_	_
+11	y	y	CCONJ	cc	_	13	cc	_	_
+12	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	práctica	práctica	NOUN	ncfs000	Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+14	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	_
+15	Pero	pero	CCONJ	cc	_	18	cc	_	_
+16	en	en	ADP	sps00	_	18	case	_	_
+17	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	práctica	práctica	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obl	_	_
+19	sí	sí	INTJ	rg	_	18	advcl	_	SpaceAfter=No
+20	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = locations-11
+# text = Voy a esperar aquí hasta que venga.
+1	Voy	ir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	a	a	ADP	sps00	_	3	mark	_	_
+3	esperar	esperar	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	_
+4	aquí	aquí	ADV	rg	_	1	advmod	_	_
+5	hasta	hasta	ADP	sps00	_	7	mark	_	_
+6	que	que	SCONJ	cs	_	7	mark	_	_
+7	venga	venir	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	advcl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = locations-12
+# text = En días sin nubes se puede ver el Monte Fuji.
+1	En	en	ADP	sps00	_	2	case	_	_
+2	días	día	NOUN	ncmp000	Gender=Masc|Number=Plur	7	obl	_	_
+3	sin	sin	ADP	sps00	_	4	case	_	_
+4	nubes	nube	NOUN	ncfp000	Gender=Fem|Number=Plur	2	nmod	_	_
+5	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	7	expl:pass	_	_
+6	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux	_	_
+7	ver	ver	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	Monte	Monte	PROPN	np00000	_	7	nsubj	_	_
+10	Fuji	Fuji	PROPN	_	_	9	flat	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	7	punct	_	SpacesAfter=\n
+
+# item = locations-13
+# text = ¿Vienes aquí todos los días?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
+2	Vienes	vien	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	aquí	aquí	ADV	rg	_	2	advmod	_	_
+4	todos	todo	DET	di0mp0	Gender=Masc|Number=Plur|PronType=Tot	5	det	_	_
+5	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	6	det	_	_
+6	días	día	NOUN	ncmp000	Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	SpacesAfter=\n
+
+# item = locations-14
+# text = Me subí al tren equivocado.
+1	Me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	subí	subir	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+3-4	al	_	_	_	_	_	_	_	_
+3	a	a	ADP	spcms	_	5	case	_	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	tren	tren	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	_
+6	equivocado	equivocado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = locations-15
+# text = Pasé doce horas en el tren.
+1	Pasé	pasar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	doce	doce	NUM	dn0cp0	Number=Plur|NumType=Card	3	nummod	_	_
+3	horas	hora	NOUN	ncfp000	Gender=Fem|Number=Plur	1	obj	_	_
+4	en	en	ADP	sps00	_	6	case	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	tren	tren	NOUN	ncms000	Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = locations-16
+# text = ¿Qué hay en este bolso?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	3	obj	_	_
+3	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	en	en	ADP	sps00	_	6	case	_	_
+5	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	bolso	bolso	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = locations-17
+# text = Tengo que entregar hoy el informe.
+1	Tengo	tener	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	que	que	SCONJ	cs	_	3	cc	_	_
+3	entregar	entregar	VERB	vmn0000	VerbForm=Inf	1	conj	_	_
+4	hoy	hoy	ADV	rg	_	3	advmod	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	informe	informe	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = locations-18
+# text = Puedo poner las palmas de mis manos sobre el piso sin doblar las rodillas.
+1	Puedo	poder	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	poner	poner	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+3	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
+4	palmas	palma	NOUN	ncfp000	Gender=Fem|Number=Plur	2	obj	_	_
+5	de	de	ADP	sps00	_	7	case	_	_
+6	mis	mi	DET	dp1cps	Number=Plur|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	manos	mano	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nmod	_	_
+8	sobre	sobre	ADP	sps00	_	10	case	_	_
+9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	piso	piso	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	_
+11	sin	sin	ADP	sps00	_	12	mark	_	_
+12	doblar	doblar	VERB	vmn0000	VerbForm=Inf	2	advcl	_	_
+13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	_	_
+14	rodillas	rodilla	NOUN	ncfp000	Gender=Fem|Number=Plur	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = relationships-01
+# text = A mi padre le gusta el tenis.
+1	A	a	ADP	sps00	_	3	case	_	_
+2	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	padre	padre	NOUN	ncms000	Gender=Masc|Number=Sing	5	obl:arg	_	_
+4	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	gusta	gustar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	tenis	tenis	NOUN	ncmn000	Gender=Masc	5	nsubj	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = relationships-02
+# text = Su padre es un taxista.
+1	Su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	padre	padre	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	taxista	taxista	NOUN	nccs000	Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = relationships-04
+# text = Estoy casada y tengo dos niños.
+1	Estoy	estar	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	cop	_	_
+2	casada	casado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+3	y	y	CCONJ	cc	_	4	cc	_	_
+4	tengo	tener	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
+5	dos	dos	NUM	dn0cp0	Number=Plur|NumType=Card	6	nummod	_	_
+6	niños	niño	NOUN	ncmp000	Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = relationships-05
+# text = Mi padre se hizo mayor.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	padre	padre	NOUN	ncms000	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	hizo	hacer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+5	mayor	mayor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = relationships-06
+# text = Eres mi hija.
+1	Eres	ser	AUX	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	hija	hija	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-07
+# text = ¿Se lo mostraste a tus padres?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+2	Se	él	PRON	pp3cn000	Case=Dat|Person=3|PrepCase=Npr|PronType=Prs	4	obl:arg	_	_
+3	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	4	obj	_	_
+4	mostraste	mostrar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+5	a	a	ADP	sps00	_	7	case	_	_
+6	tus	tu	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	padres	padre	NOUN	ncmp000	Gender=Masc|Number=Plur	4	obl:arg	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = relationships-08
+# text = Él la quiere.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	la	él	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	3	obj	_	_
+3	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-09
+# text = Ella perdió su dinero, su familia, sus amigos.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	perdió	perder	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	4	det	_	_
+4	dinero	dinero	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+6	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	familia	familia	NOUN	ncfs000	Gender=Fem|Number=Sing	4	appos	_	SpaceAfter=No
+8	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+9	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	10	det	_	_
+10	amigos	amigo	NOUN	ncmp000	Gender=Masc|Number=Plur	4	appos	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = relationships-10
+# text = Mi familia va a esquiar cada invierno.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	familia	familia	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	5	mark	_	_
+5	esquiar	esquiar	VERB	vmn0000	VerbForm=Inf	3	xcomp	_	_
+6	cada	cada	DET	di0cs0	Number=Sing|PronType=Tot	7	det	_	_
+7	invierno	invierno	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-11
+# text = Amo a mi esposa.
+1	Amo	amar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	a	a	ADP	sps00	_	4	case	_	_
+3	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	4	det	_	_
+4	esposa	esposa	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = relationships-12
+# text = María se parece a su madre.
+1	María	María	PROPN	np00000	_	3	nsubj	_	_
+2	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	parece	parecer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	6	case	_	_
+5	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
+6	madre	madre	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl:arg	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-13
+# text = Ella está casada con un estadounidense.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	está	estar	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	casada	casado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	_
+4	con	con	ADP	sps00	_	6	case	_	_
+5	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	estadounidense	estadounidense	NOUN	nccs000	Number=Sing	3	obl:arg	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-14
+# text = ¿Cuántas personas hay en tu familia?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+2	Cuántas	cuánto	DET	di0fp0	Gender=Fem|Number=Plur|NumType=Card|PronType=Dem	3	det	_	_
+3	personas	persona	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nsubj	_	_
+4	hay	haber	VERB	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	en	en	ADP	sps00	_	7	case	_	_
+6	tu	tu	DET	dp2css	Number=Sing|Number[psor]=Sing|Person=2|Poss=Yes|PronType=Prs	7	det	_	_
+7	familia	familia	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = relationships-15
+# text = Es mi amigo.
+1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	amigo	amigo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = relationships-16
+# text = Te quiero.
+1	Te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	quiero	querer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = relationships-17
+# text = Su hijo quiere ser abogado.
+1	Su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	hijo	hijo	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	_	_
+3	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ser	ser	AUX	vsn0000	VerbForm=Inf	5	cop	_	_
+5	abogado	abogado	NOUN	ncms000	Gender=Masc|Number=Sing	3	xcomp	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = questions-01
+# text = Es realmente inteligente, ¿verdad?
+1	Es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+2	realmente	realmente	ADV	rg	_	3	advmod	_	_
+3	inteligente	inteligente	ADJ	aq0cs0	Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	3	punct	_	_
+5	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	6	punct	_	SpaceAfter=No
+6	verdad	verdad	NOUN	ncfs000	Gender=Fem|Number=Sing	3	dep	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-02
+# text = ¿Sabes quién inventó el telégrafo?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
+2	Sabes	saber	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	quién	quién	PRON	pt0cs000	Number=Sing|PronType=Int,Rel	4	nsubj	_	_
+4	inventó	inventar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	ccomp	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	telégrafo	telégrafo	NOUN	ncms000	Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	SpacesAfter=\n
+
+# item = questions-03
+# text = ¿Tú juegas fútbol?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Tú	tú	PRON	pp2csn00	Case=Nom|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+3	juegas	jugar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	fútbol	fútbol	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+5	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-04
+# text = ¿Cuál es su nombre?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	5	punct	_	SpaceAfter=No
+2	Cuál	cuál	PRON	pt0cs000	Number=Sing|PronType=Int	5	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	5	punct	_	SpacesAfter=\n
+
+# item = questions-05
+# text = ¿Me mostrarías lo que has comprado?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	3	obl:arg	_	_
+3	mostrarías	mostrar	VERB	vmic3p0	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	0	root	_	_
+4	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	7	det	_	_
+5	que	que	PRON	pr0cn000	PronType=Rel	7	obj	_	_
+6	has	haber	AUX	vaip1p0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	7	aux	_	_
+7	comprado	comprar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	ccomp	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-06
+# text = ¿Alguna vez has visto un koala?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	5	punct	_	SpaceAfter=No
+2	Alguna	alguno	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Ind	3	det	_	_
+3	vez	vez	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obl	_	_
+4	has	haber	AUX	vaip3p0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	5	aux	_	_
+5	visto	ver	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+6	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	koala	koala	NOUN	ncfs000	Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	5	punct	_	SpacesAfter=\n
+
+# item = questions-07
+# text = ¿Qué acabas de decir?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	5	obj	_	_
+3	acabas	acabar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	de	de	ADP	sps00	_	5	mark	_	_
+5	decir	decir	VERB	vmn0000	VerbForm=Inf	3	xcomp	_	SpaceAfter=No
+6	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-08
+# text = ¿Qué ómnibus debo tomar para llegar a Waikiki?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	5	punct	_	SpaceAfter=No
+2	Qué	qué	DET	dt0cn0	PronType=Int	3	det	_	_
+3	ómnibus	ómnibus	NOUN	ncmn000	Gender=Masc	5	obj	_	_
+4	debo	deber	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux	_	_
+5	tomar	tomar	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+6	para	para	ADP	sps00	_	7	mark	_	_
+7	llegar	llegar	VERB	vmn0000	VerbForm=Inf	5	advcl	_	_
+8	a	a	ADP	sps00	_	9	case	_	_
+9	Waikiki	Waikiki	PROPN	np0000l	_	7	obl	_	SpaceAfter=No
+10	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	5	punct	_	SpacesAfter=\n
+
+# item = questions-09
+# text = ¿Son hermanos?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	hermanos	hermano	NOUN	ncmp000	Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-10
+# text = ¿Eso es sangre?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+2	Eso	ese	PRON	pd0ns000	Number=Sing|PronType=Dem	4	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	sangre	sangre	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = questions-11
+# text = ¿Te gusta cantar?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Te	tú	PRON	pp2cs000	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	3	obl:arg	_	_
+3	gusta	gustar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	cantar	cantar	VERB	vmn0000	VerbForm=Inf	3	csubj	_	SpaceAfter=No
+5	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-12
+# text = ¿Qué piensas que estaba haciendo?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	3	obj	_	_
+3	piensas	pensar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	que	que	SCONJ	cs	_	6	mark	_	_
+5	estaba	estar	AUX	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	aux	_	_
+6	haciendo	hacer	VERB	vmg0000	VerbForm=Ger	3	ccomp	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-13
+# text = ¿Qué quieres?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	3	obj	_	_
+3	quieres	quier	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = questions-14
+# text = ¿Cuántos años tendrás el próximo año?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+2	Cuántos	cuánto	DET	di0mp0	Gender=Masc|Number=Plur|NumType=Card|PronType=Int,Rel	3	det	_	_
+3	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	4	obj	_	_
+4	tendrás	tener	VERB	vmif3p0	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+6	próximo	próximo	ADJ	aq0ms0	Gender=Masc|Number=Sing	7	amod	_	_
+7	año	año	NOUN	ncms000	Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = questions-15
+# text = ¿Entiendes?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
+2	Entiendes	entender	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	SpacesAfter=\n
+
+# item = questions-17
+# text = ¿Cuánto cuesta este pañuelo?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	3	punct	_	SpaceAfter=No
+2	Cuánto	cuánto	PRON	pt000000	Gender=Masc|Number=Sing|NumType=Card|PronType=Int,Rel	3	obj	_	_
+3	cuesta	costar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	pañuelo	pañuelo	NOUN	ncms000	Gender=Masc|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = negations-01
+# text = No olvides tu dinero.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	olvides	olvid	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	tu	tu	DET	dp2css	Number=Sing|Number[psor]=Sing|Person=2|Poss=Yes|PronType=Prs	4	det	_	_
+4	dinero	dinero	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-03
+# text = No hable tan rápido, por favor.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	hable	hablar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	tan	tanto	ADV	rg	_	4	advmod	_	_
+4	rápido	rápido	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	6	punct	_	_
+6	por	por	ADP	rg	_	2	advmod	_	_
+7	favor	favor	NOUN	_	_	6	fixed	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-04
+# text = No sabéis quién soy.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	sabéis	saber	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	quién	quién	PRON	pt0cs000	Number=Sing|PronType=Int,Rel	2	nsubj	_	_
+4	soy	ser	AUX	vsip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	cop	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-05
+# text = No tienes que comerlo.
+1	No	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+2	tienes	tener	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	cs	_	4	cc	_	_
+4-5	comerlo	_	_	_	_	_	_	_	SpaceAfter=No
+4	comer	comer	VERB	vmn0000	VerbForm=Inf	2	conj	_	_
+5	lo	él	PRON	_	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	4	obj	_	_
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-06
+# text = No entiendo lo que quiere decir.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	entiendo	entender	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	5	det	_	_
+4	que	que	PRON	pr0cn000	PronType=Rel	5	obj	_	_
+5	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+6	decir	decir	VERB	_	VerbForm=Inf	5	xcomp	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-07
+# text = Ningún problema.
+1	Ningún	ninguno	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Neg	2	det	_	_
+2	problema	problema	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-08
+# text = No creo en la existencia de fantasmas.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	creo	creer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	5	case	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	existencia	existencia	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl:arg	_	_
+6	de	de	ADP	sps00	_	7	case	_	_
+7	fantasmas	fantasma	NOUN	nccp000	Number=Plur	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-09
+# text = No te preocupes.
+1	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+2	te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	preocupes	preocupar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = negations-10
+# text = No es importante.
+1	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+2	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	importante	importante	ADJ	aq0cs0	Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = negations-11
+# text = Él no pudo abrir la caja.
+1	Él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	pudo	poder	AUX	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	aux	_	_
+4	abrir	abrir	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	caja	caja	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = negations-12
+# text = No te preocupes por el pasado.
+1	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+2	te	tú	PRON	p020s000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	preocupes	preocupar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	por	por	ADP	sps00	_	6	case	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	pasado	pasado	NOUN	ncms000	Gender=Masc|Number=Sing	3	obl:arg	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = negations-13
+# text = No confíes en nadie aquí.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	confíes	confí	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	4	case	_	_
+4	nadie	nadie	PRON	pi0cs000	Number=Sing|PronType=Neg	2	obl:arg	_	_
+5	aquí	aquí	ADV	rg	_	2	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = negations-14
+# text = Ya no le quiero.
+1	Ya	ya	ADV	rg	_	4	advmod	_	_
+2	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	quiero	querer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = negations-15
+# text = ¡Eso no quiere decir nada!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	4	punct	_	SpaceAfter=No
+2	Eso	ese	PRON	pd0ns000	Number=Sing|PronType=Dem	4	nsubj	_	_
+3	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+4	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	decir	decir	NOUN	_	Number=Sing	4	compound	_	_
+6	nada	nada	PRON	pi0cs000	Number=Sing|PronType=Neg	4	obj	_	SpaceAfter=No
+7	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	4	punct	_	SpacesAfter=\n
+
+# item = negations-16
+# text = ¡No tengáis miedo!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+2	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+3	tengáis	tener	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	miedo	miedo	NOUN	ncms000	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = negations-17
+# text = Las armas no matan gente. La gente mata gente.
+1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	_	_
+2	armas	arma	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nsubj	_	_
+3	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+4	matan	matar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	gente	gente	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	_
+7	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	gente	gente	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	_	_
+9	mata	matar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+10	gente	gente	NOUN	ncfs000	Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = instructions-01
+# text = ¡No lo hagas!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	4	punct	_	SpaceAfter=No
+2	No	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	4	obj	_	_
+4	hagas	hagar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	4	punct	_	SpacesAfter=\n
+
+# item = instructions-02
+# text = ¡Abra la boca!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	2	punct	_	SpaceAfter=No
+2	Abra	abrir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	boca	boca	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	2	punct	_	SpacesAfter=\n
+
+# item = instructions-03
+# text = Dejá de mentir.
+1	Dejá	dejá	ADV	rg	_	0	root	_	_
+2	de	de	ADP	sps00	_	3	mark	_	_
+3	mentir	mentir	VERB	vmn0000	VerbForm=Inf	1	advcl	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-04
+# text = Pensemos en lo peor que podría pasar.
+1	Pensemos	pensar	VERB	vmsp1p0	Mood=Imp|Number=Plur|Person=1|VerbForm=Fin	0	root	_	_
+2	en	en	ADP	sps00	_	7	mark	_	_
+3	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	7	det	_	_
+4	peor	peor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	7	amod	_	_
+5	que	que	PRON	pr0cn000	PronType=Rel	7	obj	_	_
+6	podría	poder	AUX	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	7	aux	_	_
+7	pasar	pasar	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-05
+# text = No se rían de él por cometer un error.
+1	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+2	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	rían	r	VERB	vmic3p0	Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	0	root	_	_
+4	de	de	ADP	sps00	_	5	case	_	_
+5	él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obl:arg	_	_
+6	por	por	ADP	sps00	_	7	mark	_	_
+7	cometer	cometer	VERB	vmn0000	VerbForm=Inf	3	advcl	_	_
+8	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	error	error	NOUN	ncms000	Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = instructions-06
+# text = Llámame mañana a las seis de la mañana.
+1	Llámame	llámamar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	mañana	mañana	ADV	rg	_	1	advmod	_	_
+3	a	a	ADP	sps00	_	5	case	_	_
+4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
+5	seis	seis	NUM	pn0cp000	Number=Plur|NumType=Card	1	obl	_	_
+6	de	de	ADP	sps00	_	8	case	_	_
+7	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-07
+# text = Dímelo.
+1	Dímelo	dímelo	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-08
+# text = Sigue sonriendo.
+1	Sigue	seguir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	sonriendo	sonrer	VERB	vmg0000	VerbForm=Ger	1	xcomp	_	SpaceAfter=No
+3	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-09
+# text = Lávate las manos antes de comer.
+1	Lávate	lávatar	VERB	vmm03s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	3	det	_	_
+3	manos	mano	NOUN	ncfp000	Gender=Fem|Number=Plur	1	obj	_	_
+4	antes	antes	ADV	rg	_	1	advmod	_	_
+5	de	de	ADP	sps00	_	6	mark	_	_
+6	comer	comer	VERB	vmn0000	VerbForm=Inf	4	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-10
+# text = Cierra la puerta, por favor.
+1	Cierra	cerrar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	puerta	puerta	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	fc	PunctType=Comm	5	punct	_	_
+5	por	por	ADP	rg	_	1	advmod	_	_
+6	favor	favor	NOUN	_	_	5	fixed	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-11
+# text = ¡Mírame cuando te hablo!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	2	punct	_	SpaceAfter=No
+2	Mírame	mírame	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+3	cuando	cuando	SCONJ	cs	_	5	mark	_	_
+4	te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	5	obj	_	_
+5	hablo	hablar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	advcl	_	SpaceAfter=No
+6	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	2	punct	_	SpacesAfter=\n
+
+# item = instructions-12
+# text = Déjame ver eso.
+1	Déjame	déjamir	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	ver	ver	VERB	vmn0000	VerbForm=Inf	1	xcomp	_	_
+3	eso	ese	PRON	pd0ns000	Number=Sing|PronType=Dem	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-14
+# text = ¡Déjame en paz!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	2	punct	_	SpaceAfter=No
+2	Déjame	déjame	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+3	en	en	ADP	sps00	_	4	case	_	_
+4	paz	paz	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	2	punct	_	SpacesAfter=\n
+
+# item = instructions-15
+# text = Vete a casa.
+1-2	Vete	_	_	_	_	_	_	_	_
+1	Ve	ir	VERB	vmm02s0	Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	te	tú	PRON	_	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	1	expl:pv	_	_
+3	a	a	ADP	sps00	_	4	case	_	_
+4	casa	casa	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = instructions-16
+# text = ¡No te vayas!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	4	punct	_	SpaceAfter=No
+2	No	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	te	tú	PRON	p020s000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	vayas	ir	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	4	punct	_	SpacesAfter=\n
+
+# item = instructions-17
+# text = Doble a la izquierda.
+1	Doble	doble	ADJ	aq0cs0	Number=Sing	0	root	_	_
+2	a	a	ADP	sps00	_	4	case	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	izquierda	izquierda	NOUN	ncfs000	Gender=Fem|Number=Sing	1	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = time-01
+# text = Mañana será libre.
+1	Mañana	mañana	ADV	rg	_	3	advmod	_	_
+2	será	ser	AUX	vsif3s0	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	cop	_	_
+3	libre	libre	ADJ	aq0cs0	Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = time-02
+# text = Mañana iré a estudiar a la biblioteca.
+1	Mañana	mañana	ADV	rg	_	2	advmod	_	_
+2	iré	ir	VERB	vmif1s0	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+3	a	a	ADP	sps00	_	4	mark	_	_
+4	estudiar	estudiar	VERB	vmn0000	VerbForm=Inf	2	xcomp	_	_
+5	a	a	ADP	sps00	_	7	case	_	_
+6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	biblioteca	biblioteca	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = time-03
+# text = Anoche tuve un sueño divertido.
+1	Anoche	anoche	ADV	rg	_	2	advmod	_	_
+2	tuve	tener	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	sueño	sueño	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+5	divertido	divertido	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	4	amod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = time-04
+# text = Las despedidas siempre son tristes.
+1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	_	_
+2	despedidas	despedido	NOUN	ncfp000	Gender=Fem|Number=Plur	5	nsubj	_	_
+3	siempre	siempre	ADV	rg	_	5	advmod	_	_
+4	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	tristes	triste	ADJ	aq0cp0	Number=Plur	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = time-05
+# text = Son casi las doce.
+1	Son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+2	casi	casi	ADV	rg	_	4	advmod	_	_
+3	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	4	det	_	_
+4	doce	doce	NUM	pn0cp000	Number=Plur|NumType=Card	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = time-06
+# text = Ya llega el invierno.
+1	Ya	ya	ADV	rg	_	2	advmod	_	_
+2	llega	llegar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	invierno	invierno	NOUN	ncms000	Gender=Masc|Number=Sing	2	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = time-08
+# text = Ya puedes irte a casa.
+1	Ya	ya	ADV	rg	_	3	advmod	_	_
+2	puedes	poder	AUX	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	aux	_	_
+3	irte	irte	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	5	case	_	_
+5	casa	casa	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = time-10
+# text = Nevó desde el lunes hasta el viernes.
+1	Nevó	nevar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+2	desde	desde	ADP	sps00	_	4	case	_	_
+3	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	lunes	lunes	NOUN	_	AdvType=Tim	1	obl	_	_
+5	hasta	hasta	ADP	sps00	_	7	case	_	_
+6	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	viernes	viernes	NOUN	_	AdvType=Tim	1	obl	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = time-11
+# text = ¿Alimentaste al perro esta mañana?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	2	punct	_	SpaceAfter=No
+2	Alimentaste	alimentar	VERB	vmip3s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+3-4	al	_	_	_	_	_	_	_	_
+3	a	a	ADP	spcms	_	5	case	_	_
+4	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	perro	perro	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+6	esta	este	DET	dd0fs0	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+7	mañana	mañana	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+8	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	2	punct	_	SpacesAfter=\n
+
+# item = time-13
+# text = Tengo demasiadas cosas en la cabeza estos días.
+1	Tengo	tener	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	demasiadas	demasiado	DET	di0fp0	Gender=Fem|Number=Plur|NumType=Card|PronType=Ind	3	det	_	_
+3	cosas	cosa	NOUN	ncfp000	Gender=Fem|Number=Plur	1	obj	_	_
+4	en	en	ADP	sps00	_	6	case	_	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	cabeza	cabeza	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	_	_
+7	estos	este	DET	dd0mp0	Gender=Masc|Number=Plur|PronType=Dem	8	det	_	_
+8	días	día	NOUN	ncmp000	Gender=Masc|Number=Plur	1	obl	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = time-14
+# text = Puedes usar mi diccionario siempre.
+1	Puedes	poder	AUX	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	2	aux	_	_
+2	usar	usar	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+3	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	4	det	_	_
+4	diccionario	diccionario	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+5	siempre	siempre	ADV	rg	_	2	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = time-15
+# text = ¡Feliz Día Internacional de la Mujer!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	3	punct	_	SpaceAfter=No
+2	Feliz	feliz	ADJ	aq0cs0	Number=Sing	3	amod	_	_
+3	Día	Día	PROPN	np0000a	_	0	root	_	_
+4	Internacional	Internacional	PROPN	_	_	3	flat	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	la	el	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	Mujer	Mujer	PROPN	_	_	3	flat	_	SpaceAfter=No
+8	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	3	punct	_	SpacesAfter=\n
+
+# item = time-16
+# text = Todavía no he leído el periódico de hoy.
+1	Todavía	todavía	ADV	rg	_	4	advmod	_	_
+2	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	he	haber	AUX	vaip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux	_	_
+4	leído	leer	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	periódico	periódico	NOUN	ncms000	Gender=Masc|Number=Sing	4	obj	_	_
+7	de	de	ADP	sps00	_	8	case	_	_
+8	hoy	hoy	ADV	rg	_	6	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = time-17
+# text = Ha estado lloviendo desde el domingo.
+1	Ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux	_	_
+2	estado	estar	AUX	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	3	aux	_	_
+3	lloviendo	llover	VERB	vmg0000	VerbForm=Ger	0	root	_	_
+4	desde	desde	ADP	sps00	_	6	case	_	_
+5	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	domingo	domingo	NOUN	_	AdvType=Tim	3	obl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = time-18
+# text = Ella lloró toda la noche.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	lloró	llorar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	toda	todo	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Tot	4	det	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	noche	noche	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obl	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = time-19
+# text = La semana pasada empecé a aprender chino.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	semana	semana	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obl	_	_
+3	pasada	pasado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	2	amod	_	_
+4	empecé	empezar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+5	a	a	ADP	sps00	_	6	mark	_	_
+6	aprender	aprender	VERB	vmn0000	VerbForm=Inf	4	xcomp	_	_
+7	chino	chino	NOUN	ncms000	Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = cause-02
+# text = Eso es porque eres una chica.
+1	Eso	ese	PRON	pd0ns000	Number=Sing|PronType=Dem	2	nsubj	_	_
+2	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	porque	porque	SCONJ	cs	_	6	mark	_	_
+4	eres	ser	AUX	vsip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	chica	chica	NOUN	ncfs000	Gender=Fem|Number=Sing	2	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = cause-03
+# text = No importa cuanto llueva que yo iré.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	importa	importar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	cuanto	cuanto	PRON	pr0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Int,Rel	4	nsubj	_	_
+4	llueva	llovar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	csubj	_	_
+5	que	que	SCONJ	cs	_	7	mark	_	_
+6	yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+7	iré	ir	VERB	vmif1s0	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	4	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = cause-04
+# text = Si dos hombres tienen siempre la misma opinión, uno de ellos es inútil.
+1	Si	si	SCONJ	cs	_	4	mark	_	_
+2	dos	dos	NUM	dn0cp0	Number=Plur|NumType=Card	3	nummod	_	_
+3	hombres	hombre	NOUN	ncmp000	Gender=Masc|Number=Plur	4	nsubj	_	_
+4	tienen	tener	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+5	siempre	siempre	ADV	rg	_	4	advmod	_	_
+6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	misma	mismo	DET	di0fs0	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+8	opinión	opinión	NOUN	ncfs000	Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+9	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+10	uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	14	nsubj	_	_
+11	de	de	ADP	sps00	_	12	case	_	_
+12	ellos	él	PRON	pp3mp000	Case=Acc,Nom|Gender=Masc|Number=Plur|Person=3|PronType=Prs	10	nmod	_	_
+13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	inútil	inútil	ADJ	aq0cs0	Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	fp	PunctType=Peri	14	punct	_	SpacesAfter=\n
+
+# item = cause-05
+# text = Si piensas que la educación es cara, espera a ver lo que te cuesta la ignorancia.
+1	Si	si	SCONJ	cs	_	2	mark	_	_
+2	piensas	pensar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	advcl	_	_
+3	que	que	SCONJ	cs	_	7	mark	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	educación	educación	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nsubj	_	_
+6	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	cara	caro	ADJ	aq0fs0	Gender=Fem|Number=Sing	2	ccomp	_	SpaceAfter=No
+8	,	,	PUNCT	fc	PunctType=Comm	2	punct	_	_
+9	espera	esperar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	a	a	ADP	sps00	_	11	mark	_	_
+11	ver	ver	VERB	vmn0000	VerbForm=Inf	9	xcomp	_	_
+12	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	15	det	_	_
+13	que	que	PRON	pr0cn000	PronType=Rel	15	nsubj	_	_
+14	te	tú	PRON	pp2cs000	Case=Dat|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs	15	obl:arg	_	_
+15	cuesta	costar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	ccomp	_	_
+16	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	ignorancia	ignorancia	NOUN	ncfs000	Gender=Fem|Number=Sing	15	nsubj	_	SpaceAfter=No
+18	.	.	PUNCT	fp	PunctType=Peri	9	punct	_	SpacesAfter=\n
+
+# item = cause-06
+# text = No creo que los gatos negros den mala suerte.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	creo	creer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	cs	_	7	mark	_	_
+4	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	5	det	_	_
+5	gatos	gato	NOUN	ncmp000	Gender=Masc|Number=Plur	7	nsubj	_	_
+6	negros	negro	ADJ	aq0mp0	Gender=Masc|Number=Plur	5	amod	_	_
+7	den	dar	VERB	vmsp3p0	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+8	mala	malo	ADJ	aq0fs0	Gender=Fem|Number=Sing	9	amod	_	_
+9	suerte	suerte	NOUN	ncfs000	Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = cause-08
+# text = Pienso, luego existo.
+1	Pienso	pensar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
+3	luego	luego	ADV	rg	_	4	advmod	_	_
+4	existo	existir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	1	advcl	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = cause-09
+# text = Si ves un error, entonces corrígelo, por favor.
+1	Si	si	SCONJ	cs	_	2	mark	_	_
+2	ves	ver	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	7	advcl	_	_
+3	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	error	error	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	2	punct	_	_
+6	entonces	entonces	ADV	rg	_	7	advmod	_	_
+7	corrígelo	corrígelo	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	fc	PunctType=Comm	9	punct	_	_
+9	por	por	ADP	rg	_	7	advmod	_	_
+10	favor	favor	NOUN	_	_	9	fixed	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	7	punct	_	SpacesAfter=\n
+
+# item = cause-10
+# text = "Si estás cansado, ¿por qué no te vas a dormir?" "Porque si me voy a dormir ahora, me despertaré demasiado pronto."
+1	"	"	PUNCT	fe	PunctType=Quot	11	punct	_	SpaceAfter=No
+2	Si	si	SCONJ	cs	_	4	mark	_	_
+3	estás	estar	AUX	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	cansado	cansado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	11	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+6	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	11	punct	_	SpaceAfter=No
+7	por	por	ADP	sps00	_	8	case	_	_
+8	qué	qué	PRON	pt0cs000	Number=Sing|PronType=Int	11	obl	_	_
+9	no	no	ADV	rn	Polarity=Neg	11	advmod	_	_
+10	te	tú	PRON	pp2cs000	Case=Acc|Number=Sing|Person=2|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	expl:pv	_	_
+11	vas	ir	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+12	a	a	ADP	sps00	_	13	mark	_	_
+13	dormir	dormir	VERB	vmn0000	VerbForm=Inf	11	xcomp	_	SpaceAfter=No
+14	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	11	punct	_	SpaceAfter=No
+15	"	"	PUNCT	fe	PunctType=Quot	11	punct	_	_
+16	"	"	PUNCT	fe	PunctType=Quot	26	punct	_	SpaceAfter=No
+17	Porque	porque	SCONJ	cs	_	26	mark	_	_
+18	si	si	SCONJ	cs	_	20	mark	_	_
+19	me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	20	expl:pv	_	_
+20	voy	ir	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	26	advcl	_	_
+21	a	a	ADP	sps00	_	22	mark	_	_
+22	dormir	dormir	VERB	vmn0000	VerbForm=Inf	20	xcomp	_	_
+23	ahora	ahora	ADV	rg	_	20	advmod	_	SpaceAfter=No
+24	,	,	PUNCT	fc	PunctType=Comm	20	punct	_	_
+25	me	yo	PRON	p010s000	Case=Acc|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs|Reflex=Yes	26	expl:pv	_	_
+26	despertaré	despertar	VERB	vmif1s0	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	13	advcl	_	_
+27	demasiado	demasiado	ADV	rg	_	28	advmod	_	_
+28	pronto	pronto	ADV	rg	_	26	advmod	_	SpaceAfter=No
+29	.	.	PUNCT	fp	PunctType=Peri	11	punct	_	SpaceAfter=No
+30	"	"	PUNCT	fe	PunctType=Quot	11	punct	_	SpacesAfter=\n
+
+# item = cause-11
+# text = A mi profesor de física no le importa si me salto las clases.
+1	A	a	ADP	sps00	_	3	case	_	_
+2	mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	profesor	profesor	NOUN	ncms000	Gender=Masc|Number=Sing	8	obl:arg	_	_
+4	de	de	ADP	sps00	_	5	case	_	_
+5	física	física	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nmod	_	_
+6	no	no	ADV	rn	Polarity=Neg	8	advmod	_	_
+7	le	él	PRON	pp3csd00	Case=Dat|Number=Sing|Person=3|PronType=Prs	8	obj	_	_
+8	importa	importar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	si	si	SCONJ	cs	_	11	mark	_	_
+10	me	yo	PRON	pp1cs000	Case=Dat|Number=Sing|Person=1|PrepCase=Npr|PronType=Prs	11	obl:arg	_	_
+11	salto	saltar	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	csubj	_	_
+12	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	13	det	_	_
+13	clases	clase	NOUN	ncfp000	Gender=Fem|Number=Plur	11	nsubj	_	SpaceAfter=No
+14	.	.	PUNCT	fp	PunctType=Peri	8	punct	_	SpacesAfter=\n
+
+# item = cause-12
+# text = Si no lo hago ahora, nunca lo haré.
+1	Si	si	SCONJ	cs	_	4	mark	_	_
+2	no	no	ADV	rn	Polarity=Neg	4	advmod	_	_
+3	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	4	obj	_	_
+4	hago	hacer	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	advcl	_	_
+5	ahora	ahora	ADV	rg	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+7	nunca	nunca	ADV	rg	_	9	advmod	_	_
+8	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	9	obj	_	_
+9	haré	har	VERB	vmif1s0	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	9	punct	_	SpacesAfter=\n
+
+# item = cause-14
+# text = Hablas como si lo supieras todo.
+1	Hablas	hablar	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	como	como	SCONJ	cs	_	5	mark	_	_
+3	si	si	SCONJ	cs	_	5	mark	_	_
+4	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	5	obj	_	_
+5	supieras	supiera	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	1	advcl	_	_
+6	todo	todo	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Tot	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = cause-15
+# text = No sé si todavía lo tengo.
+1	No	no	ADV	rn	Polarity=Neg	2	advmod	_	_
+2	sé	saber	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	si	si	SCONJ	cs	_	6	mark	_	_
+4	todavía	todavía	ADV	rg	_	6	advmod	_	_
+5	lo	él	PRON	pp3msa00	Case=Acc|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	6	obj	_	_
+6	tengo	tener	VERB	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = cause-16
+# text = Si se parece a una manzana y sabe a manzana, probablemente es una manzana.
+1	Si	si	SCONJ	cs	_	3	mark	_	_
+2	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	parece	parecer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
+4	a	a	ADP	sps00	_	6	case	_	_
+5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	manzana	manzana	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl:arg	_	_
+7	y	y	CCONJ	cc	_	8	cc	_	_
+8	sabe	saber	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+9	a	a	ADP	sps00	_	10	case	_	_
+10	manzana	manzana	NOUN	ncfs000	Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	fc	PunctType=Comm	3	punct	_	_
+12	probablemente	probablemente	ADV	rg	_	15	advmod	_	_
+13	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+14	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	manzana	manzana	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	fp	PunctType=Peri	15	punct	_	SpacesAfter=\n
+
+# item = compound-01
+# text = ¿Con quién quieres hablar?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+2	Con	con	ADP	sps00	_	3	case	_	_
+3	quién	quién	PRON	pt0cs000	Number=Sing|PronType=Int,Rel	4	obl	_	_
+4	quieres	quier	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	hablar	hablar	VERB	vmn0000	VerbForm=Inf	4	xcomp	_	SpaceAfter=No
+6	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = compound-02
+# text = Ella tiene dos gatos. Uno es blanco y el otro es negro.
+1	Ella	él	PRON	pp3fs000	Case=Acc,Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	dos	dos	NUM	dn0cp0	Number=Plur|NumType=Card	4	nummod	_	_
+4	gatos	gato	NOUN	ncmp000	Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	fp	PunctType=Peri	8	punct	_	_
+6	Uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	8	nsubj	_	_
+7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	blanco	blanco	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	advcl	_	_
+9	y	y	CCONJ	cc	_	13	cc	_	_
+10	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	otro	otro	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	13	nsubj	_	_
+12	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+13	negro	negro	ADJ	aq0ms0	Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+14	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = compound-03
+# text = Generalmente los hombres son más fuertes que las mujeres.
+1	Generalmente	generalmente	ADV	rg	_	6	advmod	_	_
+2	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	3	det	_	_
+3	hombres	hombre	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nsubj	_	_
+4	son	ser	AUX	vsip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	más	más	ADV	rg	Degree=Cmp	6	advmod	_	_
+6	fuertes	fuerte	ADJ	aq0cp0	Number=Plur	0	root	_	_
+7	que	que	SCONJ	cs	_	9	mark	_	_
+8	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	9	det	_	_
+9	mujeres	mujer	NOUN	ncfp000	Gender=Fem|Number=Plur	6	obl	_	SpaceAfter=No
+10	.	.	PUNCT	fp	PunctType=Peri	6	punct	_	SpacesAfter=\n
+
+# item = compound-04
+# text = ¡Hoy es 18 de junio y es el cumpleaños de Muiriel!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	4	punct	_	SpaceAfter=No
+2	Hoy	hoy	ADV	rg	_	4	advmod	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	18	18	NUM	_	NumForm=Digit|NumType=Card	0	root	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	junio	junio	NOUN	_	_	4	compound	_	_
+7	y	y	CCONJ	cc	_	10	cc	_	_
+8	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	cumpleaños	cumpleaños	NOUN	ncmn000	Gender=Masc	4	conj	_	_
+11	de	de	ADP	sps00	_	12	case	_	_
+12	Muiriel	Muiriel	PROPN	np0000p	_	10	nmod	_	SpaceAfter=No
+13	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	4	punct	_	SpacesAfter=\n
+
+# item = compound-05
+# text = No es pobre quien tiene muy poco, sino quien ansía demasiado.
+1	No	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+2	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	pobre	pobre	ADJ	aq0cs0	Number=Sing	0	root	_	_
+4	quien	quien	PRON	pr0cs000	Number=Sing|PronType=Int,Rel	5	nsubj	_	_
+5	tiene	tener	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	csubj	_	_
+6	muy	mucho	ADV	rg	_	7	advmod	_	_
+7	poco	poco	PRON	pi0ms000	Gender=Masc|Number=Sing|NumType=Card|PronType=Ind	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	fc	PunctType=Comm	11	punct	_	_
+9	sino	sino	CCONJ	cc	_	11	cc	_	_
+10	quien	quien	PRON	pr0cs000	Number=Sing|PronType=Int,Rel	11	nsubj	_	_
+11	ansía	ansiar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+12	demasiado	demasiado	ADV	rg	_	11	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = compound-07
+# text = Bueno, la noche es muy larga, ¿no?
+1	Bueno	bueno	INTJ	_	_	7	dep	_	SpaceAfter=No
+2	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
+3	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	noche	noche	NOUN	ncfs000	Gender=Fem|Number=Sing	7	nsubj	_	_
+5	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	muy	mucho	ADV	rg	_	7	advmod	_	_
+7	larga	largo	ADJ	aq0fs0	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	fc	PunctType=Comm	7	punct	_	_
+9	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	10	punct	_	SpaceAfter=No
+10	no	no	ADV	rn	Polarity=Neg	7	advmod	_	SpaceAfter=No
+11	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	7	punct	_	SpacesAfter=\n
+
+# item = compound-08
+# text = Mi auto es chico comparado con el tuyo.
+1	Mi	mi	DET	dp1css	Number=Sing|Number[psor]=Sing|Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	auto	auto	NOUN	ncms000	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	chico	chico	ADJ	aq0ms0	Gender=Masc|Number=Sing	0	root	_	_
+5	comparado	comparado	ADJ	aq0msp	Gender=Masc|Number=Sing|VerbForm=Part	4	amod	_	_
+6	con	con	ADP	sps00	_	8	case	_	_
+7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	tuyo	tuyo	DET	_	Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	obl	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = compound-10
+# text = Aunque él se disculpó, aún estoy enojada.
+1	Aunque	aunque	SCONJ	cs	_	4	mark	_	_
+2	él	él	PRON	pp3ms000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	disculpó	disculpar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	8	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+6	aún	aún	ADV	rg	_	8	advmod	_	_
+7	estoy	estar	AUX	vmip1s0	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	enojada	enojado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	fp	PunctType=Peri	8	punct	_	SpacesAfter=\n
+
+# item = compound-11
+# text = Cuando yo tenía tu edad, Plutón era un planeta.
+1	Cuando	cuando	SCONJ	cs	_	3	mark	_	_
+2	yo	yo	PRON	pp1csn00	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+3	tenía	tener	VERB	vmii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	advcl	_	_
+4	tu	tu	DET	dp2css	Number=Sing|Number[psor]=Sing|Person=2|Poss=Yes|PronType=Prs	5	det	_	_
+5	edad	edad	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	fc	PunctType=Comm	3	punct	_	_
+7	Plutón	Plutón	PROPN	np00000	_	10	nsubj	_	_
+8	era	ser	AUX	vsii3s0	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	cop	_	_
+9	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	planeta	planeta	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	10	punct	_	SpacesAfter=\n
+
+# item = compound-12
+# text = Se casaron cuando eran jóvenes.
+1	Se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pv	_	_
+2	casaron	casar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	cuando	cuando	SCONJ	cs	_	5	mark	_	_
+4	eran	ser	AUX	vsii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+5	jóvenes	joven	ADJ	aq0cp0	Number=Plur	2	advcl	_	SpaceAfter=No
+6	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = compound-14
+# text = La democracia es la peor forma de gobierno, con excepción de todas las otras que se ha probado.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	democracia	democracia	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nsubj	_	_
+3	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	peor	peor	ADJ	aq0cs0	Degree=Cmp|Number=Sing	6	amod	_	_
+6	forma	forma	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	_
+7	de	de	ADP	sps00	_	8	case	_	_
+8	gobierno	gobierno	NOUN	ncms000	Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	fc	PunctType=Comm	15	punct	_	_
+10	con	con	ADP	sps00	_	15	case	_	_
+11	excepción	excepción	NOUN	_	_	10	fixed	_	_
+12	de	de	ADP	_	_	10	fixed	_	_
+13	todas	todo	DET	di0fp0	Gender=Fem|Number=Plur|PronType=Tot	14	det	_	_
+14	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	_	_
+15	otras	otro	PRON	pi0fp000	Gender=Fem|Number=Plur|PronType=Ind	6	obl	_	_
+16	que	que	PRON	pr0cn000	PronType=Rel	19	nsubj	_	_
+17	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	19	expl:pass	_	_
+18	ha	haber	AUX	vaip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux	_	_
+19	probado	probar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	15	acl	_	SpaceAfter=No
+20	.	.	PUNCT	fp	PunctType=Peri	6	punct	_	SpacesAfter=\n
+
+# item = compound-15
+# text = ¿A qué club perteneces?
+1	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	5	punct	_	SpaceAfter=No
+2	A	a	ADP	sps00	_	4	case	_	_
+3	qué	qué	DET	dt0cn0	PronType=Int	4	det	_	_
+4	club	club	NOUN	ncms000	Gender=Masc|Number=Sing	5	obl:arg	_	_
+5	perteneces	pertenecer	VERB	vmip2s0	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+6	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	5	punct	_	SpacesAfter=\n
+
+# item = compound-16
+# text = Abrí la caja y miré adentro.
+1	Abrí	abrir	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	0	root	_	_
+2	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	caja	caja	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obj	_	_
+4	y	y	CCONJ	cc	_	5	cc	_	_
+5	miré	mirar	VERB	vmis1s0	Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin	1	conj	_	_
+6	adentro	adentro	ADV	rg	_	5	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = compound-17
+# text = ¡La vida no es larga sino ancha!
+1	¡	¡	PUNCT	faa	PunctSide=Ini|PunctType=Excl	6	punct	_	SpaceAfter=No
+2	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	vida	vida	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nsubj	_	_
+4	no	no	ADV	rn	Polarity=Neg	6	advmod	_	_
+5	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	larga	largo	ADJ	aq0fs0	Gender=Fem|Number=Sing	0	root	_	_
+7	sino	sino	CCONJ	cc	_	8	cc	_	_
+8	ancha	ancho	ADJ	aq0fs0	Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	!	!	PUNCT	fat	PunctSide=Fin|PunctType=Excl	6	punct	_	SpacesAfter=\n
+
+# item = compound-18
+# text = Usted no va a llegar tarde, ¿verdad?
+1	Usted	tú	PRON	pp2cs00p	Case=Acc,Nom|Number=Sing|Person=2|Polite=Form|PronType=Prs	3	nsubj	_	_
+2	no	no	ADV	rn	Polarity=Neg	3	advmod	_	_
+3	va	ir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	a	a	ADP	sps00	_	5	mark	_	_
+5	llegar	llegar	VERB	vmn0000	VerbForm=Inf	3	xcomp	_	_
+6	tarde	tarde	ADV	rg	_	3	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	fc	PunctType=Comm	9	punct	_	_
+8	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	9	punct	_	SpaceAfter=No
+9	verdad	verdad	NOUN	ncfs000	Gender=Fem|Number=Sing	3	dep	_	SpaceAfter=No
+10	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	3	punct	_	SpacesAfter=\n
+
+# item = compound-19
+# text = Perdone, ¿habla usted inglés?
+1	Perdone	perdonar	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	fc	PunctType=Comm	1	punct	_	_
+3	¿	¿	PUNCT	fia	PunctSide=Ini|PunctType=Qest	4	punct	_	SpaceAfter=No
+4	habla	hablar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	ccomp	_	_
+5	usted	tú	PRON	pp2cs00p	Case=Acc,Nom|Number=Sing|Person=2|Polite=Form|PronType=Prs	4	nsubj	_	_
+6	inglés	inglés	NOUN	ncms000	Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	?	?	PUNCT	fit	PunctSide=Fin|PunctType=Qest	4	punct	_	SpacesAfter=\n
+
+# item = complex-01
+# text = Se condenó a Blake por intento de obstrucción de justicia.
+1	Se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pass	_	_
+2	condenó	condenar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+3	a	a	ADP	sps00	_	4	case	_	_
+4	Blake	Blake	PROPN	np00000	_	2	obj	_	_
+5	por	por	ADP	sps00	_	6	case	_	_
+6	intento	intento	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	_
+7	de	de	ADP	sps00	_	8	case	_	_
+8	obstrucción	obstrucción	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nmod	_	_
+9	de	de	ADP	sps00	_	10	case	_	_
+10	justicia	justicia	NOUN	ncfs000	Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = complex-02
+# text = La solución viene de la mano de la tecnología, a través de las excursiones virtuales. Los alumnos pueden observar los objetos exhibidos en un museo, visitar un acuario o contemplar hermosas obras de arte sentados con su clase.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	solución	solución	NOUN	ncfs000	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	viene	venir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	de	de	ADP	sps00	_	6	case	_	_
+5	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	mano	mano	NOUN	ncfs000	Gender=Fem|Number=Sing	3	obl	_	_
+7	de	de	ADP	sps00	_	9	case	_	_
+8	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	tecnología	tecnología	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	fc	PunctType=Comm	15	punct	_	_
+11	a	a	ADP	sps00	_	15	case	_	_
+12	través	través	NOUN	_	_	11	fixed	_	_
+13	de	de	ADP	_	_	11	fixed	_	_
+14	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	15	det	_	_
+15	excursiones	excursión	NOUN	ncfp000	Gender=Fem|Number=Plur	3	obl	_	_
+16	virtuales	virtual	ADJ	aq0cp0	Number=Plur	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	fp	PunctType=Peri	21	punct	_	_
+18	Los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	19	det	_	_
+19	alumnos	alumno	NOUN	ncmp000	Gender=Masc|Number=Plur	21	nsubj	_	_
+20	pueden	poder	AUX	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	aux	_	_
+21	observar	observar	VERB	vmn0000	VerbForm=Inf	3	advcl	_	_
+22	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	_	_
+23	objetos	objeto	NOUN	ncmp000	Gender=Masc|Number=Plur	21	obj	_	_
+24	exhibidos	exhibido	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	23	amod	_	_
+25	en	en	ADP	sps00	_	27	case	_	_
+26	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	museo	museo	NOUN	ncms000	Gender=Masc|Number=Sing	24	obl	_	SpaceAfter=No
+28	,	,	PUNCT	fc	PunctType=Comm	29	punct	_	_
+29	visitar	visitar	VERB	vmn0000	VerbForm=Inf	21	advcl	_	_
+30	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	acuario	acuario	NOUN	ncms000	Gender=Masc|Number=Sing	29	obj	_	_
+32	o	o	CCONJ	cc	_	33	cc	_	_
+33	contemplar	contemplar	VERB	vmn0000	VerbForm=Inf	21	conj	_	_
+34	hermosas	hermoso	ADJ	aq0fp0	Gender=Fem|Number=Plur	35	amod	_	_
+35	obras	obra	NOUN	ncfp000	Gender=Fem|Number=Plur	33	obj	_	_
+36	de	de	ADP	sps00	_	37	case	_	_
+37	arte	arte	NOUN	nccs000	Number=Sing	35	nmod	_	_
+38	sentados	sentado	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	35	amod	_	_
+39	con	con	ADP	sps00	_	41	case	_	_
+40	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	41	det	_	_
+41	clase	clase	NOUN	ncfs000	Gender=Fem|Number=Sing	38	obl	_	SpaceAfter=No
+42	.	.	PUNCT	fp	PunctType=Peri	3	punct	_	SpacesAfter=\n
+
+# item = complex-03
+# text = Si bien se han encontrado rastros de bipedestación en fósiles de Australopitecos de hace 4,2 a 3,9 millones de años, es posible que el Sahelanthropus haya caminado sobre dos patas hace 7 millones de años.
+1	Si	si	SCONJ	cs	_	5	mark	_	_
+2	bien	bien	ADV	_	_	1	fixed	_	_
+3	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pass	_	_
+4	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	_
+5	encontrado	encontrar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	23	advcl	_	_
+6	rastros	rastro	NOUN	ncmp000	Gender=Masc|Number=Plur	5	nsubj	_	_
+7	de	de	ADP	sps00	_	8	case	_	_
+8	bipedestación	bipedestación	NOUN	ncfs000	Gender=Fem|Number=Sing	6	nmod	_	_
+9	en	en	ADP	sps00	_	10	case	_	_
+10	fósiles	fósil	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	_	_
+11	de	de	ADP	sps00	_	12	case	_	_
+12	Australopitecos	Australopitecos	PROPN	np00000	_	10	nmod	_	_
+13	de	de	ADP	sps00	_	14	mark	_	_
+14	hace	hacer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+15	4,2	4.2	NUM	_	NumForm=Digit|NumType=Card	14	obj	_	_
+16	a	a	ADP	sps00	_	18	case	_	_
+17	3,9	3.9	NUM	_	NumForm=Digit|NumType=Card	18	nummod	_	_
+18	millones	millón	NOUN	ncmp000	Gender=Masc|Number=Plur	14	obl	_	_
+19	de	de	ADP	sps00	_	20	case	_	_
+20	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	fc	PunctType=Comm	5	punct	_	_
+22	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
+23	posible	posible	ADJ	aq0cs0	Number=Sing	0	root	_	_
+24	que	que	SCONJ	cs	_	28	mark	_	_
+25	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	Sahelanthropus	Sahelanthropus	PROPN	np00000	_	28	nsubj	_	_
+27	haya	haber	AUX	vasp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux	_	_
+28	caminado	caminar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	23	csubj	_	_
+29	sobre	sobre	ADP	sps00	_	31	case	_	_
+30	dos	dos	NUM	dn0cp0	Number=Plur|NumType=Card	31	nummod	_	_
+31	patas	pata	NOUN	ncfp000	Gender=Fem|Number=Plur	28	obl	_	_
+32	hace	hacer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	advcl	_	_
+33	7	7	NUM	_	NumForm=Digit|NumType=Card	34	nummod	_	_
+34	millones	millón	NOUN	ncmp000	Gender=Masc|Number=Plur	32	obj	_	_
+35	de	de	ADP	sps00	_	36	case	_	_
+36	años	año	NOUN	ncmp000	Gender=Masc|Number=Plur	34	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	fp	PunctType=Peri	23	punct	_	SpacesAfter=\n
+
+# item = complex-04
+# text = El clima severo puede darse en cualquier punto del planeta y existen diferentes tipos en función de la geografía, topografía y condiciones atmosféricas.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	clima	clima	NOUN	ncms000	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	severo	severo	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	_	_
+4	puede	poder	AUX	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	_
+5-6	darse	_	_	_	_	_	_	_	_
+5	dar	dar	VERB	vmn0000	VerbForm=Inf	0	root	_	_
+6	se	él	PRON	_	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pass	_	_
+7	en	en	ADP	sps00	_	9	case	_	_
+8	cualquier	cualquiera	DET	di0cs0	Number=Sing|PronType=Ind	9	det	_	_
+9	punto	punto	NOUN	ncms000	Gender=Masc|Number=Sing	5	obl	_	_
+10-11	del	_	_	_	_	_	_	_	_
+10	de	de	ADP	spcms	_	12	case	_	_
+11	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	planeta	planeta	NOUN	ncms000	Gender=Masc|Number=Sing	9	nmod	_	_
+13	y	y	CCONJ	cc	_	14	cc	_	_
+14	existen	existir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+15	diferentes	diferente	DET	di0cp0	Number=Plur|PronType=Ind	16	det	_	_
+16	tipos	tipo	NOUN	ncmp000	Gender=Masc|Number=Plur	14	nsubj	_	_
+17	en	en	ADP	sps00	_	21	case	_	_
+18	función	función	NOUN	_	_	17	fixed	_	_
+19	de	de	ADP	_	_	17	fixed	_	_
+20	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	geografía	geografía	NOUN	ncfs000	Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+22	,	,	PUNCT	fc	PunctType=Comm	23	punct	_	_
+23	topografía	topografía	NOUN	ncfs000	Gender=Fem|Number=Sing	21	conj	_	_
+24	y	y	CCONJ	cc	_	25	cc	_	_
+25	condiciones	condición	NOUN	ncfp000	Gender=Fem|Number=Plur	21	conj	_	_
+26	atmosféricas	atmosférico	ADJ	aq0fp0	Gender=Fem|Number=Plur	25	amod	_	SpaceAfter=No
+27	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = complex-05
+# text = Si tienen tiempo de más durante el viaje, averigüe cómo se compara la cotización de su tarifa total a África con una tarifa para viajar alrededor del mundo.
+1	Si	si	SCONJ	cs	_	2	mark	_	_
+2	tienen	tener	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+3	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	2	obj	_	_
+4	de	de	ADP	sps00	_	5	case	_	_
+5	más	más	ADV	rg	Degree=Cmp	3	advmod	_	_
+6	durante	durante	ADP	sps00	_	8	case	_	_
+7	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	viaje	viaje	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+9	,	,	PUNCT	fc	PunctType=Comm	2	punct	_	_
+10	averigüe	averiguar	VERB	vmm03s0	Mood=Imp|Number=Sing|Person=3|VerbForm=Fin	0	root	_	_
+11	cómo	cómo	PRON	pt000000	PronType=Ind	13	obl	_	_
+12	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	13	expl:pass	_	_
+13	compara	comparar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	_	_
+14	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	cotización	cotización	NOUN	ncfs000	Gender=Fem|Number=Sing	13	nsubj	_	_
+16	de	de	ADP	sps00	_	18	case	_	_
+17	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	tarifa	tarifa	NOUN	ncfs000	Gender=Fem|Number=Sing	15	nmod	_	_
+19	total	total	ADJ	aq0cs0	Number=Sing	18	amod	_	_
+20	a	a	ADP	sps00	_	21	case	_	_
+21	África	África	PROPN	np00000	_	18	nmod	_	_
+22	con	con	ADP	sps00	_	24	case	_	_
+23	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	tarifa	tarifa	NOUN	ncfs000	Gender=Fem|Number=Sing	13	obl:arg	_	_
+25	para	para	ADP	sps00	_	26	mark	_	_
+26	viajar	viajar	VERB	vmn0000	VerbForm=Inf	24	acl	_	_
+27	alrededor	alrededor	ADV	rg	_	26	advmod	_	_
+28-29	del	_	_	_	_	_	_	_	_
+28	de	de	ADP	spcms	_	30	case	_	_
+29	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	mundo	mundo	NOUN	ncms000	Gender=Masc|Number=Sing	27	obl	_	SpaceAfter=No
+31	.	.	PUNCT	fp	PunctType=Peri	10	punct	_	SpacesAfter=\n
+
+# item = complex-06
+# text = Se exige que la vigencia de su pasaporte se extienda por al menos 6 meses más después de sus fechas de viaje. Se quiere, además, que cuente con un pasaje de ida y de vuelta, ello a fin de comprobar la extensión de su estadía.
+1	Se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	2	expl:pass	_	_
+2	exige	exigir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	cs	_	10	mark	_	_
+4	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	vigencia	vigencia	NOUN	ncfs000	Gender=Fem|Number=Sing	10	nsubj	_	_
+6	de	de	ADP	sps00	_	8	case	_	_
+7	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	pasaporte	pasaporte	NOUN	ncms000	Gender=Masc|Number=Sing	5	nmod	_	_
+9	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	10	expl:pass	_	_
+10	extienda	extendar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	csubj	_	_
+11	por	por	ADP	sps00	_	16	case	_	_
+12-13	al	_	_	_	_	_	_	_	_
+12	a	a	ADP	rg	_	16	case	_	_
+13	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	fixed	_	_
+14	menos	menos	ADV	_	Degree=Cmp	12	fixed	_	_
+15	6	6	NUM	_	NumForm=Digit|NumType=Card	16	nummod	_	_
+16	meses	mes	NOUN	ncmp000	Gender=Masc|Number=Plur	10	obl	_	_
+17	más	más	ADV	rg	Degree=Cmp	18	advmod	_	_
+18	después	después	ADV	rg	_	10	advmod	_	_
+19	de	de	ADP	sps00	_	21	case	_	_
+20	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	fechas	fecha	NOUN	ncfp000	Gender=Fem|Number=Plur	18	obl	_	_
+22	de	de	ADP	sps00	_	23	case	_	_
+23	viaje	viaje	NOUN	ncms000	Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	fp	PunctType=Peri	26	punct	_	_
+25	Se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	26	expl:pass	_	_
+26	quiere	querer	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	SpaceAfter=No
+27	,	,	PUNCT	fc	PunctType=Comm	28	punct	_	_
+28	además	además	ADV	rg	_	26	advmod	_	SpaceAfter=No
+29	,	,	PUNCT	fc	PunctType=Comm	28	punct	_	_
+30	que	que	SCONJ	cs	_	31	mark	_	_
+31	cuente	contar	VERB	vmsp3s0	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	csubj	_	_
+32	con	con	ADP	sps00	_	34	case	_	_
+33	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	pasaje	pasaje	NOUN	ncms000	Gender=Masc|Number=Sing	31	obl:arg	_	_
+35	de	de	ADP	sps00	_	36	case	_	_
+36	ida	ida	NOUN	ncfs000	Gender=Fem|Number=Sing	34	nmod	_	_
+37	y	y	CCONJ	cc	_	39	cc	_	_
+38	de	de	ADP	sps00	_	39	case	_	_
+39	vuelta	vuelta	NOUN	ncfs000	Gender=Fem|Number=Sing	36	conj	_	SpaceAfter=No
+40	,	,	PUNCT	fc	PunctType=Comm	41	punct	_	_
+41	ello	él	PRON	pp3ns000	Case=Acc,Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	obl	_	_
+42	a	a	ADP	sps00	_	45	mark	_	_
+43	fin	fin	NOUN	_	_	42	fixed	_	_
+44	de	de	ADP	_	_	42	fixed	_	_
+45	comprobar	comprobar	VERB	vmn0000	VerbForm=Inf	31	advcl	_	_
+46	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	_	_
+47	extensión	extensión	NOUN	ncfs000	Gender=Fem|Number=Sing	45	obj	_	_
+48	de	de	ADP	sps00	_	50	case	_	_
+49	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	50	det	_	_
+50	estadía	estadía	NOUN	ncfs000	Gender=Fem|Number=Sing	47	nmod	_	SpaceAfter=No
+51	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = complex-07
+# text = La principal causa de este fenómeno es el producto de los sueños lúcidos, que extienden el tiempo entre estados REM.
+1	La	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+2	principal	principal	ADJ	aq0cs0	Number=Sing	3	amod	_	_
+3	causa	causa	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	_	_
+4	de	de	ADP	sps00	_	6	case	_	_
+5	este	este	DET	dd0ms0	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	fenómeno	fenómeno	NOUN	ncms000	Gender=Masc|Number=Sing	3	nmod	_	_
+7	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	producto	producto	NOUN	ncms000	Gender=Masc|Number=Sing	0	root	_	_
+10	de	de	ADP	sps00	_	12	case	_	_
+11	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	12	det	_	_
+12	sueños	sueño	NOUN	ncmp000	Gender=Masc|Number=Plur	9	nmod	_	_
+13	lúcidos	lúcido	ADJ	aq0mp0	Gender=Masc|Number=Plur|VerbForm=Part	12	amod	_	SpaceAfter=No
+14	,	,	PUNCT	fc	PunctType=Comm	16	punct	_	_
+15	que	que	PRON	pr0cn000	PronType=Rel	16	nsubj	_	_
+16	extienden	extiender	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl	_	_
+17	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	16	obj	_	_
+19	entre	entre	ADP	sps00	_	20	case	_	_
+20	estados	estado	NOUN	ncmp000	Gender=Masc|Number=Plur	16	obl	_	_
+21	REM	REM	PROPN	np0000a	_	20	appos	_	SpaceAfter=No
+22	.	.	PUNCT	fp	PunctType=Peri	9	punct	_	SpacesAfter=\n
+
+# item = complex-08
+# text = Fue destruida y reconstruida por los portugueses con el nombre de Casa Branca, pero en 1755 la abandonaron después del acaecimiento de un terremoto.
+1	Fue	ser	AUX	vsis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	aux	_	_
+2	destruida	destruir	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
+3	y	y	CCONJ	cc	_	4	cc	_	_
+4	reconstruida	reconstruir	VERB	vmp00sf	Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part	2	conj	_	_
+5	por	por	ADP	sps00	_	7	case	_	_
+6	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	7	det	_	_
+7	portugueses	portugués	NOUN	ncmp000	Gender=Masc|Number=Plur	2	obl:agent	_	_
+8	con	con	ADP	sps00	_	10	case	_	_
+9	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	nombre	nombre	NOUN	ncms000	Gender=Masc|Number=Sing	2	obl	_	_
+11	de	de	ADP	sps00	_	12	case	_	_
+12	Casa	Casa	PROPN	np00000	_	10	nmod	_	_
+13	Branca	Branca	PROPN	_	_	12	flat	_	SpaceAfter=No
+14	,	,	PUNCT	fc	PunctType=Comm	19	punct	_	_
+15	pero	pero	CCONJ	cc	_	19	cc	_	_
+16	en	en	ADP	sps00	_	17	case	_	_
+17	1755	1755	NOUN	_	AdvType=Tim	19	obl	_	_
+18	la	él	PRON	pp3fsa00	Case=Acc|Gender=Fem|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	19	obj	_	_
+19	abandonaron	abandonar	VERB	vmis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	2	conj	_	_
+20	después	después	ADV	rg	_	19	advmod	_	_
+21-22	del	_	_	_	_	_	_	_	_
+21	de	de	ADP	spcms	_	23	case	_	_
+22	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	acaecimiento	acaecimiento	NOUN	ncms000	Gender=Masc|Number=Sing	20	obl	_	_
+24	de	de	ADP	sps00	_	26	case	_	_
+25	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	terremoto	terremoto	NOUN	ncms000	Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpacesAfter=\n
+
+# item = complex-09
+# text = El Ministerio de Economía, Comercio e Industria japonés (METI) informó haber registrado 27 accidentes que involucraban a estos aparatos.
+1	El	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Ministerio	Ministerio	PROPN	np00000	_	13	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Economía	Economía	PROPN	_	_	2	flat	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	Comercio	Comercio	PROPN	_	_	4	conj	_	_
+7	e	e	CCONJ	_	_	8	cc	_	_
+8	Industria	Industria	PROPN	_	_	4	conj	_	_
+9	japonés	japonés	ADJ	aq0ms0	Gender=Masc|Number=Sing	2	amod	_	_
+10	(	(	PUNCT	fpa	PunctSide=Ini|PunctType=Brck	11	punct	_	SpaceAfter=No
+11	METI	METI	PROPN	np00000	_	2	flat	_	SpaceAfter=No
+12	)	)	PUNCT	fpt	PunctSide=Fin|PunctType=Brck	11	punct	_	_
+13	informó	informar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+14	haber	haber	AUX	van0000	VerbForm=Inf	15	aux	_	_
+15	registrado	registrar	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	13	ccomp	_	_
+16	27	27	NUM	_	NumForm=Digit|NumType=Card	17	nummod	_	_
+17	accidentes	accidente	NOUN	ncmp000	Gender=Masc|Number=Plur	15	obj	_	_
+18	que	que	PRON	pr0cn000	PronType=Rel	19	nsubj	_	_
+19	involucraban	involucrar	VERB	vmii3p0	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	17	acl	_	_
+20	a	a	ADP	sps00	_	22	case	_	_
+21	estos	este	DET	dd0mp0	Gender=Masc|Number=Plur|PronType=Dem	22	det	_	_
+22	aparatos	aparato	NOUN	ncmp000	Gender=Masc|Number=Plur	19	obj	_	SpaceAfter=No
+23	.	.	PUNCT	fp	PunctType=Peri	13	punct	_	SpacesAfter=\n
+
+# item = complex-10
+# text = En Francia, las elecciones han sido tradicionalmente una experiencia poco tecnológica: los votantes se aíslan en un cubículo e introducen en un sobre una hoja preimpresa que indica el candidato que han elegido.
+1	En	en	ADP	sps00	_	2	case	_	_
+2	Francia	Francia	PROPN	np00000	_	10	obl	_	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	2	punct	_	_
+4	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	5	det	_	_
+5	elecciones	elección	NOUN	ncfp000	Gender=Fem|Number=Plur	10	nsubj	_	_
+6	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux	_	_
+7	sido	ser	AUX	vsp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	10	cop	_	_
+8	tradicionalmente	tradicionalmente	ADV	rg	_	10	advmod	_	_
+9	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	experiencia	experiencia	NOUN	ncfs000	Gender=Fem|Number=Sing	0	root	_	_
+11	poco	poco	ADV	rg	_	12	advmod	_	_
+12	tecnológica	tecnológico	ADJ	aq0fs0	Gender=Fem|Number=Sing	10	amod	_	SpaceAfter=No
+13	:	:	PUNCT	fd	PunctType=Colo	17	punct	_	_
+14	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	15	det	_	_
+15	votantes	votante	NOUN	nccp000	Number=Plur	17	nsubj	_	_
+16	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	17	expl:pv	_	_
+17	aíslan	aíslar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+18	en	en	ADP	sps00	_	20	case	_	_
+19	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	cubículo	cubículo	NOUN	ncms000	Gender=Masc|Number=Sing	17	obl	_	_
+21	e	e	CCONJ	cc	_	22	cc	_	_
+22	introducen	introducir	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	conj	_	_
+23	en	en	ADP	sps00	_	25	case	_	_
+24	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	sobre	sobre	ADP	ncms000	_	22	obl	_	_
+26	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+27	hoja	hoja	NOUN	ncfs000	Gender=Fem|Number=Sing	22	obj	_	_
+28	preimpresa	preimpreso	ADJ	aq0fs0	Gender=Fem|Number=Sing	27	amod	_	_
+29	que	que	PRON	pr0cn000	PronType=Rel	30	nsubj	_	_
+30	indica	indicar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	acl	_	_
+31	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	candidato	candidato	NOUN	ncms000	Gender=Masc|Number=Sing	30	obj	_	_
+33	que	que	PRON	pr0cn000	PronType=Rel	35	obj	_	_
+34	han	haber	AUX	vaip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	35	aux	_	_
+35	elegido	elegir	VERB	vmp00sm	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	32	acl	_	SpaceAfter=No
+36	.	.	PUNCT	fp	PunctType=Peri	10	punct	_	SpacesAfter=\n
+
+# item = complex-11
+# text = Las manadas están formadas por uno a tres machos adultos del mismo grupo familiar, unidos con hasta treinta hembras y sus crías.
+1	Las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	2	det	_	_
+2	manadas	manada	NOUN	ncfp000	Gender=Fem|Number=Plur	4	nsubj	_	_
+3	están	estar	AUX	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	formadas	formado	ADJ	aq0fpp	Gender=Fem|Number=Plur|VerbForm=Part	0	root	_	_
+5	por	por	ADP	sps00	_	6	case	_	_
+6	uno	uno	PRON	pi0ms000	Gender=Masc|Number=Sing|PronType=Ind	4	obl:agent	_	_
+7	a	a	ADP	sps00	_	9	case	_	_
+8	tres	tres	NUM	dn0cp0	Number=Plur|NumType=Card	9	nummod	_	_
+9	machos	macho	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	_	_
+10	adultos	adulto	ADJ	aq0mp0	Gender=Masc|Number=Plur	9	amod	_	_
+11-12	del	_	_	_	_	_	_	_	_
+11	de	de	ADP	spcms	_	14	case	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+13	mismo	mismo	DET	di0ms0	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
+14	grupo	grupo	NOUN	ncms000	Gender=Masc|Number=Sing	9	nmod	_	_
+15	familiar	familiar	ADJ	aq0cs0	Number=Sing	14	amod	_	SpaceAfter=No
+16	,	,	PUNCT	fc	PunctType=Comm	17	punct	_	_
+17	unidos	unido	ADJ	aq0mpp	Gender=Masc|Number=Plur|VerbForm=Part	9	amod	_	_
+18	con	con	ADP	sps00	_	21	case	_	_
+19	hasta	hasta	ADP	sps00	_	21	case	_	_
+20	treinta	treinta	NUM	dn0cp0	Number=Plur|NumType=Card	21	nummod	_	_
+21	hembras	hembra	NOUN	ncfp000	Gender=Fem|Number=Plur	17	obl	_	_
+22	y	y	CCONJ	cc	_	24	cc	_	_
+23	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	24	det	_	_
+24	crías	cría	NOUN	ncfp000	Gender=Fem|Number=Plur	21	conj	_	SpaceAfter=No
+25	.	.	PUNCT	fp	PunctType=Peri	4	punct	_	SpacesAfter=\n
+
+# item = complex-12
+# text = Hoy en día se sigue produciendo, pero lo más importante es que su relación dimensional se trasladó a los formatos de sensor de imagen de las cámaras digitales.
+1	Hoy	hoy	NOUN	rg	_	5	advmod	_	_
+2	en	en	ADP	_	_	1	fixed	_	_
+3	día	día	NOUN	_	_	1	fixed	_	_
+4	se	él	PRON	p0000000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	5	expl:pass	_	_
+5	sigue	seguir	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	produciendo	producir	VERB	vmg0000	VerbForm=Ger	5	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	fc	PunctType=Comm	12	punct	_	_
+8	pero	pero	CCONJ	cc	_	12	cc	_	_
+9	lo	él	PRON	da0ns0	Case=Acc|Definite=Def|Gender=Masc|Number=Sing|Person=3|PrepCase=Npr|PronType=Prs	11	det	_	_
+10	más	más	ADV	rg	Degree=Cmp	11	advmod	_	_
+11	importante	importante	ADJ	aq0cs0	Number=Sing	12	nsubj	_	_
+12	es	ser	AUX	vsip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+13	que	que	SCONJ	cs	_	18	mark	_	_
+14	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	15	det	_	_
+15	relación	relación	NOUN	ncfs000	Gender=Fem|Number=Sing	18	nsubj	_	_
+16	dimensional	dimensional	ADJ	aq0cs0	Number=Sing	15	amod	_	_
+17	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	18	expl:pv	_	_
+18	trasladó	trasladar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	12	ccomp	_	_
+19	a	a	ADP	sps00	_	21	case	_	_
+20	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	21	det	_	_
+21	formatos	formato	NOUN	ncmp000	Gender=Masc|Number=Plur	18	obl	_	_
+22	de	de	ADP	sps00	_	23	case	_	_
+23	sensor	sensor	NOUN	ncms000	Gender=Masc|Number=Sing	21	nmod	_	_
+24	de	de	ADP	sps00	_	25	case	_	_
+25	imagen	imagen	NOUN	ncfs000	Gender=Fem|Number=Sing	23	nmod	_	_
+26	de	de	ADP	sps00	_	28	case	_	_
+27	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	28	det	_	_
+28	cámaras	cámara	NOUN	ncfp000	Gender=Fem|Number=Plur	21	nmod	_	_
+29	digitales	digital	ADJ	aq0cp0	Number=Plur	28	amod	_	SpaceAfter=No
+30	.	.	PUNCT	fp	PunctType=Peri	5	punct	_	SpacesAfter=\n
+
+# item = complex-13
+# text = Experimentamos el tiempo como una serie de acontecimientos que pasan desde el futuro a través del presente hacia el pasado.
+1	Experimentamos	experimentar	VERB	vmip1p0	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	tiempo	tiempo	NOUN	ncms000	Gender=Masc|Number=Sing	1	obj	_	_
+4	como	como	SCONJ	cs	_	6	mark	_	_
+5	una	uno	DET	di0fs0	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	serie	serie	NOUN	ncfs000	Gender=Fem|Number=Sing	1	obl	_	_
+7	de	de	ADP	sps00	_	8	case	_	_
+8	acontecimientos	acontecimiento	NOUN	ncmp000	Gender=Masc|Number=Plur	6	nmod	_	_
+9	que	que	PRON	pr0cn000	PronType=Rel	10	nsubj	_	_
+10	pasan	pasar	VERB	vmip3p0	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl	_	_
+11	desde	desde	ADP	sps00	_	13	case	_	_
+12	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	futuro	futuro	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	_	_
+14	a	a	ADP	spcms	_	18	case	_	_
+15	través	través	NOUN	_	_	14	fixed	_	_
+16-17	del	_	_	_	_	_	_	_	_
+16	de	de	ADP	_	_	14	fixed	_	_
+17	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	presente	presente	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	_	_
+19	hacia	hacia	ADP	sps00	_	21	case	_	_
+20	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	pasado	pasado	NOUN	ncms000	Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+22	.	.	PUNCT	fp	PunctType=Peri	1	punct	_	SpacesAfter=\n
+
+# item = complex-14
+# text = Un terremoto de intensidad moderada hizo temblar el oeste de Montana a las 10:08 p. m. del lunes.
+1	Un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	terremoto	terremoto	NOUN	ncms000	Gender=Masc|Number=Sing	6	nsubj	_	_
+3	de	de	ADP	sps00	_	4	case	_	_
+4	intensidad	intensidad	NOUN	ncfs000	Gender=Fem|Number=Sing	2	nmod	_	_
+5	moderada	moderado	ADJ	aq0fsp	Gender=Fem|Number=Sing|VerbForm=Part	4	amod	_	_
+6	hizo	hacer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+7	temblar	temblar	VERB	vmn0000	VerbForm=Inf	6	xcomp	_	_
+8	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	oeste	oeste	NOUN	ncms000	Gender=Masc|Number=Sing	7	obj	_	_
+10	de	de	ADP	sps00	_	11	case	_	_
+11	Montana	Montana	PROPN	np00000	_	9	nmod	_	_
+12	a	a	ADP	sps00	_	14	case	_	_
+13	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	14	det	_	_
+14	10:08	10:08	NUM	_	NumForm=Digit|NumType=Card	6	obl	_	_
+15	p.	p.	NOUN	_	_	14	compound	_	_
+16	m	m	NOUN	_	_	14	compound	_	SpaceAfter=No
+17	.	.	PUNCT	fp	PunctType=Peri	14	punct	_	_
+18-19	del	_	_	_	_	_	_	_	_
+18	de	de	ADP	spcms	_	20	case	_	_
+19	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	lunes	lunes	NOUN	_	AdvType=Tim	14	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	fp	PunctType=Peri	6	punct	_	SpacesAfter=\n
+
+# item = complex-15
+# text = Hacia el norte y a fácil alcance se ubica la romántica y alucinante ciudad de Sintra, que ganó popularidad entre los extranjeros a raíz de un vívido relato que de sus esplendores hizo Lord Byron.
+1	Hacia	hacia	ADP	sps00	_	3	case	_	_
+2	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	norte	norte	NOUN	ncms000	Gender=Masc|Number=Sing	9	obl	_	_
+4	y	y	CCONJ	cc	_	7	cc	_	_
+5	a	a	ADP	sps00	_	7	case	_	_
+6	fácil	fácil	ADJ	aq0cs0	Number=Sing	7	amod	_	_
+7	alcance	alcance	NOUN	ncms000	Gender=Masc|Number=Sing	3	conj	_	_
+8	se	él	PRON	p0300000	Case=Acc|Person=3|PrepCase=Npr|PronType=Prs|Reflex=Yes	9	expl:pv	_	_
+9	ubica	ubicar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+11	romántica	romántico	ADJ	aq0fs0	Gender=Fem|Number=Sing	14	amod	_	_
+12	y	y	CCONJ	cc	_	13	cc	_	_
+13	alucinante	alucinante	ADJ	aq0cs0	Number=Sing	11	conj	_	_
+14	ciudad	ciudad	NOUN	ncfs000	Gender=Fem|Number=Sing	9	nsubj	_	_
+15	de	de	ADP	sps00	_	16	case	_	_
+16	Sintra	Sintra	PROPN	np0000l	_	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	fc	PunctType=Comm	19	punct	_	_
+18	que	que	PRON	pr0cn000	PronType=Rel	19	nsubj	_	_
+19	ganó	ganar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	14	acl	_	_
+20	popularidad	popularidad	NOUN	ncfs000	Gender=Fem|Number=Sing	19	obj	_	_
+21	entre	entre	ADP	sps00	_	23	case	_	_
+22	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	23	det	_	_
+23	extranjeros	extranjero	NOUN	ncmp000	Gender=Masc|Number=Plur	19	obl	_	_
+24	a	a	ADP	sps00	_	29	case	_	_
+25	raíz	raíz	NOUN	_	_	24	fixed	_	_
+26	de	de	ADP	_	_	24	fixed	_	_
+27	un	uno	DET	di0ms0	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+28	vívido	vívido	ADJ	aq0ms0	Gender=Masc|Number=Sing	29	amod	_	_
+29	relato	relato	NOUN	ncms000	Gender=Masc|Number=Sing	19	obl	_	_
+30	que	que	PRON	pr0cn000	PronType=Rel	34	obj	_	_
+31	de	de	ADP	sps00	_	33	case	_	_
+32	sus	su	DET	dp3cp0	Number=Plur|Person=3|Poss=Yes|PronType=Prs	33	det	_	_
+33	esplendores	esplendor	NOUN	ncmp000	Gender=Masc|Number=Plur	34	obl:arg	_	_
+34	hizo	hacer	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	29	acl	_	_
+35	Lord	Lord	PROPN	np0000p	_	34	nsubj	_	_
+36	Byron	Byron	PROPN	_	_	35	flat	_	SpaceAfter=No
+37	.	.	PUNCT	fp	PunctType=Peri	9	punct	_	SpacesAfter=\n
+
+# item = complex-16
+# text = Turquía asumiría, además, la vigilancia de los militantes del ISIS que fueron capturados, a quienes las naciones europeas, conforme indica el comunicado, les denegó su repatriación.
+1	Turquía	Turquía	PROPN	np00000	_	2	nsubj	_	_
+2	asumiría	asumir	VERB	vmic3s0	Mood=Cnd|Number=Sing|Person=3|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+4	además	además	ADV	rg	_	2	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	fc	PunctType=Comm	4	punct	_	_
+6	la	el	DET	da0fs0	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	vigilancia	vigilancia	NOUN	ncfs000	Gender=Fem|Number=Sing	2	obj	_	_
+8	de	de	ADP	sps00	_	10	case	_	_
+9	los	el	DET	da0mp0	Definite=Def|Gender=Masc|Number=Plur|PronType=Art	10	det	_	_
+10	militantes	militante	NOUN	nccp000	Number=Plur	7	nmod	_	_
+11-12	del	_	_	_	_	_	_	_	_
+11	de	de	ADP	spcms	_	13	case	_	_
+12	el	el	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	ISIS	ISIS	PROPN	np00000	_	10	nmod	_	_
+14	que	que	PRON	pr0cn000	PronType=Rel	16	nsubj	_	_
+15	fueron	ser	AUX	vsis3p0	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	16	aux	_	_
+16	capturados	capturar	VERB	vmp00pm	Gender=Masc|Number=Plur|Tense=Past|VerbForm=Part	10	acl	_	SpaceAfter=No
+17	,	,	PUNCT	fc	PunctType=Comm	30	punct	_	_
+18	a	a	ADP	sps00	_	19	case	_	_
+19	quienes	quien	PRON	pr0cp000	Number=Plur|PronType=Int,Rel	30	obl:arg	_	_
+20	las	el	DET	da0fp0	Definite=Def|Gender=Fem|Number=Plur|PronType=Art	21	det	_	_
+21	naciones	nación	NOUN	ncfp000	Gender=Fem|Number=Plur	30	nsubj	_	_
+22	europeas	europeo	ADJ	aq0fp0	Gender=Fem|Number=Plur	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	fc	PunctType=Comm	25	punct	_	_
+24	conforme	conforme	SCONJ	cs	_	25	mark	_	_
+25	indica	indicar	VERB	vmip3s0	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	advcl	_	_
+26	el	el	DET	da0ms0	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	comunicado	comunicado	NOUN	ncms000	Gender=Masc|Number=Sing	25	nsubj	_	SpaceAfter=No
+28	,	,	PUNCT	fc	PunctType=Comm	25	punct	_	_
+29	les	él	PRON	pp3cpd00	Case=Dat|Number=Plur|Person=3|PronType=Prs	30	obj	_	_
+30	denegó	denegar	VERB	vmis3s0	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	10	acl	_	_
+31	su	su	DET	dp3cs0	Number=Sing|Person=3|Poss=Yes|PronType=Prs	32	det	_	_
+32	repatriación	repatriación	NOUN	ncfs000	Gender=Fem|Number=Sing	30	obj	_	SpaceAfter=No
+33	.	.	PUNCT	fp	PunctType=Peri	2	punct	_	SpaceAfter=No
+

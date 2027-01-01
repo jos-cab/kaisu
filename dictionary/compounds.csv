@@ -1,0 +1,415 @@
+id,form,syllables,class,gloss_en,gloss_es
+animal-ear,nolsel-wiksil,4,T,rabbit,conejo
+animal-jump,nolsel-pesaun,4,T,frog,rana
+animal-nose,nolsel-hjosok,4,T,elephant,elefante
+animal-strong,nolsel-kasan,4,T,bear,oso
+area-between,muk-hjol,2,T,range,rango
+arm-fly,paun-gju,2,T,wing,ala
+arm-tree,paun-kilsau,3,T,branch,rama
+art-build,koin-nasoi,3,T,architecture,arquitectura
+art-word,koin-mju,2,T,literature,literatura
+ask-work,nau-pjau,2,E,interview,"entrevistar, entrevista"
+bag-clothes,jalsin-lol,3,T,pocket,bolsillo
+bag-sleep,jalsin-gun,3,T,pillow,almohada
+ball-foot,kalsa-lil,3,T,football,fútbol
+become-liquid,gjol-boisul,3,E,melt,"derretirse, fundir"
+bird-water,miksa-man,3,T,duck,pato
+black-white,poin-tal,2,Q,gray,gris
+book-news,pak-gil,2,T,magazine,revista
+book-tell,pak-mjul,2,T,novel,novela
+boss-country,mjon-ho,2,T,president,presidente
+boss-government,mjon-nin,2,T,minister,ministro
+bread-sweet,daisol-coisi,4,T,cake,pastel
+brother-parent,nok-tek,2,T,uncle,tío
+car-carry,hun-lel,2,T,truck,camión
+car-community,hun-nel,2,T,bus,autobús
+car-fly,hun-gju,2,T,plane,avión
+change-language,gwik-lansal,3,E,translate; translation,"traducir, traducción"
+child-king,kan-boin,2,T,"prince, princess","príncipe, princesa"
+choose-government,lin-nin,2,E,hold an election; election,"elegir gobierno, elecciones"
+choose-group,lin-cain,2,E,vote,"votar, votación"
+city-head,main-dau,2,T,capital,capital
+city-small,main-tai,2,T,village,aldea
+close-key,tau-punsol,3,E,lock,cerrar con llave
+cloth-bed,poisan-nelsil,4,T,blanket,"manta, sábana"
+cloth-country,poisan-ho,3,T,flag,bandera
+clothes-chest,lol-minsoi,3,T,shirt,camisa
+clothes-cold,lol-gau,2,T,coat,abrigo
+clothes-foot,lol-lil,2,T,shoe,zapato
+clothes-hand,lol-gwa,2,T,glove,guante
+clothes-head,lol-dau,2,T,hat,sombrero
+clothes-leg,lol-janso,3,T,trousers,pantalones
+clothes-long,lol-lon,2,T,dress,vestido
+clothes-rain,lol-holsuk,3,T,raincoat,impermeable
+clothes-sleep,lol-gun,2,T,pajamas,pijama
+color-skin,jolsoi-lilsal,4,T,skin color,color de piel
+connect-cord,kil-molsau,3,E,tie,atar
+container-drink,duk-lausol,3,T,bottle,botella
+container-electricity,duk-paksoi,3,T,battery,"batería, pila"
+container-food,duk-hwen,2,T,"plate, dish",plato
+cord-clothes,molsau-lol,3,T,belt,cinturón
+cut-heal,dwil-cin,2,E,operate; surgery,"operar, cirugía"
+cut-tooth,dwil-wosuk,3,E,bite,morder
+day-before,coin-hja,2,T,yesterday,ayer
+day-born,coin-pisa,3,T,birthday,cumpleaños
+day-celebrate,coin-tun,2,T,holiday,día festivo
+day-next,coin-mal,2,T,tomorrow,mañana (día siguiente)
+day-rest,coin-tok,2,T,day off,día de descanso
+day-work,coin-pjau,2,T,working day,día laboral
+disease-grow,monsin-gwan,3,T,cancer,cáncer
+do-god,jain-ju,2,E,miracle,milagro
+do-good,jain-lai,2,E,do well,"hacer bien, lograr"
+do-wrong,jain-hwi,2,E,make a mistake; mistake,"equivocarse, error"
+door-big,gjul-hwal,2,T,gate,portón
+dust-sharp,tuksok-bulsin,4,T,"pepper, hot spice","pimienta, especia picante"
+each-other,hju-wol,2,K,each other,el uno al otro
+edge-country,tausau-ho,3,T,border,frontera
+edge-mouth,tausau-loisai,4,T,lip,labio
+end-week,cek-kin,2,E,weekend,fin de semana
+fight-word,kal-mju,2,E,argue; argument,"discutir, pelea verbal"
+food-evening,hwen-junsi,3,T,"dinner, supper","almuerzo, cena"
+food-morning,hwen-dwek,2,T,breakfast,desayuno
+food-plant,hwen-joiso,3,T,vegetable,verdura
+food-sweet,hwen-coisi,3,T,candy,"dulce, caramelo"
+food-water,hwen-man,2,T,soup,sopa
+full-alcohol,gul-jausi,3,Q,drunk,borracho
+full-child,gul-kan,2,Q,pregnant,embarazada
+full-light,gul-basel,3,Q,bright,"brillante, luminoso"
+full-work,gul-pjau,2,Q,busy,ocupado
+glass-see,cinsa-wok,3,T,"lens, glasses","lente, gafas"
+glass-self,cinsa-hjal,3,T,mirror,espejo
+god-bad,ju-hwak,2,T,devil,demonio
+good-whole,lai-han,2,Q,perfect,perfecto
+ground-flower,hul-twesu,3,T,garden,jardín
+ground-plant,hul-joiso,3,T,field,campo (de cultivo)
+ground-play,hul-pjak,2,T,park,parque
+ground-room,hul-twe,2,T,floor,piso
+ground-sand,hul-mjusol,3,T,desert,desierto
+group-animal,cain-nolsel,3,T,"herd, flock","manada, rebaño"
+group-crime,cain-pain,2,T,gang,pandilla
+group-house,cain-jen,2,T,neighborhood,vecindario
+group-island,cain-naksen,3,T,archipelago,archipiélago
+group-look,cain-jaun,2,T,audience,público (de un espectáculo)
+group-old,cain-hjo,2,T,generation,generación
+group-rule,cain-wik,2,T,"organization, institution","organización, institución"
+group-star,cain-ninsel,3,T,galaxy,galaxia
+group-tree,cain-kilsau,3,T,forest,bosque
+group-two,cain-loin,2,T,"pair, couple","pareja, par"
+group-war,cain-jon,2,T,army,ejército
+group-work,cain-pjau,2,T,team,equipo
+happen-bad,mjuk-hwak,2,E,have an accident; accident,"accidente, tener un accidente"
+hit-foot,pjul-lil,2,E,kick,patear
+hold-above,pjo-hwai,2,E,hang,colgar
+hold-arm,pjo-paun,2,E,hug,"abrazar, abrazo"
+house-animal,jen-nolsel,3,T,"stable, animal house",establo
+house-art,jen-koin,2,T,museum,museo
+house-book,jen-pak,2,T,library,biblioteca
+house-close,jen-tau,2,T,prison,cárcel
+house-cloth,jen-poisan,3,T,tent; camp,"tienda de campaña, campamento"
+house-god,jen-ju,2,T,"church, temple","iglesia, templo"
+house-heal,jen-cin,2,T,hospital,hospital
+house-judge,jen-non,2,T,court,tribunal
+house-money,jen-twal,2,T,bank,banco
+house-part,jen-twak,2,T,apartment,apartamento
+house-police,jen-hisi,3,T,police station,comisaría
+house-show,jen-dwan,2,T,"theater, cinema","teatro, cine"
+house-travel,jen-nuk,2,T,hotel,hotel
+idea-science,nul-gjo,2,T,theory,teoría
+information-hide,dwi-gjok,2,T,secret,secreto
+insect-sweet,bjusaun-coisi,4,T,bee,abeja
+knife-war,juksen-jon,3,T,sword,espada
+know-live,col-laun,2,E,experience,experiencia
+know-see,col-wok,2,E,recognize,reconocer
+laugh-mouth,gwil-loisai,3,E,smile,"sonreír, sonrisa"
+learn-do,hain-jain,2,E,"practice, train, exercise","practicar, entrenar, ejercicio"
+leave-see,twil-wok,2,E,disappear,desaparecer
+lie_down-water,huksu-man,3,E,float,flotar
+liquid-color,boisul-jolsoi,4,T,paint,pintura
+machine-clean,bjan-pol,2,T,washing machine,lavadora
+machine-cold,bjan-gau,2,T,refrigerator,refrigerador
+machine-count,bjan-mukson,3,T,calculator,calculadora
+machine-electricity,bjan-paksoi,3,T,generator,generador
+machine-film,bjan-gwai,2,T,television,televisión
+machine-move,bjan-jul,2,T,engine,motor
+machine-think,bjan-jek,2,T,computer,computadora
+machine-voice,bjan-besen,3,T,radio,radio
+make-clear,twai-kaisu,3,E,clarify,aclarar
+make-same,twai-hek,2,E,copy,"copiar, copia"
+medicine-bad,wose-hwak,3,T,drug,droga
+meet-die,hwek-mjal,2,E,hold a funeral; funeral,"celebrar un funeral, funeral"
+message-internet,poi-hesoi,3,T,email,correo electrónico
+message-paper,poi-pju,2,T,letter,carta
+metal-white,polsai-tal,3,T,silver,plata
+middle-leg,hwil-janso,3,T,knee,rodilla
+milk-hard,twasa-pau,3,T,cheese,queso
+money-get,twal-won,2,T,"profit, income","ganancia, ingreso"
+money-lend,twal-tolsun,3,T,"credit, loan","crédito, préstamo"
+mountain-small,bisun-tai,3,T,hill,colina
+move-flat,jul-laiso,3,E,"slide, slip",deslizarse
+move-foot,jul-lil,2,E,step,"pisar, dar un paso, paso"
+name-book,cil-pak,2,T,title,título
+need-fast,twin-cen,2,E,emergency,emergencia
+need-food,twin-hwen,2,E,be hungry; hunger,tener hambre
+need-water,twin-man,2,E,be thirsty; thirst,tener sed
+number-add,cik-jaisau,3,T,"sum, total","suma, total"
+number-day,cik-coin,2,T,date,fecha
+number-house,cik-jen,2,T,house number,número de casa
+number-middle,cik-hwil,2,T,average,promedio
+number-person,cik-cau,2,T,population,población
+number-win,cik-jel,2,T,score,puntuación
+opp-beautiful,nal-baun,2,Q,ugly,feo
+opp-certain,nal-jok,2,Q,"doubtful, uncertain","dudoso, incierto"
+opp-child,nal-kan,2,T,adult,adulto
+opp-clean,nal-pol,2,Q,dirty,sucio
+opp-clear,nal-kaisu,3,Q,unclear,confuso
+opp-connect,nal-kil,2,E,disconnect,desconectar
+opp-deep,nal-baisak,3,Q,shallow,poco profundo
+opp-dry,nal-pisoin,3,Q,wet,mojado
+opp-expensive,nal-noksau,3,Q,cheap,barato
+opp-fair,nal-pensal,3,Q,unfair,injusto
+opp-friend,nal-bjau,2,T,enemy,enemigo
+opp-full,nal-gul,2,Q,empty,vacío
+opp-guilty,nal-lenso,3,Q,innocent,inocente
+opp-happy,nal-hel,2,Q,sad,triste
+opp-hard,nal-pau,2,Q,soft,"blando, suave"
+opp-heavy,nal-ponsok,3,Q,light (not heavy),ligero
+opp-important,nal-hjuk,2,Q,unimportant,trivial
+opp-long,nal-lon,2,Q,short,corto
+opp-loud,nal-bilsuk,3,Q,quiet,silencioso
+opp-marry,nal-nol,2,E,divorce,"divorciarse, divorcio"
+opp-nature,nal-nonsul,3,T,artificial,artificial
+opp-nice,nal-gjal,2,Q,"cruel, mean","cruel, tacaño"
+opp-normal,nal-toi,2,Q,abnormal,anormal
+opp-ready,nal-dausun,3,Q,unprepared,no preparado
+opp-respect,nal-husoi,3,E,disrespect,faltar al respeto
+opp-round,nal-kosol,3,Q,angular,con esquinas
+opp-sharp,nal-bulsin,3,Q,blunt,sin filo
+opp-strong,nal-kasan,3,Q,weak,débil
+opp-thick,nal-cukse,3,Q,thin,"delgado, fino"
+opp-true,nal-mjau,2,Q,false,falso
+opp-trust,nal-nulsan,3,E,distrust,desconfiar
+opp-war,nal-jon,2,T,peace,paz
+opp-wide,nal-bolsal,3,Q,narrow,estrecho
+opp-win,nal-jel,2,E,fail; failure,"fracasar, fracaso"
+paper-agree,pju-kek,2,T,contract,contrato
+paper-hard,pju-pau,2,T,card,tarjeta
+paper-news,pju-gil,2,T,newspaper,periódico
+paper-pay,pju-nain,2,T,bill,"factura, recibo"
+paper-travel,pju-nuk,2,T,ticket,"billete, entrada"
+part-behind,twak-kesi,3,T,background,fondo
+part-body,twak-gok,2,T,"organ, body part","órgano, parte del cuerpo"
+part-book,twak-pak,2,T,chapter,capítulo
+part-city,twak-main,2,T,district,"barrio, distrito"
+part-film,twak-gwai,2,T,scene,escena
+part-hundred,twak-kain,2,T,percent,por ciento
+part-live,twak-laun,2,T,cell,célula
+part-news,twak-gil,2,T,article,artículo
+part-other,twak-wol,2,T,"rest, remainder",resto
+part-play,twak-pjak,2,T,role,"papel, rol"
+part-small,twak-tai,2,T,detail,detalle
+part-small-all,twak-tai-wai,3,T,atom,átomo
+pay-safe,nain-nen,2,E,insure; insurance,"asegurar, seguro"
+pay-use,nain-lul,2,E,rent,"alquilar, alquiler"
+person-animal,cau-nolsel,3,T,one who works with animals,"veterinario, ganadero"
+person-art,cau-koin,2,T,artist,artista
+person-brave,cau-tekso,3,T,hero,héroe
+person-bread,cau-daisol,3,T,baker,panadero
+person-build,cau-nasoi,3,T,builder,"constructor, albañil"
+person-build-house,cau-nasoi-jen,4,T,architect,arquitecto
+person-buy,cau-gja,2,T,customer,cliente
+person-care,cau-twen,2,T,"nurse, carer","enfermero, cuidador"
+person-clean,cau-pol,2,T,cleaner,limpiador
+person-cook,cau-wolsul,3,T,cook,cocinero
+person-crime,cau-pain,2,T,criminal,criminal
+person-drive,cau-kik,2,T,driver,conductor
+person-fire,cau-dak,2,T,firefighter,bombero
+person-fish,cau-lulsok,3,T,fisher,pescador
+person-group,cau-cain,2,T,member,miembro
+person-heal,cau-cin,2,T,doctor,médico
+person-hurt,cau-juk,2,T,victim,víctima
+person-know,cau-col,2,T,expert,experto
+person-lead,cau-mjasi,3,T,"leader, guide","líder, guía"
+person-learn,cau-hain,2,T,student,estudiante
+person-love,cau-pjal,2,T,"boyfriend, girlfriend, lover","novio, amante"
+person-machine,cau-bjan,2,T,"engineer, mechanic","ingeniero, mecánico"
+person-near,cau-boi,2,T,neighbor,vecino
+person-own,cau-nause,3,T,owner,dueño
+person-play,cau-pjak,2,T,player,jugador
+person-rule,cau-wik,2,T,lawyer,abogado
+person-run,cau-koi,2,T,runner,corredor
+person-science,cau-gjo,2,T,scientist,científico
+person-search,cau-gwal,2,T,"detective, researcher","detective, investigador"
+person-see,cau-wok,2,T,witness,testigo
+person-sell,cau-dwik,2,T,seller,vendedor
+person-serve,cau-dwak,2,T,"agent, official, waiter","agente, funcionario, camarero"
+person-sick,cau-taise,3,T,patient,paciente
+person-sing,cau-kase,3,T,singer,cantante
+person-sky,cau-lonsoi,3,T,angel,ángel
+person-steal,cau-nesin,3,T,thief,ladrón
+person-stupid,cau-nun,2,T,fool,tonto
+person-teach,cau-pjuk,2,T,teacher,"maestro, profesor"
+person-visit,cau-milso,3,T,"guest, visitor","invitado, visitante"
+person-war,cau-jon,2,T,soldier,soldado
+person-work,cau-pjau,2,T,worker,trabajador
+person-write,cau-gwe,2,T,writer,escritor
+picture-ground,hwik-hul,2,T,map,mapa
+picture-stone,hwik-twise,3,T,statue,estatua
+place-buy,cal-gja,2,T,shop,tienda
+place-dark,cal-mulse,3,T,shadow,sombra
+place-eat,cal-ton,2,T,restaurant,restaurante
+place-fly,cal-gju,2,T,airport,aeropuerto
+place-god,cal-ju,2,T,heaven,"cielo, paraíso"
+place-grow,cal-gwan,2,T,farm,granja
+place-hurt,cal-juk,2,T,hell,infierno
+place-internet,cal-hesoi,3,T,website,sitio web
+place-learn,cal-hain,2,T,school,escuela
+place-learn-high,cal-hain-bjak,3,T,university,universidad
+place-live,cal-laun,2,T,"address, home","domicilio, dirección"
+place-make,cal-twai,2,T,factory,fábrica
+place-medicine,cal-wose,3,T,pharmacy,farmacia
+place-sell,cal-dwik,2,T,market,mercado
+place-ship,cal-kosu,3,T,"port, harbor",puerto
+place-sit,cal-gjon,2,T,seating place,"plaza, asiento asignado"
+place-start,cal-mjun,2,T,source,"fuente, origen"
+place-stop,cal-wek,2,T,"station, stop","estación, parada"
+place-train,cal-weksan,3,T,train station,estación de tren
+place-work,cal-pjau,2,T,workplace,lugar de trabajo
+plan-work,nek-pjau,2,E,"project, program","proyecto, programa"
+play-body,pjak-gok,2,E,do sport; sport,"hacer deporte, deporte"
+play-win,pjak-jel,2,E,"competition, contest","competición, concurso"
+point-push,bjal-bjon,2,T,button,botón
+point-time,bjal-wa,2,T,moment,momento
+poison-live,joksai-laun,3,T,"virus, infection","virus, infección"
+property-angry,waun-doin,2,T,anger,"enfado, ira"
+property-beautiful,waun-baun,2,T,beauty,belleza
+property-big,waun-hwal,2,T,size,tamaño
+property-can,waun-coi,2,T,"ability, skill","habilidad, capacidad"
+property-dangerous,waun-koiso,3,T,"danger, risk","peligro, riesgo"
+property-deep,waun-baisak,3,T,depth,profundidad
+property-different,waun-mul,2,T,difference,diferencia
+property-equal,waun-honsain,3,T,balance,equilibrio
+property-fair,waun-pensal,3,T,justice,justicia
+property-far,waun-we,2,T,distance,distancia
+property-fast,waun-cen,2,T,speed,velocidad
+property-free,waun-bju,2,T,freedom,libertad
+property-happy,waun-hel,2,T,happiness,felicidad
+property-healthy,waun-kinse,3,T,health,salud
+property-heavy,waun-ponsok,3,T,weight,peso
+property-high,waun-bjak,2,T,height,altura
+property-hot,waun-kun,2,T,temperature,temperatura
+property-important,waun-hjuk,2,T,importance,importancia
+property-long,waun-lon,2,T,length,longitud
+property-new,waun-ja,2,T,newness,novedad (cualidad)
+property-old,waun-hjo,2,T,age,edad
+property-private,waun-kansi,3,T,privacy,privacidad
+property-safe,waun-nen,2,T,"safety, security",seguridad
+property-same,waun-hek,2,T,"sameness, identity","igualdad, identidad"
+property-smart,waun-jusil,3,T,intelligence,inteligencia
+property-strong,waun-kasan,3,T,strength,fuerza
+property-true,waun-mjau,2,T,truth,verdad
+property-wide,waun-bolsal,3,T,width,"ancho, anchura"
+push-air,bjon-kuse,3,E,blow,soplar
+red-black,moisi-poin,3,Q,brown,marrón
+red-white,moisi-tal,3,Q,pink,rosa
+request-come,den-twa,2,E,invite; invitation,"invitar, invitación"
+room-big,twe-hwal,2,T,hall,salón
+room-clean,twe-pol,2,T,bathroom,baño
+room-cook,twe-wolsul,3,T,kitchen,cocina
+room-eat,twe-ton,2,T,dining room,comedor
+room-sit,twe-gjon,2,T,living room,sala de estar
+room-sleep,twe-gun,2,T,bedroom,dormitorio
+room-work,twe-pjau,2,T,office,oficina
+root_p-food,bensul-hwen,3,T,potato,papa
+rule-allow,wik-mjo,2,T,right (to something),derecho (a algo)
+rule-country,wik-ho,2,T,law,ley
+sand-sea,mjusol-kau,3,T,beach,playa
+say-bad,cai-hwak,2,E,complain; complaint,"quejarse, queja"
+say-community,cai-nel,2,E,announce; announcement,"anunciar, anuncio"
+say-funny,cai-mik,2,E,joke,"bromear, chiste"
+say-good,cai-lai,2,E,praise,"elogiar, elogio"
+say-hey,cai-jal,2,E,greet; greeting,"saludar, saludo"
+say-no,cai-joi,2,E,"deny, refuse","negar, rechazar"
+say-true,cai-mjau,2,E,"admit, confess","admitir, confesar"
+science-before,gjo-hja,2,T,history,historia (ciencia)
+science-body,gjo-gok,2,T,"medicine, as a science",medicina (ciencia)
+science-god,gjo-ju,2,T,theology,teología
+science-language,gjo-lansal,3,T,linguistics,lingüística
+science-live,gjo-laun,2,T,biology,biología
+science-material,gjo-wokso,3,T,chemistry,química
+science-mind,gjo-bok,2,T,psychology,psicología
+science-number,gjo-cik,2,T,mathematics,matemáticas
+science-power,gjo-tuk,2,T,physics,física
+science-soul,gjo-maisi,3,T,philosophy,filosofía
+science-star,gjo-ninsel,3,T,astronomy,astronomía
+science-tool,gjo-gwin,2,T,technology,tecnología
+science-world,gjo-pjon,2,T,"earth science, geography","geografía, geología"
+sea-big,kau-hwal,2,T,ocean,océano
+search-know,gwal-col,2,E,"research, investigate; investigation","investigar, investigación"
+season-cold,dwen-gau,2,T,winter,invierno
+season-flower,dwen-twesu,3,T,spring,primavera
+season-hot,dwen-kun,2,T,summer,verano
+season-leaf,dwen-poinsik,3,T,autumn,otoño
+seed-food,jainsuk-hwen,3,T,bean,frijol
+ship-small,kosu-tai,3,T,boat,bote
+show-community,dwan-nel,2,E,publish,publicar
+show-music,dwan-goi,2,E,give a concert; concert,"dar un concierto, concierto"
+show-name,dwan-cil,2,E,introduce,presentar (a alguien)
+side-paper,mjol-pju,2,T,page,página
+sign-hide,ten-gjok,2,T,code,"código, clave"
+sign-word,ten-mju,2,T,"written sign, letter","letra, signo escrito"
+soul-die,maisi-mjal,3,T,ghost,fantasma
+sound-dangerous,dain-koiso,3,T,alarm,alarma
+speak-god,pjan-ju,2,E,pray; prayer,"rezar, oración"
+speak-machine,pjan-bjan,2,E,broadcast,"llamar por teléfono, transmitir"
+system-money,gjun-twal,2,T,economy,economía
+thing-drink,mjak-lausol,3,T,a drink,bebida
+thing-give,mjak-caun,2,T,gift,regalo
+thing-inside,mjak-buso,3,T,content,contenido
+thing-mind,mjak-bok,2,T,being with a mind,ser con mente
+thing-must,mjak-woin,2,T,duty,deber
+thing-new,mjak-ja,2,T,novelty,novedad
+thing-play,mjak-pjak,2,T,toy,juguete
+thing-think,mjak-jek,2,T,"matter, subject","tema, asunto"
+thing-true,mjak-mjau,2,T,fact,"hecho, verdad"
+thing-win,mjak-jel,2,T,prize,premio
+time-after,wa-wil,2,T,the future,futuro
+time-before,wa-hja,2,T,the past,pasado
+tool-clean,gwin-pol,2,T,"broom, cleaning tool","escoba, utensilio de limpieza"
+tool-cut,gwin-dwil,2,T,"cutting tool, scissors","herramienta de corte, tijeras"
+tool-eat,gwin-ton,2,T,piece of cutlery,cubierto
+tool-light,gwin-basel,3,T,lamp,lámpara
+tool-measure,gwin-halsek,3,T,measuring instrument,instrumento de medida
+tool-picture,gwin-hwik,2,T,camera,cámara
+tool-see,gwin-wok,2,T,seeing instrument,instrumento para ver
+tool-see-far,gwin-wok-we,3,T,telescope,telescopio
+tool-see-small,gwin-wok-tai,3,T,microscope,microscopio
+tool-time,gwin-wa,2,T,"clock, watch",reloj
+tool-write,gwin-gwe,2,T,"pen, pencil","bolígrafo, lápiz"
+true-heart,mjau-dek,2,Q,honest,honesto
+use-bad,lul-hwak,2,E,waste,desperdiciar
+value-money,kol-twal,2,T,price,precio
+want-see,wal-wok,2,E,miss (someone),echar de menos
+war-world,jon-pjon,2,T,world war,guerra mundial
+water-big,man-hwal,2,T,lake,lago
+water-eye,man-bal,2,T,tear,lágrima
+water-fruit,man-moinson,3,T,juice,jugo
+water-skin,man-lilsal,3,T,sweat,sudor
+way-do,noi-jain,2,T,"method, process","método, proceso"
+way-god,noi-ju,2,T,religion,religión
+way-old,noi-hjo,2,T,"tradition, custom","tradición, costumbre"
+way-rise,noi-wen,2,T,stairs,escalera
+way-think,noi-jek,2,T,attitude,actitud
+way-work,noi-pjau,2,T,career,carrera
+weapon-break,mau-twel,2,T,bomb,bomba
+weapon-shoot,mau-dwal,2,T,gun,arma de fuego
+wheel-two,cilsoi-loin,3,T,bicycle,bicicleta
+wind-bad,wilsoi-hwak,3,T,storm,tormenta
+wood-flat,kusal-laiso,4,T,board,tabla
+word-art,mju-koin,2,T,"poem, poetry","poema, poesía"
+word-bad,mju-hwak,2,T,swear word,palabrota
+work-government,pjau-nin,2,E,politics,política
+work-win,pjau-jel,2,E,campaign,campaña
+world-all,pjon-wai,2,T,universe,universo
+world-near,pjon-boi,2,T,environment,medio ambiente
+write-machine,gwe-bjan,2,E,print,imprimir
+write-name,gwe-cil,2,E,sign; signature,"firmar, firma"

@@ -1,0 +1,2584 @@
+# item = greetings-01
+# text = Chào mừng bạn đến với Tatoeba.
+1	Chào	chào	VERB	V	_	0	root	_	_
+2	mừng	mừng	VERB	V	_	1	xcomp	_	_
+3	bạn	bạn	NOUN	N	_	1	obj	_	_
+4	đến	đến	VERB	V	_	3	advmod	_	_
+5	với	với	ADP	Pre	_	6	case	_	_
+6	Tatoeba	Tatoeba	PROPN	NNP	_	3	obl:with	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-02
+# text = Bạn có tính hài hước tốt.
+1	Bạn	bạn	NOUN	N	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	tính	tính	NOUN	N	_	2	obj	_	_
+4	hài hước	hài hước	ADJ	Adj	_	3	amod	_	_
+5	tốt	tốt	ADJ	Adj	_	3	amod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-03
+# text = Tôi xin lỗi , tôi không thể ở lại lâu
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	xin	xin	VERB	V	_	0	root	_	_
+3	lỗi	lỗi	NOUN	N	_	2	obj	_	_
+4	,	,	PUNCT	,	_	7	punct	_	_
+5	tôi	tôi	PRON	Pro	_	7	nsubj	_	_
+6	không thể	không thể	ADV	Adv	_	7	advmod:neg	_	_
+7	ở	ở	VERB	V	_	2	parataxis	_	_
+8	lại	lại	ADV	Adv	_	7	advmod	_	_
+9	lâu	lâu	ADJ	Adj	_	7	advmod:adj	_	SpacesAfter=\n
+
+# item = greetings-04
+# text = Hẹn gặp lại ngày mai ở thư viện.
+1	Hẹn	hẹn	VERB	V	_	2	nsubj	_	_
+2	gặp	gặp	VERB	V	_	0	root	_	_
+3	lại	lại	ADV	Adv	_	2	advmod	_	_
+4	ngày mai	ngày mai	NOUN	N	_	2	obl:tmod	_	_
+5	ở	ở	ADP	Pre	_	6	case	_	_
+6	thư viện	thư viện	NOUN	N	_	2	obl	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-05
+# text = Ngủ ngon. Chúc bạn nhiều giấc mơ đẹp.
+1	Ngủ	ngủ	NOUN	N	_	5	nsubj	_	_
+2	ngon	ngon	NOUN	N	_	1	compound	_	SpaceAfter=No
+3	.	.	PUNCT	.	_	5	punct	_	_
+4	Chúc	chúc	PROPN	NNP	_	5	clf:det	_	_
+5	bạn	bạn	NOUN	N	_	0	root	_	_
+6	nhiều	nhiều	ADJ	Adj	_	7	amod	_	_
+7	giấc	giấc	NOUN	N	_	5	nmod	_	_
+8	mơ đẹp	mơ đẹp	ADJ	Adj	_	7	amod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = greetings-06
+# text = Chúc bạn may mắn!
+1	Chúc	chúc	NOUN	Det	_	2	nummod	_	_
+2	bạn	bạn	NOUN	N	_	0	root	_	_
+3	may mắn	may mắn	ADJ	Adj	_	2	amod	_	SpaceAfter=No
+4	!	!	PUNCT	!	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-07
+# text = Hẹn gặp lại bạn nhé.
+1	Hẹn	hẹn	PROPN	N	_	2	nsubj	_	_
+2	gặp	gặp	VERB	V	_	0	root	_	_
+3	lại	lại	ADV	Adv	_	2	advmod	_	_
+4	bạn	bạn	NOUN	N	_	2	obj	_	_
+5	nhé	nhé	PART	Prt	_	4	discourse	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-08
+# text = Tôi xin lỗi vì đã hiểu lầm bạn.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	xin	xin	VERB	V	_	0	root	_	_
+3	lỗi	lỗi	NOUN	N	_	2	obj	_	_
+4	vì	vì	ADP	Pre	_	6	case	_	_
+5	đã	đã	ADV	Adv	_	6	advmod	_	_
+6	hiểu	hiểu	VERB	V	_	2	advcl	_	_
+7	lầm	lầm	VERB	V	_	6	xcomp	_	_
+8	bạn	bạn	NOUN	N	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = greetings-09
+# text = Chào bạn.
+1	Chào	chào	VERB	V	_	0	root	_	_
+2	bạn	bạn	NOUN	N	_	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-10
+# text = Cảm ơn vì ngày hôm qua.
+1	Cảm ơn	cảm ơn	NOUN	N	_	0	root	_	_
+2	vì	vì	ADP	Pre	_	3	case	_	_
+3	ngày	ngày	NOUN	N	_	1	obl:tmod	_	_
+4	hôm qua	hôm qua	NOUN	N	_	3	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-11
+# text = Dô!
+1	Dô	dô	PART	Prt	_	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-12
+# text = Bạn khỏe không?
+1	Bạn khỏe	bạn khỏe	ADJ	Adj	_	0	root	_	_
+2	không	không	ADV	Adv	_	1	advmod:neg	_	SpaceAfter=No
+3	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-13
+# text = Này, này, bạn còn ở đó không?
+1	Này	này	PRON	Pro	_	7	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	,	_	1	punct	_	_
+3	này	này	PRON	Pro	_	7	obl:tmod	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	_
+5	bạn	bạn	NOUN	N	_	7	nsubj	_	_
+6	còn	còn	ADV	Adv	_	7	advmod	_	_
+7	ở	ở	VERB	V	_	0	root	_	_
+8	đó	đó	PRON	Pro	_	7	obj	_	_
+9	không	không	ADV	Adv	_	7	advmod:neg	_	SpaceAfter=No
+10	?	?	PUNCT	?	_	7	punct	_	SpacesAfter=\n
+
+# item = greetings-15
+# text = Chào buổi sáng!
+1	Chào	chào	VERB	V	_	0	root	_	_
+2	buổi	buổi	NOUN	N	_	1	obl:tmod	_	_
+3	sáng	sáng	NOUN	N	_	2	compound	_	SpaceAfter=No
+4	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-16
+# text = Chúc mừng năm mới!
+1	Chúc	chúc	NOUN	N	_	0	root	_	_
+2	mừng	mừng	ADJ	Adj	_	1	amod	_	_
+3	năm	năm	NOUN	N	_	1	obl:tmod	_	_
+4	mới	mới	ADJ	Adj	_	3	amod	_	SpaceAfter=No
+5	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = greetings-17
+# text = Bai nha!
+1	Bai	bai	ADJ	Adj	_	0	root	_	_
+2	nha	nha	PART	Prt	_	1	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = introductions-01
+# text = Tôi sống ở Chile.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	sống	sống	VERB	V	_	0	root	_	_
+3	ở	ở	ADP	Pre	_	4	case	_	_
+4	Chile	Chile	PROPN	NNP	_	2	obl	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-02
+# text = Tên tôi là Jack
+1	Tên	tên	NOUN	N	_	4	nsubj	_	_
+2	tôi	tôi	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	4	cop	_	_
+4	Jack	Jack	PROPN	NNP	_	0	root	_	SpacesAfter=\n
+
+# item = introductions-03
+# text = Tôi là bác sĩ.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	bác sĩ	bác sĩ	NOUN	N	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-04
+# text = Tôi là con người.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	con	con	NOUN	N	_	0	root	_	_
+4	người	người	NOUN	N	_	3	compound	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-05
+# text = Tôi là một người vô thần.
+1	Tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+2	là	là	AUX	V	_	4	cop	_	_
+3	một	một	NUM	Num	_	4	nummod	_	_
+4	người	người	NOUN	N	_	0	root	_	_
+5	vô thần	vô thần	ADJ	Adj	_	4	amod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = introductions-08
+# text = Tôi thích công việc của tôi rất nhiều
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	thích	thích	VERB	V	_	0	root	_	_
+3	công việc	công việc	NOUN	N	_	2	obj	_	_
+4	của	của	ADP	Pre	_	5	case	_	_
+5	tôi	tôi	PRON	Pro	_	3	nmod:poss	_	_
+6	rất	rất	ADV	Adv	_	7	advmod	_	_
+7	nhiều	nhiều	ADJ	Adj	_	2	advmod:adj	_	SpacesAfter=\n
+
+# item = introductions-09
+# text = Sở thích của tôi là đọc sách.
+1	Sở thích	sở thích	NOUN	N	_	5	nsubj	_	_
+2	của	của	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	nmod:poss	_	_
+4	là	là	AUX	V	_	5	cop	_	_
+5	đọc	đọc	VERB	V	_	0	root	_	_
+6	sách	sách	NOUN	N	_	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = introductions-10
+# text = Sở thích của tôi là sưu tập những đồng xu cổ.
+1	Sở thích	sở thích	NOUN	N	_	5	nsubj	_	_
+2	của	của	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	nmod:poss	_	_
+4	là	là	AUX	V	_	5	cop	_	_
+5	sưu tập	sưu tập	VERB	V	_	0	root	_	_
+6	những	những	DET	Det	_	7	det	_	_
+7	đồng xu	đồng xu	NOUN	N	_	5	obj	_	_
+8	cổ	cổ	ADJ	Adj	_	7	amod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = introductions-15
+# text = Tôi sinh ra ở Osaka vào năm 1977.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	sinh	sinh	VERB	V	_	0	root	_	_
+3	ra	ra	ADV	Adv	_	2	compound:svc	_	_
+4	ở	ở	ADP	Pre	_	5	case	_	_
+5	Osaka	Osaka	PROPN	NNP	_	2	obl:comp	_	_
+6	vào	vào	ADP	Pre	_	7	case	_	_
+7	năm	năm	NOUN	N	_	2	obl:tmod	_	_
+8	1977	1977	NUM	Num	_	7	nummod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = introductions-16
+# text = Tôi là một người đàn ông tự do.
+1	Tôi	tôi	PRON	Pro	_	5	nsubj	_	_
+2	là	là	AUX	V	_	5	cop	_	_
+3	một	một	NUM	Num	_	5	nummod	_	_
+4	người	người	NOUN	Nc	_	3	clf	_	_
+5	đàn ông	đàn ông	NOUN	N	_	0	root	_	_
+6	tự do	tự do	ADJ	Adj	_	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = introductions-17
+# text = Tôi là nhà báo.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	nhà báo	nhà báo	NOUN	N	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = introductions-19
+# text = Điền tên và địa chỉ của bạn vào.
+1	Điền tên	điền tên	NOUN	N	_	0	root	_	_
+2	và	và	CCONJ	CC	_	3	cc	_	_
+3	địa chỉ	địa chỉ	NOUN	N	_	1	conj	_	_
+4	của	của	ADP	Pre	_	5	case	_	_
+5	bạn	bạn	NOUN	N	_	1	nmod:poss	_	_
+6	vào	vào	VERB	V	_	5	compound:vmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = introductions-20
+# text = Tôi sống trong một căn hộ.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	sống	sống	VERB	V	_	0	root	_	_
+3	trong	trong	ADP	Pre	_	5	case	_	_
+4	một	một	NUM	Num	_	5	nummod	_	_
+5	căn hộ	căn hộ	NOUN	N	_	2	obl	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-01
+# text = Thức ăn cho chó đắt thật.
+1	Thức	thức	NOUN	N	_	0	root	_	_
+2	ăn	ăn	VERB	V	_	1	compound:vmod	_	_
+3	cho	cho	ADP	Pre	_	4	case	_	_
+4	chó	chó	VERB	V	_	1	advcl:objective	_	_
+5	đắt thật	đắt thật	VERB	V	_	4	xcomp	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-02
+# text = Tôi bị đau đầu.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj:pass	_	_
+2	bị	bị	AUX	AUX	_	3	aux:pass	_	_
+3	đau đầu	đau đầu	VERB	V	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-03
+# text = Khi nào chúng tôi ăn ? tôi đang đói
+1	Khi	khi	NOUN	N	_	8	obl:tmod	_	_
+2	nào	nào	PRON	Pro	_	1	det:pmod	_	_
+3	chúng tôi	chúng tôi	PRON	Pro	_	4	nsubj	_	_
+4	ăn	ăn	VERB	V	_	8	advcl	_	_
+5	?	?	PUNCT	?	_	8	punct	_	_
+6	tôi	tôi	PRON	Pro	_	8	nsubj	_	_
+7	đang	đang	ADV	Adv	_	8	advmod	_	_
+8	đói	đói	VERB	V	_	0	root	_	SpacesAfter=\n
+
+# item = basic_needs-04
+# text = Làm sao để tìm được thức ăn khi đang ở ngoài không gian?
+1	Làm sao	làm sao	X	X	_	0	root	_	_
+2	để	để	ADP	Pre	_	3	mark:pcomp	_	_
+3	tìm	tìm	VERB	V	_	1	advcl:objective	_	_
+4	được	được	ADV	Adv	_	3	advmod	_	_
+5	thức ăn	thức ăn	NOUN	N	_	3	obj	_	_
+6	khi	khi	NOUN	N	_	5	obl:tmod	_	_
+7	đang	đang	ADV	Adv	_	8	advmod	_	_
+8	ở	ở	VERB	V	_	6	acl:tmod	_	_
+9	ngoài	ngoài	NOUN	N	_	8	obj	_	_
+10	không	không	ADV	Adv	_	11	advmod:neg	_	_
+11	gian	gian	NOUN	N	_	8	obj	_	SpaceAfter=No
+12	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-05
+# text = Làm ơn cho tôi một cốc nước.
+1	Làm	làm	VERB	V	_	0	root	_	_
+2	ơn	ơn	NOUN	N	_	1	obj	_	_
+3	cho	cho	ADP	Pre	_	4	case	_	_
+4	tôi	tôi	PRON	Pro	_	1	obl:iobj	_	_
+5	một	một	NUM	Num	_	7	nummod	_	_
+6	cốc	cốc	NOUN	Nc	_	1	obj	_	_
+7	nước	nước	NOUN	N	_	6	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-06
+# text = Chúng tôi đang đun nước.
+1	Chúng tôi	chúng tôi	PRON	Pro	_	3	nsubj	_	_
+2	đang	đang	ADV	Adv	_	3	advmod	_	_
+3	đun nước	đun nước	VERB	V	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-07
+# text = Bạn có bị sốt không?
+1	Bạn	bạn	NOUN	N	_	4	nsubj:pass	_	_
+2	có	có	ADV	Adv	_	4	advmod	_	_
+3	bị	bị	AUX	AUX	_	4	aux:pass	_	_
+4	sốt	sốt	VERB	V	_	0	root	_	_
+5	không	không	ADV	Adv	_	4	advmod:neg	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-08
+# text = Lạnh.
+1	Lạnh	lạnh	PROPN	NNP	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-09
+# text = Tôi cần có một máy vi tính mới.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	cần	cần	AUX	AUX	_	3	aux	_	_
+3	có	có	VERB	V	_	0	root	_	_
+4	một	một	NUM	Num	_	5	nummod	_	_
+5	máy	máy	NOUN	N	_	3	obj	_	_
+6	vi tính	vi tính	NOUN	N	_	5	nmod	_	_
+7	mới	mới	ADJ	Adj	_	5	amod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-10
+# text = Bạn cần được bảo vệ.
+1	Bạn	bạn	NOUN	N	_	4	nsubj:pass	_	_
+2	cần	cần	VERB	AUX	_	1	compound:vmod	_	_
+3	được	được	AUX	AUX	_	4	aux:pass	_	_
+4	bảo vệ	bảo vệ	VERB	V	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-12
+# text = Lạnh như băng vậy.
+1	Lạnh	lạnh	PROPN	NNP	_	0	root	_	_
+2	như	như	SCONJ	SC	_	3	case	_	_
+3	băng	băng	NOUN	N	_	1	obl	_	_
+4	vậy	vậy	PRON	Pro	_	3	det:pmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-13
+# text = Cứu tôi với!
+1	Cứu	cứu	VERB	V	_	0	root	_	_
+2	tôi	tôi	PRON	Pro	_	1	obj	_	_
+3	với	với	PART	Prt	_	1	discourse	_	SpaceAfter=No
+4	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = basic_needs-16
+# text = Nước là chất lỏng.
+1	Nước	nước	NOUN	N	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	chất lỏng	chất lỏng	VERB	V	_	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = basic_needs-17
+# text = Tôi mệt đến nỗi tôi không thể đi bộ nữa.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	mệt	mệt	VERB	V	_	0	root	_	_
+3	đến	đến	ADP	Pre	_	4	case	_	_
+4	nỗi	nỗi	NOUN	N	_	2	obl	_	_
+5	tôi	tôi	PRON	Pro	_	7	nsubj	_	_
+6	không thể	không thể	ADV	Adv	_	7	advmod:neg	_	_
+7	đi	đi	VERB	V	_	2	ccomp	_	_
+8	bộ	bộ	NOUN	N	_	7	obj	_	_
+9	nữa	nữa	ADV	Adv	_	7	advmod	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = basic_needs-18
+# text = Trẻ em cần ngủ nhiều.
+1	Trẻ	trẻ	NOUN	N	_	4	nsubj	_	_
+2	em	em	NOUN	N	_	1	compound	_	_
+3	cần	cần	AUX	AUX	_	4	aux	_	_
+4	ngủ	ngủ	VERB	V	_	0	root	_	_
+5	nhiều	nhiều	ADJ	Adj	_	4	xcomp	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = basic_needs-19
+# text = Anh tôi là bác sĩ.
+1	Anh	anh	NOUN	N	_	4	nsubj	_	_
+2	tôi	tôi	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	4	cop	_	_
+4	bác sĩ	bác sĩ	NOUN	N	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-01
+# text = Có thể bạn đã đọc cuốn này rồi.
+1	Có thể	có thể	ADV	Adv	_	4	advmod	_	_
+2	bạn	bạn	NOUN	N	_	4	nsubj	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	đọc	đọc	VERB	V	_	0	root	_	_
+5	cuốn	cuốn	NOUN	N	_	4	obj	_	_
+6	này	này	PRON	Pro	_	5	det:pmod	_	_
+7	rồi	rồi	ADV	Adv	_	4	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-02
+# text = Tôi đã mua hoa.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	đã	đã	ADV	Adv	_	3	advmod	_	_
+3	mua	mua	VERB	V	_	0	root	_	_
+4	hoa	hoa	NOUN	N	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-03
+# text = Tôi thường thức dậy lúc 08:00.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	thường thức	thường thức	ADJ	Adj	_	0	root	_	_
+3	dậy	dậy	VERB	V	_	2	xcomp:adj	_	_
+4	lúc	lúc	NOUN	N	_	3	obl:tmod	_	_
+5	08	08	NUM	Num	_	4	nummod	_	SpaceAfter=No
+6	:	:	PUNCT	:	_	7	punct	_	SpaceAfter=No
+7	00	00	NUM	Num	_	5	flat:date	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-04
+# text = Tôi muốn đi Áo để học âm nhạc.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	muốn	muốn	VERB	V	_	0	root	_	_
+3	đi	đi	VERB	V	_	2	xcomp	_	_
+4	Áo	Áo	PROPN	NNP	_	3	obj	_	_
+5	để	để	ADP	Pre	_	6	mark:pcomp	_	_
+6	học	học	VERB	V	_	2	advcl:objective	_	_
+7	âm nhạc	âm nhạc	NOUN	N	_	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-05
+# text = Anh ấy đã ăn một hộp sôcôla.
+1	Anh	anh	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	ăn	ăn	VERB	V	_	0	root	_	_
+5	một	một	NUM	Num	_	6	nummod	_	_
+6	hộp	hộp	NOUN	Nc	_	4	obj	_	_
+7	sôcôla	sôcôla	NOUN	N	_	6	compound	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-06
+# text = Cô ấy đã cho tôi 1 chiếc đồng hồ.
+1	Cô	cô	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	cho	cho	VERB	V	_	0	root	_	_
+5	tôi	tôi	PRON	Pro	_	4	obj	_	_
+6	1	1	NUM	Num	_	8	nummod	_	_
+7	chiếc	chiếc	NOUN	Nc	_	6	clf	_	_
+8	đồng hồ	đồng hồ	NOUN	N	_	4	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-07
+# text = Tôi đã ăn cát.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	đã	đã	ADV	Adv	_	3	advmod	_	_
+3	ăn	ăn	VERB	V	_	0	root	_	_
+4	cát	cát	NOUN	N	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-08
+# text = Tom đã học tiếng Pháp.
+1	Tom	tom	PROPN	NNP	_	3	nsubj	_	_
+2	đã	đã	ADV	Adv	_	3	advmod	_	_
+3	học	học	VERB	V	_	0	root	_	_
+4	tiếng	tiếng	NOUN	N	_	3	obj	_	_
+5	Pháp	Pháp	PROPN	NNP	_	4	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-09
+# text = Tôi thường đi đến trường bằng xe buýt.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	thường	thường	ADV	Adv	_	3	advmod	_	_
+3	đi	đi	VERB	V	_	0	root	_	_
+4	đến	đến	ADP	Pre	_	3	compound:dir	_	_
+5	trường	trường	NOUN	N	_	3	obj	_	_
+6	bằng	bằng	ADP	Pre	_	7	case	_	_
+7	xe buýt	xe buýt	NOUN	N	_	5	obl	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-10
+# text = Tôi đã mua một đôi giày.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	đã	đã	ADV	Adv	_	3	advmod	_	_
+3	mua	mua	VERB	V	_	0	root	_	_
+4	một	một	NUM	Num	_	6	nummod	_	_
+5	đôi	đôi	NUM	Num	_	6	nummod	_	_
+6	giày	giày	NOUN	N	_	3	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-11
+# text = Ba tui đi làm bằng xe hơi.
+1	Ba	ba	NUM	Num	_	2	nummod	_	_
+2	tui	tui	NOUN	N	_	3	nsubj	_	_
+3	đi	đi	VERB	V	_	0	root	_	_
+4	làm	làm	VERB	V	_	3	compound:svc	_	_
+5	bằng	bằng	ADP	Pre	_	6	case	_	_
+6	xe hơi	xe hơi	NOUN	N	_	3	obl:comp	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-12
+# text = Tôi thường hay đi bộ đến trường.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	thường hay	thường hay	ADV	Adv	_	3	advmod	_	_
+3	đi bộ	đi bộ	VERB	V	_	0	root	_	_
+4	đến trường	đến trường	ADJ	Adj	_	3	xcomp	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-13
+# text = Bạn có thể viết bằng bất kỳ ngôn ngữ nào mà bạn muốn. Ở Tatoeba, tất cả mọi ngôn ngữ đều bình đẳng.
+1	Bạn	bạn	NOUN	N	_	3	nsubj	_	_
+2	có thể	có thể	AUX	AUX	_	3	aux	_	_
+3	viết	viết	VERB	V	_	19	advcl	_	_
+4	bằng	bằng	ADP	Pre	_	5	case	_	_
+5	bất kỳ	bất kỳ	NOUN	N	_	3	obl	_	_
+6	ngôn ngữ	ngôn ngữ	NOUN	N	_	5	nmod	_	_
+7	nào	nào	PRON	Pro	_	6	det:pmod	_	_
+8	mà	mà	SCONJ	SC	_	10	mark	_	_
+9	bạn	bạn	NOUN	N	_	10	nsubj	_	_
+10	muốn	muốn	VERB	V	_	19	advcl	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	_
+12	Ở	ở	ADP	Pre	_	13	case	_	_
+13	Tatoeba	Tatoeba	PROPN	NNP	_	10	obl	_	SpaceAfter=No
+14	,	,	PUNCT	,	_	3	punct	_	_
+15	tất cả	tất cả	PRON	Pro	_	17	det	_	_
+16	mọi	mọi	DET	Det	_	17	det	_	_
+17	ngôn ngữ	ngôn ngữ	NOUN	N	_	19	nsubj	_	_
+18	đều	đều	ADV	Adv	_	19	advmod	_	_
+19	bình đẳng	bình đẳng	ADJ	Adj	_	0	root	_	SpaceAfter=No
+20	.	.	PUNCT	.	_	19	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-14
+# text = Tôi có thể đi bộ tới trường trong 10 phút.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	có thể	có thể	AUX	AUX	_	3	aux	_	_
+3	đi bộ	đi bộ	VERB	V	_	0	root	_	_
+4	tới trường	tới trường	ADJ	Adj	_	3	xcomp	_	_
+5	trong	trong	ADP	Pre	_	7	case	_	_
+6	10	10	NUM	Num	_	7	nummod	_	_
+7	phút	phút	NOUN	Nu	_	3	obl:tmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-15
+# text = Tôi thích xem đá bóng trên ti vi.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	thích	thích	VERB	V	_	0	root	_	_
+3	xem	xem	VERB	V	_	2	xcomp	_	_
+4	đá	đá	NOUN	N	_	3	obj	_	_
+5	bóng	bóng	NOUN	N	_	4	nmod	_	_
+6	trên	trên	ADP	Pre	_	7	case	_	_
+7	ti vi	ti vi	NOUN	N	_	3	obl	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = everyday_actions-17
+# text = Anh ấy là một tay vợt tennis xuất sắc.
+1	Anh	anh	NOUN	N	_	5	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	5	cop	_	_
+4	một	một	NUM	Num	_	5	nummod	_	_
+5	tay	tay	NOUN	N	_	0	root	_	_
+6	vợt	vợt	NOUN	N	_	5	nmod	_	_
+7	tennis	tennis	NOUN	NNP	_	6	compound	_	_
+8	xuất sắc	xuất sắc	ADJ	Adj	_	6	amod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-01
+# text = Cái xe đạp ở cạnh cái cửa đó là của tôi.
+1	Cái	cái	NOUN	Nc	_	2	clf:det	_	_
+2	xe	xe	NOUN	N	_	11	nsubj	_	_
+3	đạp	đạp	VERB	V	_	2	acl:subj	_	_
+4	ở	ở	ADP	Pre	_	5	case	_	_
+5	cạnh	cạnh	NOUN	N	_	3	obl	_	_
+6	cái	cái	NOUN	Nc	_	7	clf:det	_	_
+7	cửa	cửa	NOUN	N	_	5	nmod	_	_
+8	đó	đó	PRON	Pro	_	7	det:pmod	_	_
+9	là	là	AUX	V	_	11	cop	_	_
+10	của	của	ADP	Pre	_	11	case	_	_
+11	tôi	tôi	PRON	Pro	_	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	SpacesAfter=\n
+
+# item = descriptions-02
+# text = Cô ấy đội 1 chiếc mũ đen
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đội	đội	VERB	V	_	0	root	_	_
+4	1	1	NUM	Num	_	6	nummod	_	_
+5	chiếc	chiếc	NOUN	Nc	_	4	clf	_	_
+6	mũ	mũ	NOUN	N	_	3	obj	_	_
+7	đen	đen	ADJ	Adj	_	6	amod	_	SpacesAfter=\n
+
+# item = descriptions-03
+# text = Đồng hồ của tôi bị trộm mất rồi.
+1	Đồng hồ	đồng hồ	NOUN	N	_	5	nsubj:pass	_	_
+2	của	của	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	nmod:poss	_	_
+4	bị	bị	AUX	AUX	_	5	aux:pass	_	_
+5	trộm	trộm	VERB	V	_	0	root	_	_
+6	mất	mất	VERB	V	_	5	xcomp	_	_
+7	rồi	rồi	ADV	Adv	_	5	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-04
+# text = Cô ta có cá tính mạnh.
+1	Cô ta	cô ta	NOUN	N	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	cá tính	cá tính	NOUN	N	_	2	obj	_	_
+4	mạnh	mạnh	ADJ	Adj	_	3	amod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = descriptions-05
+# text = Hoa hồng này đẹp quá.
+1	Hoa	hoa	PROPN	NNP	_	2	clf:det	_	_
+2	hồng	hồng	NOUN	N	_	4	nsubj	_	_
+3	này	này	PRON	Pro	_	2	det:pmod	_	_
+4	đẹp	đẹp	ADJ	Adj	_	0	root	_	_
+5	quá	quá	ADV	Adv	_	4	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-06
+# text = Anh ấy đang đọc một quyển sách.
+1	Anh	anh	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đang	đang	ADV	Adv	_	4	advmod	_	_
+4	đọc	đọc	VERB	V	_	0	root	_	_
+5	một	một	NUM	Num	_	6	nummod	_	_
+6	quyển sách	quyển sách	NOUN	N	_	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-07
+# text = Rồng là một loài sinh vật tưởng tượng.
+1	Rồng	rồng	NOUN	N	_	4	nsubj	_	_
+2	là	là	AUX	V	_	4	cop	_	_
+3	một	một	NUM	Num	_	4	nummod	_	_
+4	loài sinh	loài sinh	NOUN	N	_	0	root	_	_
+5	vật tưởng tượng	vật tưởng tượng	NOUN	N	_	4	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-08
+# text = Có lẽ là trời sắp mưa.
+1	Có lẽ	có lẽ	ADV	Adv	_	3	advmod	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	trời	trời	NOUN	N	_	0	root	_	_
+4	sắp	sắp	ADV	Adv	_	5	advmod	_	_
+5	mưa	mưa	NOUN	N	_	3	amod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-10
+# text = Chỗ này có không khí rất bí ẩn
+1	Chỗ	chỗ	NOUN	N	_	3	nsubj	_	_
+2	này	này	PRON	Pro	_	1	det:pmod	_	_
+3	có	có	VERB	V	_	0	root	_	_
+4	không khí	không khí	NOUN	N	_	3	obj	_	_
+5	rất	rất	ADV	Adv	_	6	advmod	_	_
+6	bí ẩn	bí ẩn	ADJ	Adj	_	4	amod	_	SpacesAfter=\n
+
+# item = descriptions-11
+# text = Nhiệt độ đột nhiên giảm.
+1	Nhiệt độ	nhiệt độ	NOUN	N	_	4	nsubj	_	_
+2	đột	đột	VERB	V	_	1	compound:vmod	_	_
+3	nhiên	nhiên	ADJ	Adj	_	4	advmod:adj	_	_
+4	giảm	giảm	VERB	V	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-12
+# text = Tom đang uống nước ép táo.
+1	Tom	tom	PROPN	NNP	_	3	nsubj	_	_
+2	đang	đang	ADV	Adv	_	3	advmod	_	_
+3	uống	uống	VERB	V	_	0	root	_	_
+4	nước	nước	NOUN	N	_	3	obj	_	_
+5	ép táo	ép táo	VERB	V	_	4	compound:vmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-13
+# text = Anh ấy đã làm xong bài tập về nhà.
+1	Anh	anh	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	làm	làm	VERB	V	_	0	root	_	_
+5	xong	xong	ADV	Adv	_	4	advmod	_	_
+6	bài	bài	NOUN	N	_	4	obj	_	_
+7	tập	tập	VERB	V	_	6	compound:vmod	_	_
+8	về	về	VERB	V	_	4	xcomp	_	_
+9	nhà	nhà	NOUN	N	_	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = descriptions-14
+# text = Mary là một cô gái rất xinh xắn.
+1	Mary	mary	NOUN	N	_	5	nsubj	_	_
+2	là	là	AUX	V	_	5	cop	_	_
+3	một	một	NUM	Num	_	5	nummod	_	_
+4	cô	cô	NOUN	Nc	_	3	clf	_	_
+5	gái	gái	NOUN	N	_	0	root	_	_
+6	rất	rất	ADV	Adv	_	7	advmod	_	_
+7	xinh	xinh	ADJ	Adj	_	5	amod	_	_
+8	xắn	xắn	VERB	V	_	7	compound:atov	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = descriptions-15
+# text = Cô ấy có mắt xanh.
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	có	có	VERB	V	_	0	root	_	_
+4	mắt	mắt	NOUN	N	_	3	obj	_	_
+5	xanh	xanh	ADJ	Adj	_	4	amod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-16
+# text = Anh ấy nói với tôi là cô ấy bị ốm.
+1	Anh	anh	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	nói	nói	VERB	V	_	0	root	_	_
+4	với	với	ADP	Pre	_	5	case	_	_
+5	tôi	tôi	PRON	Pro	_	3	obl:with	_	_
+6	là	là	SCONJ	SC	_	10	cop	_	_
+7	cô	cô	NOUN	N	_	10	nsubj	_	_
+8	ấy	ấy	PRON	Pro	_	7	det:pmod	_	_
+9	bị	bị	AUX	AUX	_	10	aux:pass	_	_
+10	ốm	ốm	VERB	V	_	3	ccomp	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = descriptions-17
+# text = Con chó sủa.
+1	Con	con	NOUN	N	_	0	root	_	_
+2	chó	chó	VERB	V	_	1	compound:vmod	_	_
+3	sủa	sủa	VERB	V	_	2	compound	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = locations-01
+# text = Tôi sống ở đây.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	sống	sống	VERB	V	_	0	root	_	_
+3	ở	ở	ADP	Pre	_	4	case	_	_
+4	đây	đây	PRON	Pro	_	2	obl	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = locations-02
+# text = Tôi sẽ xuống ở chặng đỗ tới.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	sẽ	sẽ	ADV	Adv	_	3	advmod	_	_
+3	xuống	xuống	VERB	V	_	0	root	_	_
+4	ở	ở	ADP	Pre	_	5	case	_	_
+5	chặng	chặng	NOUN	N	_	3	obl	_	_
+6	đỗ	đỗ	NOUN	N	_	5	nmod	_	_
+7	tới	tới	VERB	V	_	6	acl:subj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-03
+# text = Một người lạ đã nói chuyện với tôi trên xe buýt.
+1	Một	một	NUM	Num	_	2	nummod	_	_
+2	người	người	NOUN	N	_	5	nsubj	_	_
+3	lạ	lạ	ADJ	Adj	_	2	amod	_	_
+4	đã	đã	ADV	Adv	_	5	advmod	_	_
+5	nói	nói	VERB	V	_	0	root	_	_
+6	chuyện	chuyện	NOUN	N	_	5	obj	_	_
+7	với	với	ADP	Pre	_	8	case	_	_
+8	tôi	tôi	PRON	Pro	_	6	obl:with	_	_
+9	trên	trên	ADP	Pre	_	10	case	_	_
+10	xe buýt	xe buýt	NOUN	N	_	6	obl	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-04
+# text = Chúng ta đi taxi để có thể đến đó kịp lúc
+1	Chúng ta	chúng ta	PRON	Pro	_	2	nsubj	_	_
+2	đi	đi	VERB	V	_	0	root	_	_
+3	taxi	taxi	NOUN	N	_	2	obj	_	_
+4	để	để	ADP	Pre	_	6	mark:pcomp	_	_
+5	có thể	có thể	AUX	AUX	_	6	aux	_	_
+6	đến	đến	VERB	V	_	2	advcl:objective	_	_
+7	đó	đó	PRON	Pro	_	6	obj	_	_
+8	kịp	kịp	ADJ	Adj	_	9	advmod	_	_
+9	lúc	lúc	NOUN	N	_	2	obl:tmod	_	SpacesAfter=\n
+
+# item = locations-05
+# text = Bạn sống ở đâu?
+1	Bạn sống	bạn sống	NOUN	N	_	0	root	_	_
+2	ở	ở	ADP	Pre	_	3	case	_	_
+3	đâu	đâu	PRON	Pro	_	1	obl	_	SpaceAfter=No
+4	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = locations-06
+# text = Xe lửa sẽ di chuyển ở vận tốc 50 dặm một giờ.
+1	Xe lửa	xe lửa	NOUN	N	_	3	nsubj	_	_
+2	sẽ	sẽ	ADV	Adv	_	3	advmod	_	_
+3	di chuyển	di chuyển	VERB	V	_	0	root	_	_
+4	ở	ở	ADP	Pre	_	5	case	_	_
+5	vận tốc	vận tốc	NOUN	N	_	3	obl	_	_
+6	50	50	NUM	Num	_	5	nummod	_	_
+7	dặm	dặm	NOUN	Nu	_	5	nmod	_	_
+8	một	một	NUM	Num	_	9	nummod	_	_
+9	giờ	giờ	NOUN	N	_	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-07
+# text = Tôi cũng ở đây.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	cũng	cũng	ADV	Adv	_	3	advmod	_	_
+3	ở	ở	VERB	V	_	0	root	_	_
+4	đây	đây	PRON	Pro	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-10
+# text = Về lý thuyết, không có gì khác nhau giữa lý thuyết và thực tiễn. Những trên thực tế lại có sự khác biệt.
+1	Về	về	ADP	Pre	_	2	case	_	_
+2	lý thuyết	lý thuyết	NOUN	N	_	5	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	không	không	ADV	Adv	_	5	advmod:neg	_	_
+5	có	có	VERB	V	_	0	root	_	_
+6	gì	gì	PRON	Pro	_	5	obj	_	_
+7	khác	khác	ADJ	Adj	_	8	amod	_	_
+8	nhau	nhau	NOUN	N	_	5	obj	_	_
+9	giữa lý	giữa lý	VERB	V	_	8	acl:subj	_	_
+10	thuyết	thuyết	NOUN	N	_	9	obj	_	_
+11	và	và	CCONJ	CC	_	12	cc	_	_
+12	thực tiễn	thực tiễn	VERB	V	_	10	conj	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	5	punct	_	_
+14	Những	những	DET	Det	_	16	det	_	_
+15	trên	trên	ADP	Pre	_	16	case	_	_
+16	thực tế	thực tế	NOUN	N	_	18	obl	_	_
+17	lại	lại	ADV	Adv	_	18	advmod	_	_
+18	có	có	VERB	V	_	5	parataxis	_	_
+19	sự	sự	NOUN	N	_	18	obj	_	_
+20	khác biệt	khác biệt	ADJ	Adj	_	19	amod	_	SpaceAfter=No
+21	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-11
+# text = Tôi sẽ đợi ở đây đến khi nào cô ấy tới.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	sẽ	sẽ	ADV	Adv	_	3	advmod	_	_
+3	đợi	đợi	VERB	V	_	0	root	_	_
+4	ở	ở	ADP	Pre	_	5	case	_	_
+5	đây	đây	PRON	Pro	_	3	obl:comp	_	_
+6	đến	đến	ADP	Pre	_	7	case	_	_
+7	khi	khi	NOUN	N	_	3	obl:tmod	_	_
+8	nào	nào	PRON	Pro	_	7	det:pmod	_	_
+9	cô	cô	NOUN	N	_	11	nsubj	_	_
+10	ấy	ấy	PRON	Pro	_	9	det:pmod	_	_
+11	tới	tới	VERB	V	_	3	ccomp	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-12
+# text = Vào những ngày quang mây, người ta có thể trông thấy núi Phũ Sĩ.
+1	Vào	vào	ADP	Pre	_	3	case	_	_
+2	những	những	DET	Det	_	3	det	_	_
+3	ngày	ngày	NOUN	N	_	8	advcl	_	_
+4	quang mây	quang mây	NOUN	N	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	3	punct	_	_
+6	người ta	người ta	NOUN	N	_	8	nsubj	_	_
+7	có thể	có thể	AUX	AUX	_	8	aux	_	_
+8	trông thấy	trông thấy	VERB	V	_	0	root	_	_
+9	núi	núi	NOUN	N	_	8	obj	_	_
+10	Phũ	Phũ	PROPN	NNP	_	9	nmod	_	_
+11	Sĩ	Sĩ	PROPN	NNP	_	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = locations-13
+# text = Mỗi ngày bạn đều đến chỗ này à?
+1	Mỗi	mỗi	DET	Det	_	2	det	_	_
+2	ngày	ngày	NOUN	N	_	5	obl:tmod	_	_
+3	bạn	bạn	NOUN	N	_	5	nsubj	_	_
+4	đều	đều	ADV	Adv	_	5	advmod	_	_
+5	đến	đến	VERB	V	_	0	root	_	_
+6	chỗ	chỗ	NOUN	N	_	5	obj	_	_
+7	này	này	PRON	Pro	_	6	det:pmod	_	_
+8	à	à	PART	Prt	_	5	discourse	_	SpaceAfter=No
+9	?	?	PUNCT	?	_	5	punct	_	SpacesAfter=\n
+
+# item = locations-14
+# text = Tớ lên nhầm tàu.
+1	Tớ	tớ	VERB	V	_	0	root	_	_
+2	lên	lên	VERB	V	_	1	xcomp	_	_
+3	nhầm	nhầm	VERB	V	_	1	xcomp	_	_
+4	tàu	tàu	NOUN	N	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = locations-15
+# text = Tôi dành 12 tiếng trên tàu
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	dành	dành	VERB	V	_	0	root	_	_
+3	12	12	NUM	Num	_	4	nummod	_	_
+4	tiếng	tiếng	NOUN	N	_	2	obj	_	_
+5	trên	trên	ADP	Pre	_	6	case	_	_
+6	tàu	tàu	NOUN	N	_	4	obl	_	SpacesAfter=\n
+
+# item = locations-16
+# text = Trong túi này có gì vậy?
+1	Trong	trong	ADP	Pre	_	2	case	_	_
+2	túi	túi	NOUN	N	_	4	nsubj	_	_
+3	này	này	PRON	Pro	_	2	det:pmod	_	_
+4	có	có	VERB	V	_	0	root	_	_
+5	gì	gì	PRON	Pro	_	4	obj	_	_
+6	vậy	vậy	PRON	Pro	_	4	discourse	_	SpaceAfter=No
+7	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = locations-17
+# text = Tôi phải bàn giao báo cáo hôm nay.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	phải	phải	AUX	AUX	_	3	aux	_	_
+3	bàn	bàn	VERB	V	_	0	root	_	_
+4	giao	giao	VERB	V	_	3	xcomp	_	_
+5	báo cáo	báo cáo	NOUN	N	_	4	obj	_	_
+6	hôm	hôm	NOUN	N	_	5	obl:tmod	_	_
+7	nay	nay	PRON	Pro	_	6	det:pmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = locations-18
+# text = Tôi có thể đặt bàn tay xuống sàn mà không cong gối
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	có thể	có thể	ADV	Adv	_	3	advmod	_	_
+3	đặt	đặt	VERB	V	_	0	root	_	_
+4	bàn	bàn	VERB	V	_	3	xcomp	_	_
+5	tay	tay	NOUN	N	_	4	obj	_	_
+6	xuống	xuống	VERB	V	_	4	xcomp	_	_
+7	sàn	sàn	NOUN	N	_	6	obj	_	_
+8	mà	mà	SCONJ	SC	_	10	mark	_	_
+9	không	không	ADV	Adv	_	10	advmod:neg	_	_
+10	cong	cong	VERB	V	_	3	conj	_	_
+11	gối	gối	VERB	V	_	3	xcomp	_	SpacesAfter=\n
+
+# item = relationships-01
+# text = Bố tôi thích quần vợt.
+1	Bố	bố	NOUN	N	_	3	nsubj	_	_
+2	tôi	tôi	PRON	Pro	_	1	det:pmod	_	_
+3	thích	thích	VERB	V	_	0	root	_	_
+4	quần vợt	quần vợt	NOUN	N	_	3	xcomp	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-02
+# text = Cha họ là một tài xế taxi.
+1	Cha	cha	NOUN	N	_	5	nsubj	_	_
+2	họ	họ	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	5	cop	_	_
+4	một	một	NUM	Num	_	5	nummod	_	_
+5	tài xế	tài xế	NOUN	N	_	0	root	_	_
+6	taxi	taxi	NOUN	N	_	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = relationships-04
+# text = Tôi có chồng và hai đứa con.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	chồng	chồng	NOUN	N	_	2	obj	_	_
+4	và	và	CCONJ	CC	_	7	cc	_	_
+5	hai	hai	NUM	Num	_	7	nummod	_	_
+6	đứa	đứa	NOUN	Nc	_	7	clf	_	_
+7	con	con	NOUN	N	_	3	conj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-05
+# text = Cha của tôi già đi.
+1	Cha	cha	NOUN	N	_	4	nsubj	_	_
+2	của	của	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	nmod:poss	_	_
+4	già	già	ADJ	Adj	_	0	root	_	_
+5	đi	đi	VERB	V	_	4	compound:atov	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = relationships-06
+# text = Con là con gái của mẹ.
+1	Con	con	NOUN	N	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	con	con	NOUN	N	_	0	root	_	_
+4	gái	gái	NOUN	N	_	3	compound	_	_
+5	của	của	ADP	Pre	_	6	case	_	_
+6	mẹ	mẹ	NOUN	N	_	3	nmod:poss	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-07
+# text = Bạn đã cho bố mẹ bạn xem cái đó chưa?
+1	Bạn	bạn	NOUN	N	_	3	nsubj	_	_
+2	đã	đã	ADV	Adv	_	3	advmod	_	_
+3	cho	cho	VERB	V	_	0	root	_	_
+4	bố mẹ	bố mẹ	NOUN	N	_	3	obj	_	_
+5	bạn	bạn	NOUN	N	_	4	nmod	_	_
+6	xem	xem	VERB	V	_	3	xcomp	_	_
+7	cái	cái	NOUN	N	_	6	obj	_	_
+8	đó	đó	PRON	Pro	_	7	det:pmod	_	_
+9	chưa	chưa	ADV	Adv	_	6	advmod	_	SpaceAfter=No
+10	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-08
+# text = Anh ấy yêu cô ấy.
+1	Anh	anh	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	yêu	yêu	VERB	V	_	0	root	_	_
+4	cô	cô	NOUN	N	_	3	obj	_	_
+5	ấy	ấy	PRON	Pro	_	4	det:pmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-09
+# text = Cô ấy mất tiền, gia đình và bạn bè của mình.
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	mất	mất	VERB	V	_	0	root	_	_
+4	tiền	tiền	NOUN	N	_	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	6	punct	_	_
+6	gia đình	gia đình	NOUN	N	_	4	conj	_	_
+7	và	và	CCONJ	CC	_	8	cc	_	_
+8	bạn bè	bạn bè	NOUN	N	_	4	conj	_	_
+9	của	của	ADP	Pre	_	10	case	_	_
+10	mình	mình	PRON	Pro	_	4	nmod:poss	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-10
+# text = Mùa đông nào gia đình tôi cũng đi trượt tuyết.
+1	Mùa	mùa	NOUN	N	_	7	obl:tmod	_	_
+2	đông	đông	ADJ	Adj	_	1	amod	_	_
+3	nào	nào	PRON	Pro	_	1	det:pmod	_	_
+4	gia đình	gia đình	NOUN	N	_	7	nsubj	_	_
+5	tôi	tôi	PRON	Pro	_	4	det:pmod	_	_
+6	cũng	cũng	ADV	Adv	_	7	advmod	_	_
+7	đi	đi	VERB	V	_	0	root	_	_
+8	trượt tuyết	trượt tuyết	VERB	V	_	7	xcomp	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = relationships-11
+# text = Tôi yêu vợ tôi.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	yêu	yêu	VERB	V	_	0	root	_	_
+3	vợ	vợ	NOUN	N	_	2	obj	_	_
+4	tôi	tôi	PRON	Pro	_	3	det:pmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-12
+# text = Mary nhìn giống mẹ cô ấy.
+1	Mary	mary	NOUN	N	_	2	nsubj	_	_
+2	nhìn	nhìn	VERB	V	_	0	root	_	_
+3	giống	giống	ADJ	Adj	_	2	xcomp	_	_
+4	mẹ	mẹ	NOUN	N	_	2	obj	_	_
+5	cô	cô	NOUN	N	_	4	nmod	_	_
+6	ấy	ấy	PRON	Pro	_	5	det:pmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-13
+# text = Cô ấy cưới một anh người Mỹ.
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	cưới	cưới	VERB	V	_	0	root	_	_
+4	một	một	NUM	Num	_	6	nummod	_	_
+5	anh	anh	NOUN	Nc	_	4	clf	_	_
+6	người	người	NOUN	N	_	3	obj	_	_
+7	Mỹ	Mỹ	PROPN	NNP	_	6	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = relationships-14
+# text = Nhà bạn có mấy người?
+1	Nhà bạn	nhà bạn	NOUN	N	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	mấy	mấy	DET	Det	_	4	det	_	_
+4	người	người	NOUN	N	_	2	obj	_	SpaceAfter=No
+5	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-15
+# text = Anh ấy là bạn của tôi.
+1	Anh	anh	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	4	cop	_	_
+4	bạn	bạn	NOUN	N	_	0	root	_	_
+5	của	của	ADP	Pre	_	6	case	_	_
+6	tôi	tôi	PRON	Pro	_	4	nmod:poss	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = relationships-16
+# text = Em yêu anh!
+1	Em	em	NOUN	N	_	2	nsubj	_	_
+2	yêu anh	yêu anh	VERB	V	_	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	!	_	2	punct	_	SpacesAfter=\n
+
+# item = relationships-17
+# text = Con trai ông ấy muốn trở thành luật sư.
+1	Con trai	con trai	NOUN	N	_	4	nsubj	_	_
+2	ông	ông	NOUN	N	_	1	nmod	_	_
+3	ấy	ấy	PRON	Pro	_	2	det:pmod	_	_
+4	muốn	muốn	AUX	AUX	_	0	root	_	_
+5	trở	trở	VERB	V	_	4	xcomp	_	_
+6	thành	thành	VERB	V	_	5	compound:svc	_	_
+7	luật sư	luật sư	NOUN	N	_	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-01
+# text = Cô ấy thông minh lắm phải không?
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	thông minh	thông minh	VERB	V	_	0	root	_	_
+4	lắm	lắm	ADV	Adv	_	5	advmod	_	_
+5	phải	phải	ADJ	Adj	_	3	xcomp	_	_
+6	không	không	ADV	Adv	_	5	advmod:neg	_	SpaceAfter=No
+7	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-02
+# text = Ngươi biết ai phát minh điện tín không?
+1	Ngươi biết	ngươi biết	NOUN	N	_	0	root	_	_
+2	ai	ai	PRON	Pro	_	3	nsubj	_	_
+3	phát	phát	VERB	V	_	1	ccomp	_	_
+4	minh	minh	NOUN	N	_	3	obj	_	_
+5	điện	điện	NOUN	N	_	4	nmod	_	_
+6	tín	tín	NOUN	N	_	5	amod	_	_
+7	không	không	ADV	Adv	_	3	advmod:neg	_	SpaceAfter=No
+8	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = questions-03
+# text = Bạn có chơi bóng đá không?
+1	Bạn	bạn	NOUN	N	_	2	nsubj	_	_
+2	có	có	ADV	Adv	_	0	root	_	_
+3	chơi	chơi	VERB	V	_	2	xcomp	_	_
+4	bóng	bóng	NOUN	N	_	3	obj	_	_
+5	đá	đá	NOUN	N	_	4	compound	_	_
+6	không	không	ADV	Adv	_	2	advmod:neg	_	SpaceAfter=No
+7	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-04
+# text = Ông tên là gì?
+1	Ông	ông	NOUN	Nc	_	2	clf:det	_	_
+2	tên	tên	NOUN	N	_	4	nsubj	_	_
+3	là	là	AUX	V	_	4	cop	_	_
+4	gì	gì	PRON	Pro	_	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-05
+# text = Ông cho tôi xem ông đã mua gì.
+1	Ông	ông	NOUN	N	_	2	nsubj	_	_
+2	cho	cho	VERB	V	_	0	root	_	_
+3	tôi	tôi	PRON	Pro	_	2	obj	_	_
+4	xem	xem	VERB	V	_	2	xcomp	_	_
+5	ông	ông	NOUN	N	_	7	nsubj	_	_
+6	đã	đã	ADV	Adv	_	7	advmod	_	_
+7	mua	mua	VERB	V	_	4	ccomp	_	_
+8	gì	gì	PRON	Pro	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-06
+# text = Bạn đã từng thấy gấu koala bao giờ chưa?
+1	Bạn	bạn	NOUN	N	_	4	nsubj	_	_
+2	đã	đã	ADV	Adv	_	4	advmod	_	_
+3	từng	từng	ADV	Adv	_	4	advmod	_	_
+4	thấy	thấy	VERB	V	_	0	root	_	_
+5	gấu	gấu	NOUN	N	_	4	obj	_	_
+6	koala	koala	VERB	Pro	_	5	nmod	_	_
+7	bao giờ	bao giờ	PRON	Pro	_	6	det:pmod	_	_
+8	chưa	chưa	ADV	Adv	_	4	advmod	_	SpaceAfter=No
+9	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-07
+# text = Bạn vừa nói gì?
+1	Bạn vừa	bạn vừa	NOUN	N	_	2	nsubj	_	_
+2	nói	nói	VERB	V	_	0	root	_	_
+3	gì	gì	PRON	Pro	_	2	obj	_	SpaceAfter=No
+4	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-08
+# text = Tôi lên xe buýt số mấy để tới Waikiki?
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	lên	lên	VERB	V	_	0	root	_	_
+3	xe	xe	NOUN	N	_	2	obj	_	_
+4	buýt số	buýt số	NOUN	N	_	3	nmod	_	_
+5	mấy	mấy	DET	N	_	3	det	_	_
+6	để	để	ADP	Pre	_	7	mark:pcomp	_	_
+7	tới Waikiki	tới waikiki	PROPN	NNP	_	2	advcl:objective	_	SpaceAfter=No
+8	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = questions-09
+# text = Họ là anh em đúng không?
+1	Họ	họ	PRON	Pro	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	anh em	anh em	NOUN	N	_	0	root	_	_
+4	đúng	đúng	ADJ	Adj	_	3	amod	_	_
+5	không	không	ADV	Adv	_	4	advmod:neg	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-10
+# text = Đó là máu à?
+1	Đó	đó	PRON	Pro	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	máu	máu	NOUN	N	_	0	root	_	_
+4	à	à	PART	Prt	_	3	discourse	_	SpaceAfter=No
+5	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-11
+# text = Bạn có thích hát không?
+1	Bạn	bạn	NOUN	N	_	3	nsubj	_	_
+2	có	có	ADV	Adv	_	3	advmod	_	_
+3	thích	thích	VERB	V	_	0	root	_	_
+4	hát	hát	ADJ	Adj	_	3	xcomp	_	_
+5	không	không	ADV	Adv	_	3	advmod	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-12
+# text = Bạn nghĩ tôi đang làm gì?
+1	Bạn nghĩ	bạn nghĩ	NOUN	N	_	4	nsubj	_	_
+2	tôi	tôi	PRON	Pro	_	1	det:pmod	_	_
+3	đang	đang	ADV	Adv	_	4	advmod	_	_
+4	làm	làm	VERB	V	_	0	root	_	_
+5	gì	gì	PRON	Pro	_	4	obj	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = questions-13
+# text = Bạn muốn gì?
+1	Bạn muốn	bạn muốn	NOUN	N	_	0	root	_	_
+2	gì	gì	PRON	Pro	_	1	det:pmod	_	SpaceAfter=No
+3	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = questions-14
+# text = Sang năm bạn bao nhiêu tuổi?
+1	Sang	sang	VERB	V	_	0	root	_	_
+2	năm	năm	NOUN	N	_	3	nummod	_	_
+3	bạn	bạn	NOUN	N	_	1	obj	_	_
+4	bao	bao	NOUN	N	_	3	amod	_	_
+5	nhiêu tuổi	nhiêu tuổi	ADJ	Adj	_	1	ccomp	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = questions-15
+# text = Ông có hiểu không?
+1	Ông	ông	NOUN	N	_	3	nsubj	_	_
+2	có	có	ADV	Adv	_	3	advmod	_	_
+3	hiểu	hiểu	VERB	V	_	0	root	_	_
+4	không	không	ADV	Adv	_	3	advmod:neg	_	SpaceAfter=No
+5	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = questions-17
+# text = Cái khăn mùi soa này bao nhiêu tiền?
+1	Cái khăn	cái khăn	NOUN	N	_	4	nsubj	_	_
+2	mùi soa	mùi soa	ADJ	N	_	1	compound	_	_
+3	này	này	PRON	Pro	_	1	det:pmod	_	_
+4	bao	bao	VERB	V	_	0	root	_	_
+5	nhiêu	nhiêu	ADJ	Adj	_	4	xcomp	_	_
+6	tiền	tiền	NOUN	N	_	4	obj	_	SpaceAfter=No
+7	?	?	PUNCT	?	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-01
+# text = Đừng có quên tiền.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	quên	quên	NOUN	N	_	2	obj	_	_
+4	tiền	tiền	NOUN	N	_	3	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-03
+# text = Xin đừng nói nhanh như vậy.
+1	Xin	xin	VERB	V	_	0	root	_	_
+2	đừng	đừng	ADV	Adv	_	3	advmod	_	_
+3	nói	nói	VERB	V	_	1	xcomp	_	_
+4	nhanh	nhanh	ADJ	Adj	_	3	xcomp	_	_
+5	như	như	SCONJ	SC	_	6	case	_	_
+6	vậy	vậy	PRON	Pro	_	3	obl	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = negations-04
+# text = Bạn không biết tôi là ai
+1	Bạn	bạn	NOUN	N	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	biết	biết	VERB	V	_	0	root	_	_
+4	tôi	tôi	PRON	Pro	_	6	nsubj	_	_
+5	là	là	AUX	V	_	6	cop	_	_
+6	ai	ai	PRON	Pro	_	3	ccomp	_	SpacesAfter=\n
+
+# item = negations-05
+# text = Bạn không cần phải ăn nó.
+1	Bạn	bạn	NOUN	N	_	5	nsubj	_	_
+2	không	không	ADV	Adv	_	5	advmod:neg	_	_
+3	cần	cần	AUX	AUX	_	5	aux	_	_
+4	phải	phải	AUX	AUX	_	5	aux	_	_
+5	ăn	ăn	VERB	V	_	0	root	_	_
+6	nó	nó	PRON	Pro	_	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = negations-06
+# text = Tôi không hiểu ý của bạn là gì.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	hiểu ý	hiểu ý	VERB	V	_	0	root	_	_
+4	của	của	ADP	Pre	_	5	case	_	_
+5	bạn	bạn	NOUN	N	_	7	nmod:poss	_	_
+6	là	là	AUX	V	_	7	cop	_	_
+7	gì	gì	PRON	Pro	_	3	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-07
+# text = Điều đó không vấn đề.
+1	Điều	điều	NOUN	N	_	4	nsubj	_	_
+2	đó	đó	PRON	Pro	_	1	det:pmod	_	_
+3	không	không	ADV	Adv	_	4	advmod:neg	_	_
+4	vấn đề	vấn đề	ADJ	Adj	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-08
+# text = Tôi không tin là có ma.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	tin	tin	VERB	V	_	0	root	_	_
+4	là	là	SCONJ	SC	_	5	mark	_	_
+5	có	có	VERB	V	_	3	xcomp	_	_
+6	ma	ma	NOUN	N	_	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = negations-09
+# text = Đừng lo.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	lo	lo	VERB	V	_	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-10
+# text = điều đó không quan trọng
+1	điều	điều	NOUN	N	_	4	nsubj	_	_
+2	đó	đó	PRON	Pro	_	1	det:pmod	_	_
+3	không	không	ADV	Adv	_	4	advmod:neg	_	_
+4	quan trọng	quan trọng	ADJ	Adj	_	0	root	_	SpacesAfter=\n
+
+# item = negations-11
+# text = Anh ấy đã không thể mở chiếc hộp đó.
+1	Anh	anh	NOUN	N	_	5	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đã	đã	ADV	Adv	_	5	advmod	_	_
+4	không thể	không thể	ADV	Adv	_	5	advmod:neg	_	_
+5	mở	mở	VERB	V	_	0	root	_	_
+6	chiếc	chiếc	NOUN	Nc	_	7	clf:det	_	_
+7	hộp	hộp	NOUN	N	_	5	obj	_	_
+8	đó	đó	PRON	Pro	_	7	det:pmod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = negations-12
+# text = Đừng lo lắng về quá khứ.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	lo lắng	lo lắng	VERB	V	_	0	root	_	_
+3	về	về	ADP	Pre	_	2	xcomp	_	_
+4	quá khứ	quá khứ	NOUN	N	_	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-13
+# text = Đừng có tin bất kỳ ai ở đây hết.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	tin	tin	NOUN	N	_	2	obj	_	_
+4	bất kỳ	bất kỳ	ADJ	Adj	_	3	amod	_	_
+5	ai	ai	PRON	Pro	_	6	nsubj	_	_
+6	ở	ở	VERB	V	_	3	acl	_	_
+7	đây	đây	PRON	Pro	_	6	obj	_	_
+8	hết	hết	PART	Prt	_	6	discourse	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-14
+# text = Tôi không còn yêu anh ấy nữa.
+1	Tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+2	không	không	ADV	Adv	_	4	advmod:neg	_	_
+3	còn	còn	ADV	Adv	_	4	advmod	_	_
+4	yêu	yêu	VERB	V	_	0	root	_	_
+5	anh	anh	NOUN	N	_	4	obj	_	_
+6	ấy	ấy	PRON	Pro	_	5	det:pmod	_	_
+7	nữa	nữa	ADV	Adv	_	4	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-15
+# text = Cái đó không có ý nghĩa gì hết mà!
+1	Cái	cái	NOUN	N	_	4	nsubj	_	_
+2	đó	đó	PRON	Pro	_	1	det:pmod	_	_
+3	không	không	ADV	Adv	_	4	advmod:neg	_	_
+4	có	có	VERB	V	_	0	root	_	_
+5	ý nghĩa	ý nghĩa	NOUN	N	_	4	obj	_	_
+6	gì	gì	PRON	Pro	_	5	det:pmod	_	_
+7	hết	hết	PART	Prt	_	4	discourse	_	_
+8	mà	mà	PART	Prt	_	4	discourse	_	SpaceAfter=No
+9	!	!	PUNCT	!	_	4	punct	_	SpacesAfter=\n
+
+# item = negations-16
+# text = Đừng sợ!
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	sợ	sợ	VERB	V	_	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	!	_	2	punct	_	SpacesAfter=\n
+
+# item = negations-17
+# text = Súng không giết người. Người giết người.
+1	Súng	súng	NOUN	NNP	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	giết	giết	VERB	V	_	0	root	_	_
+4	người	người	NOUN	N	_	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	3	punct	_	_
+6	Người	Người	PROPN	NNP	_	7	nsubj	_	_
+7	giết	giết	VERB	V	_	3	conj	_	_
+8	người	người	NOUN	N	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = instructions-01
+# text = Đừng làm thế!
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	làm	làm	VERB	V	_	0	root	_	_
+3	thế	thế	PART	Prt	_	2	discourse	_	SpaceAfter=No
+4	!	!	PUNCT	!	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-02
+# text = Mở miệng ra!
+1	Mở	mở	VERB	V	_	0	root	_	_
+2	miệng	miệng	NOUN	N	_	1	obj	_	_
+3	ra	ra	PART	Prt	_	1	discourse	_	SpaceAfter=No
+4	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-03
+# text = Đừng nói dối nữa.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	nói	nói	VERB	V	_	0	root	_	_
+3	dối	dối	ADJ	Adj	_	2	xcomp	_	_
+4	nữa	nữa	ADV	Adv	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-04
+# text = hãy cùng nhau xem xét những điều tồi tệ nhất có thể xảy đến
+1	hãy	hãy	ADV	Adv	_	2	advmod	_	_
+2	cùng	cùng	ADJ	Adj	_	4	advcl	_	_
+3	nhau	nhau	NOUN	N	_	2	obj	_	_
+4	xem	xem	VERB	V	_	0	root	_	_
+5	xét	xét	VERB	V	_	4	xcomp	_	_
+6	những	những	DET	Det	_	7	det	_	_
+7	điều tồi tệ	điều tồi tệ	NOUN	N	_	4	obj	_	_
+8	nhất	nhất	ADV	Adv	_	10	advmod	_	_
+9	có thể	có thể	AUX	AUX	_	10	aux	_	_
+10	xảy	xảy	VERB	V	_	4	ccomp	_	_
+11	đến	đến	ADV	Adv	_	10	compound:dir	_	SpacesAfter=\n
+
+# item = instructions-05
+# text = Đừng cười nó vì đã phạm sai lầm.
+1	Đừng	đừng	ADV	Adv	_	2	advmod	_	_
+2	cười	cười	VERB	V	_	6	advcl	_	_
+3	nó	nó	PRON	Pro	_	6	nsubj	_	_
+4	vì	vì	ADP	Pre	_	6	mark	_	_
+5	đã	đã	ADV	Adv	_	6	advmod	_	_
+6	phạm	phạm	VERB	V	_	0	root	_	_
+7	sai	sai	ADJ	Adj	_	6	xcomp	_	_
+8	lầm	lầm	NOUN	N	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = instructions-06
+# text = Gọi cho tôi vào lúc sáu giờ sáng mai.
+1	Gọi	gọi	VERB	V	_	0	root	_	_
+2	cho	cho	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	obl:iobj	_	_
+4	vào	vào	ADP	Pre	_	5	case	_	_
+5	lúc	lúc	NOUN	N	_	1	obl:tmod	_	_
+6	sáu	sáu	NUM	Num	_	7	nummod	_	_
+7	giờ	giờ	NOUN	N	_	5	nmod	_	_
+8	sáng	sáng	NOUN	N	_	7	nmod	_	_
+9	mai	mai	NOUN	N	_	8	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-07
+# text = Nói cho tôi đi.
+1	Nói	nói	VERB	V	_	0	root	_	_
+2	cho	cho	ADP	Pre	_	3	case	_	_
+3	tôi	tôi	PRON	Pro	_	1	obl:iobj	_	_
+4	đi	đi	VERB	V	_	1	xcomp	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-08
+# text = Cứ cười tiếp đi.
+1	Cứ	cứ	ADV	Adv	_	2	advmod	_	_
+2	cười	cười	VERB	V	_	0	root	_	_
+3	tiếp đi	tiếp đi	VERB	V	_	2	xcomp	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-09
+# text = Rửa tay trước khi ăn.
+1	Rửa	rửa	VERB	V	_	0	root	_	_
+2	tay	tay	NOUN	N	_	1	obj	_	_
+3	trước	trước	ADP	Pre	_	4	case	_	_
+4	khi	khi	NOUN	N	_	1	obl:tmod	_	_
+5	ăn	ăn	VERB	V	_	4	acl:tmod	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-10
+# text = Làm ơn hãy đóng cửa.
+1	Làm	làm	VERB	V	_	0	root	_	_
+2	ơn hãy	ơn hãy	VERB	Adj	_	1	xcomp	_	_
+3	đóng cửa	đóng cửa	VERB	V	_	2	xcomp	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-11
+# text = Làm ơn nhìn mặt tôi khi nói chuyện!
+1	Làm ơn	làm ơn	VERB	V	_	0	root	_	_
+2	nhìn	nhìn	VERB	V	_	1	xcomp	_	_
+3	mặt	mặt	NOUN	N	_	2	obj	_	_
+4	tôi	tôi	PRON	Pro	_	3	det:pmod	_	_
+5	khi	khi	NOUN	N	_	1	obl:tmod	_	_
+6	nói	nói	VERB	V	_	5	acl:tmod	_	_
+7	chuyện	chuyện	NOUN	N	_	6	obj	_	SpaceAfter=No
+8	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-12
+# text = Hãy cho tôi xem cái đó.
+1	Hãy	hãy	ADV	Adv	_	2	advmod	_	_
+2	cho	cho	VERB	V	_	0	root	_	_
+3	tôi	tôi	PRON	Pro	_	2	obj	_	_
+4	xem	xem	VERB	V	_	2	xcomp	_	_
+5	cái	cái	NOUN	Nc	_	4	obj	_	_
+6	đó	đó	PRON	Pro	_	5	det:pmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = instructions-14
+# text = Để tôi một mình.
+1	Để	để	ADP	Pre	_	0	root	_	_
+2	tôi	tôi	PRON	Pro	_	1	obj	_	_
+3	một	một	NUM	Num	_	4	nummod	_	_
+4	mình	mình	PRON	Pro	_	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-15
+# text = Về nhà đi.
+1	Về	về	VERB	V	_	0	root	_	_
+2	nhà	nhà	NOUN	N	_	1	obj	_	_
+3	đi	đi	VERB	V	_	1	xcomp	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-16
+# text = Đừng đi!
+1	Đừng	đừng	VERB	V	_	0	root	_	_
+2	đi	đi	PART	Prt	_	1	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = instructions-17
+# text = Rẽ trái đi.
+1	Rẽ	rẽ	ADV	Adv	_	2	advmod	_	_
+2	trái	trái	ADJ	Adj	_	0	root	_	_
+3	đi	đi	VERB	V	_	2	xcomp:adj	_	SpaceAfter=No
+4	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = time-01
+# text = Chắc mai anh ấy rảnh.
+1	Chắc	chắc	ADJ	Adj	_	5	advcl	_	_
+2	mai	mai	NOUN	N	_	1	obj	_	_
+3	anh	anh	NOUN	N	_	5	nsubj	_	_
+4	ấy	ấy	PRON	Pro	_	3	det:pmod	_	_
+5	rảnh	rảnh	VERB	V	_	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = time-02
+# text = Ngày mai tôi sẽ học ở thư viện.
+1	Ngày mai	ngày mai	NOUN	N	_	4	obl:tmod	_	_
+2	tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+3	sẽ	sẽ	ADV	Adv	_	4	advmod	_	_
+4	học	học	VERB	V	_	0	root	_	_
+5	ở	ở	ADP	Pre	_	6	case	_	_
+6	thư viện	thư viện	NOUN	N	_	4	obl:comp	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-03
+# text = Đến qua tôi mơ thấy giấc mơ vui vẻ.
+1	Đến	đến	ADP	Pre	_	2	case	_	_
+2	qua	qua	ADV	Adv	_	4	obl	_	_
+3	tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+4	mơ	mơ	VERB	V	_	0	root	_	_
+5	thấy	thấy	VERB	V	_	4	xcomp	_	_
+6	giấc mơ	giấc mơ	NOUN	N	_	5	obj	_	_
+7	vui vẻ	vui vẻ	ADJ	Adj	_	6	amod	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-04
+# text = Tạm biệt luôn luôn buồn
+1	Tạm biệt	tạm biệt	ADJ	Adj	_	4	csubj:asubj	_	_
+2	luôn	luôn	ADV	Adv	_	4	advmod	_	_
+3	luôn	luôn	ADV	Adv	_	4	advmod	_	_
+4	buồn	buồn	VERB	V	_	0	root	_	SpacesAfter=\n
+
+# item = time-05
+# text = Gần mười hai giờ rồi.
+1	Gần mười	gần mười	ADJ	Adj	_	0	root	_	_
+2	hai	hai	NUM	Num	_	3	nummod	_	_
+3	giờ	giờ	NOUN	N	_	1	obl:tmod	_	_
+4	rồi	rồi	ADV	Adv	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	1	punct	_	SpacesAfter=\n
+
+# item = time-06
+# text = Mùa đông đang đến.
+1	Mùa	mùa	NOUN	N	_	4	nsubj	_	_
+2	đông	đông	ADV	Adv	_	1	amod	_	_
+3	đang	đang	ADV	Adv	_	4	advmod	_	_
+4	đến	đến	VERB	V	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-08
+# text = Bây giờ bạn có thể về nhà.
+1	Bây giờ	bây giờ	PRON	Pro	_	4	obl:tmod	_	_
+2	bạn	bạn	NOUN	N	_	4	nsubj	_	_
+3	có thể	có thể	AUX	AUX	_	4	aux	_	_
+4	về	về	VERB	V	_	0	root	_	_
+5	nhà	nhà	NOUN	N	_	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-10
+# text = Tuyết rơi từ thứ 2 đến thứ 6
+1	Tuyết	tuyết	PROPN	NNP	_	2	nsubj	_	_
+2	rơi	rơi	VERB	V	_	0	root	_	_
+3	từ	từ	ADP	Pre	_	4	case	_	_
+4	thứ	thứ	NOUN	N	_	2	obl	_	_
+5	2	2	NUM	Num	_	4	nummod	_	_
+6	đến	đến	ADP	Pre	_	7	case	_	_
+7	thứ	thứ	NOUN	N	_	4	obl	_	_
+8	6	6	NUM	Num	_	7	nummod	_	SpacesAfter=\n
+
+# item = time-11
+# text = Sáng nay bạn cho chó ăn chưa?
+1	Sáng	sáng	VERB	N	_	3	obl:tmod	_	_
+2	nay	nay	PRON	Pro	_	1	det:pmod	_	_
+3	bạn	bạn	NOUN	N	_	0	root	_	_
+4	cho	cho	ADP	Pre	_	5	case	_	_
+5	chó	chó	VERB	V	_	3	acl	_	_
+6	ăn	ăn	VERB	V	_	5	xcomp	_	_
+7	chưa	chưa	ADV	Adv	_	5	advmod	_	SpaceAfter=No
+8	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = time-13
+# text = Tôi có quá nhiều thứ trong suy nghĩ của tôi mấy ngày nay
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	quá	quá	ADV	Adv	_	5	advmod	_	_
+4	nhiều	nhiều	ADJ	Adj	_	5	advmod:adj	_	_
+5	thứ	thứ	NOUN	N	_	2	obj	_	_
+6	trong	trong	ADP	Pre	_	7	case	_	_
+7	suy nghĩ	suy nghĩ	NOUN	N	_	5	obl	_	_
+8	của	của	ADP	Pre	_	9	case	_	_
+9	tôi	tôi	PRON	Pro	_	7	nmod:poss	_	_
+10	mấy	mấy	DET	Det	_	11	det	_	_
+11	ngày nay	ngày nay	NOUN	N	_	2	obl:tmod	_	SpacesAfter=\n
+
+# item = time-14
+# text = Cậu luôn có thể dùng từ điển của tôi.
+1	Cậu	cậu	NOUN	N	_	3	nsubj	_	_
+2	luôn	luôn	ADV	Adv	_	3	advmod	_	_
+3	có	có	VERB	V	_	0	root	_	_
+4	thể	thể	AUX	AUX	_	3	aux	_	_
+5	dùng	dùng	VERB	V	_	3	xcomp	_	_
+6	từ	từ	ADP	Pre	_	7	case	_	_
+7	điển	điển	NOUN	N	_	5	obl	_	_
+8	của	của	ADP	Pre	_	9	case	_	_
+9	tôi	tôi	PRON	Pro	_	7	nmod:poss	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = time-15
+# text = Chúc mừng ngày Quốc tế Phụ nữ!
+1	Chúc	chúc	VERB	V	_	0	root	_	_
+2	mừng	mừng	VERB	V	_	1	xcomp	_	_
+3	ngày	ngày	NOUN	N	_	1	obj	_	_
+4	Quốc tế	quốc tế	NOUN	N	_	3	nmod	_	_
+5	Phụ nữ	Phụ nữ	PROPN	NNP	_	4	compound	_	SpaceAfter=No
+6	!	!	PUNCT	!	_	1	punct	_	SpacesAfter=\n
+
+# item = time-16
+# text = Tôi vẫn chưa đọc báo của ngày hôm nay.
+1	Tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+2	vẫn	vẫn	ADV	Adv	_	4	advmod	_	_
+3	chưa	chưa	ADV	Adv	_	4	advmod	_	_
+4	đọc	đọc	VERB	V	_	0	root	_	_
+5	báo	báo	NOUN	N	_	4	obj	_	_
+6	của	của	ADP	Pre	_	7	case	_	_
+7	ngày	ngày	NOUN	N	_	5	nmod:poss	_	_
+8	hôm nay	hôm nay	NOUN	N	_	7	obl:tmod	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-17
+# text = Từ Chủ Nhật đã cứ mưa hoài rồi.
+1	Từ	từ	ADP	Pre	_	2	case	_	_
+2	Chủ	chủ	NOUN	N	_	6	nsubj	_	_
+3	Nhật	Nhật	PROPN	NNP	_	2	nmod	_	_
+4	đã	đã	ADV	Adv	_	6	advmod	_	_
+5	cứ	cứ	ADV	Adv	_	6	advmod	_	_
+6	mưa	mưa	VERB	V	_	0	root	_	_
+7	hoài rồi	hoài rồi	VERB	V	_	6	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = time-18
+# text = Cô ấy đã khóc suốt đêm.
+1	Cô	cô	NOUN	N	_	4	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	khóc	khóc	VERB	V	_	0	root	_	_
+5	suốt	suốt	ADJ	Adj	_	4	xcomp	_	_
+6	đêm	đêm	NOUN	N	_	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = time-19
+# text = Tuần trước tôi mới bắt đầu học tiếng Trung quốc.
+1	Tuần	tuần	NOUN	N	_	5	obl:tmod	_	_
+2	trước	trước	NOUN	N	_	1	nmod	_	_
+3	tôi	tôi	PRON	Pro	_	5	nsubj	_	_
+4	mới	mới	ADV	Adv	_	5	advmod	_	_
+5	bắt đầu	bắt đầu	VERB	V	_	0	root	_	_
+6	học	học	VERB	V	_	5	xcomp	_	_
+7	tiếng	tiếng	NOUN	N	_	6	obj	_	_
+8	Trung quốc	trung quốc	PROPN	NNP	_	7	compound	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-02
+# text = Cái đó là tại vì bạn là con gái.
+1	Cái	cái	NOUN	Nc	_	8	nsubj	_	_
+2	đó	đó	PRON	Pro	_	1	det:pmod	_	_
+3	là	là	AUX	V	_	8	cop	_	_
+4	tại	tại	ADP	Pre	_	6	case	_	_
+5	vì	vì	ADP	Pre	_	8	case	_	_
+6	bạn	bạn	NOUN	N	_	8	nsubj	_	_
+7	là	là	AUX	V	_	8	cop	_	_
+8	con	con	NOUN	N	_	0	root	_	_
+9	gái	gái	NOUN	N	_	8	compound	_	SpaceAfter=No
+10	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = cause-03
+# text = Tôi sẽ đến đó ngay cả trời có mưa.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	sẽ	sẽ	ADV	Adv	_	3	advmod	_	_
+3	đến	đến	VERB	V	_	0	root	_	_
+4	đó	đó	PRON	Pro	_	3	obj	_	_
+5	ngay	ngay	ADV	Adv	_	7	advmod	_	_
+6	cả	cả	PRON	Pro	_	7	det	_	_
+7	trời có	trời có	VERB	V	_	3	advcl	_	_
+8	mưa	mưa	NOUN	N	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = cause-04
+# text = Nếu 2 người đàn ông luôn luôn có ý kiến giống nhau , 1 trong số họ là không cần thiết
+1	Nếu	nếu	SCONJ	SC	_	7	mark	_	_
+2	2	2	NUM	Num	_	4	nummod	_	_
+3	người	người	NOUN	Nc	_	2	clf	_	_
+4	đàn ông	đàn ông	NOUN	N	_	7	nsubj	_	_
+5	luôn	luôn	ADV	Adv	_	7	advmod	_	_
+6	luôn	luôn	ADV	Adv	_	7	advmod	_	_
+7	có	có	VERB	V	_	18	advcl	_	_
+8	ý kiến	ý kiến	NOUN	N	_	7	obj	_	_
+9	giống	giống	VERB	V	_	8	acl:subj	_	_
+10	nhau	nhau	NOUN	N	_	9	obj	_	_
+11	,	,	PUNCT	,	_	18	punct	_	_
+12	1	1	NUM	Num	_	14	nummod	_	_
+13	trong	trong	ADP	Pre	_	14	case	_	_
+14	số	số	NOUN	N	_	18	nsubj	_	_
+15	họ	họ	PRON	Pro	_	14	det:pmod	_	_
+16	là	là	AUX	V	_	18	cop	_	_
+17	không	không	ADV	Adv	_	18	advmod:neg	_	_
+18	cần thiết	cần thiết	ADJ	Adj	_	0	root	_	SpacesAfter=\n
+
+# item = cause-05
+# text = Nếu bạn nghĩ giáo dục là đắt đỏ, cứ chờ xem sự ngu dốt tốn bao nhiêu tiền.
+1	Nếu	nếu	SCONJ	SC	_	6	mark	_	_
+2	bạn	bạn	NOUN	N	_	6	nsubj	_	_
+3	nghĩ	nghĩ	VERB	V	_	2	compound:vmod	_	_
+4	giáo dục	giáo dục	VERB	V	_	3	xcomp	_	_
+5	là	là	AUX	V	_	6	cop	_	_
+6	đắt	đắt	NOUN	N	_	0	root	_	_
+7	đỏ	đỏ	ADJ	Adj	_	6	xcomp	_	SpaceAfter=No
+8	,	,	PUNCT	,	_	10	punct	_	_
+9	cứ	cứ	ADV	Adv	_	10	advmod	_	_
+10	chờ	chờ	VERB	V	_	6	parataxis	_	_
+11	xem	xem	VERB	V	_	10	xcomp	_	_
+12	sự	sự	NOUN	Nc	_	11	obj	_	_
+13	ngu	ngu	VERB	V	_	12	nmod	_	_
+14	dốt	dốt	ADJ	Adj	_	12	amod	_	_
+15	tốn	tốn	VERB	V	_	11	xcomp	_	_
+16	bao	bao	NOUN	Adj	_	17	advmod	_	_
+17	nhiêu tiền	nhiêu tiền	NOUN	N	_	15	obj	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = cause-06
+# text = Tôi không tin con mèo đen đó mang đến điều xui xẻo.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	tin con	tin con	VERB	V	_	0	root	_	_
+4	mèo	mèo	NOUN	N	_	7	nsubj	_	_
+5	đen	đen	ADJ	Adj	_	4	amod	_	_
+6	đó	đó	PRON	Pro	_	4	det:pmod	_	_
+7	mang	mang	VERB	V	_	3	ccomp	_	_
+8	đến	đến	ADP	Pre	_	9	case	_	_
+9	điều	điều	NOUN	N	_	7	obl	_	_
+10	xui xẻo	xui xẻo	ADJ	Adj	_	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = cause-08
+# text = Tôi tư duy, nên tôi tồn tại.
+1	Tôi	tôi	PRON	Pro	_	3	nsubj	_	_
+2	tư	tư	ADJ	Adj	_	3	advmod:adj	_	_
+3	duy	duy	VERB	V	_	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	,	_	7	punct	_	_
+5	nên	nên	SCONJ	SC	_	7	mark	_	_
+6	tôi	tôi	PRON	Pro	_	7	nsubj	_	_
+7	tồn tại	tồn tại	VERB	V	_	3	conj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = cause-09
+# text = Nếu bạn nhìn thấy 1 lỗi , vui lòng hãy sửa nó sau đó
+1	Nếu	nếu	SCONJ	SC	_	3	mark	_	_
+2	bạn	bạn	NOUN	N	_	3	nsubj	_	_
+3	nhìn	nhìn	VERB	V	_	0	root	_	_
+4	thấy	thấy	VERB	V	_	3	compound:svc	_	_
+5	1	1	NUM	Num	_	6	nummod	_	_
+6	lỗi	lỗi	NOUN	N	_	3	obj	_	_
+7	,	,	PUNCT	,	_	8	punct	_	_
+8	vui	vui	VERB	V	_	3	conj	_	_
+9	lòng	lòng	NOUN	N	_	8	obj	_	_
+10	hãy sửa	hãy sửa	VERB	V	_	9	acl:subj	_	_
+11	nó	nó	PRON	Pro	_	10	obj	_	_
+12	sau	sau	ADP	Pre	_	8	obl:tmod	_	_
+13	đó	đó	PRON	Pro	_	12	det:pmod	_	SpacesAfter=\n
+
+# item = cause-10
+# text = "Nếu mệt thì ngủ một chút đi?" "Bây giờ mà ngủ thì sẽ dậy sớm lắm."
+1	"	"	PUNCT	``	_	5	punct	_	SpaceAfter=No
+2	Nếu	nếu	SCONJ	SC	_	3	mark	_	_
+3	mệt	mệt	NOUN	N	_	5	advcl	_	_
+4	thì	thì	SCONJ	SC	_	5	mark	_	_
+5	ngủ	ngủ	VERB	V	_	0	root	_	_
+6	một	một	NUM	Num	_	7	nummod	_	_
+7	chút	chút	NOUN	N	_	5	obj	_	_
+8	đi	đi	VERB	V	_	7	acl:subj	_	SpaceAfter=No
+9	?	?	PUNCT	?	_	5	punct	_	SpaceAfter=No
+10	"	"	PUNCT	``	_	5	punct	_	_
+11	"	"	PUNCT	``	_	5	punct	_	SpaceAfter=No
+12	Bây giờ	bây giờ	NOUN	N	_	17	obl:tmod	_	_
+13	mà	mà	SCONJ	SC	_	14	cc	_	_
+14	ngủ	ngủ	VERB	V	_	5	conj	_	_
+15	thì	thì	SCONJ	SC	_	17	mark	_	_
+16	sẽ	sẽ	ADV	Adv	_	17	advmod	_	_
+17	dậy	dậy	VERB	V	_	5	conj	_	_
+18	sớm	sớm	ADJ	Adj	_	17	xcomp	_	_
+19	lắm	lắm	ADV	Adv	_	17	advmod	_	SpaceAfter=No
+20	."	."	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-11
+# text = Thầy vật lý không để ý đến việc lên lớp của tôi.
+1	Thầy	thầy	NOUN	N	_	4	nsubj	_	_
+2	vật lý	vật lý	NOUN	N	_	1	nmod	_	_
+3	không	không	ADV	Adv	_	4	advmod:neg	_	_
+4	để ý	để ý	VERB	V	_	0	root	_	_
+5	đến	đến	ADP	Pre	_	6	case	_	_
+6	việc	việc	NOUN	N	_	4	obl	_	_
+7	lên	lên	VERB	V	_	6	acl:subj	_	_
+8	lớp	lớp	NOUN	N	_	7	obj	_	_
+9	của	của	ADP	Pre	_	10	case	_	_
+10	tôi	tôi	PRON	Pro	_	8	nmod:poss	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = cause-12
+# text = Nếu tôi không làm bay giờ thì tôi sẽ không bao giờ làm hết.
+1	Nếu	nếu	SCONJ	SC	_	4	mark	_	_
+2	tôi	tôi	PRON	Pro	_	4	nsubj	_	_
+3	không	không	ADV	Adv	_	4	advmod:neg	_	_
+4	làm	làm	VERB	V	_	11	advcl	_	_
+5	bay giờ	bay giờ	PRON	Pro	_	4	obj	_	_
+6	thì	thì	SCONJ	SC	_	11	mark	_	_
+7	tôi	tôi	PRON	Pro	_	11	nsubj	_	_
+8	sẽ	sẽ	ADV	Adv	_	11	advmod	_	_
+9	không	không	ADV	Adv	_	10	advmod:neg	_	_
+10	bao giờ	bao giờ	PRON	Pro	_	11	det:pmod	_	_
+11	làm hết	làm hết	VERB	V	_	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	11	punct	_	SpacesAfter=\n
+
+# item = cause-14
+# text = Bạn nói như thể bạn đã biết mọi thứ.
+1	Bạn nói	bạn nói	VERB	V	_	5	advcl	_	_
+2	như thể	như thể	ADV	Adv	_	5	advmod	_	_
+3	bạn	bạn	NOUN	N	_	5	nsubj	_	_
+4	đã	đã	ADV	Adv	_	5	advmod	_	_
+5	biết	biết	VERB	V	_	0	root	_	_
+6	mọi thứ	mọi thứ	NOUN	N	_	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = cause-15
+# text = Không biết là tôi còn không nữa.
+1	Không	không	ADV	Adv	_	2	advmod:neg	_	_
+2	biết	biết	VERB	V	_	0	root	_	_
+3	là	là	AUX	V	_	2	cop	_	_
+4	tôi	tôi	PRON	Pro	_	7	nsubj	_	_
+5	còn	còn	ADV	Adv	_	7	advmod	_	_
+6	không	không	ADV	Adv	_	7	advmod:neg	_	_
+7	nữa	nữa	ADV	Adv	_	2	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = cause-16
+# text = Nếu nó trông như một quả táo và có vị như một quả táo, nó có lẽ là một quả táo.
+1	Nếu	nếu	SCONJ	SC	_	3	mark	_	_
+2	nó	nó	PRON	Pro	_	3	nsubj	_	_
+3	trông như	trông như	VERB	V	_	16	advcl	_	_
+4	một	một	NUM	Num	_	5	nummod	_	_
+5	quả táo	quả táo	NOUN	N	_	3	obj	_	_
+6	và	và	CCONJ	CC	_	7	cc	_	_
+7	có vị	có vị	VERB	V	_	3	conj	_	_
+8	như	như	SCONJ	SC	_	10	case	_	_
+9	một	một	NUM	Num	_	10	nummod	_	_
+10	quả táo	quả táo	NOUN	N	_	3	obl	_	SpaceAfter=No
+11	,	,	PUNCT	,	_	16	punct	_	_
+12	nó	nó	PRON	Pro	_	16	nsubj	_	_
+13	có lẽ	có lẽ	ADV	Adv	_	16	advmod	_	_
+14	là	là	AUX	V	_	16	cop	_	_
+15	một	một	NUM	Num	_	16	nummod	_	_
+16	quả táo	quả táo	NOUN	N	_	0	root	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	16	punct	_	SpacesAfter=\n
+
+# item = compound-01
+# text = Bạn muốn nói chuyện với ai?
+1	Bạn	bạn	NOUN	N	_	2	nsubj	_	_
+2	muốn	muốn	VERB	V	_	0	root	_	_
+3	nói chuyện	nói chuyện	VERB	V	_	2	xcomp	_	_
+4	với	với	ADP	Pre	_	5	case	_	_
+5	ai	ai	PRON	Pro	_	3	obl:with	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-02
+# text = Cô ấy có hai con mèo. Một con thì trắng và con kia thì đen.
+1	Cô	cô	NOUN	N	_	3	nsubj	_	_
+2	ấy	ấy	PRON	Pro	_	1	det:pmod	_	_
+3	có	có	VERB	V	_	0	root	_	_
+4	hai	hai	NUM	Num	_	5	nummod	_	_
+5	con	con	NOUN	Nc	_	3	obj	_	_
+6	mèo	mèo	NOUN	N	_	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	9	punct	_	_
+8	Một	một	NUM	Num	_	9	nummod	_	_
+9	con	con	NOUN	N	_	3	obj	_	_
+10	thì	thì	SCONJ	SC	_	11	mark	_	_
+11	trắng	trắng	ADJ	Adj	_	9	appos:nmod	_	_
+12	và	và	CCONJ	CC	_	16	cc	_	_
+13	con	con	NOUN	N	_	11	conj	_	_
+14	kia	kia	PRON	Pro	_	13	det:pmod	_	_
+15	thì	thì	SCONJ	SC	_	16	cc	_	_
+16	đen	đen	ADJ	Adj	_	3	conj	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-03
+# text = Nói chung, đàn ông khoẻ hơn phụ nữ.
+1	Nói	nói	VERB	V	_	5	advcl	_	_
+2	chung	chung	ADJ	Adj	_	1	xcomp	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	đàn ông	đàn ông	NOUN	N	_	5	nsubj	_	_
+5	khoẻ	khoẻ	ADJ	Adj	_	0	root	_	_
+6	hơn	hơn	ADV	Adv	_	5	advmod	_	_
+7	phụ nữ	phụ nữ	NOUN	N	_	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-04
+# text = Hôm nay là ngày 18 tháng sáu, và cũng là ngày sinh nhật của Muiriel!
+1	Hôm nay	hôm nay	NOUN	N	_	3	nsubj	_	_
+2	là	là	AUX	V	_	3	cop	_	_
+3	ngày	ngày	NOUN	N	_	0	root	_	_
+4	18	18	NUM	Num	_	5	nummod	_	_
+5	tháng	tháng	NOUN	N	_	3	nmod	_	_
+6	sáu	sáu	NOUN	N	_	5	compound	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	3	punct	_	_
+8	và	và	CCONJ	CC	_	11	cc	_	_
+9	cũng	cũng	ADV	Adv	_	11	advmod	_	_
+10	là	là	AUX	V	_	11	cop	_	_
+11	ngày sinh nhật	ngày sinh nhật	NOUN	N	_	3	conj	_	_
+12	của	của	ADP	Pre	_	13	case	_	_
+13	Muirie	Muirie	PROPN	NNP	_	11	nmod:poss	_	SpaceAfter=No
+14	l	l	PART	Prt	_	13	discourse	_	SpaceAfter=No
+15	!	!	PUNCT	!	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-05
+# text = Người nghèo không phải là người có quá ít mà là người muốn quá nhiều.
+1	Người	người	NOUN	N	_	6	nsubj	_	_
+2	nghèo	nghèo	ADJ	Adj	_	1	amod	_	_
+3	không	không	ADV	Adv	_	6	advmod:neg	_	_
+4	phải	phải	ADJ	Adj	_	3	compound	_	_
+5	là	là	AUX	V	_	6	cop	_	_
+6	người	người	NOUN	N	_	0	root	_	_
+7	có	có	VERB	V	_	6	acl:subj	_	_
+8	quá ít mà	quá ít mà	NOUN	N	_	7	obj	_	_
+9	là	là	AUX	V	_	10	cop	_	_
+10	người	người	NOUN	N	_	6	ccomp	_	_
+11	muốn	muốn	VERB	V	_	10	acl:subj	_	_
+12	quá nhiều	quá nhiều	ADJ	Adj	_	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	.	_	6	punct	_	SpacesAfter=\n
+
+# item = compound-07
+# text = Đêm cũng dài quá ha?
+1	Đêm	đêm	NOUN	N	_	3	nsubj	_	_
+2	cũng	cũng	ADV	Adv	_	3	advmod	_	_
+3	dài	dài	ADJ	Adj	_	0	root	_	_
+4	quá	quá	ADV	Adv	_	3	advmod	_	_
+5	ha	ha	PART	Prt	_	3	discourse	_	SpaceAfter=No
+6	?	?	PUNCT	?	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-08
+# text = So với chiếc xe của anh, xe tôi nhỏ hơn.
+1	So	so	VERB	V	_	9	advcl	_	_
+2	với	với	ADP	Pre	_	4	case	_	_
+3	chiếc	chiếc	NOUN	Nc	_	4	clf:det	_	_
+4	xe	xe	NOUN	N	_	1	obl	_	_
+5	của	của	ADP	Pre	_	6	case	_	_
+6	anh	anh	NOUN	N	_	4	nmod:poss	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	1	punct	_	_
+8	xe tôi	xe tôi	NOUN	N	_	9	nsubj	_	_
+9	nhỏ	nhỏ	ADJ	Adj	_	0	root	_	_
+10	hơn	hơn	ADV	Adv	_	9	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = compound-10
+# text = mặc dù anh ấy đã xin lỗi, tôi vẫn tức giận
+1	mặc	mặc	SCONJ	SC	_	6	advcl	_	_
+2	dù	dù	SCONJ	SC	_	6	mark	_	_
+3	anh	anh	NOUN	N	_	6	nsubj	_	_
+4	ấy	ấy	PRON	Pro	_	3	det:pmod	_	_
+5	đã	đã	ADV	Adv	_	6	advmod	_	_
+6	xin lỗi	xin lỗi	VERB	V	_	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	,	_	10	punct	_	_
+8	tôi	tôi	PRON	Pro	_	10	nsubj	_	_
+9	vẫn	vẫn	ADV	Adv	_	10	advmod	_	_
+10	tức giận	tức giận	VERB	V	_	6	parataxis	_	SpacesAfter=\n
+
+# item = compound-11
+# text = Hồi tôi bằng tuổi cậu, Diêm Vương vẫn còn là một hành tinh.
+1	Hồi	hồi	VERB	V	_	8	advcl	_	_
+2	tôi	tôi	PRON	Pro	_	1	obj	_	_
+3	bằng	bằng	ADP	Pre	_	4	case	_	_
+4	tuổi cậu	tuổi cậu	NOUN	N	_	1	obl	_	SpaceAfter=No
+5	,	,	PUNCT	,	_	1	punct	_	_
+6	Diêm Vương	Diêm vƯơng	PROPN	NNP	_	8	nsubj	_	_
+7	vẫn	vẫn	ADV	Adv	_	11	advmod	_	_
+8	còn	còn	ADV	Adv	_	0	root	_	_
+9	là	là	AUX	V	_	11	cop	_	_
+10	một	một	NUM	Num	_	11	nummod	_	_
+11	hành tinh	hành tinh	NOUN	N	_	8	obj	_	SpaceAfter=No
+12	.	.	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = compound-12
+# text = Họ cưới nhau khi còn trẻ.
+1	Họ	họ	PRON	Pro	_	2	nsubj	_	_
+2	cưới	cưới	VERB	V	_	0	root	_	_
+3	nhau	nhau	NOUN	N	_	2	obj	_	_
+4	khi	khi	NOUN	N	_	2	obl:tmod	_	_
+5	còn	còn	ADV	Adv	_	6	advmod	_	_
+6	trẻ	trẻ	ADJ	Adj	_	4	acl:tmod	_	SpaceAfter=No
+7	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-14
+# text = Trong tất cả các loại hình chính phủ, dân chủ là tệ nhất, trừ mọi chính phủ mà đã tồn tại từ xưa đến giờ.
+1	Trong	trong	ADP	Pre	_	4	case	_	_
+2	tất cả	tất cả	PRON	Pro	_	4	det	_	_
+3	các	các	DET	Det	_	4	det	_	_
+4	loại hình chính	loại hình chính	NOUN	N	_	10	obl	_	_
+5	phủ	phủ	NOUN	N	_	4	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	4	punct	_	_
+7	dân	dân	NOUN	N	_	10	nsubj	_	_
+8	chủ	chủ	NOUN	N	_	7	nmod	_	_
+9	là	là	AUX	V	_	10	cop	_	_
+10	tệ	tệ	NOUN	N	_	0	root	_	_
+11	nhất	nhất	ADV	Adv	_	10	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	,	_	10	punct	_	_
+13	trừ	trừ	ADP	Pre	_	15	case	_	_
+14	mọi	mọi	DET	Det	_	15	det	_	_
+15	chính phủ	chính phủ	NOUN	N	_	18	nsubj	_	_
+16	mà	mà	SCONJ	SC	_	18	cc	_	_
+17	đã	đã	ADV	Adv	_	18	advmod	_	_
+18	tồn tại	tồn tại	VERB	V	_	10	conj	_	_
+19	từ	từ	ADP	Pre	_	20	case	_	_
+20	xưa	xưa	NOUN	N	_	18	obl:tmod	_	_
+21	đến	đến	ADP	Pre	_	22	case	_	_
+22	giờ	giờ	NOUN	N	_	20	obl	_	SpaceAfter=No
+23	.	.	PUNCT	.	_	10	punct	_	SpacesAfter=\n
+
+# item = compound-15
+# text = Bạn ở trong câu lạc bộ nào vậy?
+1	Bạn	bạn	NOUN	N	_	2	nsubj	_	_
+2	ở	ở	VERB	V	_	0	root	_	_
+3	trong	trong	ADP	Pre	_	4	case	_	_
+4	câu	câu	NOUN	N	_	2	obl:comp	_	_
+5	lạc bộ	lạc bộ	NOUN	N	_	4	nmod	_	_
+6	nào	nào	PRON	Pro	_	4	det:pmod	_	_
+7	vậy	vậy	PRON	Pro	_	2	discourse	_	SpaceAfter=No
+8	?	?	PUNCT	?	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-16
+# text = Tôi mở hộp và nhìn vào bên trong.
+1	Tôi	tôi	PRON	Pro	_	2	nsubj	_	_
+2	mở hộp	mở hộp	VERB	V	_	0	root	_	_
+3	và	và	CCONJ	CC	_	4	cc	_	_
+4	nhìn	nhìn	VERB	V	_	2	conj	_	_
+5	vào	vào	ADP	Pre	_	6	case	_	_
+6	bên	bên	NOUN	N	_	4	obl	_	_
+7	trong	trong	NOUN	N	_	6	compound	_	SpaceAfter=No
+8	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = compound-17
+# text = Cuộc đời không dài nhưng rộng!
+1	Cuộc đời	cuộc đời	NOUN	N	_	3	nsubj	_	_
+2	không	không	ADV	Adv	_	3	advmod:neg	_	_
+3	dài	dài	ADJ	Adj	_	0	root	_	_
+4	nhưng	nhưng	SCONJ	SC	_	5	cc	_	_
+5	rộng	rộng	ADJ	Adj	_	3	conj	_	SpaceAfter=No
+6	!	!	PUNCT	!	_	3	punct	_	SpacesAfter=\n
+
+# item = compound-18
+# text = Anh sẽ không bị muộn, có phải không?
+1	Anh	anh	NOUN	N	_	5	nsubj	_	_
+2	sẽ	sẽ	ADV	Adv	_	5	advmod	_	_
+3	không	không	ADV	Adv	_	5	advmod:neg	_	_
+4	bị	bị	AUX	AUX	_	5	aux:pass	_	_
+5	muộn	muộn	VERB	V	_	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	,	_	8	punct	_	_
+7	có	có	ADV	Adv	_	8	advmod	_	_
+8	phải	phải	AUX	AUX	_	5	aux	_	_
+9	không	không	ADV	Adv	_	5	advmod:neg	_	SpaceAfter=No
+10	?	?	PUNCT	?	_	5	punct	_	SpacesAfter=\n
+
+# item = compound-19
+# text = Cho hỏi, bạn có nói tiếng Anh không vậy?
+1	Cho	cho	VERB	V	_	0	root	_	_
+2	hỏi	hỏi	VERB	V	_	1	compound:svc	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	1	punct	_	_
+4	bạn	bạn	NOUN	N	_	5	nsubj	_	_
+5	có	có	ADV	Adv	_	1	ccomp	_	_
+6	nói	nói	VERB	V	_	5	xcomp	_	_
+7	tiếng	tiếng	NOUN	N	_	6	obj	_	_
+8	Anh	Anh	PROPN	NNP	_	7	nmod	_	_
+9	không	không	ADV	Adv	_	10	advmod:neg	_	_
+10	vậy	vậy	PRON	Pro	_	6	discourse	_	SpaceAfter=No
+11	?	?	PUNCT	?	_	1	punct	_	SpacesAfter=\n
+
+# item = complex-01
+# text = Blake cũng đã bị kết án vì cố gắng làm sai lệch tiến trình của vụ án công lý.
+1	Blake	blake	PROPN	NNP	_	5	nsubj:pass	_	_
+2	cũng	cũng	ADV	Adv	_	5	advmod	_	_
+3	đã	đã	ADV	Adv	_	5	advmod	_	_
+4	bị	bị	AUX	AUX	_	5	aux:pass	_	_
+5	kết án	kết án	VERB	V	_	0	root	_	_
+6	vì	vì	ADP	Pre	_	7	case	_	_
+7	cố gắng	cố gắng	NOUN	N	_	5	obl	_	_
+8	làm	làm	VERB	V	_	7	acl:subj	_	_
+9	sai lệch	sai lệch	VERB	V	_	8	xcomp	_	_
+10	tiến trình	tiến trình	NOUN	N	_	9	obj	_	_
+11	của	của	ADP	Pre	_	12	case	_	_
+12	vụ án	vụ án	NOUN	N	_	10	nmod:poss	_	_
+13	công lý	công lý	NOUN	N	_	12	compound	_	SpaceAfter=No
+14	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = complex-02
+# text = Công nghệ cung ứng giải pháp bằng các chuyến đi thực tế ảo. Sinh viên có thể xem các hiện vật bảo tàng, tham quan hồ thủy sinh, hoặc chiêm ngưỡng tác phẩm đẹp trong khi ngồi trong lớp.
+1	Công nghệ	công nghệ	NOUN	N	_	12	nsubj	_	_
+2	cung ứng giải pháp	cung ứng giải pháp	VERB	V	_	1	compound:vmod	_	_
+3	bằng	bằng	ADP	Pre	_	5	case	_	_
+4	các	các	DET	Det	_	5	det	_	_
+5	chuyến	chuyến	NOUN	N	_	12	obl	_	_
+6	đi	đi	VERB	V	_	5	acl:subj	_	_
+7	thực	thực	VERB	V	_	6	xcomp	_	_
+8	tế ảo	tế ảo	NOUN	N	_	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	.	_	12	punct	_	_
+10	Sinh viên	sinh viên	NOUN	N	_	12	nsubj	_	_
+11	có thể	có thể	AUX	AUX	_	12	aux	_	_
+12	xem	xem	VERB	V	_	0	root	_	_
+13	các	các	DET	Det	_	14	det	_	_
+14	hiện	hiện	NOUN	N	_	12	obj	_	_
+15	vật	vật	NOUN	N	_	14	compound	_	_
+16	bảo	bảo	VERB	V	_	14	acl:subj	_	_
+17	tàng	tàng	NOUN	N	_	16	obj	_	SpaceAfter=No
+18	,	,	PUNCT	,	_	19	punct	_	_
+19	tham quan hồ	tham quan hồ	VERB	V	_	16	conj	_	_
+20	thủy sinh	thủy sinh	NOUN	N	_	19	obj	_	SpaceAfter=No
+21	,	,	PUNCT	,	_	23	punct	_	_
+22	hoặc	hoặc	CCONJ	CC	_	23	cc	_	_
+23	chiêm ngưỡng	chiêm ngưỡng	ADJ	Adj	_	12	conj	_	_
+24	tác	tác	NOUN	Nc	_	25	clf:det	_	_
+25	phẩm đẹp	phẩm đẹp	NOUN	N	_	23	obj	_	_
+26	trong	trong	ADP	Pre	_	27	case	_	_
+27	khi	khi	NOUN	N	_	23	obl:tmod	_	_
+28	ngồi	ngồi	VERB	V	_	27	acl:tmod	_	_
+29	trong	trong	ADP	Pre	_	30	case	_	_
+30	lớp	lớp	NOUN	N	_	28	obl	_	SpaceAfter=No
+31	.	.	PUNCT	.	_	12	punct	_	SpacesAfter=\n
+
+# item = complex-03
+# text = Những đặc tính của loài hai chân được tìm thấy trong hóa thạch Australopithecus từ 4,2-3,9 triệu năm trước, mặc dù Sahelanthropus có thể đã đi bằng hai chân từ bảy triệu năm về trước.
+1	Những	những	DET	Det	_	2	det	_	_
+2	đặc tính	đặc tính	NOUN	N	_	8	nsubj:pass	_	_
+3	của	của	ADP	Pre	_	4	case	_	_
+4	loài	loài	NOUN	N	_	2	nmod:poss	_	_
+5	hai	hai	NUM	Num	_	6	nummod	_	_
+6	chân	chân	NOUN	N	_	2	nmod:poss	_	_
+7	được	được	AUX	AUX	_	8	aux:pass	_	_
+8	tìm	tìm	VERB	V	_	0	root	_	_
+9	thấy	thấy	VERB	V	_	8	compound:svc	_	_
+10	trong	trong	ADP	Pre	_	11	case	_	_
+11	hóa	hóa	VERB	V	_	8	advcl	_	_
+12	thạch	thạch	NOUN	N	_	11	compound	_	_
+13	Australopithecus	Australopithecus	PROPN	NNP	_	12	nmod	_	_
+14	từ	từ	ADP	Pre	_	15	case	_	_
+15	4	4	NUM	Num	_	23	nummod	_	SpaceAfter=No
+16	,	,	PUNCT	,	_	15	punct	_	SpaceAfter=No
+17	2	2	NUM	Num	_	23	nummod	_	SpaceAfter=No
+18	-	-	SYM	-	_	15	flat:date	_	SpaceAfter=No
+19	3	3	NUM	Num	_	15	flat:date	_	SpaceAfter=No
+20	,	,	PUNCT	,	_	23	punct	_	SpaceAfter=No
+21	9	9	NUM	Num	_	23	nummod	_	_
+22	triệu	triệu	NUM	Num	_	15	conj	_	_
+23	năm	năm	NUM	Num	_	11	conj	_	_
+24	trước	trước	NOUN	N	_	23	amod	_	SpaceAfter=No
+25	,	,	PUNCT	,	_	8	punct	_	_
+26	mặc	mặc	SCONJ	SC	_	31	cc	_	_
+27	dù	dù	SCONJ	SC	_	31	cc	_	_
+28	Sahelanthropus	Sahelanthropus	PROPN	NNP	_	31	nsubj	_	_
+29	có thể	có thể	AUX	AUX	_	31	aux	_	_
+30	đã	đã	ADV	Adv	_	31	advmod	_	_
+31	đi	đi	VERB	V	_	8	parataxis	_	_
+32	bằng	bằng	ADP	Pre	_	34	case	_	_
+33	hai	hai	NUM	Num	_	34	nummod	_	_
+34	chân	chân	NOUN	N	_	31	obl	_	_
+35	từ	từ	ADP	Pre	_	37	case	_	_
+36	bảy triệu	bảy triệu	NUM	Num	_	31	obl:tmod	_	_
+37	năm	năm	NUM	N	_	36	nmod	_	_
+38	về	về	VERB	V	_	37	acl:subj	_	_
+39	trước	trước	NOUN	N	_	38	obj	_	SpaceAfter=No
+40	.	.	PUNCT	.	_	8	punct	_	SpacesAfter=\n
+
+# item = complex-04
+# text = Thời tiết khắc nghiệt có thể xuất hiện ở bất cứ đâu trên thế giới và có nhiều hình thái khác nhau tùy thuộc vào đặc điểm địa lý, địa hình và khí hậu.
+1	Thời tiết	thời tiết	NOUN	N	_	4	nsubj	_	_
+2	khắc nghiệt	khắc nghiệt	VERB	V	_	1	compound:vmod	_	_
+3	có thể	có thể	AUX	AUX	_	4	aux	_	_
+4	xuất hiện	xuất hiện	VERB	V	_	0	root	_	_
+5	ở	ở	ADP	Pre	_	7	case	_	_
+6	bất cứ	bất cứ	ADV	Adv	_	7	advmod	_	_
+7	đâu	đâu	PRON	Pro	_	4	obl	_	_
+8	trên	trên	ADP	Pre	_	9	case	_	_
+9	thế giới	thế giới	NOUN	N	_	7	obl	_	_
+10	và	và	CCONJ	CC	_	11	cc	_	_
+11	có	có	VERB	V	_	4	conj	_	_
+12	nhiều	nhiều	ADJ	Adj	_	13	amod	_	_
+13	hình	hình	NOUN	N	_	11	obj	_	_
+14	thái	thái	NOUN	N	_	13	compound	_	_
+15	khác	khác	ADJ	Adj	_	13	amod	_	_
+16	nhau	nhau	NOUN	N	_	15	obj	_	_
+17	tùy	tùy	VERB	V	_	13	acl:subj	_	_
+18	thuộc	thuộc	VERB	V	_	17	xcomp	_	_
+19	vào	vào	ADP	Pre	_	20	case	_	_
+20	đặc điểm	đặc điểm	NOUN	N	_	18	obl	_	_
+21	địa lý	địa lý	NOUN	N	_	20	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	,	_	23	punct	_	_
+23	địa hình	địa hình	NOUN	N	_	21	conj	_	_
+24	và	và	CCONJ	CC	_	25	cc	_	_
+25	khí hậu	khí hậu	NOUN	N	_	21	conj	_	SpaceAfter=No
+26	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = complex-05
+# text = Nếu bạn có thêm thời gian đi lại hãy thử so sánh tổng giá vé đến Châu Phi của bạn với giá vé đi vòng quanh thế giới như thế nào.
+1	Nếu	nếu	SCONJ	SC	_	3	mark	_	_
+2	bạn	bạn	NOUN	N	_	3	nsubj	_	_
+3	có	có	VERB	V	_	9	advcl	_	_
+4	thêm	thêm	VERB	V	_	3	xcomp	_	_
+5	thời gian	thời gian	NOUN	N	_	3	obj	_	_
+6	đi	đi	VERB	V	_	5	acl:subj	_	_
+7	lại	lại	ADV	Adv	_	6	advmod	_	_
+8	hãy	hãy	ADV	Adv	_	9	advmod	_	_
+9	thử	thử	VERB	V	_	0	root	_	_
+10	so	so	VERB	V	_	9	xcomp	_	_
+11	sánh	sánh	VERB	V	_	9	xcomp	_	_
+12	tổng	tổng	NOUN	N	_	11	obj	_	_
+13	giá	giá	NOUN	N	_	12	nmod	_	_
+14	vé	vé	VERB	V	_	13	compound:vmod	_	_
+15	đến	đến	VERB	V	_	13	acl:subj	_	_
+16	Châu	châu	NOUN	N	_	15	obj	_	_
+17	Phi	Phi	PROPN	NNP	_	16	nmod	_	_
+18	của	của	ADP	Pre	_	19	case	_	_
+19	bạn	bạn	NOUN	N	_	13	nmod:poss	_	_
+20	với	với	ADP	Pre	_	21	case	_	_
+21	giá	giá	NOUN	N	_	13	obl	_	_
+22	vé	vé	VERB	V	_	21	compound:vmod	_	_
+23	đi	đi	VERB	V	_	21	acl:subj	_	_
+24	vòng	vòng	VERB	V	_	23	xcomp	_	_
+25	quanh thế	quanh thế	NOUN	N	_	24	obj	_	_
+26	giới	giới	NOUN	N	_	25	amod	_	_
+27	như thế nào	như thế nào	X	X	_	21	obl	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = complex-06
+# text = Hộ chiếu của bạn phải còn hiệu lực trong vòng 6 tháng trước thời điểm chuyến đi của bạn. Yêu cầu phải có vé khứ hồi/chuyển tiếp để chứng minh thời gian bạn lưu trú.
+1	Hộ chiếu	hộ chiếu	NOUN	N	_	5	nsubj	_	_
+2	của	của	ADP	Pre	_	3	case	_	_
+3	bạn	bạn	NOUN	N	_	1	nmod:poss	_	_
+4	phải	phải	AUX	AUX	_	5	aux	_	_
+5	còn	còn	VERB	V	_	0	root	_	_
+6	hiệu lực	hiệu lực	NOUN	N	_	5	obj	_	_
+7	trong	trong	ADP	Pre	_	8	case	_	_
+8	vòng	vòng	NOUN	N	_	5	obl:tmod	_	_
+9	6	6	NUM	Num	_	10	nummod	_	_
+10	tháng	tháng	NOUN	N	_	8	nmod	_	_
+11	trước	trước	ADP	Pre	_	12	case	_	_
+12	thời điểm	thời điểm	NOUN	N	_	20	obl	_	_
+13	chuyến	chuyến	VERB	V	_	12	acl	_	_
+14	đi	đi	VERB	V	_	13	compound:svc	_	_
+15	của	của	ADP	Pre	_	16	case	_	_
+16	bạn	bạn	NOUN	N	_	29	nmod:poss	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	20	punct	_	_
+18	Yêu cầu	yêu cầu	NOUN	N	_	20	nsubj	_	_
+19	phải	phải	AUX	AUX	_	20	aux	_	_
+20	có	có	VERB	V	_	5	parataxis	_	_
+21	vé	vé	ADP	Pre	_	22	case	_	_
+22	khứ	khứ	NOUN	N	_	20	obl:comp	_	_
+23	hồi	hồi	NOUN	N	_	22	nmod	_	SpaceAfter=No
+24	/	/	PUNCT	/	_	25	punct	_	SpaceAfter=No
+25	chuyển	chuyển	VERB	V	_	23	conj	_	_
+26	tiếp	tiếp	VERB	V	_	25	compound:svc	_	_
+27	để	để	ADP	Pre	_	28	mark:pcomp	_	_
+28	chứng minh	chứng minh	VERB	V	_	20	advcl:objective	_	_
+29	thời gian	thời gian	NOUN	N	_	28	obj	_	_
+30	bạn	bạn	NOUN	N	_	29	nmod	_	_
+31	lưu trú	lưu trú	VERB	V	_	30	compound:vmod	_	SpaceAfter=No
+32	.	.	PUNCT	.	_	5	punct	_	SpacesAfter=\n
+
+# item = complex-07
+# text = Nguyên nhân chính cho hiện tượng này là kết quả của những giấc mơ tỉnh kéo dài thời gian giữa các trạng thái REM.
+1	Nguyên nhân	nguyên nhân	NOUN	N	_	7	nsubj	_	_
+2	chính	chính	PART	Prt	_	1	amod	_	_
+3	cho	cho	ADP	Pre	_	4	case	_	_
+4	hiện tượng	hiện tượng	NOUN	N	_	1	nmod:poss	_	_
+5	này	này	PRON	Pro	_	4	det:pmod	_	_
+6	là	là	AUX	V	_	7	cop	_	_
+7	kết quả	kết quả	NOUN	N	_	0	root	_	_
+8	của	của	ADP	Pre	_	10	case	_	_
+9	những	những	DET	Det	_	10	det	_	_
+10	giấc mơ	giấc mơ	NOUN	N	_	7	nmod:poss	_	_
+11	tỉnh	tỉnh	NOUN	N	_	10	compound	_	_
+12	kéo dài	kéo dài	VERB	V	_	10	acl:subj	_	_
+13	thời gian	thời gian	NOUN	N	_	12	obj	_	_
+14	giữa	giữa	ADP	Pre	_	16	case	_	_
+15	các	các	DET	Det	_	16	det	_	_
+16	trạng thái REM	trạng thái rem	NOUN	N	_	12	obl	_	SpaceAfter=No
+17	.	.	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = complex-08
+# text = Người Bồ Đào Nha đã phá hủy và xây dựng lại nó dưới cái tên Casa Branca, và chỉ bỏ hoang sau trận động đất năm 1755.
+1	Người Bồ Đào	người bồ đào	PROPN	NNP	_	4	nsubj	_	_
+2	Nha	Nha	PROPN	NNP	_	1	nmod	_	_
+3	đã	đã	ADV	Adv	_	4	advmod	_	_
+4	phá hủy	phá hủy	VERB	V	_	0	root	_	_
+5	và	và	CCONJ	CC	_	6	cc	_	_
+6	xây dựng	xây dựng	VERB	V	_	4	conj	_	_
+7	lại	lại	ADV	Adv	_	6	advmod	_	_
+8	nó	nó	PRON	Pro	_	6	obj	_	_
+9	dưới	dưới	ADP	Pre	_	11	case	_	_
+10	cái	cái	NOUN	Nc	_	11	clf:det	_	_
+11	tên	tên	NOUN	N	_	4	obl	_	_
+12	Casa Branca	Casa bRanca	PROPN	NNP	_	11	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	,	_	16	punct	_	_
+14	và	và	CCONJ	CC	_	16	cc	_	_
+15	chỉ	chỉ	ADV	Adv	_	16	advmod	_	_
+16	bỏ	bỏ	VERB	V	_	4	conj	_	_
+17	hoang	hoang	VERB	V	_	16	xcomp	_	_
+18	sau	sau	ADP	Pre	_	19	case	_	_
+19	trận	trận	NOUN	N	_	16	advcl	_	_
+20	động	động	VERB	V	_	19	nmod	_	_
+21	đất	đất	NOUN	N	_	20	obj	_	_
+22	năm	năm	NOUN	N	_	19	obl:tmod	_	_
+23	1755	1755	NUM	Num	_	22	nummod	_	SpaceAfter=No
+24	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = complex-09
+# text = Bộ Kinh tế, Thương mại và Công nghiệp Nhật Bản (METI) cho biết họ đã biết được 27 vụ tai nạn liên quan đến những thiết bị này.
+1	Bộ	bộ	NOUN	N	_	11	nsubj	_	_
+2	Kinh tế	kinh tế	NOUN	N	_	1	compound	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	4	punct	_	_
+4	Thương mại	thương mại	NOUN	N	_	1	conj	_	_
+5	và	và	CCONJ	CC	_	6	cc	_	_
+6	Công nghiệp	công nghiệp	NOUN	N	_	1	conj	_	_
+7	Nhật Bản	Nhật Bản	PROPN	NNP	_	6	compound	_	_
+8	(	(	PUNCT	(	_	9	punct	_	SpaceAfter=No
+9	METI	meti	NOUN	Ny	_	1	appos	_	SpaceAfter=No
+10	)	)	PUNCT	)	_	9	punct	_	_
+11	cho	cho	VERB	V	_	0	root	_	_
+12	biết	biết	VERB	V	_	11	compound:svc	_	_
+13	họ	họ	PRON	Pro	_	15	nsubj	_	_
+14	đã	đã	ADV	Adv	_	15	advmod	_	_
+15	biết	biết	VERB	V	_	11	ccomp	_	_
+16	được	được	ADV	Adv	_	15	advmod	_	_
+17	27	27	NUM	Num	_	18	nummod	_	_
+18	vụ	vụ	NOUN	N	_	15	obj	_	_
+19	tai	tai	NOUN	N	_	18	nmod	_	_
+20	nạn	nạn	NOUN	N	_	18	nmod	_	_
+21	liên quan	liên quan	VERB	V	_	18	acl:subj	_	_
+22	đến	đến	ADP	Pre	_	24	case	_	_
+23	những	những	DET	Det	_	24	det	_	_
+24	thiết	thiết	NOUN	Nc	_	21	obl	_	_
+25	bị	bị	VERB	V	_	24	compound:vmod	_	_
+26	này	này	PRON	Pro	_	24	det:pmod	_	SpaceAfter=No
+27	.	.	PUNCT	.	_	11	punct	_	SpacesAfter=\n
+
+# item = complex-10
+# text = Ở Pháp, bầu cử từ lâu là một công việc không đòi hỏi kỹ thuật cao: mỗi cử tri vào một gian bỏ phiếu riêng, bỏ tờ giấy in sẵn tên ứng cử viên mà họ chọn vào một phong bì.
+1	Ở	ở	ADP	Pre	_	2	case	_	_
+2	Pháp	Pháp	PROPN	NNP	_	9	obl	_	SpaceAfter=No
+3	,	,	PUNCT	,	_	2	punct	_	_
+4	bầu cử	bầu cử	NOUN	N	_	9	nsubj	_	_
+5	từ	từ	ADP	Pre	_	6	case	_	_
+6	lâu	lâu	ADJ	Adj	_	4	obl:tmod	_	_
+7	là	là	AUX	V	_	9	cop	_	_
+8	một	một	NUM	Num	_	9	nummod	_	_
+9	công việc	công việc	NOUN	N	_	0	root	_	_
+10	không	không	ADV	Adv	_	11	advmod:neg	_	_
+11	đòi	đòi	VERB	V	_	9	acl:subj	_	_
+12	hỏi	hỏi	VERB	V	_	11	compound:svc	_	_
+13	kỹ thuật	kỹ thuật	NOUN	N	_	12	obj	_	_
+14	cao	cao	ADJ	Adj	_	13	amod	_	SpaceAfter=No
+15	:	:	PUNCT	:	_	26	punct	_	_
+16	mỗi	mỗi	NUM	Num	_	17	nummod	_	_
+17	cử	cử	NOUN	N	_	18	nsubj	_	_
+18	tri	tri	VERB	V	_	9	acl:subj	_	_
+19	vào	vào	VERB	V	_	29	compound:dir	_	_
+20	một	một	NUM	Num	_	21	nummod	_	_
+21	gian	gian	NOUN	N	_	26	obj	_	_
+22	bỏ	bỏ	VERB	V	_	21	acl:subj	_	_
+23	phiếu	phiếu	NOUN	N	_	22	obj	_	_
+24	riêng	riêng	ADJ	Adj	_	13	amod	_	SpaceAfter=No
+25	,	,	PUNCT	,	_	26	punct	_	_
+26	bỏ	bỏ	VERB	V	_	11	conj	_	_
+27	tờ	tờ	NOUN	Nc	_	28	clf:det	_	_
+28	giấy	giấy	NOUN	N	_	26	obj	_	_
+29	in	in	VERB	V	_	26	xcomp	_	_
+30	sẵn	sẵn	VERB	V	_	29	xcomp	_	_
+31	tên	tên	NOUN	N	_	29	obj	_	_
+32	ứng	ứng	NOUN	N	_	31	nmod	_	_
+33	cử	cử	VERB	V	_	32	nmod	_	_
+34	viên	viên	NOUN	N	_	33	obj	_	_
+35	mà	mà	SCONJ	SC	_	37	mark	_	_
+36	họ	họ	PRON	Pro	_	37	nsubj	_	_
+37	chọn	chọn	VERB	V	_	9	conj	_	_
+38	vào	vào	ADP	Pre	_	40	case	_	_
+39	một	một	NUM	Num	_	40	nummod	_	_
+40	phong	phong	NOUN	Nc	_	37	obj	_	_
+41	bì	bì	NOUN	N	_	37	obj	_	SpaceAfter=No
+42	.	.	PUNCT	.	_	9	punct	_	SpacesAfter=\n
+
+# item = complex-11
+# text = Bầy gồm có một đến ba con đực trưởng thành có họ hàng với nhau cùng với khoảng ba mươi con cái và các con con.
+1	Bầy gồm	bầy gồm	NOUN	N	_	2	nsubj	_	_
+2	có	có	VERB	V	_	0	root	_	_
+3	một	một	NUM	Num	_	7	nummod	_	_
+4	đến	đến	ADP	Pre	_	7	case	_	_
+5	ba	ba	NUM	Num	_	7	nummod	_	_
+6	con	con	NOUN	Nc	_	5	clf	_	_
+7	đực trưởng	đực trưởng	NOUN	N	_	9	nsubj	_	_
+8	thành	thành	NOUN	N	_	7	compound	_	_
+9	có	có	VERB	V	_	2	ccomp	_	_
+10	họ hàng	họ hàng	NOUN	N	_	9	obj	_	_
+11	với	với	ADP	Pre	_	12	case	_	_
+12	nhau cùng	nhau cùng	NOUN	N	_	9	obl:with	_	_
+13	với	với	ADP	Pre	_	18	case	_	_
+14	khoảng	khoảng	ADJ	Adj	_	16	advmod:adj	_	_
+15	ba	ba	NUM	Num	_	16	nummod	_	_
+16	mươi	mươi	NUM	Num	_	18	conj	_	_
+17	con	con	NOUN	N	_	18	clf	_	_
+18	cái	cái	NOUN	N	_	9	obj	_	_
+19	và	và	CCONJ	CC	_	21	cc	_	_
+20	các	các	DET	Det	_	21	det	_	_
+21	con con	con con	NOUN	N	_	18	conj	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = complex-12
+# text = Nó vẫn được sản xuất cho đến nay nhưng quan trọng hơn là tỉ lệ khung hình được thừa kế từ định dạng cảm biến hình ảnh của máy ảnh kĩ thuật số.
+1	Nó	nó	PRON	Pro	_	4	nsubj:pass	_	_
+2	vẫn	vẫn	ADV	Adv	_	4	advmod	_	_
+3	được	được	AUX	AUX	_	4	aux:pass	_	_
+4	sản xuất	sản xuất	VERB	V	_	0	root	_	_
+5	cho	cho	ADP	Pre	_	7	case	_	_
+6	đến	đến	ADP	Pre	_	7	case	_	_
+7	nay	nay	PRON	Pro	_	4	obl:tmod	_	_
+8	nhưng	nhưng	SCONJ	SC	_	15	mark	_	_
+9	quan trọng	quan trọng	ADJ	Adj	_	12	amod	_	_
+10	hơn	hơn	ADV	Adv	_	9	advmod	_	_
+11	là	là	AUX	V	_	12	cop	_	_
+12	tỉ lệ	tỉ lệ	NOUN	N	_	4	obj	_	_
+13	khung hình	khung hình	NOUN	N	_	12	nmod	_	_
+14	được	được	AUX	AUX	_	15	aux:pass	_	_
+15	thừa kế	thừa kế	VERB	V	_	12	acl:subj	_	_
+16	từ	từ	ADP	Pre	_	17	case	_	_
+17	định dạng	định dạng	NOUN	N	_	15	obl	_	_
+18	cảm biến	cảm biến	VERB	V	_	17	compound:vmod	_	_
+19	hình ảnh	hình ảnh	NOUN	N	_	18	obj	_	_
+20	của	của	ADP	Pre	_	21	case	_	_
+21	máy	máy	NOUN	N	_	17	nmod:poss	_	_
+22	ảnh	ảnh	NOUN	N	_	21	nmod	_	_
+23	kĩ	kĩ	NOUN	N	_	21	nmod	_	_
+24	thuật số	thuật số	ADJ	Adj	_	21	amod	_	SpaceAfter=No
+25	.	.	PUNCT	.	_	4	punct	_	SpacesAfter=\n
+
+# item = complex-13
+# text = Chúng ta chứng nghiệm thời gian qua một loạt sự kiện từ tương lai chuyển qua hiện tại và trở thành quá khứ.
+1	Chúng ta	chúng ta	PRON	Pro	_	2	nsubj	_	_
+2	chứng nghiệm	chứng nghiệm	VERB	V	_	0	root	_	_
+3	thời gian	thời gian	NOUN	N	_	2	obj	_	_
+4	qua	qua	ADP	Pre	_	7	case	_	_
+5	một	một	NUM	Num	_	7	nummod	_	_
+6	loạt	loạt	NOUN	Nc	_	5	clf	_	_
+7	sự kiện	sự kiện	NOUN	N	_	3	obl	_	_
+8	từ	từ	ADP	Pre	_	9	case	_	_
+9	tương lai	tương lai	NOUN	N	_	7	obl	_	_
+10	chuyển	chuyển	VERB	V	_	9	acl:subj	_	_
+11	qua	qua	ADP	Pre	_	10	compound:dir	_	_
+12	hiện	hiện	NOUN	N	_	10	obj	_	_
+13	tại	tại	ADP	N	_	12	nmod	_	_
+14	và	và	CCONJ	CC	_	15	cc	_	_
+15	trở	trở	VERB	V	_	10	conj	_	_
+16	thành	thành	VERB	V	_	15	xcomp	_	_
+17	quá khứ	quá khứ	NOUN	N	_	15	obj	_	SpaceAfter=No
+18	.	.	PUNCT	.	_	2	punct	_	SpacesAfter=\n
+
+# item = complex-14
+# text = Một cơn động đất mức độ vừa làm rung chuyển phía tây Montana lúc 10:08 tối hôm thứ Hai.
+1	Một	một	NUM	Num	_	3	nummod	_	_
+2	cơn	cơn	NOUN	Nc	_	1	clf	_	_
+3	động	động	NOUN	N	_	7	nsubj	_	_
+4	đất	đất	NOUN	N	_	3	nmod	_	_
+5	mức độ	mức độ	NOUN	N	_	3	nmod	_	_
+6	vừa	vừa	ADV	Adv	_	7	advmod	_	_
+7	làm rung	làm rung	VERB	V	_	0	root	_	_
+8	chuyển	chuyển	VERB	V	_	7	xcomp	_	_
+9	phía	phía	NOUN	N	_	7	obj	_	_
+10	tây	tây	NOUN	N	_	9	nmod	_	_
+11	Montana	Montana	PROPN	NNP	_	9	nmod	_	_
+12	lúc	lúc	NOUN	N	_	7	obl:tmod	_	_
+13	10	10	NUM	Num	_	12	nummod	_	SpaceAfter=No
+14	:	:	PUNCT	:	_	16	punct	_	SpaceAfter=No
+15	08	08	NUM	Num	_	16	nummod	_	_
+16	tối	tối	NOUN	N	_	12	nmod	_	_
+17	hôm	hôm	NOUN	N	_	16	nmod	_	_
+18	thứ Hai	thứ hai	NUM	N	_	17	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	.	_	7	punct	_	SpacesAfter=\n
+
+# item = complex-15
+# text = Nằm về phía bắc và thuận tiện về giao thông là thị trấn Sintra lãng mạn và hấp dẫn, nổi tiếng với người nước ngoài sau một bài thơ ca ngợi của Lord Byron.
+1	Nằm	nằm	VERB	V	_	10	csubj	_	_
+2	về	về	ADP	Pre	_	3	case	_	_
+3	phía	phía	NOUN	N	_	1	obl:about	_	_
+4	bắc	bắc	NOUN	N	_	3	compound	_	_
+5	và	và	CCONJ	CC	_	6	cc	_	_
+6	thuận tiện	thuận tiện	ADJ	Adj	_	1	conj	_	_
+7	về	về	ADP	Pre	_	8	case	_	_
+8	giao thông	giao thông	NOUN	N	_	6	obl:comp	_	_
+9	là	là	AUX	V	_	10	cop	_	_
+10	thị trấn	thị trấn	NOUN	N	_	0	root	_	_
+11	Sintra	Sintra	PROPN	NNP	_	10	compound	_	_
+12	lãng mạn	lãng mạn	ADJ	Adj	_	10	amod	_	_
+13	và	và	CCONJ	CC	_	14	cc	_	_
+14	hấp dẫn	hấp dẫn	ADJ	Adj	_	12	conj	_	SpaceAfter=No
+15	,	,	PUNCT	,	_	16	punct	_	_
+16	nổi tiếng	nổi tiếng	ADJ	Adj	_	12	conj	_	_
+17	với	với	ADP	Pre	_	19	case	_	_
+18	người	người	NOUN	N	_	19	clf:det	_	_
+19	nước ngoài	nước ngoài	NOUN	N	_	16	obl	_	_
+20	sau	sau	ADP	Pre	_	22	case	_	_
+21	một	một	NUM	Num	_	22	nummod	_	_
+22	bài thơ	bài thơ	NOUN	N	_	16	obl	_	_
+23	ca	ca	ADJ	Adj	_	22	amod	_	_
+24	ngợi	ngợi	VERB	V	_	23	compound:vmod	_	_
+25	của	của	ADP	Pre	_	26	case	_	_
+26	Lord	Lord	PROPN	NNP	_	22	nmod:poss	_	_
+27	Byron	Byron	PROPN	NNP	_	26	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	.	_	10	punct	_	SpacesAfter=\n
+
+# item = complex-16
+# text = Thổ Nhĩ Kỳ cũng sẽ tiếp quản việc bảo vệ các chiến binh ISIS bị bắt mà các quốc gia châu Âu tuyên bố đã từ chối cho hồi hương.
+1	Thổ Nhĩ Kỳ	thổ nhĩ kỳ	PROPN	NNP	_	4	nsubj	_	_
+2	cũng	cũng	ADV	Adv	_	4	advmod	_	_
+3	sẽ	sẽ	ADV	Adv	_	4	advmod	_	_
+4	tiếp quản	tiếp quản	VERB	V	_	0	root	_	_
+5	việc	việc	NOUN	N	_	4	obj	_	_
+6	bảo vệ	bảo vệ	VERB	V	_	5	acl:subj	_	_
+7	các	các	DET	Det	_	8	det	_	_
+8	chiến binh	chiến binh	NOUN	N	_	11	nsubj:pass	_	_
+9	ISIS	isis	NOUN	Ny	_	8	nmod	_	_
+10	bị	bị	AUX	AUX	_	11	aux:pass	_	_
+11	bắt	bắt	VERB	V	_	6	ccomp	_	_
+12	mà	mà	SCONJ	SC	_	17	mark	_	_
+13	các	các	DET	Det	_	14	det	_	_
+14	quốc	quốc	NOUN	N	_	17	nsubj	_	_
+15	gia	gia	NOUN	N	_	14	compound	_	_
+16	châu Âu	châu Âu	PROPN	NNP	_	14	nmod	_	_
+17	tuyên bố	tuyên bố	VERB	V	_	6	ccomp	_	_
+18	đã	đã	ADV	Adv	_	20	advmod	_	_
+19	từ	từ	ADP	Pre	_	20	case	_	_
+20	chối cho	chối cho	VERB	V	_	17	obl	_	_
+21	hồi hương	hồi hương	VERB	V	_	20	xcomp	_	SpaceAfter=No
+22	.	.	PUNCT	.	_	4	punct	_	SpaceAfter=No
+

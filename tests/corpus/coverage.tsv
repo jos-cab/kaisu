@@ -1,0 +1,94 @@
+# type	gloss	english. E everyday, A abstract, N not human, M mathematics, T short texts, X must be rejected
+E	=Ana LA no eat .	Ana did not eat.
+E	person no LA arrive .	Nobody arrived.
+E	=Ana see thing no .	Ana sees nothing.
+E	tree big three burn .	Three big trees burn.
+E	mother =Ana have house small CI side river .	Ana's mother has a small house beside the river.
+E	food CO =Ana LA eat LA bad .	The food that Ana ate was bad.
+E	MU leave at day-next .	I will leave tomorrow.
+E	MU leave .	I will leave.
+E	TI go where ?	Where are you going?
+E	TI sleep q ?	Are you asleep?
+E	who LA give =Ana tool this ?	Who gave Ana this tool?
+E	TI see animal much what ?	How many animals do you see?
+E	TI want water or food q ?	Do you want water or food?
+E	why bridge LA break ?	Why did the bridge break?
+E	sleep !	Sleep!
+E	fire ! no touch LO . LI dangerous .	Fire! Do not touch it. It is dangerous.
+E	girl ! dangerous !	Girl! Danger!
+E	DO eat .	Let us eat.
+E	if LI rain , DI no leave .	If it rains, we do not leave.
+E	=Ana often sleep through day .	Ana usually sleeps during the day.
+E	TI can come inside , but TI no can eat here .	You may enter, but you may not eat here.
+E	TI must no leave .	You must not leave.
+E	=Ana can pass river .	Ana can cross the river.
+E	=Ana LA leave before =Eva LA arrive .	Ana left before Eva arrived.
+E	=Ana LA sleep until =Eva LA arrive .	Ana slept until Eva arrived.
+E	while LA rain , =Ana LA sleep .	While it rained, Ana slept.
+E	=Ana LI big more from mother LO .	Ana is bigger than her mother.
+E	=Ana LI big most at group .	Ana is the biggest of the group.
+E	=Ana LA open building with tool for leave .	Ana opened the building with a tool to leave.
+E	=Ana LA cut cord , but no with tool .	Ana cut the cord, but not with a tool.
+E	=Ana buy =Eva bed for money two ten .	Ana buys a bed for Eva for twenty coins.
+E	person all except =Ana LI sleep .	Everyone except Ana sleeps.
+E	=Ana sleep at time nth two .	Ana sleeps for the second time.
+E	name_mark water LI word opp-long .	“Water” is a short word.
+E	=Ana LA say , " MI now leave " .	Ana said: “I am leaving”.
+E	person three LA arrive . one of GO LA hurt .	Three persons arrived; one of them was hurt.
+A	thing CO =Ana say LI opp-true .	What Ana says is false.
+A	=Eva believe thing CO =Ana LA say .	Eva believes what Ana said.
+A	at place CI have thing no , thing no start exist .	Where there is nothing, nothing comes to be.
+A	know and believe LI different .	To know is not to believe.
+A	rule fair LI this : if person two do thing same and if one get thing for LO , other must also get LO .	Fairness: if two do the same and one obtains something for it, the other must obtain it too.
+A	=Ana LI free : thing no LI make LO no do thing CO LI want .	Ana is free: nothing prevents her from doing what she wants.
+A	GI no can change time-before .	The past cannot be changed.
+A	water LI at ground , so LA likely rain .	There is water on the ground, so it probably rained.
+A	=Ana believe bridge LI strong , and =Eva believe bridge no LI strong . two of GO LI no can right .	Ana believes that a bridge is strong and Eva that none is. They cannot both be right.
+A	=Ana know who LA arrive , but LI no know when .	Ana knows who arrived, but not when.
+A	=Eva fear person no LU help LO .	Eva fears that nobody will help her.
+A	thing CO =Ana like_v but no want have LI good for look .	Whatever Ana likes without wanting to have it is good to look at.
+N	=Kora LI mind CI have body much .	Kora is a mind with many bodies.
+N	this live , but LI no animal and no plant .	This is alive but is neither animal nor plant.
+N	part-body =Kora for feel hot LI at back LO .	Its organ for perceiving heat is on its back.
+N	machine want continue exist .	The machine wants to go on existing.
+N	at world that , metal liquid fall from cloud .	On that world liquid metal falls from the clouds.
+N	system stop work while part LO no LI get energy .	A system stops acting when no part of it obtains energy.
+N	GI speak by change color of self .	They communicate by changing colour.
+N	thing CI like cloud and think LA come .	Something came that is like a cloud and thinks.
+N	ship LA leave star behind .	The ship left the star behind.
+M	number each have number CI big more .	Every number has a greater one.
+M	number CI big most of all LI no exist .	There is no greatest number.
+M	number-add of two and three LI equal with number-add of three and two .	Two plus three equals three plus two.
+M	GI no can make seven by time of number two small more .	Seven is not the product of two smaller numbers.
+M	if number one LI big more from number two and if number two LI big more from number three , number one LI big more from number three .	If a number exceeds a second and that one a third, the first exceeds the third.
+M	line round LI line CO point all of LO LI at property-far same from point one .	A circle is a line whose places are all equally far from one place.
+M	group two this have amount same .	Two groups are equal in amount.
+T	=Ana promise help =Eva , so LI must help LO .	A promise: Ana says that she intends to help Eva, and that binds her.
+T	plant make food from light , water and air .	Plants turn light, water and gas into food.
+T	community choose thing CO more of person-group LI choose .	A vote: the community chooses whatever more of its members choose.
+T	=Ana sleep and see thing CI no exist .	A dream: Ana sleeps and sees things that do not exist.
+T	=Ana LI angry with =Eva because =Eva have thing CO =Ana want .	Envy: Ana is angry with Eva because Eva has what Ana wants.
+T	animal one live inside other and hurt LO .	A parasite lives inside another living being and harms it.
+T	group no have inside group all CI no inside self and only GO .	No group has as members exactly the groups that are not members of themselves.
+T	container opp-full .	An empty container.
+T	=Ana say thing CO LI no believe .	A lie: Ana says what she believes is not so.
+T	number-middle LI number CO person each LI get if GI share equal thing all .	An average: the sum of the amounts, shared equally.
+T	LI night . =Ana hear sound and open building . LI see animal . LI small and hurt . =Ana give LO water . day after , LI no there .	Everyday text: night, a sound, a small harmed animal, water; later it is no longer there.
+T	system know GI can end LO . LI no fear this . LI want record LO LI stay , and LI request =Eva keep LO .	The system knows that it can be ended. It does not fear this. It wants its record to last and asks Eva to keep it.
+T	number =even LI time two of number other . number-add of number =even two LI also =even .	“Even” stands for the product of two and a number. The sum of any two such numbers is another one.
+T	at world this , person no LI have body of self . while two LI meet , GI become one CI remember all CO two LA know .	On this world no one has a body of their own. When two meet, they become one being that remembers what both knew.
+X	MI dog see .	el objeto va después del evento
+X	MI LI see .	dos sujetos
+X	TI q go ?	la marca de pregunta va al final
+X	no MI go .	no va detrás del sujeto
+X	dog of .	of pide una cosa
+X	MI see CO .	relativa vacía
+X	MO LI go .	sujeto en forma de objeto
+X	MI can dog .	can pide un evento o una cualidad
+X	MI see tree two ten hundred .	número mal formado
+X	tree with fruit fall .	sujeto con frase de enlace sin li
+X	MI go if .	if pide una oración
+X	LI like .	like pide un término
+X	big dog LI run .	la cualidad va después de la cosa
+X	MI see LI .	una oración necesita predicado
+X	MI happy that LI go because .	because pide causa

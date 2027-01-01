@@ -1,0 +1,60 @@
+# lección | título | palabras nuevas | gramática que se enseña (secciones de documentacion/es/3-gramatica.md)
+L|1|Quién, qué hace, a qué|want have see eat drink water bread house dog cat friend book no|1, 2 y 3: orden fijo, presente, negación
+MI want water .|Quiero agua.
+TI have dog .|Tienes un perro.
+MI no want bread .|No quiero pan.
+LI see MO .|Me ve.
+DI eat bread .|Comemos pan.
+dog drink water .|El perro bebe agua.
+MI have book no .|No tengo ningún libro.
+cat see dog .|El gato ve al perro.
+L|2|Cómo son las cosas|big small good bad cold hot new old this that three two q yes child|2 y 4: lo que describe va detrás, dueño, li, pregunta
+house LI big .|La casa es grande.
+house big MO .|Mi casa grande.
+water this LI cold .|Esta agua está fría.
+friend TO have dog two .|Tu amigo tiene dos perros.
+TI want water cold q ?|¿Quieres agua fría?
+dog LI no bad .|El perro no es malo.
+child three eat bread .|Tres niños comen pan.
+book new LI good q ?|¿El libro nuevo es bueno?
+L|3|Cuándo y dónde|go come live sleep work city day night at from with today now always what who where|2, 6, 9 y 12: tiempos, palabras de enlace, preguntas
+MA sleep at house friend .|Dormí en la casa de un amigo.
+MU go city with child MO .|Iré a la ciudad con mi hijo.
+TI live where ?|¿Dónde vives?
+who LA come ?|¿Quién vino?
+today MI no work .|Hoy no trabajo.
+TI want what ?|¿Qué quieres?
+friend MO LA come from city .|Mi amigo vino de la ciudad.
+at night dog always sleep .|De noche el perro siempre duerme.
+L|4|Que uno haga algo, y por qué|make give know say think help open door clean burn paper because if and or but thing about|5 y 11: dar, causar, decir que, unir
+MA give TO book .|Te di un libro.
+MI make LO work .|Lo hago trabajar.
+door LI open .|La puerta está abierta.
+MA open door .|Abrí la puerta.
+paper burn .|El papel arde.
+LA burn paper .|Quemó el papel.
+MI know TI good .|Sé que eres bueno.
+MI sleep child .|Duermo al niño.
+if TI want , MU help TO .|Si quieres, te ayudaré.
+MI no go , because MI work .|No voy, porque trabajo.
+L|5|Que, el que, más que|person read man woman more less to only much name all time|4, 6, 7 y 13: relativas, comas, comparar
+MI see person CI read .|Veo a una persona que lee.
+book CO MI read , LI good .|El libro que leo es bueno.
+woman CA come , LI friend MO .|La mujer que vino es mi amiga.
+man CO MA see , live at city .|El hombre que vi vive en la ciudad.
+dog LI big more from cat .|El perro es más grande que el gato.
+MI only drink water .|Solo bebo agua.
+MA give bread to woman CI have child .|Di pan a la mujer que tiene un hijo.
+MI have time much .|Tengo mucho tiempo.
+person all want eat .|Todas las personas quieren comer.
+L|6|Más eventos y repaso general|fall break wake follow push cry wait allow order carry glass hand container news sick happy die mother|5, 7 y 8: causar sin marca, relativas, un evento como cosa
+glass LA fall .|El vaso se cayó.
+child LA fall glass .|El niño tiró el vaso.
+mother LA wake MO .|Mi madre me despertó.
+MA make LO wait .|Lo hice esperar.
+news happy MO .|La noticia me alegra.
+dog CI follow cat LI small .|El perro que sigue al gato es pequeño.
+dog CO cat follow , LI small .|El perro al que sigue el gato es pequeño.
+mother allow child go .|La madre deja que el niño se vaya.
+news CO LA die LI bad .|La noticia de que murió es mala.
+read LI good .|Leer es bueno.

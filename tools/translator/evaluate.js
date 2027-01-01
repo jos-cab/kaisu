@@ -1,0 +1,13 @@
+#!/usr/bin/env node
+/* node evaluate.js            counts for the dictionary examples and the benchmark sentences, both directions
+   node evaluate.js --show     also prints what was declined or differs
+   node evaluate.js --write    saves the counts in evaluation.json */
+const fs = require('fs'), path = require('path'), K = require('./src/grammar.js'), T = require('./src/to-kaisu.js'), B = require('./src/to-spanish.js'), D = require('./data.json'); K.load(D); T.init(D); B.init(D);
+const show = process.argv.includes('--show'), gl = s => s.replace(/==/g, '=').replace(/ [.!?,]/g, '').toLowerCase();
+const es = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]/g, '').replace(/\b(el|la|los|las|un|una|unos|unas|yo|ella|tu|nosotros|ellos)\b/g, ' ').replace(/\s+/g, ' ').trim();
+function toKaisu(pairs) { const o = {sentences: pairs.length, same: 0, different: 0, declined: 0}; for (const [s, g] of pairs) { const r = T.translate(s), h = r.length && r.every(x => x.ok) ? r.map(x => x.options[0].gloss).join(' ') : null; if (!h) { o.declined++; if (show) console.log('declined |', s, '|', r.filter(x => !x.ok).map(x => x.error).join(' / ')); } else if (gl(h) === gl(g)) o.same++; else { o.different++; if (show) console.log('differs  |', s, '|', g, '|', h); } } return o; }
+function toSpanish(pairs) { const o = {sentences: pairs.length, same: 0, different: 0, failed: 0}; for (const [s, g] of pairs) { let r; try { r = B.fromGloss(g); } catch (e) { r = [{ok: false, error: e.message}]; } const h = r.map(x => x.ok ? x.es : '[' + x.error + ']').join(' '); if (!r.every(x => x.ok)) { o.failed++; if (show) console.log('failed   |', g, '|', h); } else if (es(h) === es(s)) o.same++; else { o.different++; if (show) console.log('differs  |', g, '|', s, '|', h); } } return o; }
+const tsv = f => { const L = fs.readFileSync(path.join(__dirname, '../..', f), 'utf8').trim().split('\n').map(l => l.split('\t')); return L.slice(1).map(r => Object.fromEntries(L[0].map((h, i) => [h, r[i]]))); };
+const dict = D.roots.map(r => [r.exes, r.exg]), P = tsv('benchmarks/corpus/parallel.tsv'), man = [...tsv('examples/phrases.tsv'), ...tsv('examples/dialogues.tsv')].map(r => [r.es, r.gloss]);
+const out = {dictionary: {to_kaisu: toKaisu(dict), to_spanish: toSpanish(dict)}, benchmark_simple: {to_kaisu: toKaisu(P.filter(r => r.category !== 'complex').map(r => [r.es, r.gloss]))}, benchmark: {to_spanish: toSpanish(P.map(r => [r.es, r.gloss]))}, manual: {to_kaisu: toKaisu(man), to_spanish: toSpanish(man)}};
+console.log(JSON.stringify(out, null, 1)); if (process.argv.includes('--write')) fs.writeFileSync(path.join(__dirname, 'evaluation.json'), JSON.stringify(out, null, 1) + '\n');

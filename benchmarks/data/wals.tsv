@@ -1,0 +1,13 @@
+feature	name	en	es	zh	tr	vi	kaisu (own description, not in WALS)
+1A	Consonant Inventories	Average	Average	Average	Average	Average	Small (14 initials, internal s)
+2A	Vowel Quality Inventories	Large (7-14)	Average (5-6)	Average (5-6)	Large (7-14)	Large (7-14)	Average (5-6)
+12A	Syllable Structure	Complex	Moderately complex	Moderately complex	Moderately complex	Moderately complex	Moderately complex
+13A	Tone	No tones	No tones	Complex tone system	No tones	Complex tone system	No tones
+20A	Fusion of Selected Inflectional Formatives	Exclusively concatenative	Exclusively concatenative	Isolating/concatenative	Exclusively concatenative	Exclusively isolating	Exclusively isolating
+22A	Inflectional Synthesis of the Verb	2-3 categories per word	4-5 categories per word	0-1 category per word	6-7 categories per word	0-1 category per word	person and time in one fixed syllable; the verb never changes
+30A	Number of Genders	Three	Two	None	None	None	None
+34A	Occurrence of Nominal Plurality	All nouns, always obligatory	All nouns, always obligatory	Only human nouns, optional	All nouns, always obligatory	All nouns, always optional	optional word (posa)
+37A	Definite Articles	Definite word distinct from demonstrative	Definite word distinct from demonstrative	no data	No definite, but indefinite article	Definite word distinct from demonstrative	None
+44A	Gender Distinctions in Independent Personal Pronouns	3rd person singular only	In 3rd person + 1st and/or 2nd person	3rd person singular only	No gender distinctions	No gender distinctions	No gender distinctions
+49A	Number of Cases	2 cases	No morphological case-marking	No morphological case-marking	6-7 cases	No morphological case-marking	No morphological case-marking
+81A	Order of Subject, Object and Verb	SVO	SVO	SVO	SOV	SVO	SVO

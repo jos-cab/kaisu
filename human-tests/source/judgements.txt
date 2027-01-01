@@ -1,0 +1,41 @@
+# bien o mal | glosa | regla
+bien|MI eat bread .|orden
+bien|dog see cat .|orden
+bien|house LI big .|li
+bien|dog LI no eat .|li ante negación
+bien|book MO LI old .|dueño
+bien|MA see house big two .|descripción detrás
+bien|TI want water q ?|pregunta
+bien|who LA come ?|pregunta
+bien|MU give TO book .|recibe y objeto
+bien|MA give book to man old .|recibe con enlace
+bien|MI want friend MO come .|contenido
+bien|paper burn .|causa
+bien|child LA burn paper .|causa
+bien|book CO MI read , LI new .|relativa
+bien|woman CA come , LI friend MO .|relativa
+bien|MI go city with child .|enlace
+bien|no open door !|orden y negación
+bien|DO eat !|deseo
+bien|cat LI small more from dog .|comparar
+bien|if TI want , MU help TO .|unir
+mal|MI bread eat .|orden
+mal|eat dog bread MI .|orden
+mal|house LI LI big .|li
+mal|MO LI eat bread .|persona
+mal|dog MI see .|orden
+mal|this house LI old .|descripción detrás
+mal|MA see two house big .|descripción detrás
+mal|MI LI eat .|persona
+mal|friend MO LI LA come .|li
+mal|MI see LI .|persona
+mal|person wait LI friend MO .|evento sin relativo
+mal|book MI read , LI new .|relativa
+mal|MI go with TI .|enlace
+mal|MI CO eat bread .|relativa
+mal|MI go city with LI .|enlace
+mal|dog LI more big from cat .|comparar
+mal|TI water want q ?|orden
+mal|with MI .|enlace
+mal|q TI want water ?|pregunta
+mal|MI and go city .|unir
