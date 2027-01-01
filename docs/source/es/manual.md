@@ -544,7 +544,7 @@ Estos otros **sí** existen, y por eso engañan: dicen otra cosa.
 | cómo es algo | cosa + **li** + cualidad | {{T: dog LI big .}} |
 | dónde está | cosa + **li** + {{W: at}} + lugar | {{T: dog LI at house .}} |
 | de quién es | cosa + **mo, to, lo…** | {{T: dog MO .}} |
-| que no | {{W: no}} delante | {{T: MI no know .}} |
+| que no | {{W: no}} + lo que niega | {{T: MI no know .}} |
 | ninguno | cosa + {{W: no}} | {{T: dog no .}} |
 | sí o no | … + {{W: q}} ? | {{T: TI eat q ?}} |
 | una orden | evento | {{T: come here !}} |

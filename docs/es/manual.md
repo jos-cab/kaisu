@@ -534,7 +534,7 @@ Siete niveles, de una palabra a una conversación. Debajo de cada frase está su
 | Kaisu | Español | Palabra por palabra | Por qué |
 | --- | --- | --- | --- |
 | **ti wain?**<br>/ti wai̯n/ | ¿Cómo estás? | tú-ahora · cómo | La palabra de pregunta va en el lugar de la respuesta. |
-| **mi lai, wi.**<br>/mi lai̯ wi/ | Bien, gracias. | yo-ahora · bueno · agradecer | Responde en el mismo lugar: **mi** + cómo estoy. |
+| **mi lai, wi.**<br>/mi lai̯ wi/ | Bien, gracias. | yo-ahora · bueno · agradecer | Responde en el mismo lugar: después de **mi**, cómo estás. |
 | **ti hwel hjan?**<br>/ti hwel hjan/ | ¿Entiendes? | tú-ahora · entender · ¿? | **hjan** es obligatoria en las preguntas de sí o no. |
 | **hai, mi hwel.**<br>/hai̯ mi hwel/ | Sí, entiendo. | sí · yo-ahora · entender | Con **hai** solo ya basta. |
 | **hjak ti laun?**<br>/hjak ti lau̯n/ | ¿Dónde vives? | dónde · tú-ahora · vivir | Las demás preguntas no llevan **hjan**. |
@@ -544,7 +544,7 @@ Siete niveles, de una palabra a una conversación. Debajo de cada frase está su
 | **li bel jau?**<br>/li bel jau̯/ | ¿Qué hora es? | él/ella-ahora · hora · qué | «Es hora qué». |
 | **li bel kaun.**<br>/li bel kau̯n/ | Son las tres. | él/ella-ahora · hora · tres | La respuesta ocupa el lugar de «qué». |
 | **hjau ta twil?**<br>/hjau̯ ta twil/ | ¿Por qué te fuiste? | por qué · tú-pasado · irse | **ta** = tú + pasado. |
-| **hik ma nisek.**<br>/hik ma ni.sek/ | Porque estaba cansado. | porque · yo-pasado · cansado | **hik** + una oración normal. |
+| **hik ma nisek.**<br>/hik ma ni.sek/ | Porque estaba cansado. | porque · yo-pasado · cansado | Detrás de **hik** va una oración normal. |
 | **hoin la hjok?**<br>/hoi̯n la hjok/ | ¿Quién llamó? | quién · él/ella-pasado · llamar | **hoin** es el sujeto, así que va primero. |
 | **mi wok cau joi.**<br>/mi wok t͡ʃau̯ joi̯/ | No veo a nadie. | yo-ahora · ver · persona · no | **joi** detrás de una cosa es «ninguno». Basta una negación. |
 
@@ -561,8 +561,8 @@ Siete niveles, de una palabra a una conversación. Debajo de cada frase está su
 | **la cai li wal man.**<br>/la t͡ʃai̯ li wal man/ | Dijo que quería agua. | él/ella-pasado · decir · él/ella-ahora · querer · agua | El tiempo se cuenta desde «dijo»: lo quería entonces. |
 | **mi joi col hjak li laun.**<br>/mi joi̯ t͡ʃol hjak li lau̯n/ | No sé dónde vive. | yo-ahora · no · saber · dónde · él/ella-ahora · vivir | La pregunta entra tal cual. |
 | **hal ma gun, la twil.**<br>/hal ma gun la twil/ | Mientras dormía, se fue. | cuando · yo-pasado · dormir · él/ella-pasado · irse | **hal** sirve también para «cuando». |
-| **ma twai lo gwil.**<br>/ma twai̯ lo gwil/ | Lo hice reír. | yo-pasado · hacer · lo/su · reír | «Hacer» + quien ríe en **-o** + evento. |
-| **neksik li tai hak cak mansai.**<br>/nek.sik li tai̯ hak t͡ʃak man.sai̯/ | El gato es más pequeño que el perro. | gato · él/ella-ahora · pequeño · más · de · perro | **hak** + **cak**: la comparación va detrás. |
+| **ma twai lo gwil.**<br>/ma twai̯ lo gwil/ | Lo hice reír. | yo-pasado · hacer · lo/su · reír | «Hacer», quien ríe en **-o** y el evento. |
+| **neksik li tai hak cak mansai.**<br>/nek.sik li tai̯ hak t͡ʃak man.sai̯/ | El gato es más pequeño que el perro. | gato · él/ella-ahora · pequeño · más · de · perro | **hak** y **cak**: la comparación va detrás. |
 | **jak te nau, me mai to.**<br>/jak te nau̯ me mai̯ to/ | Si preguntaras, te ayudaría. | si · tú-condicional · preguntar · yo-condicional · ayudar · te/tu | La **-e** dice lo que pasaría. |
 | **mi col la twa, hik la mjul mo.**<br>/mi t͡ʃol la twa hik la mjul mo/ | Sé que vino, porque me lo contó. | yo-ahora · saber · él/ella-pasado · venir · porque · él/ella-pasado · contar · me/mi | La coma devuelve la frase a «sé». Sin ella: «vino porque me lo contó». |
 
@@ -672,7 +672,7 @@ Estos otros **sí** existen, y por eso engañan: dicen otra cosa.
 | cómo es algo | cosa + **li** + cualidad | **mansai li hwal.** |
 | dónde está | cosa + **li** + **je** + lugar | **mansai li je jen.** |
 | de quién es | cosa + **mo, to, lo…** | **mansai mo.** |
-| que no | **joi** delante | **mi joi col.** |
+| que no | **joi** + lo que niega | **mi joi col.** |
 | ninguno | cosa + **joi** | **mansai joi.** |
 | sí o no | … + **hjan** ? | **ti ton hjan?** |
 | una orden | evento | **twa mja!** |

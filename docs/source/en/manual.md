@@ -465,7 +465,7 @@ These others **do** exist, and so they mislead: they say something else.
 | what something is like | thing + **li** + quality | {{T: dog LI big .}} |
 | where it is | thing + **li** + {{W: at}} + place | {{T: dog LI at house .}} |
 | whose it is | thing + **mo, to, lo…** | {{T: dog MO .}} |
-| not | {{W: no}} before | {{T: MI no know .}} |
+| not | {{W: no}} + what it denies | {{T: MI no know .}} |
 | none | thing + {{W: no}} | {{T: dog no .}} |
 | yes or no? | … + {{W: q}} ? | {{T: TI eat q ?}} |
 | an order | event | {{T: come here !}} |

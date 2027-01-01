@@ -23,7 +23,7 @@ Edit the source, never the generated file.
 | To change | Edit | Then run |
 | --- | --- | --- |
 | Dictionary | Notion, then `dictionary/*.csv` with `tools/sync_dictionary.py` | `tools/build_dictionary.py`, `tools/build_docs.py`, `tools/translator/build.py` |
-| Documents and manual | `docs/source/`, in both languages | `tools/build_docs.py` |
+| Documents and manual | `docs/source/`, in both languages. For the Spanish manual, Notion first | `tools/build_docs.py` |
 | Phrases and dialogues | `examples/*.tsv` | `tools/build_docs.py` |
 | Grammar | `kaisu/grammar.py`, `rules/rules.json`, `tools/translator/src/grammar.js` | `tools/build_docs.py`, `tools/translator/build.py` |
 | Signs | `script-assets/spec/` | `tools/build_script_assets.py` |

@@ -469,7 +469,7 @@ Seven levels, from one word to a conversation. The pronunciation is under each p
 | Kaisu | English | Word by word | Why |
 | --- | --- | --- | --- |
 | **ti wain?**<br>/ti wai̯n/ | How are you? | you-now · how | The question word stands where the answer goes. |
-| **mi lai, wi.**<br>/mi lai̯ wi/ | I'm fine, thanks. | I-now · good · thank | It answers in the same place: **mi** + how I am. |
+| **mi lai, wi.**<br>/mi lai̯ wi/ | I'm fine, thanks. | I-now · good · thank | It answers in the same place: after **mi**, how you are. |
 | **ti hwel hjan?**<br>/ti hwel hjan/ | Do you understand? | you-now · understand · (question) | **hjan** is obligatory in yes or no questions. |
 | **hai, mi hwel.**<br>/hai̯ mi hwel/ | Yes, I understand. | yes · I-now · understand | “Yes” alone is enough. |
 | **hjak ti laun?**<br>/hjak ti lau̯n/ | Where do you live? | where · you-now · live | The other questions do not take **hjan**. |
@@ -496,8 +496,8 @@ Seven levels, from one word to a conversation. The pronunciation is under each p
 | **la cai li wal man.**<br>/la t͡ʃai̯ li wal man/ | He said he wanted water. | he/she/it-past · say · he/she/it-now · want · water | The tense counts from “said”: he wanted it then. |
 | **mi joi col hjak li laun.**<br>/mi joi̯ t͡ʃol hjak li lau̯n/ | I don't know where he lives. | I-now · no · know · where · he/she/it-now · live | The question goes in as it is. |
 | **hal ma gun, la twil.**<br>/hal ma gun la twil/ | While I was sleeping, he left. | while · I-past · sleep · he/she/it-past · leave | “While” also serves for “when”. |
-| **ma twai lo gwil.**<br>/ma twai̯ lo gwil/ | I made him laugh. | I-past · make · him/her/it · laugh | “Make” + who laughs in **-o** + event. |
-| **neksik li tai hak cak mansai.**<br>/nek.sik li tai̯ hak t͡ʃak man.sai̯/ | The cat is smaller than the dog. | cat · he/she/it-now · small · more · from · dog | **hak** + **cak**: the comparison goes behind. |
+| **ma twai lo gwil.**<br>/ma twai̯ lo gwil/ | I made him laugh. | I-past · make · him/her/it · laugh | “Make”, who laughs in **-o**, and the event. |
+| **neksik li tai hak cak mansai.**<br>/nek.sik li tai̯ hak t͡ʃak man.sai̯/ | The cat is smaller than the dog. | cat · he/she/it-now · small · more · from · dog | **hak** and **cak**: the comparison goes behind. |
 | **jak te nau, me mai to.**<br>/jak te nau̯ me mai̯ to/ | If you asked, I would help you. | if · you-would · ask · I-would · help · you/your | The **-e** says what would happen. |
 | **mi col la twa, hik la mjul mo.**<br>/mi t͡ʃol la twa hik la mjul mo/ | I know that he came, because he told me. | I-now · know · he/she/it-past · come · because · he/she/it-past · tell · me/my | The comma returns the phrase to “I know”. Without it: “he came because he told me”. |
 
@@ -593,7 +593,7 @@ These others **do** exist, and so they mislead: they say something else.
 | what something is like | thing + **li** + quality | **mansai li hwal.** |
 | where it is | thing + **li** + **je** + place | **mansai li je jen.** |
 | whose it is | thing + **mo, to, lo…** | **mansai mo.** |
-| not | **joi** before | **mi joi col.** |
+| not | **joi** + what it denies | **mi joi col.** |
 | none | thing + **joi** | **mansai joi.** |
 | yes or no? | … + **hjan** ? | **ti ton hjan?** |
 | an order | event | **twa mja!** |

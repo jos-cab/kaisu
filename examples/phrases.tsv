@@ -50,7 +50,7 @@ level	gloss	es	en	note_es	note_en
 4	MI wake at hour seven .	Me despierto a las siete.	I wake up at seven.	«A las siete» = «en hora siete».	“At seven” = “at hour seven”.
 4	please close door .	Cierra la puerta, por favor.	Please close the door.	**{please}** abre la orden y la suaviza.	“Please” opens the command and softens it.
 5	TI how ?	¿Cómo estás?	How are you?	La palabra de pregunta va en el lugar de la respuesta.	The question word stands where the answer goes.
-5	MI good , thank .	Bien, gracias.	I'm fine, thanks.	Responde en el mismo lugar: **mi** + cómo estoy.	It answers in the same place: **mi** + how I am.
+5	MI good , thank .	Bien, gracias.	I'm fine, thanks.	Responde en el mismo lugar: después de **mi**, cómo estás.	It answers in the same place: after **mi**, how you are.
 5	TI understand q ?	¿Entiendes?	Do you understand?	**{q}** es obligatoria en las preguntas de sí o no.	**{q}** is obligatory in yes or no questions.
 5	yes , MI understand .	Sí, entiendo.	Yes, I understand.	Con **{yes}** solo ya basta.	“Yes” alone is enough.
 5	where TI live ?	¿Dónde vives?	Where do you live?	Las demás preguntas no llevan **{q}**.	The other questions do not take **{q}**.
@@ -60,7 +60,7 @@ level	gloss	es	en	note_es	note_en
 5	LI hour what ?	¿Qué hora es?	What time is it?	«Es hora qué».	“It is hour what”.
 5	LI hour three .	Son las tres.	It is three o'clock.	La respuesta ocupa el lugar de «qué».	The answer takes the place of “what”.
 5	why TA leave ?	¿Por qué te fuiste?	Why did you leave?	**ta** = tú + pasado.	**ta** = you + past.
-5	because MA tired .	Porque estaba cansado.	Because I was tired.	**{because}** + una oración normal.	“Because” + a normal sentence.
+5	because MA tired .	Porque estaba cansado.	Because I was tired.	Detrás de **{because}** va una oración normal.	“Because” + a normal sentence.
 5	who LA call ?	¿Quién llamó?	Who called?	**{who}** es el sujeto, así que va primero.	“Who” is the subject, so it goes first.
 5	MI see person no .	No veo a nadie.	I don't see anyone.	**{no}** detrás de una cosa es «ninguno». Basta una negación.	The negation after a thing is “none”. One negation is enough.
 6	if LI rain , DI stay at house .	Si llueve, nos quedamos en casa.	If it rains, we stay at home.	La oración que va primero se cierra con coma.	The sentence that goes first is closed with a comma.
@@ -72,7 +72,7 @@ level	gloss	es	en	note_es	note_en
 6	LA say LI want water .	Dijo que quería agua.	He said he wanted water.	El tiempo se cuenta desde «dijo»: lo quería entonces.	The tense counts from “said”: he wanted it then.
 6	MI no know where LI live .	No sé dónde vive.	I don't know where he lives.	La pregunta entra tal cual.	The question goes in as it is.
 6	while MA sleep , LA leave .	Mientras dormía, se fue.	While I was sleeping, he left.	**{while}** sirve también para «cuando».	“While” also serves for “when”.
-6	MA make LO laugh .	Lo hice reír.	I made him laugh.	«Hacer» + quien ríe en **-o** + evento.	“Make” + who laughs in **-o** + event.
-6	cat LI small more from dog .	El gato es más pequeño que el perro.	The cat is smaller than the dog.	**{more}** + **{from}**: la comparación va detrás.	**{more}** + **{from}**: the comparison goes behind.
+6	MA make LO laugh .	Lo hice reír.	I made him laugh.	«Hacer», quien ríe en **-o** y el evento.	“Make”, who laughs in **-o**, and the event.
+6	cat LI small more from dog .	El gato es más pequeño que el perro.	The cat is smaller than the dog.	**{more}** y **{from}**: la comparación va detrás.	**{more}** and **{from}**: the comparison goes behind.
 6	if TE ask , ME help TO .	Si preguntaras, te ayudaría.	If you asked, I would help you.	La **-e** dice lo que pasaría.	The **-e** says what would happen.
 6	MI know LA come , because LA tell MO .	Sé que vino, porque me lo contó.	I know that he came, because he told me.	La coma devuelve la frase a «sé». Sin ella: «vino porque me lo contó».	The comma returns the phrase to “I know”. Without it: “he came because he told me”.
