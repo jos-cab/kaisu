@@ -9,7 +9,7 @@ SKIP = {'interpretar', 'presentar', 'multitud', 'clase'}  # words whose usual se
 def known(g):
     for t in g.split():
         for u in t.split('-'):
-            if not (u[0] == '=' or u in L.roots()): return False
+            if not (u[0] == '=' or u in L.roots() or u == 'CI'): return False                  # CI: «that», a description with a link phrase
     return True
 def build():
     roots, comps = rd('roots.csv'), rd('compounds.csv'); es = []; seen = set()

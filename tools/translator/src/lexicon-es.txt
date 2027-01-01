@@ -37,7 +37,7 @@ tele|n|machine-film
 auto|n|car
 carro|n|car
 taxi|n|=Taksi
-metro|n|train under ground
+metro|n|train CI under ground
 bici|n|wheel-two
 colegio|n|place-learn
 supermercado|n|place-sell
@@ -56,8 +56,8 @@ pasaporte|n|paper-travel
 pasaje|n|paper-travel
 boleto|n|paper-travel
 cuenta|n|paper-pay
-sombrilla|n|tool for rain
-paraguas|n|tool for rain
+sombrilla|n|tool CI for rain
+paraguas|n|tool CI for rain
 gafas|n|glass-see
 anteojos|n|glass-see
 lentes|n|glass-see
@@ -415,7 +415,7 @@ castillo|n|house king
 palacio|n|house king
 dentista|n|person-heal tooth
 prisión|n|house-close
-prisionero|n|person at house-close
+prisionero|n|person CI at house-close
 político|n|person work-government
 presidenta|n|boss-country
 muchacho|n|boy

@@ -32,11 +32,11 @@ export function stop() { turn++; if (player) { player.pause(); player.onended = 
 export async function speak(text, {speed: v = speed(), engine: id = engine(), onword, onstart} = {}) {
   stop(); const mine = ++turn; if (!player) player = new Audio(); const a = player; const c = await prepare(text, v, id); if (mine !== turn) return c;
   return new Promise((ok, no) => {
-    let raf = 0, last = -1; const end = () => { cancelAnimationFrame(raf); if (onword) onword(-1); if (current === end) current = null; ok(c); }; current = end;
+    let raf = 0, last = -1, late = 0; const end = () => { clearTimeout(late); cancelAnimationFrame(raf); if (onword) onword(-1); if (current === end) current = null; ok(c); }; current = end;
     a.src = c.url; a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = true; a.defaultPlaybackRate = a.playbackRate = c.engine === id && ENGINES.get(id).stretch ? v : 1; a.onended = end; a.onerror = () => { end(); };
     const tick = () => { if (mine !== turn) return; const t = a.currentTime, k = c.marks.findIndex(m => t >= m.start - .02 && t < m.end + .03); if (k >= 0 && k !== last) { last = k; if (onword) onword(k); } raf = requestAnimationFrame(tick); };
     /* without a sound output some browsers wait for ever */
-    const late = setTimeout(() => { if (mine === turn && !a.currentTime) { a.pause(); current = null; no(Object.assign(new Error('no sound output'), {code: 'silent'})); } }, 5000); a.addEventListener('timeupdate', () => clearTimeout(late), {once: true});
+    late = setTimeout(() => { if (mine === turn && !a.currentTime) { a.pause(); current = null; no(Object.assign(new Error('no sound output'), {code: 'silent'})); } }, 5000);
     a.play().then(() => { if (onstart) onstart(c); if (onword) tick(); }).catch(e => { if (mine === turn) { current = null; no(e); } else ok(c); });
   });
 }
