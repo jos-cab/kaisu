@@ -42,6 +42,11 @@ class Site(unittest.TestCase):
                 if os.path.isdir(f'{OUT}/{f}'): s.assertTrue(u.endswith(('/', '.')) or not u[1:], (p, l, 'without the final slash')); f = os.path.normpath(f + '/index.html')
                 s.assertTrue(os.path.isfile(f'{OUT}/{f}'), (p, l))
                 if a and not f.startswith('diccionario/index'): s.assertIn(a, s.P[f].ids, (p, l))
+    def test_links_to_the_repository_exist(s):
+        for p, x in s.P.items():
+            for l in x.links:
+                m = re.match(r'https://github\.com/jos-cab/kaisu/(?:blob|tree)/main/([^#?]*)', html.unescape(l))
+                if m: s.assertTrue(os.path.exists(f'{RA}/{m[1]}'), (p, l))
     def test_what_it_says_is_kaisu(s):
         """whatever can be heard is made of valid words; names may join any syllables"""
         W = {w for x in s.P.values() for t in x.say for w in re.findall(r"[^\s.,?!:;«»‹›()…-]+", t)}; s.assertGreater(len(W), 700)

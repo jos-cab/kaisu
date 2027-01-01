@@ -46,7 +46,7 @@ def links(here, where=None):
         if img: return f'<img src="{up}img/{os.path.basename(h)}" alt="{e(label)}" loading="lazy">'
         if h.startswith('#') and where is not None:
             a = h[1:]; p = where.get(a); return (f'<a href="{up}{p[0]}{"#" + p[1] if p[1] else ""}">' if p and p[0] != here else f'<a href="{h}">'), '</a>'
-        if h.startswith('../../'): h = f'{REPO}/blob/main/{h[6:]}'
+        if h.startswith('../../') and os.path.exists(os.path.join(docs.RA, h[6:].split('#')[0])): h = f'{REPO}/blob/main/{h[6:]}'          # a file of the repository; the rest are pages of the site
         return f'<a href="{h}"{" rel=external" if h.startswith("http") and "jos-cab.github.io" not in h else ""}>', '</a>'
     return f
 # official documents that are pages of the site; the others are in /referencia/
