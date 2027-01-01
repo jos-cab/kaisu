@@ -959,7 +959,7 @@ Generated from `dictionary/`. How to read it: [Dictionary guide](dictionary.md).
 | **paun-kilsau** | arm + tree | branch |
 | **pjak-gok** | play + body | do sport; sport |
 | **pjak-jel** | play + win | competition, contest |
-| **pjan-bjan** | speak + machine | broadcast |
+| **pjan-bjan** | speak + machine | broadcast; transmit speech. To transmit a voice or a spoken message through a machine or a technical system. It is not sending data in general, or calling someone by phone. |
 | **pjan-ju** | speak + god | pray; prayer |
 | **pjau-jel** | work + win | campaign |
 | **pjau-nin** | work + government | politics |

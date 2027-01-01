@@ -2,7 +2,7 @@
 
 **A compact and regular constructed language.** /kai̯.su/, “KYE-soo”.
 
-*Kaisu* is a word of the language: “clear, obvious”. Version 1.0.3, 1 January 2027.
+*Kaisu* is a word of the language: “clear, obvious”. Version 1.0.4, 1 January 2027.
 
 **→ [jos-cab.github.io/kaisu](https://jos-cab.github.io/kaisu/)** — course, dictionary, translator and voice. The course and the tools are in Spanish; the [documents](https://jos-cab.github.io/kaisu/en/) are also in English.
 

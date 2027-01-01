@@ -959,7 +959,7 @@ Generado desde `dictionary/`. Cómo leerlo: [Guía del diccionario](diccionario.
 | **paun-kilsau** | brazo + árbol | rama |
 | **pjak-gok** | jugar + cuerpo | hacer deporte, deporte |
 | **pjak-jel** | jugar + ganar | competición, concurso |
-| **pjan-bjan** | hablar + máquina | llamar por teléfono, transmitir |
+| **pjan-bjan** | hablar + máquina | transmitir, emitir un mensaje hablado. Transmitir voz o un mensaje hablado mediante una máquina o un sistema técnico. No es transmitir datos en general ni llamar por teléfono. |
 | **pjan-ju** | hablar + dios | rezar, oración |
 | **pjau-jel** | trabajar + ganar | campaña |
 | **pjau-nin** | trabajar + gobierno | política |

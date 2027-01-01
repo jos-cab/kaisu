@@ -13,7 +13,7 @@
 | Glosa | Su nombre en inglés, único. Solo es una etiqueta: **manda la definición** |
 | Clase | Qué papel hace en la oración |
 | Marco | Solo en eventos y algunas cualidades: qué puede ir detrás |
-| Definición | El significado exacto, en español y en inglés |
+| Definición | El significado exacto, en español y en inglés. Un compuesto solo la lleva si una decisión fijó su alcance |
 | Español | Las palabras españolas que mejor corresponden |
 | Ejemplo | Una oración comprobada por el analizador |
 | Relaciones | `~` cercana, `!` opuesta |
@@ -83,13 +83,15 @@ Tres preguntas, en este orden (CLD-43):
 
 La conclusión es una de tres: **conservar**, si tiene fundamento; **corregir**, si hay pruebas de que es erróneo o demasiado amplio; o **dejar pendiente**, si las pruebas no alcanzan. Que el español y el inglés digan cosas distintas es una razón para mirar, pero **no basta para cambiar nada**: dos idiomas no reparten los significados igual.
 
+Un caso pendiente se cierra con una prueba nueva o con una decisión del autor. Entonces figura como **decidido**: es un significado que se adopta desde ese día, no uno que el historial confirme.
+
 ## 6. Historial
 
 `dictionary/history.csv` guarda 1.431 entradas: las 188 raíces, 47 marcas y 8 etiquetas de la versión anterior, y las 1.188 raíces del prototipo, cada una con su expresión actual.
 
 `dictionary/meaning-history.csv` guarda los significados revisados, con lo que decían antes:
 
-| Compuesto | Antes decía | Ahora | Conclusión | Por qué | Decisión |
+| Compuesto | Antes | Después | Conclusión | Por qué | Decisión |
 | --- | --- | --- | --- | --- | --- |
 | **hwen-junsi** | almuerzo, cena | cena | Corregido, 1.0.2 | La palabra nombra una parte del día. Ningún motivo escrito ni texto oficial incluye el almuerzo. | CLD-42 |
 | **nal-gjal** | cruel, tacaño | cruel | Corregido, 1.0.3 | «Tacaño» no es lo contrario de «agradable y bueno con los demás». La raíz anterior solo decía «cruel», y un texto oficial dice «tacaño» de otra manera: nal-caun jan, con lo contrario de «dar». | CLD-44 |
@@ -97,4 +99,5 @@ La conclusión es una de tres: **conservar**, si tiene fundamento; **corregir**,
 | **mjak-mjau** | hecho, verdad | hecho | Corregido, 1.0.3 | El historial separa las dos ideas: «hecho» aquí y «verdad» en waun-mjau. Los textos oficiales dicen «verdad» con la segunda. «Una verdad», como cosa cierta, es un hecho. | CLD-46 |
 | **poisan-nelsil** | manta, sábana | manta, sábana | Conservado, 1.0.3 | Las dos son telas para la cama. «Manta» viene de la raíz anterior; «sábana» se apoya solo en las partes, pero nada la contradice. | CLD-43 |
 | **pju-nain** | factura, recibo | factura, recibo | Conservado, 1.0.3 | Un papel sobre un pago. La factura está en la raíz anterior y en un texto oficial. Otro llama pju-nain-poi al sello, un papel que muestra un pago, como el recibo. | CLD-43 |
-| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | **Pendiente**, 1.0.3 | «Hablar» y «máquina» admiten los dos sentidos, y no hay motivo escrito, raíz anterior ni texto que elija uno. Para el teléfono ya está hjok, pero eso no prueba que aquí sobre. | CLD-47 |
+| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | Pendiente, 1.0.3 | «Hablar» y «máquina» admiten los dos sentidos, y no hay motivo escrito, raíz anterior ni texto que elija uno. Para el teléfono ya está hjok, pero eso no prueba que aquí sobre. | CLD-47 |
+| **pjan-bjan** | llamar por teléfono, transmitir | transmitir, emitir un mensaje hablado | Decidido, 1.0.4 | Decisión nueva del autor, no un significado confirmado por el historial. «Hablar» y «máquina» apuntan a transmitir el habla por un medio técnico, y hjok ya dice «llamar por teléfono». Solo voz o mensajes hablados, no datos en general. | CLD-47 |

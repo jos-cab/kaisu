@@ -56,7 +56,7 @@ def search(q):
     for r in compounds().values():
         if k in cut(r['gloss_es'] + ',' + r['gloss_en']) or k in (r['id'], r['form']): found.append((0, r['id'], r))
     for _, _, r in sorted(found, key=lambda x: x[:2])[:12]:
-        if 'definition_en' not in r: print(f"{r['form']}   [{r['id']}]  {r['gloss_en']} · {r['gloss_es']}  (compound)"); continue
+        if 'frame' not in r: print(f"{r['form']}   [{r['id']}]  {r['gloss_en']} · {r['gloss_es']}  (compound)" + (f"\n    {r['definition_en']}\n    {r['definition_es']}" if r['definition_en'] else '')); continue
         print(f"{r['form']}   {r['pronunciation']}  [{r['id']}]  {CLASSES[r['class']]}{' · frame ' + r['frame'] if r['frame'] else ''}\n    {r['definition_en']}\n    {r['gloss_es']}: {r['definition_es']}\n    {text.write(r['example_gloss'])}  —  {r['example_en']}  —  {r['example_es']}")
     if not found: print('nothing found')
     return 0 if found else 1

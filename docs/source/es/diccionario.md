@@ -13,7 +13,7 @@
 | Glosa | Su nombre en inglés, único. Solo es una etiqueta: **manda la definición** |
 | Clase | Qué papel hace en la oración |
 | Marco | Solo en eventos y algunas cualidades: qué puede ir detrás |
-| Definición | El significado exacto, en español y en inglés |
+| Definición | El significado exacto, en español y en inglés. Un compuesto solo la lleva si una decisión fijó su alcance |
 | Español | Las palabras españolas que mejor corresponden |
 | Ejemplo | Una oración comprobada por el analizador |
 | Relaciones | `~` cercana, `!` opuesta |
@@ -82,6 +82,8 @@ Tres preguntas, en este orden (CLD-43):
 3. **Uso.** ¿Hay ejemplos o textos oficiales que lo respalden?
 
 La conclusión es una de tres: **conservar**, si tiene fundamento; **corregir**, si hay pruebas de que es erróneo o demasiado amplio; o **dejar pendiente**, si las pruebas no alcanzan. Que el español y el inglés digan cosas distintas es una razón para mirar, pero **no basta para cambiar nada**: dos idiomas no reparten los significados igual.
+
+Un caso pendiente se cierra con una prueba nueva o con una decisión del autor. Entonces figura como **decidido**: es un significado que se adopta desde ese día, no uno que el historial confirme.
 
 ## 6. Historial
 

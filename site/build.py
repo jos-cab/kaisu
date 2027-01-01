@@ -33,7 +33,7 @@ R, C = roots(), compounds(); D = docs.D; full = {w['id']: w for w in json.load(o
 MEANING = {h['compound']: h for h in csv.DictReader(open(RA + '/dictionary/meaning-history.csv', encoding='utf8'))}
 def entry(w):
     o = dict(w=w['word'], p=w['pronunciation'].strip('/'), c=w['class'], es=w['meanings']['es'], en=w['meanings']['en'])
-    if w['type'] == 'compound': o['k'] = 'c'; o['parts'] = [form(x) for x in w['parts']]; h = MEANING.get(w['id'], {}).get; o.update({'corrected': dict(was=[h('es_before'), h('version'), h('decision')]), 'pending': dict(rev=[h('reason_es'), h('decision')])}.get(h('result'), {})); return o
+    if w['type'] == 'compound': o['k'] = 'c'; o['parts'] = [form(x) for x in w['parts']]; h = MEANING.get(w['id'], {}).get; o.update({'d': w['definition']['es']} if 'definition' in w else {}); o.update({'corrected': dict(was=[h('es_before'), h('version'), h('decision')]), 'decided': dict(was=[h('es_before'), h('version'), h('decision'), 1]), 'pending': dict(rev=[h('reason_es'), h('decision')])}.get(h('result'), {})); return o
     o.update(k='r', f=w['field'], d=w['definition']['es'])
     if w.get('frame'): o['fr'] = w['frame']
     if w.get('example'): o['ex'] = [w['example']['kaisu'], w['example']['es']]

@@ -2,6 +2,16 @@
 
 Versions follow `MAJOR.MINOR.PATCH`: major if a correct text stops being correct, minor for new words or rules, patch for corrections that change nothing in the language. Each linguistic change carries the number of its approved decision.
 
+## 1.0.4 — 2027-01-01
+
+No form, no rule, and no sound changes. The meaning left pending in 1.0.3 is now decided.
+
+- **pjan-bjan** (CLD-47) is *transmitir, emitir un mensaje hablado*, “broadcast; transmit speech”: to transmit a voice or a spoken message through a machine or a technical system. It is not sending data in general. It no longer says *llamar por teléfono*, which is **hjok**.
+- This is a **new decision** of the author, made from the parts of the word and to avoid two words for the same thing. It is not a meaning confirmed by the history, and the history says so.
+- **Compounds can have a definition.** `dictionary/compounds.csv` has two new columns, `definition_en` and `definition_es`, and `dictionary.json` a `definition`. They are empty where no decision fixed the scope: today only **pjan-bjan** has one.
+- `dictionary/meaning-history.csv` keeps the pending row of 1.0.3 and adds the decision, with the new result `decided`.
+- Translator: *transmitir* is accepted with a voice, a message, words, a talk or news, and declined with anything else, such as data, music or electricity. It used to translate them all.
+
 ## 1.0.3 — 2027-01-01
 
 No form, no rule, and no sound changes. Six doubtful compounds were judged one by one, by their parts, their written intention, and their official uses (CLD-43). A difference between Spanish and English was not enough to change any.

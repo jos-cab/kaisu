@@ -1,6 +1,6 @@
 {
  "language": "Kaisu",
- "version": "1.0.3",
+ "version": "1.0.4",
  "counts": {
   "roots": 623,
   "compounds": 414,
@@ -29038,12 +29038,16 @@
    ],
    "meanings": {
     "en": [
-     "broadcast"
+     "broadcast; transmit speech"
     ],
     "es": [
-     "llamar por teléfono",
-     "transmitir"
+     "transmitir",
+     "emitir un mensaje hablado"
     ]
+   },
+   "definition": {
+    "en": "To transmit a voice or a spoken message through a machine or a technical system. It is not sending data in general, or calling someone by phone.",
+    "es": "Transmitir voz o un mensaje hablado mediante una máquina o un sistema técnico. No es transmitir datos en general ni llamar por teléfono."
    }
   },
   {

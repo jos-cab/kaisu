@@ -65,11 +65,20 @@ class Dictionary(unittest.TestCase):
             s.assertEqual(len(re.split(r'[ .]', p)), int(c['syllables']), i)
     def test_meaning_history(s):
         """what a reviewed meaning said before is kept, and what it says now is what the dictionary says"""
-        C = compounds(); H = read_csv('dictionary/meaning-history.csv'); s.assertEqual(len({h['compound'] for h in H}), len(H)); s.assertEqual(len(H), 7)
+        C = compounds(); H = read_csv('dictionary/meaning-history.csv'); last = {h['compound']: h for h in H}; s.assertEqual((len(H), len(last)), (8, 7)); s.assertEqual(len({(h['compound'], h['version']) for h in H}), len(H)); seen = {}
         for h in H:
-            c = C[h['compound']]; s.assertEqual((h['form'], h['es_after'], h['en_after']), (c['form'], c['gloss_es'], c['gloss_en'])); s.assertRegex(h['decision'], r'^CLD-\d+$'); s.assertTrue(h['reason_es'] and h['reason_en'] and h['es_before'] and h['en_before'])
-            s.assertIn(h['result'], ('corrected', 'kept', 'pending')); s.assertEqual((h['es_before'], h['en_before']) != (h['es_after'], h['en_after']), h['result'] == 'corrected', h)
-        s.assertEqual([h['compound'] for h in H if h['result'] == 'pending'], ['speak-machine'])
+            c = C[h['compound']]; s.assertEqual(h['form'], c['form']); b = seen.get(h['compound']); seen[h['compound']] = h
+            if b: s.assertEqual((h['es_before'], h['en_before']), (b['es_after'], b['en_after']), 'each review starts where the earlier one ended')
+            if h is last[h['compound']]: s.assertEqual((h['es_after'], h['en_after']), (c['gloss_es'], c['gloss_en']))
+            s.assertRegex(h['decision'], r'^CLD-\d+$'); s.assertTrue(h['reason_es'] and h['reason_en'] and h['es_before'] and h['en_before'])
+            s.assertIn(h['result'], ('corrected', 'kept', 'pending', 'decided')); s.assertEqual((h['es_before'], h['en_before']) != (h['es_after'], h['en_after']), h['result'] in ('corrected', 'decided'), h)
+        s.assertEqual([i for i, h in last.items() if h['result'] == 'pending'], [])
+    def test_scope_of_a_compound(s):
+        """a compound has a definition only where a decision fixed its scope, and then in both languages and in every copy (CLD-47)"""
+        import json
+        W = {w['id']: w for w in json.load(open(RA + '/dictionary/dictionary.json', encoding='utf8'))['words']}; D = {i: c for i, c in compounds().items() if c['definition_en'] or c['definition_es']}; s.assertEqual(list(D), ['speak-machine'])
+        for i, c in D.items(): s.assertEqual(W[i]['definition'], dict(en=c['definition_en'], es=c['definition_es'])); s.assertTrue(c['definition_en'].endswith('.') and c['definition_es'].endswith('.'))
+        s.assertIn('by phone', R['call']['definition_en']); s.assertNotIn('teléfono', C['speak-machine']['gloss_es'])
     def test_history(s):
         """every earlier form is in the history with its replacement, made of current roots"""
         H = read_csv('dictionary/history.csv'); n = collections.Counter(h['origin'] for h in H); s.assertEqual(sorted(n.values()), [8, 47, 188, 1188]); s.assertFalse([h for h in H if not h['gloss_1_0']])

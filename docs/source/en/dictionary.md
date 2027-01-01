@@ -13,7 +13,7 @@
 | Gloss | Its English name, unique. It is only a label: **the definition decides** |
 | Class | What role it plays in the sentence |
 | Frame | Only for events and some qualities: what can go after it |
-| Definition | The exact meaning, in English and in Spanish |
+| Definition | The exact meaning, in English and in Spanish. A compound has one only if a decision fixed its scope |
 | Spanish | The Spanish words that match best |
 | Example | A sentence checked by the analyzer |
 | Near, opposite | Related words |
@@ -82,6 +82,8 @@ Three questions, in this order (CLD-43):
 3. **Use.** Do examples or official texts support it?
 
 The conclusion is one of three: **keep**, if it has a basis; **correct**, if there is evidence that it is wrong or too broad; or **leave pending**, if the evidence is not enough. That Spanish and English say different things is a reason to look, but **not enough to change anything**: two languages do not divide meanings in the same way.
+
+A pending case is closed by new evidence or by a decision of the author. It then appears as **decided**: a meaning adopted from that day, not one that the history confirms.
 
 ## 6. History
 

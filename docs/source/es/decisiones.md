@@ -36,10 +36,9 @@ El registro completo, con alternativas, pruebas y motivos, está en la base **De
 | CLD-44 | {{W: opp-nice}} es «cruel», no «tacaño» | [[dictionary|Diccionario 6]] |
 | CLD-45 | {{W: do-good}} es «hacer bien», no «lograr» | [[dictionary|Diccionario 6]] |
 | CLD-46 | {{W: thing-true}} es «hecho», no «verdad» | [[dictionary|Diccionario 6]] |
+| CLD-47 | {{W: speak-machine}} es «transmitir» voz o un mensaje hablado por una máquina o un sistema técnico. No es transmitir datos ni llamar por teléfono, que es {{W: call}} | [[dictionary|Diccionario 6]] |
 
-CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían. CLD-40 y CLD-41 son de la 1.0.1 y no cambian nada del idioma. CLD-42 es de la 1.0.2 y corrige una traducción al español. CLD-43 a CLD-46 son de la 1.0.3: un criterio y otras tres correcciones.
-
-**Pendiente: CLD-47.** {{W: speak-machine}} dice «llamar por teléfono, transmitir», y nada permite decidir todavía si es una cosa, la otra o las dos. La entrada no cambia, pero queda señalada en el diccionario y en el traductor.
+CLD-30 a CLD-37 son nuevas en la 1.0. Recogen cambios que las once propuestas no decían. CLD-40 y CLD-41 son de la 1.0.1 y no cambian nada del idioma. CLD-42 es de la 1.0.2 y corrige una traducción al español. CLD-43 a CLD-46 son de la 1.0.3: un criterio y otras tres correcciones. CLD-47 quedó pendiente en la 1.0.3, porque la evidencia no bastaba, y el autor la cerró en la 1.0.4: es una decisión nueva, no un significado confirmado por el historial. Ninguna decisión está pendiente.
 
 ## 2. Sustituidas
 

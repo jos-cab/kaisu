@@ -57,7 +57,7 @@ class Site(unittest.TestCase):
         W = {e['w'] for e in D}; s.assertEqual([(e['w'], x) for e in D for x in e.get('n', []) + e.get('o', []) + e.get('parts', []) if x not in W], [])
     def test_dictionary_shows_the_reviewed_meanings(s):
         D = {e['w']: e for e in json.loads(read(OUT + '/data/dictionary.json'))['words']}; s.assertEqual({w: e['was'] for w, e in D.items() if 'was' in e}['nal-gjal'], ['cruel, tacaño', '1.0.3', 'CLD-44'])
-        s.assertEqual([w for w, e in D.items() if 'rev' in e], ['pjan-bjan']); s.assertEqual({w: ' '.join(D[x]['p'] for x in e['parts']) for w, e in D.items() if e.get('parts')}, {w: e['p'] for w, e in D.items() if e.get('parts')}); s.assertTrue(os.path.exists(OUT + '/referencia/decisiones/index.html'))
+        s.assertEqual([w for w, e in D.items() if 'rev' in e], []); s.assertEqual(D['pjan-bjan']['was'], ['llamar por teléfono, transmitir', '1.0.4', 'CLD-47', 1]); s.assertIn('No es transmitir datos', D['pjan-bjan']['d']); s.assertEqual({w: ' '.join(D[x]['p'] for x in e['parts']) for w, e in D.items() if e.get('parts')}, {w: e['p'] for w, e in D.items() if e.get('parts')}); s.assertTrue(os.path.exists(OUT + '/referencia/decisiones/index.html'))
     def test_same_signs_as_the_official_renderer(s):
         from builder import signs; N = shutil.which('node')
         if not N: s.skipTest('Node is not installed')

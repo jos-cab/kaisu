@@ -64,7 +64,7 @@ def count(k):
     if k == 'tests': return sum(len(re.findall(r'^    def test', open(f'{RA}/tests/{f}', encoding='utf8').read(), re.M)) for f in os.listdir(RA + '/tests') if f.startswith('test_'))
     raise SystemExit('unknown count ' + k)
 def meanings(l):
-    T = dict(es=('| Compuesto | Antes decía | Ahora | Conclusión | Por qué | Decisión |', dict(corrected='Corregido', kept='Conservado', pending='**Pendiente**')), en=('| Compound | Spanish before | Spanish now | Conclusion | Why | Decision |', dict(corrected='Corrected', kept='Kept', pending='**Pending**')))[l]
+    T = dict(es=('| Compuesto | Antes | Después | Conclusión | Por qué | Decisión |', dict(corrected='Corregido', kept='Conservado', pending='Pendiente', decided='Decidido')), en=('| Compound | Spanish before | Spanish after | Conclusion | Why | Decision |', dict(corrected='Corrected', kept='Kept', pending='Pending', decided='Decided')))[l]
     return '\n'.join([T[0], '| --- | --- | --- | --- | --- | --- |'] + [f"| **{h['form']}** | {h['es_before']} | {h['es_after']} | {T[1][h['result']]}, {h['version']} | {h['reason_' + l]} | {h['decision']} |" for h in csv.DictReader(open(RA + '/dictionary/meaning-history.csv', encoding='utf8'))])
 def piece(k, x, l, f):
     if k == 'N': return '**' + names.adapt(x).capitalize() + '**'
@@ -95,7 +95,7 @@ def full(l):
     R, C, es = roots(), compounds(), l == 'es'; f = lambda x: R[x[1:]]['form'] if x[1:] in R else x[1:]
     o = ['# Diccionario completo' if es else '# Full dictionary', '', 'Generado desde `dictionary/`. Cómo leerlo: [[dictionary]]. En «Relacionadas», ~ es cercana y ! es opuesta.' if es else 'Generated from `dictionary/`. How to read it: [[dictionary]]. Under “Related”, ~ is near and ! is opposite.', '', f'## {"Raíces" if es else "Roots"} ({len(R)})', '', '| Palabra | Suena | Clase y marco | Español | Definición | Ejemplo | Relacionadas |' if es else '| Word | Sound | Class and frame | Gloss | Definition | Example | Related |', '| --- | --- | --- | --- | --- | --- | --- |']
     for r in sorted(R.values(), key=lambda r: r['form']): o.append(f"| **{r['form']}** | {r['pronunciation']} | {CLASS[l][r['class']]}{' ' + r['frame'] if r['frame'] else ''} | {r['gloss_es'] if es else r['id'].replace('_', ' ')} | {r['definition_es'] if es else r['definition_en']} | {text.write(r['example_gloss'])} — {r['example_es'] if es else r['example_en']} | {', '.join(x[0] + f(x) for x in r['related'].split())} |")
-    o += ['', f'## {"Compuestos fijados" if es else "Fixed compounds"} ({len(C)})', '', '| Palabra | Partes | Español |' if es else '| Word | Parts | English |', '| --- | --- | --- |'] + [f"| **{r['form']}** | {' + '.join(meaning(u, l) for u in r['id'].split('-'))} | {r['gloss_es'] if es else r['gloss_en']} |" for r in sorted(C.values(), key=lambda r: r['form'])]
+    o += ['', f'## {"Compuestos fijados" if es else "Fixed compounds"} ({len(C)})', '', '| Palabra | Partes | Español |' if es else '| Word | Parts | English |', '| --- | --- | --- |'] + [f"| **{r['form']}** | {' + '.join(meaning(u, l) for u in r['id'].split('-'))} | {r['gloss_es'] if es else r['gloss_en']}{'. ' + (r['definition_es'] if es else r['definition_en']) if r['definition_es'] else ''} |" for r in sorted(C.values(), key=lambda r: r['form'])]
     return '\n'.join(o) + '\n'
 def build():
     """(path, text) of every page"""

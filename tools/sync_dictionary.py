@@ -12,7 +12,7 @@ NEED = ['Word', 'Gloss', 'Spanish', 'Class', 'Definition', 'Frame', 'Example', '
 def rows(f): return list(csv.DictReader(open(f'{RA}/dictionary/{f}', encoding='utf8')))
 def official(compounds=False):
     """the local dictionary, written as Notion shows it"""
-    if compounds: return {r['id']: {'Word': r['form'], 'Gloss': r['gloss_en'], 'Spanish': r['gloss_es'], 'Class': CLASS[r['class']], 'Parts': r['id']} for r in rows('compounds.csv')}
+    if compounds: return {r['id']: {'Word': r['form'], 'Gloss': r['gloss_en'], 'Spanish': r['gloss_es'], 'Class': CLASS[r['class']], 'Parts': r['id'], 'Definition': r['definition_en']} for r in rows('compounds.csv')}
     return {r['id']: {'Word': r['form'], 'Gloss': r['id'], 'Spanish': r['gloss_es'], 'Class': CLASS[r['class']], 'Definition': r['definition_en'], 'Frame': r['frame'], 'Example': f"{text.write(r['example_gloss'])} — {r['example_en']}", 'Related': r['related'], 'Field': r['field'], 'Uses per million': str(round(float(r['per_million'])))} for r in rows('roots.csv')}
 def clean(x): return re.sub(r'\s+', ' ', (x or '').replace('\u00a0', ' ')).strip()
 def compare(path):

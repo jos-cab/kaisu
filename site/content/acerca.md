@@ -35,6 +35,7 @@ El idioma tuvo varias etapas antes de llegar aquí:
 | **1.0.1**, 1 de enero de 2027 | Proyecto abierto, este sitio y la voz. El idioma no cambia |
 | **1.0.2**, 1 de enero de 2027 | Una corrección del diccionario: {{W: food-evening}} es «cena», no «almuerzo» |
 | **1.0.3**, 1 de enero de 2027 | Seis significados revisados: tres corregidos, dos conservados y uno pendiente. La pronunciación de los compuestos muestra sus partes |
+| **1.0.4**, 1 de enero de 2027 | El caso pendiente se decidió: {{W: speak-machine}} es transmitir voz o un mensaje hablado por un medio técnico |
 
 Cada regla en vigor tiene un número, un motivo y las alternativas que se descartaron: [[decisions]]. Los cambios de cada versión están en el [historial](https://github.com/jos-cab/kaisu/blob/main/CHANGELOG.md).
 

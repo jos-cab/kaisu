@@ -30,11 +30,17 @@ class Translator(unittest.TestCase):
         m = node("console.log(JSON.stringify(I.map(t=>F.translate(t)[0].options[0].gloss)))", ['Preparé la cena.', 'Preparé el almuerzo.']); s.assertIn('food-evening', m[0]); s.assertNotIn('food-evening', m[1])                 # CLD-42
         r = node("console.log(JSON.stringify(B.translate(I)[0].es))", 'hwen-junsi li lai.'); s.assertIn('cena', r); s.assertNotIn('almuerzo', r)
     def test_reviewed_meanings(s):
-        """the translator follows the meanings that were corrected (CLD-44 to CLD-46) and says which one is pending (CLD-47)"""
+        """the translator follows the meanings that were corrected (CLD-44 to CLD-46)"""
         g = lambda *x: node("console.log(JSON.stringify(I.map(t=>{const r=F.translate(t)[0];return r.ok?r.options[0].gloss:null})))", list(x))
         s.assertEqual(g('Mi vecino es tacaño.', 'No logro dormir.', 'Consiguió abrir la puerta.'), [None] * 3); s.assertEqual(g('El rey es cruel.', 'Es un hecho.', 'La verdad es importante.'), ['king LI opp-nice .', 'LI thing-true .', 'property-true LI important .'])
-        b = [node("const r=B.translate(I)[0];console.log(JSON.stringify([r.es,r.notes.join(' ')]))", x) for x in ('li nal-gjal.', 'li jain-lai.', 'li mjak-mjau.', 'mi pjan-bjan.')]
-        s.assertEqual([y for x, _ in b for y in ('tacaño', 'logr', 'verdad') if y in x], []); s.assertEqual(['CLD-47' in n for _, n in b], [False, False, False, True])
+        b = [node("const r=B.translate(I)[0];console.log(JSON.stringify([r.es,r.notes.join(' ')]))", x) for x in ('li nal-gjal.', 'li jain-lai.', 'li mjak-mjau.')]
+        s.assertEqual([y for x, _ in b for y in ('tacaño', 'logr', 'verdad') if y in x], [])
+    def test_transmit_is_only_for_speech(s):
+        """«transmitir» is pjan-bjan for a voice or a spoken message, never for data, and never for a phone call (CLD-47)"""
+        g = lambda *x: node("console.log(JSON.stringify(I.map(t=>{const r=F.translate(t)[0];return r.ok?r.options[0].gloss:r.error})))", list(x))
+        s.assertEqual(g('La radio transmite la voz.', 'Ellos transmiten un mensaje.', 'La radio transmite.', 'Quiero llamar por teléfono a Ana.'), ['machine-voice speak-machine voice .', 'GI speak-machine message .', 'machine-voice speak-machine .', 'MI want call ==Hana .'])
+        for e in g('El ordenador transmite datos.', 'Ellos transmiten música.', 'El cable transmite electricidad.', 'La música que transmiten es buena.', 'Quiero transmitir datos.', 'Transmiten la voz y la música.'): s.assertIn('solo tiene palabra para la voz', e)
+        es, n = node("const r=B.translate(I)[0];console.log(JSON.stringify([r.es,r.notes.join(' ')]))", 'gi pjan-bjan poi.'); s.assertIn('ransmiten', es); s.assertNotIn('teléfono', es); s.assertIn('No es transmitir datos en general', n)
     def test_meaning_keeps_everything(s):
         """gloss -> language-independent meaning -> gloss: nothing is lost"""
         g = [x for _, _, x in corpus(*ALL) if x.count('"') % 2 == 0]; r = json.loads(subprocess.run([NODE, '-e', f"const T={json.dumps(T)},K=require(T+'src/grammar.js'),M=require(T+'src/semantics.js'),D=require(T+'data.json');K.load(D);const I=JSON.parse(require('fs').readFileSync(0,'utf8')),n=x=>x.replace(/\\s+/g,' ').trim();console.log(JSON.stringify(I.map(g=>{{try{{const a=M.fromGloss(g);return [!!a,a&&n(M.toGloss(JSON.parse(JSON.stringify(a))))===n(g)]}}catch(e){{return [false,String(e.message)]}}}})))"], input=json.dumps(g), capture_output=True, text=True).stdout)

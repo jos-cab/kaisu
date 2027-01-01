@@ -13,7 +13,7 @@
 | Gloss | Its English name, unique. It is only a label: **the definition decides** |
 | Class | What role it plays in the sentence |
 | Frame | Only for events and some qualities: what can go after it |
-| Definition | The exact meaning, in English and in Spanish |
+| Definition | The exact meaning, in English and in Spanish. A compound has one only if a decision fixed its scope |
 | Spanish | The Spanish words that match best |
 | Example | A sentence checked by the analyzer |
 | Near, opposite | Related words |
@@ -83,13 +83,15 @@ Three questions, in this order (CLD-43):
 
 The conclusion is one of three: **keep**, if it has a basis; **correct**, if there is evidence that it is wrong or too broad; or **leave pending**, if the evidence is not enough. That Spanish and English say different things is a reason to look, but **not enough to change anything**: two languages do not divide meanings in the same way.
 
+A pending case is closed by new evidence or by a decision of the author. It then appears as **decided**: a meaning adopted from that day, not one that the history confirms.
+
 ## 6. History
 
 `dictionary/history.csv` keeps 1,431 entries: the 188 roots, 47 marks, and 8 labels of the previous version, and the 1,188 roots of the prototype, each with its current expression.
 
 `dictionary/meaning-history.csv` keeps the meanings that were reviewed, with what they said before:
 
-| Compound | Spanish before | Spanish now | Conclusion | Why | Decision |
+| Compound | Spanish before | Spanish after | Conclusion | Why | Decision |
 | --- | --- | --- | --- | --- | --- |
 | **hwen-junsi** | almuerzo, cena | cena | Corrected, 1.0.2 | The word names a part of the day. No written reason and no official text includes lunch. | CLD-42 |
 | **nal-gjal** | cruel, tacaño | cruel | Corrected, 1.0.3 | “Stingy” is not the opposite of “pleasant and kind to others”. The earlier root only said “cruel”, and an official text says “stingy” in another way: nal-caun jan, with the opposite of “give”. | CLD-44 |
@@ -97,4 +99,5 @@ The conclusion is one of three: **keep**, if it has a basis; **correct**, if the
 | **mjak-mjau** | hecho, verdad | hecho | Corrected, 1.0.3 | The history keeps the two ideas apart: “fact” here and “truth” in waun-mjau. Official texts say “truth” with the second. “A truth”, as a thing that is so, is a fact. | CLD-46 |
 | **poisan-nelsil** | manta, sábana | manta, sábana | Kept, 1.0.3 | Both are cloths for a bed. “Blanket” comes from the earlier root; “sheet”, in Spanish “sábana”, rests only on the parts, but nothing contradicts it. | CLD-43 |
 | **pju-nain** | factura, recibo | factura, recibo | Kept, 1.0.3 | A paper about a payment. The bill is in the earlier root and in an official text. Another calls a stamp pju-nain-poi, a paper that shows a payment, as a receipt does. | CLD-43 |
-| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | **Pending**, 1.0.3 | “Speak” and “machine” allow both senses, and no written reason, earlier root, or text chooses one. For the phone there is already hjok, but that does not prove that it is wrong here. | CLD-47 |
+| **pjan-bjan** | llamar por teléfono, transmitir | llamar por teléfono, transmitir | Pending, 1.0.3 | “Speak” and “machine” allow both senses, and no written reason, earlier root, or text chooses one. For the phone there is already hjok, but that does not prove that it is wrong here. | CLD-47 |
+| **pjan-bjan** | llamar por teléfono, transmitir | transmitir, emitir un mensaje hablado | Decided, 1.0.4 | A new decision of the author, not a meaning confirmed by the history. “Speak” and “machine” point to transmitting speech by technical means, and hjok already says “call by phone”. Only a voice or spoken messages, not data in general. | CLD-47 |
